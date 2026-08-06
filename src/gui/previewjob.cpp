@@ -329,6 +329,11 @@ void PreviewJob::setIgnoreMaximumSize(bool ignoreSize)
     d_func()->options.ignoreMaximumSize = ignoreSize;
 }
 
+void PreviewJob::setForceCacheRefresh(bool forceRefresh)
+{
+    d_func()->options.forceCacheRefresh = forceRefresh;
+}
+
 int PreviewJobPrivate::deviceIdForLocalPath(const QString &localPath) const
 {
     if (localPath.isEmpty()) {
@@ -418,7 +423,8 @@ void PreviewJobPrivate::resolveCachedThumbnails()
         // The modification time has to come with the item, since telling a cached thumbnail from
         // an outdated one without it would mean stat'ing the file here.
         const QDateTime mtime = item.time(KFileItem::ModificationTime);
-        bool eligible = options.sequenceIndex == 0 && isLocal && !item.isDir() && !item.isLink() && item.isMimeTypeKnown() && mtime.isValid();
+        bool eligible =
+            !options.forceCacheRefresh && options.sequenceIndex == 0 && isLocal && !item.isDir() && !item.isLink() && item.isMimeTypeKnown() && mtime.isValid();
 
         if (eligible) {
             // Only what a thumbnailer of its own is enabled for, and only where that thumbnailer

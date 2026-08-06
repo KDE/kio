@@ -35,6 +35,8 @@ private Q_SLOTS:
     void testCachedPreviewFoundAtDevicePixelRatio();
     void testNoCacheBucketLeavesTheCacheAlone();
     void testAMissedCacheLookupKeepsItsPlaceInTheQueue();
+    void testForceCacheRefresh();
+    void testForcedPreviewSkipsTheCachedThumbnail();
     void testRootPathIsClean();
     void testCacheContains_data();
     void testCacheContains();

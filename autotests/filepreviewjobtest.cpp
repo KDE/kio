@@ -650,6 +650,75 @@ void FilePreviewJobTest::testAMissedCacheLookupKeepsItsPlaceInTheQueue()
              qPrintable(QStringLiteral("dealt with %1 of %2: %3").arg(place + 1).arg(outcomes.count()).arg(outcomes.join(QLatin1Char(' ')))));
 }
 
+void FilePreviewJobTest::testForceCacheRefresh()
+{
+    // A cached thumbnail that is up to date by URI, modification time and size is
+    // accepted normally, but rejected once a forced refresh is requested, so the
+    // thumbnail is regenerated even though nothing in the file metadata changed.
+    QTemporaryDir thumbRoot;
+    QVERIFY(thumbRoot.isValid());
+
+    const KFileItem item(QUrl::fromLocalFile(QStringLiteral("/tmp/does-not-matter.png")));
+    const QByteArray origName = "file:///tmp/does-not-matter.png";
+    const qint64 mtime = 1000000;
+    const QImage thumb = makeCachedThumb(256, 256, origName, mtime, 256, 256);
+
+    const auto makeJob = [&](bool forceCacheRefresh) {
+        PreviewOptions options;
+        options.size = QSize(256, 256);
+        options.forceCacheRefresh = forceCacheRefresh;
+        PreviewSetupData setupData;
+        setupData.thumbRoot = thumbRoot.path();
+        auto *job = new FilePreviewJob(item, FilePreviewJob::UnknownDeviceId, options, setupData);
+        job->setAutoDelete(false);
+        job->m_origName = origName;
+        job->m_tOrig = QDateTime::fromSecsSinceEpoch(mtime);
+        return job;
+    };
+
+    auto *normalJob = makeJob(false);
+    QVERIFY(normalJob->isCacheValid(thumb));
+    delete normalJob;
+
+    auto *forcedJob = makeJob(true);
+    QVERIFY(!forcedJob->isCacheValid(thumb));
+    delete forcedJob;
+}
+
+// A PreviewJob reads up-to-date thumbnails of local files from the cache before
+// it starts any FilePreviewJob. A forced refresh delivers a new preview instead
+// of that cached one.
+void FilePreviewJobTest::testForcedPreviewSkipsTheCachedThumbnail()
+{
+    QTemporaryDir dir;
+    QVERIFY(dir.isValid());
+    KFileItem item = makeFileItem(dir.filePath(QStringLiteral("photo.png")));
+    item.determineMimeType();
+    const QSize size(256, 256);
+    writeCachedThumbnail(item.targetUrl(), size, 1.0, item.time(KFileItem::ModificationTime).toSecsSinceEpoch(), item.size());
+    const QString cachePath = ThumbnailCache::filePath(cacheUri(item), ThumbnailCache::rootPath(), size, 1.0);
+
+    const auto deliversCachedThumbnail = [&](bool forceCacheRefresh) {
+        QStringList plugins = PreviewJob::defaultPlugins();
+        auto *job = new PreviewJob(KFileItemList{item}, size, &plugins);
+        job->setUiDelegate(nullptr);
+        job->setForceCacheRefresh(forceCacheRefresh);
+        bool cached = false;
+        connect(job, &PreviewJob::generated, this, [&cached](const KFileItem &, const QImage &image) {
+            cached = image.pixelColor(0, 0) == QColor(Qt::blue);
+        });
+        QSignalSpy resultSpy(job, &KJob::result);
+        resultSpy.wait(30000);
+        return cached;
+    };
+
+    if (!deliversCachedThumbnail(false)) {
+        QSKIP("No thumbnailer for PNG files caches its thumbnails here");
+    }
+    QVERIFY(!deliversCachedThumbnail(true));
+    QFile::remove(cachePath);
+}
+
 void FilePreviewJobTest::testRootPathIsClean()
 {
     const QString root = ThumbnailCache::rootPath();

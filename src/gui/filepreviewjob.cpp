@@ -388,6 +388,9 @@ void FilePreviewJob::slotStatFile(KJob *job)
 
 bool FilePreviewJob::isCacheValid(const QImage &thumb)
 {
+    if (m_options.forceCacheRefresh) {
+        return false;
+    }
     if (!ThumbnailCache::matches(thumb, m_origName, m_tOrig.toSecsSinceEpoch(), m_fileItem.size(), m_options.size, m_options.devicePixelRatio)) {
         return false;
     }
