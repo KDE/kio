@@ -172,6 +172,7 @@ static bool isPseudoFs(const QString &mountType)
 class KMountPointPrivate
 {
 public:
+    static KMountPoint::List currentMountPoints(KMountPoint::DetailsNeededFlags infoNeeded, bool resolvePaths);
     void resolveGvfsMountPoints(KMountPoint::List &result);
     void finalizePossibleMountPoint(KMountPoint::DetailsNeededFlags infoNeeded);
     void setAdditionalDetails(KMountPoint::DetailsNeededFlags infoNeeded);
@@ -387,7 +388,7 @@ void KMountPointPrivate::resolveGvfsMountPoints(KMountPoint::List &result)
     }
 }
 
-KMountPoint::List KMountPoint::currentMountPoints(DetailsNeededFlags infoNeeded)
+KMountPoint::List KMountPointPrivate::currentMountPoints(KMountPoint::DetailsNeededFlags infoNeeded, bool resolvePaths)
 {
     KMountPoint::List result;
 
@@ -404,18 +405,18 @@ KMountPoint::List KMountPoint::currentMountPoints(DetailsNeededFlags infoNeeded)
     result.reserve(num_fs);
 
     for (int i = 0; i < num_fs; i++) {
-        Ptr mp(new KMountPoint);
+        KMountPoint::Ptr mp(new KMountPoint);
         mp->d->m_mountedFrom = QFile::decodeName(mounted[i].f_mntfromname);
         mp->d->m_mountPoint = QFile::decodeName(mounted[i].f_mntonname);
         mp->d->m_mountType = QFile::decodeName(mounted[i].f_fstypename);
         mp->d->m_isNetFs = isNetfs(mp->d->m_mountType);
         mp->d->m_isPseudoFs = ::isPseudoFs(mp->d->m_mountType);
 
-        if (QT_STATBUF buff; QT_LSTAT(mounted[i].f_mntonname, &buff) == 0) {
+        if (QT_STATBUF buff; resolvePaths && QT_LSTAT(mounted[i].f_mntonname, &buff) == 0) {
             mp->d->m_deviceId = buff.st_dev;
         }
 
-        if (infoNeeded & NeedMountOptions) {
+        if (infoNeeded & KMountPoint::NeedMountOptions) {
             struct fstab *ft = getfsfile(mounted[i].f_mntonname);
             if (ft != nullptr) {
                 QString options = QFile::decodeName(ft->fs_mntops);
@@ -439,7 +440,7 @@ KMountPoint::List KMountPoint::currentMountPoints(DetailsNeededFlags infoNeeded)
 
     for (int i = 0; i < 26; i++) {
         if (bits & (1 << i)) {
-            Ptr mp(new KMountPoint);
+            KMountPoint::Ptr mp(new KMountPoint);
             mp->d->m_mountPoint = QString(QLatin1Char('A' + i) + ":/"_L1);
             result.append(mp);
         }
@@ -461,7 +462,7 @@ KMountPoint::List KMountPoint::currentMountPoints(DetailsNeededFlags infoNeeded)
             struct libmnt_fs *fs;
 
             while (mnt_table_next_fs(table, itr, &fs) == 0) {
-                Ptr mp(new KMountPoint);
+                KMountPoint::Ptr mp(new KMountPoint);
                 const char *target = mnt_fs_get_target(fs);
                 mp->d->m_mountPoint = QFile::decodeName(target);
                 mp->d->m_mountedFrom = QFile::decodeName(mnt_fs_get_source(fs));
@@ -477,7 +478,8 @@ KMountPoint::List KMountPoint::currentMountPoints(DetailsNeededFlags infoNeeded)
                 mask_mnt_id = STATX_MNT_ID_UNIQUE;
 #endif
 
-                if (struct statx buff; statx(AT_FDCWD, target, AT_STATX_DONT_SYNC | AT_NO_AUTOMOUNT, STATX_INO | mask_mnt_id, &buff) == 0) {
+                if (struct statx buff;
+                    resolvePaths && statx(AT_FDCWD, target, AT_STATX_DONT_SYNC | AT_NO_AUTOMOUNT, STATX_INO | mask_mnt_id, &buff) == 0) {
                     mp->d->m_deviceId = makedev(buff.stx_dev_major, buff.stx_dev_minor);
 #if HAVE_STATX_MNT_ID_UNIQUE
                     if (buff.stx_mask & mask_mnt_id) {
@@ -486,12 +488,13 @@ KMountPoint::List KMountPoint::currentMountPoints(DetailsNeededFlags infoNeeded)
 #endif
                 }
 
-                if (infoNeeded & NeedMountOptions) {
+                if (infoNeeded & KMountPoint::NeedMountOptions) {
                     mp->d->m_mountOptions = QFile::decodeName(mnt_fs_get_options(fs)).split(QLatin1Char(','));
                 }
 
-                mp->d->resolveGvfsMountPoints(result);
-
+                if (resolvePaths) {
+                    mp->d->resolveGvfsMountPoints(result);
+                }
                 mp->d->setAdditionalDetails(infoNeeded);
                 result.push_back(mp);
             }
@@ -504,6 +507,16 @@ KMountPoint::List KMountPoint::currentMountPoints(DetailsNeededFlags infoNeeded)
 #endif
 
     return result;
+}
+
+KMountPoint::List KMountPoint::currentMountPoints(DetailsNeededFlags infoNeeded)
+{
+    return KMountPointPrivate::currentMountPoints(infoNeeded, true);
+}
+
+KMountPoint::List KIOPrivate::currentMountPointsWithoutPathResolution(KMountPoint::DetailsNeededFlags infoNeeded)
+{
+    return KMountPointPrivate::currentMountPoints(infoNeeded, false);
 }
 
 QString KMountPoint::mountedFrom() const

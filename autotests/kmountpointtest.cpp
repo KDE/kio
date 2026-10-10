@@ -269,6 +269,26 @@ void KMountPointTest::testCurrentMountPointOptions()
     }
 }
 
+void KMountPointTest::testCurrentMountPointsWithoutPathResolution()
+{
+#ifdef Q_OS_LINUX
+    const auto tableOnly =
+        KIOPrivate::currentMountPointsWithoutPathResolution(KMountPoint::NeedMountOptions | KMountPoint::NeedRealDeviceName);
+    for (const auto &mount : tableOnly) {
+        QVERIFY(!mount->mountPoint().isEmpty());
+        QVERIFY(!mount->mountType().isEmpty());
+        QCOMPARE(mount->mountId(), quint64(0));
+        QCOMPARE(mount->deviceId(), dev_t(0));
+        QVERIFY(!mount->mountOptions().isEmpty());
+        if (mount->mountedFrom().startsWith(QLatin1Char('/'))) {
+            QCOMPARE(mount->realDeviceName(), QFileInfo(mount->mountedFrom()).canonicalFilePath());
+        }
+    }
+#else
+    QSKIP("The table-only mount helper is Linux-specific in this test");
+#endif
+}
+
 void KMountPointTest::testPossibleMountPoints()
 {
     // on Windows we just create pseudo mount points for drives, that will fail the tests below

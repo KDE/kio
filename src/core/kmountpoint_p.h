@@ -8,10 +8,9 @@
 #define KMOUNTPOINT_P_H
 
 #include "kiocore_export.h"
+#include "kmountpoint.h"
 
 #include <QString>
-
-class KMountPoint;
 
 // \internal not installed, exported for the autotests
 namespace KMountPointPrivateSysfs
@@ -36,6 +35,14 @@ namespace KIOPrivate
  * such as a network filesystem, it is false.
  */
 KIOCORE_EXPORT bool isOnRemovableDevice(const KMountPoint &mountPoint);
+
+/*
+ * Like KMountPoint::currentMountPoints(), but reads only the mount table: mount roots are not probed
+ * and GVfs mounts are not expanded. deviceId() and mountId() are 0 and only lexical path comparisons
+ * are safe. NeedRealDeviceName still resolves the source device symlink locally.
+ */
+KIOCORE_EXPORT KMountPoint::List currentMountPointsWithoutPathResolution(
+    KMountPoint::DetailsNeededFlags infoNeeded = KMountPoint::BasicInfoNeeded);
 }
 
 #endif

@@ -17,6 +17,7 @@ private Q_SLOTS:
 
     void testCurrentMountPoints();
     void testCurrentMountPointOptions();
+    void testCurrentMountPointsWithoutPathResolution();
     void testPossibleMountPoints();
     void testCachedMountPointLookup();
     void testMountPointForUniqueIdMatchesTable();
