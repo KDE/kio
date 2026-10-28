@@ -10,6 +10,8 @@
 
 // What the batch copy engines of the file worker share.
 
+#include "config-kioworker-file.h"
+
 #include <kio/global.h>
 
 #include <QFile>
@@ -22,6 +24,13 @@
 #include <memory>
 #include <sys/stat.h>
 #include <unistd.h>
+
+#if HAVE_LIBURING
+#include <QThreadPool>
+#include <cstddef>
+#include <liburing.h>
+#include <span>
+#endif
 
 // One file of a batch copy command, which copies many local files in one worker command.
 struct BatchCopyOp {
@@ -247,5 +256,34 @@ protected:
     bool m_deferDestDir = false; // m_destDir is on a network or FUSE mount, the job copies its files
     DestDirGroup m_destDirGroup; // the group of a file created in m_destDir
 };
+
+#if HAVE_LIBURING
+// The ring of the batch copy. It lives as long as the worker, and only the worker's thread
+// submits to it.
+class CopyRing
+{
+public:
+    // nullptr when KIO_BATCH_URING=0, or when the kernel or a seccomp filter refuses io_uring.
+    static CopyRing *create();
+    ~CopyRing();
+
+    struct io_uring ring;
+    bool ringSetUp = false; // ring holds a ring that io_uring_queue_init() set up
+    static constexpr int depth = 32; // files of one window
+    // Between two local folders, a cached source below this size goes to copy_file_range. From
+    // 1 MiB the ring is faster, since it copies the files of a window on several CPUs.
+    static constexpr qint64 cachedCopyMaxSize = 1024 * 1024;
+    // The data of each file of a window goes through its own slot of chunkSize.
+    static constexpr size_t chunkSize = 64 * 1024;
+    std::span<std::byte> buffer;
+    // Sets the metadata of a window on a slow destination in parallel, since io_uring cannot.
+    QThreadPool metadataPool;
+    // A submission or a wait failed, so requests may be left in the ring.
+    bool broken = false;
+};
+
+// Copies the files of a batch through copyRing, a window of files that share both folders at a time.
+std::unique_ptr<BatchCopyEngine> makeUringCopyEngine(CopyRing *copyRing, PreserveFn preserve, gid_t egid, KilledFn isKilled, const CopyRequest &request);
+#endif
 
 #endif // FILE_UNIX_COPY_P_H
