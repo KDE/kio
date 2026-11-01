@@ -2266,9 +2266,8 @@ void CopyJobPrivate::applyInvalidCharsAnswer()
     }
 }
 
-// A mount on local storage, judged on the folder the destination resolves to. The worker defers
-// the files of a network or FUSE mount below it, and a file that it cannot create or write, such as
-// a name that FAT refuses.
+// Any mount: on a network or FUSE mount the worker keeps many files in flight. The worker defers
+// a file that it cannot create or write, such as a name that FAT refuses.
 bool CopyJobPrivate::batchDestinationEligible()
 {
     if (m_batchDestEligibility == BatchDestEligibility::Unknown) {
@@ -2277,7 +2276,7 @@ bool CopyJobPrivate::batchDestinationEligible()
             const QString destPath = m_globalDest.toLocalFile();
             const QString resolvedDest = QFileInfo(destPath).canonicalFilePath();
             const KMountPoint::Ptr destMp = KMountPoint::currentMountPointForPath(resolvedDest.isEmpty() ? destPath : resolvedDest);
-            if (destMp && !destMp->isOnRemoteStorage()) {
+            if (destMp) {
                 m_batchDestEligibility = BatchDestEligibility::Eligible;
                 m_batchDestFlags = destMp->testFileSystemFlag(KMountPoint::SupportsFileCloning) ? KIO::BatchCopyFlagReflink : 0;
                 m_batchDestDisallowsMsdosChars = KIOPrivate::destinationDisallowsMsdosChars(m_globalDest, globalDestFsType());
