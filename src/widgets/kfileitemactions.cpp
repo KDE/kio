@@ -37,6 +37,7 @@
 #include <QFile>
 #include <QMenu>
 #include <QMimeDatabase>
+#include <QSet>
 #include <QtAlgorithms>
 #include <QUrl>
 
@@ -221,12 +222,27 @@ void KFileItemActions::setItemListProperties(const KFileItemListProperties &item
     d->m_props = itemListProperties;
 
     d->m_mimeTypeList.clear();
-    const KFileItemList items = d->m_props.items();
+    d->m_mimeTypeListKnown = false;
+}
+
+const QStringList &KFileItemActionsPrivate::mimeTypeList()
+{
+    if (m_mimeTypeListKnown) {
+        return m_mimeTypeList;
+    }
+    m_mimeTypeListKnown = true;
+
+    const KFileItemList items = m_props.items();
+    QSet<QString> seen;
+    seen.reserve(items.count());
     for (const KFileItem &item : items) {
-        if (!d->m_mimeTypeList.contains(item.mimetype())) {
-            d->m_mimeTypeList << item.mimetype();
+        const QString mimeType = item.mimetype();
+        if (!seen.contains(mimeType)) {
+            seen.insert(mimeType);
+            m_mimeTypeList.append(mimeType);
         }
     }
+    return m_mimeTypeList;
 }
 
 void KFileItemActions::addActionsTo(QMenu *mainMenu, MenuActionSources sources, const QList<QAction *> &additionalActions, const QStringList &excludeList)
@@ -751,7 +767,7 @@ void KFileItemActionsPrivate::insertOpenWithActionsTo(QAction *before, QMenu *to
     }
 
     // TODO Overload with excludedDesktopEntryNames, but this method in public API and will be handled in a new MR
-    KService::List offers = associatedApplications(m_mimeTypeList, excludedDesktopEntryNames);
+    KService::List offers = associatedApplications(mimeTypeList(), excludedDesktopEntryNames);
 
     //// Ok, we have everything, now insert
 
@@ -844,16 +860,16 @@ void KFileItemActionsPrivate::insertOpenWithActionsTo(QAction *before, QMenu *to
             topMenu->insertAction(before, runAct);
         }
     }
-    QStringList serviceIdList = listPreferredServiceIds(m_mimeTypeList, excludedDesktopEntryNames);
+    QStringList serviceIdList = listPreferredServiceIds(mimeTypeList(), excludedDesktopEntryNames);
 
     // When selecting files with multiple MIME types, offer either "open with <app for all>"
     // or a generic <open> (if there are any apps associated).
-    if (m_mimeTypeList.count() > 1 && !serviceIdList.isEmpty()
+    if (mimeTypeList().count() > 1 && !serviceIdList.isEmpty()
         && !(serviceIdList.count() == 1 && serviceIdList.first().isEmpty())) { // empty means "no apps associated"
 
         QAction *runAct = new QAction(this);
         if (serviceIdList.count() == 1) {
-            const KService::Ptr app = preferredService(m_mimeTypeList.first(), excludedDesktopEntryNames);
+            const KService::Ptr app = preferredService(mimeTypeList().first(), excludedDesktopEntryNames);
             runAct->setText(isDir ? i18ncp("@action:inmenu", "&Open folder with %2", "&Open folders with %2", itemCount, app->name())
                                   : i18n("&Open with %1", app->name()));
             runAct->setIcon(QIcon::fromTheme(app->icon()));

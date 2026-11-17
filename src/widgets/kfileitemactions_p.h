@@ -63,6 +63,14 @@ public:
     void insertOpenWithActionsTo(QAction *before, QMenu *topMenu, const QStringList &excludedDesktopEntryNames);
     static KService::List associatedApplications(const QStringList &mimeTypeList, const QStringList &excludedDesktopEntryNames);
 
+    /**
+     * The MIME types of the current items, in the order they first appear.
+     *
+     * Worked out on first use: KFileItem::mimetype() determines the type, which for
+     * a large selection is slow, and the result is only needed once a menu is built.
+     */
+    const QStringList &mimeTypeList();
+
     QStringList serviceMenuFilePaths();
 
 public Q_SLOTS:
@@ -89,6 +97,7 @@ public:
     KFileItemActions *const q;
     KFileItemListProperties m_props;
     QStringList m_mimeTypeList;
+    bool m_mimeTypeListKnown = false;
     KFileItemList m_fileOpenList;
     QActionGroup m_executeServiceActionGroup;
     QActionGroup m_runApplicationActionGroup;
