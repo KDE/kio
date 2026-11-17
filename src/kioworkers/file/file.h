@@ -59,6 +59,10 @@ private:
 
 class QDataStream;
 
+// EACCES, EPERM and EROFS give accessDenied, ENOSPC and EDQUOT give ERR_DISK_FULL, and any other
+// error gives otherError, logged with what. On Windows, QFile sets no errno: always otherError.
+KIO::WorkerResult errnoFailure(int error, const QString &path, KIO::Error accessDenied, KIO::Error otherError, const char *what);
+
 class FileProtocol : public QObject, public KIO::WorkerBase
 {
     Q_OBJECT
