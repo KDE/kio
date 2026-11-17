@@ -72,6 +72,7 @@ private Q_SLOTS:
     void copyFileWithItsOwnModeDropsAcl();
     void testCopyFilePermissionsToSamePartition();
     void testMkdirPermissionsAndOwnership();
+    void testMkdirErrors();
     void copyDirectoryToSamePartition();
     void copyDirectoryKeepsUserXattrs();
     void moveDirectoryToOtherPartitionKeepsUserXattrs();
