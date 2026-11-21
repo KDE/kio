@@ -10,7 +10,10 @@
 
 #ifdef BUILD_TESTING
 
+#include <KFileSystemType>
+
 #include <chrono>
+#include <optional>
 
 namespace KIO
 {
@@ -34,6 +37,11 @@ public:
      * their own.
      */
     KIOCORE_EXPORT static int fileCopyJobsStarted();
+
+    /*!
+     * The filesystem type that CopyJob gives every local destination, or nothing for the real one.
+     */
+    KIOCORE_EXPORT static void setDestinationFileSystemType(std::optional<KFileSystemType::Type> type);
 };
 }
 #endif
