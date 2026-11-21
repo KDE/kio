@@ -72,7 +72,7 @@ void KIO::WidgetsOpenOrExecuteFileHandler::promptUserOpenOrExecute(KJob *job, co
     }
     ExecutableFileOpenDialog *dialog = new ExecutableFileOpenDialog(url, mime, promptMode(mime), parentWidget);
     dialog->setAttribute(Qt::WA_DeleteOnClose);
-    dialog->setModal(true);
+    dialog->setWindowModality(parentWidget ? Qt::WindowModal : Qt::NonModal);
 
     connect(dialog, &QDialog::finished, this, [this](const int result) {
         if (result == ExecutableFileOpenDialog::Rejected) {
