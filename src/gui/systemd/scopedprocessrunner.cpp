@@ -15,6 +15,14 @@ ScopedProcessRunner::ScopedProcessRunner()
 
 void ScopedProcessRunner::startProcess()
 {
+    QProcessEnvironment environment = m_process->processEnvironment();
+    if (environment.inheritsFromParent()) {
+        environment = QProcessEnvironment::systemEnvironment();
+    }
+    environment.remove(QStringLiteral("INVOCATION_ID"));
+    environment.remove(QStringLiteral("JOURNAL_STREAM"));
+    m_process->setProcessEnvironment(environment);
+
     std::function oldModifier = m_process->childProcessModifier();
     int efd = eventfd(0, EFD_CLOEXEC);
     m_process->setChildProcessModifier([efd, oldModifier]() {

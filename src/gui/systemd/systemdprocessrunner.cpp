@@ -93,6 +93,8 @@ bool SystemdProcessRunner::waitForStarted(int timeout)
 static QStringList prepareEnvironment(const QProcessEnvironment &environment)
 {
     QProcessEnvironment allowedEnvironment = environment.inheritsFromParent() ? QProcessEnvironment::systemEnvironment() : environment;
+    allowedEnvironment.remove(QStringLiteral("INVOCATION_ID"));
+    allowedEnvironment.remove(QStringLiteral("JOURNAL_STREAM"));
     auto allowedBySystemd = [](const QChar c) {
         return c.isDigit() || c.isLetter() || c == u'_';
     };
