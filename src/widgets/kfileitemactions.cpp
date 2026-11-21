@@ -762,7 +762,7 @@ void KFileItemActionsPrivate::insertOpenWithActionsTo(QAction *before, QMenu *to
     }
 
     const KFileItem &firstItem = items.first();
-    const bool isLocal = firstItem.url().isLocalFile();
+    const bool isLocal = !firstItem.localPath().isEmpty();
     const bool isDir = m_props.isDirectory();
     const int itemCount = items.count();
     // "Open With..." for folders is really not very useful, especially for remote folders.
