@@ -378,11 +378,17 @@ static bool hasExecuteBit(const QString &fileName)
     return QFileInfo(fileName).isExecutable();
 }
 
-#ifndef Q_OS_WIN
+#if defined(Q_OS_LINUX) && !defined(Q_OS_ANDROID)
 // Returns whether the kernel's binfmt_misc has an enabled registration that
 // will handle a PE/MS-DOS executable
 static bool binfmtMiscHandlesExe()
 {
+    // binfmt_misc can be disabled globally
+    QFile statusFile(QStringLiteral("/proc/sys/fs/binfmt_misc/status"));
+    if (!statusFile.open(QIODevice::ReadOnly) || QByteArrayView(statusFile.readLine()).trimmed() != "enabled") {
+        return false;
+    }
+
     namespace fs = std::filesystem;
 
     std::error_code error;
@@ -392,8 +398,8 @@ static bool binfmtMiscHandlesExe()
     }
 
     for (const auto &entry : dirIt) {
-        std::error_code error;
-        if (!entry.is_regular_file(error)) {
+        std::error_code entryError;
+        if (!entry.is_regular_file(entryError)) {
             continue;
         }
 
@@ -450,7 +456,11 @@ bool KIO::OpenUrlJob::isExecutableFile(const QUrl &url, const QString &mimetypeS
     if ((isBinary(mimeType) || isTextScript(mimeType)) && hasExecuteBit(url.toLocalFile())) {
 #ifndef Q_OS_WIN
         if (mimeType.inherits(QStringLiteral("application/x-ms-dos-executable"))) {
+#if defined(Q_OS_LINUX) && !defined(Q_OS_ANDROID)
             return binfmtMiscHandlesExe();
+#else
+            return false;
+#endif
         }
 #endif
         return true;
@@ -483,9 +493,13 @@ void KIO::OpenUrlJobPrivate::handleBinaries(const QMimeType &mimeType)
     bool isNativeBinary = true;
 #ifndef Q_OS_WIN
     if (mimeType.inherits(QStringLiteral("application/x-ms-dos-executable"))) {
+#if defined(Q_OS_LINUX) && !defined(Q_OS_ANDROID)
         // Treat as a native binary only if the executable bit is set and the kernel's
         // binfmt_misc will handle it. Otherwise, fall back to association handling.
         isNativeBinary = hasExecuteBit(localPath) && binfmtMiscHandlesExe();
+#else
+        isNativeBinary = false;
+#endif
     }
 #endif
 
