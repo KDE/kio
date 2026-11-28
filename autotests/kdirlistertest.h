@@ -123,6 +123,8 @@ private Q_SLOTS:
     void testUpdateRedirectedToAnotherUrl();
     void testEntriesOfOneNameFromSeveralFolders();
     void testUpdateSearchResultOnDeleteAndRename();
+    void testRemoveItemsListedUnderOtherUrls();
+    void testRemoveItemSharingNameWithItemFromElsewhere();
     void testDeleteCurrentDir(); // must be just before last!
     void testForgetDir(); // must be last!
 

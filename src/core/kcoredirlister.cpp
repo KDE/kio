@@ -822,6 +822,26 @@ void KCoreDirListerCache::slotFilesRemoved(const QList<QUrl> &fileList)
     QMap<QUrl, KFileItemList> removedItemsByDir;
     QList<QUrl> deletedSubdirs;
 
+    QHash<const DirItem *, QHash<QString, QList<QUrl>>> itemUrlsByNameByDir;
+    auto findItemByName = [&itemUrlsByNameByDir](const DirItem *dirItem, const QString &name) {
+        const QList<KFileItem> &items = dirItem->lstItems;
+        QHash<QString, QList<QUrl>> &itemUrlsByName = itemUrlsByNameByDir[dirItem];
+        if (itemUrlsByName.isEmpty()) {
+            for (const KFileItem &item : items) {
+                itemUrlsByName[item.name()].append(item.url());
+            }
+        }
+
+        QList<QUrl> &itemUrls = itemUrlsByName[name];
+        while (!itemUrls.isEmpty()) {
+            const auto matches = std::ranges::equal_range(items, itemUrls.takeFirst(), {}, &KFileItem::url);
+            if (!matches.empty()) {
+                return matches.begin();
+            }
+        }
+        return items.cend();
+    };
+
     for (const QUrl &url : fileList) {
         const QList<QUrl> dirUrls = directoriesForCanonicalPath(url);
         for (const QUrl &dir : dirUrls) {
@@ -836,15 +856,18 @@ void KCoreDirListerCache::slotFilesRemoved(const QList<QUrl> &fileList)
 
         const QUrl parentDir = cleanUpTrailingSlash(url.adjusted(QUrl::RemoveFilename));
         const QList<QUrl> parentDirUrls = directoriesForCanonicalPath(parentDir);
+        const QString fileName = url.fileName();
         for (const QUrl &dir : parentDirUrls) {
             DirItem *dirItem = dirItemForUrl(dir);
             if (!dirItem) {
                 continue;
             }
 
-            const auto dirItemIt = std::find_if(dirItem->lstItems.cbegin(), dirItem->lstItems.cend(), [&url](const KFileItem &fitem) {
-                return fitem.name() == url.fileName();
-            });
+            QUrl itemUrl(dir);
+            itemUrl.setPath(Utils::concatPaths(dir.path(), fileName));
+            const auto matches = std::ranges::equal_range(std::as_const(dirItem->lstItems), itemUrl, {}, &KFileItem::url);
+            // Not at its own URL, usually because the item has a UDS_URL or is removed already
+            const auto dirItemIt = matches.empty() ? findItemByName(dirItem, fileName) : matches.begin();
             if (dirItemIt != dirItem->lstItems.cend()) {
                 const KFileItem fileitem = *dirItemIt;
                 removedItemsByDir[dir].append(fileitem);
