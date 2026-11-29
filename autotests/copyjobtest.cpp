@@ -66,6 +66,8 @@ private Q_SLOTS:
     void copyManyFilesBatchedAnswersForDisallowedNames_data();
     void copyManyFilesBatchedAnswersForDisallowedNames();
     void copyManyFilesBatchedStopsBeforeAFileTooLargeForFat32();
+    void copyFolderWithDisallowedNameToMsdosFileSystem_data();
+    void copyFolderWithDisallowedNameToMsdosFileSystem();
 };
 
 void CopyJobTest::initTestCase()
@@ -1061,6 +1063,48 @@ void CopyJobTest::copyManyFilesBatchedStopsBeforeAFileTooLargeForFat32()
     QVERIFY(QFile::exists(dst + "a0"));
     QVERIFY(QFile::exists(dst + "a1"));
     QVERIFY(!QFile::exists(dst + "large"));
+}
+
+void CopyJobTest::copyFolderWithDisallowedNameToMsdosFileSystem_data()
+{
+    QTest::addColumn<int>("answer");
+    QTest::newRow("replace") << int(KIO::Result_ReplaceInvalidChars);
+    QTest::newRow("replace-all") << int(KIO::Result_ReplaceAllInvalidChars);
+}
+
+void CopyJobTest::copyFolderWithDisallowedNameToMsdosFileSystem()
+{
+    // The files and folders inside a folder whose name is replaced go into the renamed folder.
+    QFETCH(int, answer);
+    KIO::TestPrivate::setDestinationFileSystemType(KFileSystemType::Fat);
+    const QString src = homeTmpDir() + "msdosfolder_src/";
+    const QString dst = homeTmpDir() + "msdosfolder_dst/";
+    QDir(src).removeRecursively();
+    QDir(dst).removeRecursively();
+    QDir().mkpath(src + "d:1/sub");
+    QDir().mkpath(dst);
+    auto cleaner = qScopeGuard([&] {
+        KIO::TestPrivate::setDestinationFileSystemType(std::nullopt);
+        QDir(src).removeRecursively();
+        QDir(dst).removeRecursively();
+    });
+    const QStringList files{"d:1/f0", "d:1/f1", "d:1/f2", "d:1/sub/g0", "d:1/sub/g1"};
+    for (const QString &file : files) {
+        createTestFile(src + file, true, file.toUtf8());
+    }
+
+    KIO::CopyJob *job = KIO::copy(QUrl::fromLocalFile(src + "d:1"), QUrl::fromLocalFile(dst), KIO::HideProgressInfo);
+    job->setUiDelegate(new KJobUiDelegate);
+    auto *askUserHandler = new MockAskUserInterface(job->uiDelegate());
+    askUserHandler->m_skipResult = KIO::SkipDialog_Result(answer);
+    QVERIFY2(job->exec(), qPrintable(job->errorString()));
+
+    QCOMPARE(askUserHandler->m_askUserSkipCalled, 1);
+    QVERIFY(!QFileInfo::exists(dst + "d:1"));
+    for (QString file : files) {
+        file.replace(QLatin1String("d:1"), QLatin1String("d_1"));
+        QVERIFY2(QFileInfo(dst + file).isFile(), qPrintable(file));
+    }
 }
 
 QTEST_MAIN(CopyJobTest)

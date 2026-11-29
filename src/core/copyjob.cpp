@@ -246,6 +246,17 @@ void KIO::TestPrivate::setDestinationFileSystemType(std::optional<KFileSystemTyp
 }
 #endif
 
+// KFileSystemType::fileSystemType(), or the type that a test set.
+static KFileSystemType::Type destinationFileSystemType(const QString &path)
+{
+#ifdef BUILD_TESTING
+    if (s_destinationFileSystemType) {
+        return *s_destinationFileSystemType;
+    }
+#endif
+    return KFileSystemType::fileSystemType(path);
+}
+
 struct CopyInfo {
     QUrl uSource;
     QUrl uDest;
@@ -453,12 +464,7 @@ public:
     KFileSystemType::Type globalDestFsType()
     {
         if (!m_globalDestFsType) {
-            m_globalDestFsType = m_globalDest.isLocalFile() ? KFileSystemType::fileSystemType(m_globalDest.toLocalFile()) : KFileSystemType::Unknown;
-#ifdef BUILD_TESTING
-            if (s_destinationFileSystemType && m_globalDest.isLocalFile()) {
-                m_globalDestFsType = *s_destinationFileSystemType;
-            }
-#endif
+            m_globalDestFsType = m_globalDest.isLocalFile() ? destinationFileSystemType(m_globalDest.toLocalFile()) : KFileSystemType::Unknown;
         }
         return *m_globalDestFsType;
     }
@@ -1669,7 +1675,7 @@ void CopyJobPrivate::createNextDir()
         KFileSystemType::Type destFileSystem = KFileSystemType::Unknown;
         if (it->uDest.isLocalFile()) {
             // uDest doesn't exist yet, check the filesystem of the parent dir
-            destFileSystem = KFileSystemType::fileSystemType(it->uDest.adjusted(QUrl::StripTrailingSlash | QUrl::RemoveFilename).toLocalFile());
+            destFileSystem = destinationFileSystemType(it->uDest.adjusted(QUrl::StripTrailingSlash | QUrl::RemoveFilename).toLocalFile());
         }
         if (KIOPrivate::destinationDisallowsMsdosChars(it->uDest, destFileSystem)) {
             const QString dirName = it->uDest.adjusted(QUrl::StripTrailingSlash).fileName();
@@ -1746,8 +1752,9 @@ void CopyJobPrivate::processCreateNextDir(const QList<CopyInfo>::Iterator &it, i
         m_autoReplaceInvalidChars = true;
         Q_FALLTHROUGH();
     case KIO::Result_ReplaceInvalidChars: {
-        it->uDest = it->uDest.adjusted(QUrl::StripTrailingSlash);
-        cleanMsdosDestFileName(it->uDest);
+        QUrl newUrl = it->uDest.adjusted(QUrl::StripTrailingSlash);
+        cleanMsdosDestFileName(newUrl);
+        renameDirectory(it, newUrl);
         break;
     }
     case KIO::Result_AutoSkip:
