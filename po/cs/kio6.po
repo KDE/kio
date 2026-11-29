@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:05+0000\n"
-"PO-Revision-Date: 2026-11-22 12:19+0100\n"
+"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"PO-Revision-Date: 2026-11-27 02:15+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -144,7 +144,7 @@ msgstr "Syntaktická chyba v příkazu %1 pocházejícího z %2"
 #: core/desktopexecparser.cpp:450
 #, kde-format
 msgid "Mounting the network location was interrupted."
-msgstr ""
+msgstr "Připojování síťového umístění bylo přerušeno."
 
 #: core/desktopexecparser.cpp:524
 #, kde-format
@@ -159,13 +159,15 @@ msgstr "Chyba syntaxe v příkazu %1 při pokusu o spuštění %2"
 #: core/fusemountjob.cpp:131
 #, kde-format
 msgid "Accessing %1 through a local path is not supported on this system."
-msgstr ""
+msgstr "Přístup k %1 pomocí lokální cesty není v tomto systému podporován."
 
 #: core/fusemountjob.cpp:153
 #, kde-format
 msgid ""
 "Accessing %1 through a local path requires kio-fuse, which is not available."
 msgstr ""
+"Pro přístup k %1 pomocí lokální cesty je zapotřebí nástroj kio-fuse, který "
+"však není k dispozici."
 
 #: core/global.cpp:79
 #, kde-format
@@ -4684,7 +4686,7 @@ msgstr "Vyprázdnit obsah koše"
 msgid "Restore a trashed file to its original location"
 msgstr "Obnovit vyhozený soubor na původní místo"
 
-#: kioworkers/trash/trashimpl.cpp:1320
+#: kioworkers/trash/trashimpl.cpp:1327
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr "Koš je plný. Vyprázdněte jej nebo z něj ručně odstraňte položky."

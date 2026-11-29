@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:05+0000\n"
+"POT-Creation-Date: 2026-11-29 01:02+0000\n"
 "PO-Revision-Date: 2026-11-19 16:10+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -4641,7 +4641,7 @@ msgstr "أفرِغ محتويات المهملات"
 msgid "Restore a trashed file to its original location"
 msgstr "استعد ملفًّا مُهملًا إلى مكانه الأصليّ"
 
-#: kioworkers/trash/trashimpl.cpp:1320
+#: kioworkers/trash/trashimpl.cpp:1327
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr "سلة المهملات ممتلئة. أفرغها أو احذف العناصر يدويا."

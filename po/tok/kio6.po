@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ante-toki-pi-ilo-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:05+0000\n"
+"POT-Creation-Date: 2026-11-29 01:02+0000\n"
 "PO-Revision-Date: 2026-10-07 18:49-0500\n"
 "Last-Translator: Mizufuwa <mizuf@tutamail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -4525,7 +4525,7 @@ msgstr "o weka e insa pi poki jaki"
 msgid "Restore a trashed file to its original location"
 msgstr "o pana sin e lipu lon poki jaki tawa tan ona"
 
-#: kioworkers/trash/trashimpl.cpp:1320
+#: kioworkers/trash/trashimpl.cpp:1327
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr "poki jaki li ken ala jo e ijo sin. o weka e insa ona."

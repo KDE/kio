@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:05+0000\n"
+"POT-Creation-Date: 2026-11-29 01:02+0000\n"
 "PO-Revision-Date: 2024-12-21 00:27+0000\n"
 "Last-Translator: Kizito Birabwa <kbirabwa@yahoo.co.uk>\n"
 "Language-Team: Luganda\n"
@@ -4781,7 +4781,7 @@ msgstr "Gyawo ebiri mu bisuulidwa byonna"
 msgid "Restore a trashed file to its original location"
 msgstr "Komyawo fayiro okuva mu bisuulidwa"
 
-#: kioworkers/trash/trashimpl.cpp:1320
+#: kioworkers/trash/trashimpl.cpp:1327
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr "Bisuulidwa nzijjuvu. Gikunkumule oba giyingire olondeko by'ogyawo."

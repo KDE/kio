@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:05+0000\n"
+"POT-Creation-Date: 2026-11-29 01:02+0000\n"
 "PO-Revision-Date: 2026-11-05 07:36+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -4700,7 +4700,7 @@ msgstr "Izprazni vsebino Smeti"
 msgid "Restore a trashed file to its original location"
 msgstr "Obnovi datoteko iz Smeti na njeno prvotno mesto"
 
-#: kioworkers/trash/trashimpl.cpp:1320
+#: kioworkers/trash/trashimpl.cpp:1327
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr "Koš za smeti je poln. Izpraznite ga ali datoteke odstranite ročno."
