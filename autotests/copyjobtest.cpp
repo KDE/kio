@@ -68,6 +68,7 @@ private Q_SLOTS:
     void copyManyFilesBatchedStopsBeforeAFileTooLargeForFat32();
     void copyFolderWithDisallowedNameToMsdosFileSystem_data();
     void copyFolderWithDisallowedNameToMsdosFileSystem();
+    void copyFileOfUnknownSizeToFat32();
 };
 
 void CopyJobTest::initTestCase()
@@ -1105,6 +1106,24 @@ void CopyJobTest::copyFolderWithDisallowedNameToMsdosFileSystem()
         file.replace(QLatin1String("d:1"), QLatin1String("d_1"));
         QVERIFY2(QFileInfo(dst + file).isFile(), qPrintable(file));
     }
+}
+
+void CopyJobTest::copyFileOfUnknownSizeToFat32()
+{
+    // A source that has no size is not taken for one too large for FAT32.
+    KIO::TestPrivate::setDestinationFileSystemType(KFileSystemType::Fat);
+    const QString dst = homeTmpDir() + "fat32unknownsize_dst/";
+    QDir(dst).removeRecursively();
+    QDir().mkpath(dst);
+    auto cleaner = qScopeGuard([&] {
+        KIO::TestPrivate::setDestinationFileSystemType(std::nullopt);
+        QDir(dst).removeRecursively();
+    });
+
+    KIO::CopyJob *job = KIO::copy(QUrl("data:,Hello%2C%20World!"), QUrl::fromLocalFile(dst), KIO::HideProgressInfo);
+    job->setUiDelegate(nullptr);
+    QVERIFY2(job->exec(), qPrintable(job->errorString()));
+    QCOMPARE(QFileInfo(dst + "data").size(), 13);
 }
 
 QTEST_MAIN(CopyJobTest)

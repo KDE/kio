@@ -2533,7 +2533,7 @@ void CopyJobPrivate::copyNextFile()
             it = filesToCopy.erase(it);
         }
 
-        if (it != filesToCopy.end() && isDestLocal && (*it).size > 0xFFFFFFFF) { // 4GB-1
+        if (it != filesToCopy.end() && isDestLocal && isTooLargeForFat32((*it).size)) {
             const auto destFileSystem = globalDestFsType();
             if (destFileSystem == KFileSystemType::Fat) {
                 q->setError(ERR_FILE_TOO_LARGE_FOR_FAT32);
