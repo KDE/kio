@@ -160,6 +160,16 @@ static void cleanMsdosDestName(QString &name)
     }
 }
 
+static void cleanMsdosDestFileName(QUrl &url)
+{
+    QString fileName = url.fileName();
+    const int len = fileName.size();
+    cleanMsdosDestName(fileName);
+    QString path = url.path();
+    path.replace(path.size() - len, len, fileName);
+    url.setPath(path);
+}
+
 static bool isFatFs(KFileSystemType::Type fsType)
 {
     return fsType == KFileSystemType::Fat || fsType == KFileSystemType::Exfat;
@@ -358,6 +368,7 @@ public:
     bool m_autoSkipDirsWithInvalidChars = false;
     bool m_autoSkipFilesWithInvalidChars = false;
     bool m_autoReplaceInvalidChars = false;
+    bool m_invalidCharsAnswerApplied = false; // to the whole of filesToCopy, see applyInvalidCharsAnswer()
 
     bool m_autoSkipFatSymlinks = false;
 
@@ -435,6 +446,7 @@ public:
     // MsDos filesystems don't allow certain characters in filenames, and VFAT and ExFAT
     // don't support symlinks, this method detects those conditions and tries to handle it
     bool handleMsdosFsQuirks(QList<CopyInfo>::Iterator it, KFileSystemType::Type fsType);
+    void applyInvalidCharsAnswer();
     void copyNextFile();
     // Filesystem type of m_globalDest, determined once and cached (see m_globalDestFsType). Returns
     // KFileSystemType::Unknown for a non-local destination.
@@ -1735,12 +1747,7 @@ void CopyJobPrivate::processCreateNextDir(const QList<CopyInfo>::Iterator &it, i
         Q_FALLTHROUGH();
     case KIO::Result_ReplaceInvalidChars: {
         it->uDest = it->uDest.adjusted(QUrl::StripTrailingSlash);
-        QString dirName = it->uDest.fileName();
-        const int len = dirName.size();
-        cleanMsdosDestName(dirName);
-        QString path = it->uDest.path();
-        path.replace(path.size() - len, len, dirName);
-        it->uDest.setPath(path);
+        cleanMsdosDestFileName(it->uDest);
         break;
     }
     case KIO::Result_AutoSkip:
@@ -2211,6 +2218,47 @@ bool CopyJobPrivate::handleMsdosFsQuirks(QList<CopyInfo>::Iterator it, KFileSyst
     return false; // Not handled, move on
 }
 
+// After "Replace All" or "Skip All" for a disallowed name, the other such names are replaced or
+// dropped at once, so that each of them does not end a batch.
+void CopyJobPrivate::applyInvalidCharsAnswer()
+{
+    if (m_invalidCharsAnswerApplied || !(m_autoReplaceInvalidChars || m_autoSkipFilesWithInvalidChars)) {
+        return;
+    }
+    const KFileSystemType::Type fsType = globalDestFsType();
+    if (!KIOPrivate::destinationDisallowsMsdosChars(m_globalDest, fsType)) {
+        return;
+    }
+    m_invalidCharsAnswerApplied = true;
+
+    // handleMsdosFsQuirks() asks about a symlink to FAT as a symlink.
+    const auto hasInvalidName = [fatFs = isFatFs(fsType)](const CopyInfo &ci) {
+        return (!fatFs || ci.linkDest.isEmpty()) && KIOPrivate::hasMsdosInvalidChars(ci.uDest.fileName());
+    };
+    if (m_autoReplaceInvalidChars) {
+        for (CopyInfo &ci : filesToCopy) {
+            if (hasInvalidName(ci)) {
+                cleanMsdosDestFileName(ci.uDest);
+            }
+        }
+        return;
+    }
+    KIO::filesize_t skippedBytes = 0;
+    const qsizetype removed = filesToCopy.removeIf([&](const CopyInfo &ci) {
+        if (!hasInvalidName(ci)) {
+            return false;
+        }
+        if (ci.size != KIO::invalidFilesize) {
+            skippedBytes += ci.size;
+        }
+        return true;
+    });
+    m_skippedFiles += int(removed);
+    if (skippedBytes > 0) {
+        dropFromByteTotal(skippedBytes);
+    }
+}
+
 // A mount on local storage, judged on the folder the destination resolves to. The worker defers
 // the files of a network or FUSE mount below it, and a file that it cannot create or write, such as
 // a name that FAT refuses.
@@ -2457,6 +2505,7 @@ void CopyJobPrivate::copyNextFile()
     qCDebug(KIO_COPYJOB_DEBUG);
 
     bool isDestLocal = m_globalDest.isLocalFile();
+    applyInvalidCharsAnswer();
 
     // Take the first file in the list
     QList<CopyInfo>::Iterator it = filesToCopy.begin();
@@ -2528,15 +2577,9 @@ void CopyJobPrivate::processCopyNextFile(const QList<CopyInfo>::Iterator &it, in
     case KIO::Result_ReplaceAllInvalidChars:
         m_autoReplaceInvalidChars = true;
         Q_FALLTHROUGH();
-    case KIO::Result_ReplaceInvalidChars: {
-        QString fileName = it->uDest.fileName();
-        const int len = fileName.size();
-        cleanMsdosDestName(fileName);
-        QString path = it->uDest.path();
-        path.replace(path.size() - len, len, fileName);
-        it->uDest.setPath(path);
+    case KIO::Result_ReplaceInvalidChars:
+        cleanMsdosDestFileName(it->uDest);
         break;
-    }
     case KIO::Result_AutoSkip:
         if (skipType == SkipInvalidChars) {
             m_autoSkipFilesWithInvalidChars = true;

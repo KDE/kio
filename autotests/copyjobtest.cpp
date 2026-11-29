@@ -970,12 +970,15 @@ void CopyJobTest::copyManyFilesBatchedAnswersForDisallowedNames_data()
     const QStringList valid{"a0", "a1", "c3", "c4", "e6", "e7"};
     const QStringList replaced{"a0", "a1", "b_2", "c3", "c4", "d_5", "e6", "e7"};
     QTest::newRow("skip") << int(KIO::Result_Skip) << valid << 2 << 3;
+    QTest::newRow("skip-all") << int(KIO::Result_AutoSkip) << valid << 1 << 2;
     QTest::newRow("replace") << int(KIO::Result_ReplaceInvalidChars) << replaced << 2 << 3;
+    QTest::newRow("replace-all") << int(KIO::Result_ReplaceAllInvalidChars) << replaced << 1 << 2;
 }
 
 void CopyJobTest::copyManyFilesBatchedAnswersForDisallowedNames()
 {
-    // Each disallowed name ends a batch and is asked about, and the answer applies to it alone.
+    // An answer "for all" also applies to the files after the next batch, so it is asked once and
+    // the later disallowed name does not end a batch.
     QFETCH(int, answer);
     QFETCH(QStringList, copied);
     QFETCH(int, asked);
