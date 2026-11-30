@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-10-07 20:35+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Min Nan Chinese <zh-l10n@lists.slat.org>\n"
@@ -3682,7 +3682,7 @@ msgstr ""
 "無法度 kā 服務 %1 變做會使執行。中止執行。\n"
 "%2。"
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "你無權限來選 ài 用佗一个應用程式開這个檔案。"
@@ -3775,39 +3775,39 @@ msgstr ""
 "%1\n"
 "是連結類的，毋過伊煞無 URL=... 值。"
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
 "reasons it will not be started."
 msgstr ""
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
 msgstr ""
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr ""
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
 "%2."
 msgstr ""
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "desktop 項目檔案 %1 無 Type=... 值。"
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -3815,12 +3815,12 @@ msgid ""
 "or downloads."
 msgstr ""
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "開檔案失敗。"
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "程式「%1」無法度啟動。"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2024-12-08 16:20+0100\n"
 "Last-Translator: ButterflyOfFire <butterflyoffire@protonmail.com>\n"
 "Language-Team: Kabyle\n"
@@ -3607,7 +3607,7 @@ msgid ""
 "%2."
 msgstr ""
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr ""
@@ -3694,39 +3694,39 @@ msgid ""
 "is of type Link but has no URL=... entry."
 msgstr ""
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
 "reasons it will not be started."
 msgstr ""
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
 msgstr ""
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr ""
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
 "%2."
 msgstr ""
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr ""
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -3734,12 +3734,12 @@ msgid ""
 "or downloads."
 msgstr ""
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Ur yessaweḍ ara ad yeldi afaylu-nni."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr ""

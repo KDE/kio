@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-09-25 18:03+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -3950,7 +3950,7 @@ msgstr ""
 "Ezin da %1 zerbitzua exekutagarri egin, exekuzioa galarazten.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "Ez duzu aplikazio bat hautatzeko baimenik fitxategi hau irekitzeko."
@@ -4047,7 +4047,7 @@ msgstr ""
 "%1\n"
 "esteka (Link) motakoa da, baina ez du URL=… sarrerarik"
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -4056,7 +4056,7 @@ msgstr ""
 "«%1» fitxategi exekutagarria urrutiko fitxategi-sistema batean kokatuta "
 "dago. Segurtasun arrazoiengatik, ez da abiaraziko."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
@@ -4064,14 +4064,14 @@ msgstr ""
 "Segurtasun arrazoiengatik, testuinguru honetan ez da baimentzen "
 "exekutagarriak abiaraztea."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr "«%1» programak exekutatzeko baimenak behar ditu abiarazi ahal izateko."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4080,12 +4080,12 @@ msgstr ""
 "Ezin da «%1» fitxategia exekutagarri egin.\n"
 "%2."
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "Mahaigaineko %1 sarrera-fitxategiak ez du Type=… sarrerarik."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4096,12 +4096,12 @@ msgstr ""
 "Egiaztatu zure aplikazioetan eta jakinarazpen gunean amaitu gabeko ataza edo "
 "zama-jaitsieren bila."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Huts egin du fitxategia irekitzea."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "«%1» programa ezin izan du abiarazi."

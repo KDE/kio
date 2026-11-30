@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio 0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-09-12 20:25+0200\n"
 "Last-Translator: Igor Dobrača <igor.dobraca@gmail.com>\n"
 "Language-Team: Croatian <kde-i18n-doc@kde.org>\n"
@@ -3920,7 +3920,7 @@ msgstr ""
 "Nije moguće učiniti uslugu %1 izvršnom, prekidam izvršenje.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "Niste ovlašteni za odabir aplikacije koja će otvoriti ovu datoteku."
@@ -4015,7 +4015,7 @@ msgstr ""
 "%1\n"
 "je tipa veze ali nema URL… unos."
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -4024,7 +4024,7 @@ msgstr ""
 "Izvršna datoteka \"%1\" nalazi se na udaljenom datotečnom sustavu. Iz "
 "sigurnosnih razloga neće biti pokrenuta."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
@@ -4032,7 +4032,7 @@ msgstr ""
 "Iz sigurnosnih razloga, pokretanje izvršnih datoteka nije dopušteno u ovom "
 "kontekstu."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
@@ -4041,7 +4041,7 @@ msgstr ""
 "Program \"%1\" mora imati dozvolu za izvršnu datoteku prije nego što se može "
 "pokrenuti."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4050,12 +4050,12 @@ msgstr ""
 "Nije moguće učiniti datoteku \"%1\" izvršnom.\n"
 "%2."
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "Stavka datoteke na radnoj površini %1  nema Type… unos."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4066,12 +4066,12 @@ msgstr ""
 "Provjerite otvorene prijave i područje obavijesti za eventualne zadatke ili "
 "preuzimanja."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Nisam uspio otvoriti datoteku."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "Program \"%1\" nije mogao biti pokrenut."

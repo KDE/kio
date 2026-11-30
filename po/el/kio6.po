@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-10-23 14:52+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -3998,7 +3998,7 @@ msgstr ""
 "Αδυναμία ορισμού της υπηρεσίας %1 ως εκτελέσιμη, εγκατάλειψη εκτέλεσης.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr ""
@@ -4095,7 +4095,7 @@ msgstr ""
 "%1\n"
 "είναι του τύπου Δεσμός αλλά δεν έχει καταχώρηση URL=... ."
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -4104,7 +4104,7 @@ msgstr ""
 "Το εκτελέσιμο αρχείο «%1» βρίσκεται σε απομακρυσμένο σύστημα αρχείων. Για "
 "λόγους ασφαλείας δεν θα ξεκινήσει."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
@@ -4112,7 +4112,7 @@ msgstr ""
 "Για λόγους ασφαλείας, η εκκίνηση εκτελέσιμων αρχείων δεν επιτρέπεται σε αυτό "
 "το πλαίσιο."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
@@ -4121,7 +4121,7 @@ msgstr ""
 "Το πρόγραμμα «%1» πρέπει να έχει άδεια εκτέλεσης για να μπορέσει να "
 "εκκινηθεί."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4130,13 +4130,13 @@ msgstr ""
 "Αδυναμία ορισμού το αρχείο «%1» ως εκτελέσιμο.\n"
 "%2."
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr ""
 "Το αρχείο καταχώρησης επιφάνειας εργασίας %1 δεν έχει καταχώρηση Type=... ."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4147,12 +4147,12 @@ msgstr ""
 "Ελέγξτε τις ανοιχτές εφαρμογές σας και την περιοχή ειδοποιήσεων για τυχόν "
 "εκκρεμείς εργασίες ή λήψεις."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Αποτυχία ανοίγματος του αρχείου."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "Το πρόγραμμα «%1» δεν μπόρεσε να εκκινηθεί."

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-11-19 17:02+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -3964,7 +3964,7 @@ msgstr ""
 "Ne mogu da učinim servis %1 izvršnim, obustavljam izvršavanje.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "Niste ovlašćeni da izaberete program za otvaranje ovog fajla."
@@ -4059,7 +4059,7 @@ msgstr ""
 "%1\n"
 "tipa je veze, ali nema unos „URL=...“."
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -4068,7 +4068,7 @@ msgstr ""
 "Izvršni fajl „%1“ nalazi se na udaljenom fajl sistemu. Neće biti pokrenut iz "
 "bezbednosnih razloga."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
@@ -4076,14 +4076,14 @@ msgstr ""
 "Iz bezbednosnih razloga, pokretanje izvršnih fajlova nije dozvoljeno u ovom "
 "kontekstu."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr "Program „%1“ mora imati dozvolu za izvršavanje da bi se pokrenuo."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4092,12 +4092,12 @@ msgstr ""
 "Ne mogu da učinim fajl „%1“ izvršnim.\n"
 "%2."
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "Fajl unosa površi ‘%1’ nema unos „Type=...“."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4108,12 +4108,12 @@ msgstr ""
 "Proverite otvorene programe i sistemsku kasetu da li ima zadataka ili "
 "preuzimanja u toku."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Ne mogu da otvorim fajl."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "Ne mogu da pokrenem program „%1“."

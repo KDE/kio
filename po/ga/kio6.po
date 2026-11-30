@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-07-03 22:06+0100\n"
 "Last-Translator: deck <altronic25@protonmail.com>\n"
 "Language-Team: English <gaeilge-gnulinux@lists.sourceforge.net>\n"
@@ -3992,7 +3992,7 @@ msgstr ""
 "bhforghníomhú.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "Níl cead agat feidhmchlár a roghnú chun an comhad seo a oscailt."
@@ -4087,7 +4087,7 @@ msgstr ""
 "%1\n"
 "de chineál Nasc ach níl aon iontráil URL=... ann."
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -4096,7 +4096,7 @@ msgstr ""
 "Tá an comhad inrite \"%1\" suite ar chóras comhad iargúlta. Ar chúiseanna "
 "sábháilteachta, ní thosófar é."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
@@ -4104,7 +4104,7 @@ msgstr ""
 "Ar chúiseanna slándála, ní cheadaítear comhaid inrite a sheoladh sa "
 "chomhthéacs seo."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
@@ -4113,7 +4113,7 @@ msgstr ""
 "Caithfidh cead inrite a bheith ag an gclár \"%1\" sula bhféadfar é a "
 "sheoladh."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4122,12 +4122,12 @@ msgstr ""
 "Ní féidir an comhad \"%1\" a dhéanamh inrite.\n"
 "%2."
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "Níl iontráil `Type=...' i gcomhad na hiontrála deisce %1."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4138,12 +4138,12 @@ msgstr ""
 "Seiceáil d’fheidhmchláir oscailte agus an limistéar fógraí le haghaidh aon "
 "tascanna nó íoslódálacha atá ar feitheamh."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Theip ar an gcomhad a oscailt."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "Níorbh fhéidir an clár \"%1\" a sheoladh."

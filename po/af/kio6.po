@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio stable\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-10-07 15:22+0200\n"
 "Last-Translator: Stéfan Driaan Turvey <stefanturvey1912@gmail.com>\n"
 "Language-Team: Afrikaans <kde-i18n-doc@kde.org>\n"
@@ -3949,7 +3949,7 @@ msgstr ""
 "Kon nie die diens %1 uitvoerbaar maak nie; uitvoering word gestaak.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr ""
@@ -4046,7 +4046,7 @@ msgstr ""
 "%1\n"
 "is van tipe Skakel maar het nee Url=... inskrywing."
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -4055,7 +4055,7 @@ msgstr ""
 "Die uitvoerbare lêer \"%1\" is op 'n afgeleë lêerstelsel. Om "
 "veiligheidsredes sal dit nie begin word nie."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
@@ -4063,14 +4063,14 @@ msgstr ""
 "Om sekuriteitsredes word die begin van uitvoerbare lêers nie in hierdie "
 "konteks toegelaat nie."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr "Die program \"%1\" moet uitvoerregte hê voordat dit begin kan word."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4079,12 +4079,12 @@ msgstr ""
 "Kon nie die lêer \"%1\" uitvoerbaar maak nie.\n"
 "%2."
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "Die werkskerm inskrywing lêer %1 het nee Tipe=... inskrywing."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4095,12 +4095,12 @@ msgstr ""
 "Kontroleer jou oop toepassings en die kennisgewingarea vir enige hangende "
 "take of aflaaie."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Kon nie die lêer oopmaak nie."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "Die program \"%1\" kon nie begin word nie."

@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
-"PO-Revision-Date: 2026-11-19 15:43+0100\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
+"PO-Revision-Date: 2026-11-27 00:17+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -147,7 +147,7 @@ msgstr "Errore di sintassi nel comando %1 che arriva da %2"
 #: core/desktopexecparser.cpp:450
 #, kde-format
 msgid "Mounting the network location was interrupted."
-msgstr ""
+msgstr "Il montaggio della posizione di rete è stato interrotto."
 
 #: core/desktopexecparser.cpp:524
 #, kde-format
@@ -163,12 +163,15 @@ msgstr "Errore di sintassi nel comando %1 durante il tentativo di eseguire %2"
 #, kde-format
 msgid "Accessing %1 through a local path is not supported on this system."
 msgstr ""
+"L'accesso a %1 tramite un percorso locale non è supportato su questo sistema."
 
 #: core/fusemountjob.cpp:153
 #, kde-format
 msgid ""
 "Accessing %1 through a local path requires kio-fuse, which is not available."
 msgstr ""
+"L'accesso a %1 tramite un percorso locale richiede kio-fuse, che non è "
+"disponibile."
 
 #: core/global.cpp:79
 #, kde-format
@@ -3988,7 +3991,7 @@ msgstr ""
 "Impossibile rendere eseguibile il servizio %1, esecuzione interrotta.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr ""
@@ -4084,7 +4087,7 @@ msgstr ""
 "%1\n"
 "è di tipo Link ma non ha la voce URL=..."
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -4093,7 +4096,7 @@ msgstr ""
 "Il file eseguibile «%1» si trova in un filesystem remoto. Per ragioni di "
 "sicurezza non sarà avviato."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
@@ -4101,7 +4104,7 @@ msgstr ""
 "Per motivi di sicurezza, l'avvio di eseguibili non è permesso in questo "
 "contesto."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
@@ -4110,7 +4113,7 @@ msgstr ""
 "Il programma «%1» deve avere il permesso di esecuzione perché possa essere "
 "avviato."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4119,12 +4122,12 @@ msgstr ""
 "Impossibile rendere eseguibile il file «%1».\n"
 "%2."
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "Il file delle voci del desktop %1 non ha la voce Type=..."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4135,12 +4138,12 @@ msgstr ""
 "Verifica la presenza di attività o scaricamenti in corso tra le applicazioni "
 "aperte e nell'area delle notifiche."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Impossibile aprire il file."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "Il programma «%1» non può essere avviato."
@@ -4353,7 +4356,7 @@ msgstr "Scrittura dei dati copiati nel dispositivo..."
 #: kioworkers/file/file_unix_copy.cpp:1453
 #, kde-format
 msgid "Malformed batch copy request"
-msgstr ""
+msgstr "Richiesta di copia in blocco malformata"
 
 #: kioworkers/ftp/ftp.cpp:361
 #, kde-format

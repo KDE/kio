@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-10-04 18:52+0200\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -3885,7 +3885,7 @@ msgstr ""
 "%1 என்கிற சேவையை இயக்கவல்லதாக்க முடியவில்லை. இயக்குதல் கைவிடப்படுகிறது.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "இக்கோப்பினைத் திறப்பதற்கான செயலியை தேர்வு செய்ய உங்களுக்கு அனுமதி இல்லை."
@@ -3978,7 +3978,7 @@ msgstr ""
 "%1 எனும்\n"
 "பணிமேடை பதிவுக் கோப்பு, இணைப்பு வகையினது.ஆனால் இதனுள் URL=... என்ற பதிவு இல்லை."
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -3987,14 +3987,14 @@ msgstr ""
 "\"%1\" என்ற இயக்கவல்ல கோப்பு ஒரு தொலை கோப்பு முறைமையில் உள்ளது. பாதுகாப்பு "
 "காரணங்கருதி அது இயக்கப்படாது."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
 msgstr ""
 "பாதுகாப்பு காரணங்கருதி, இயக்கவல்ல கோப்புகளை இயக்குதல் இந்த சூழலில் தடை செய்யப்பட்டுள்ளது."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
@@ -4002,7 +4002,7 @@ msgid ""
 msgstr ""
 "\"%1\" என்கிற நிரலை இயக்குவதற்கு முன் அது இயக்கவல்ல அனுமதியை கோண்டிருக்க வேண்டும்."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4011,12 +4011,12 @@ msgstr ""
 "\"%1\" என்ற கோப்பை இயக்கவல்லதாக்க முடியவில்லை.\n"
 "%2."
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "%1 பணிமேடை பதிவுக் கோப்பில் Type=... என்ற பதிவு இல்லை."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4027,12 +4027,12 @@ msgstr ""
 "நீங்கள் திறந்துள்ள செயலிகளிலும் அறிவிப்புகளிலும் முடிவடையாத பணிகள் அல்லது பதிவிறக்கங்கள் "
 "உள்ளனவா என பாருங்கள்."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "கோப்பை திறத்தல் தோல்வியடைந்தது."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "\"%1\" என்கிற நிரலை இயக்க முடியவில்லை."

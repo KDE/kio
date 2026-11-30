@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-11-09 17:08+0200\n"
 "Last-Translator: Moo\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -3964,7 +3964,7 @@ msgstr ""
 "Nepavyko paversti %1 tarnybos vykdomąja, vykdymas nutraukiamas.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "Jūs neturite teisės pasirinkti programos, kuri atvers šį failą."
@@ -4058,7 +4058,7 @@ msgstr ""
 "%1\n"
 "yra „Link“ tipo, tačiau neturi jokio URL=... įrašo."
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -4067,21 +4067,21 @@ msgstr ""
 "Vykdomasis failas „%1“ yra nuotolinėje failų sistemoje. Saugumo sumetimais "
 "jis nebus paleistas."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
 msgstr ""
 "Saugumo sumetimais vykdomųjų paleidimas šiame kontekste nėra leidžiamas."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr "Programa „%1“, prieš ją paleidžiant, turi turėti vykdomojo leidimą."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4090,12 +4090,12 @@ msgstr ""
 "Nepavyko padaryti failo „%1“ vykdomuoju.\n"
 "%2."
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "Darbalaukio įrašo failas %1 neturi Type=... įrašo."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4106,12 +4106,12 @@ msgstr ""
 "Patikrinkite atvertas programas ir pranešimų sritį, ar jose nėra neužbaigtų "
 "užduočių arba atsiuntimų."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Nepavyko atverti failo."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "Nepavyko paleisti programos „%1“."

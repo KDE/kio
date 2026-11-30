@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-10-16 20:09+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Min Nan Chinese Latin <zh-l10n@lists.slat.org>\n"
@@ -3845,7 +3845,7 @@ msgstr ""
 "Bô-huat-tōo kā ho̍k-bū %1 piàn-tsò ē-sái tsip-hîng. Tiong-tsí tsip-hîng.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr ""
@@ -3946,7 +3946,7 @@ msgstr ""
 "%1\n"
 "sī Liân-kiat luī ê, m̄-koh i suah bô URL=... ti̍t."
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -3955,20 +3955,20 @@ msgstr ""
 "Tsip-hîng-tóng \"%1\" tī-leh uán-tuan tóng-àn-hē-thóng tíng-kuân, sóo-í uī-"
 "tio̍h an-tsuân, bē kā i tsip-hîng."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
 msgstr "Uī-tio̍h an-tsuân, bē-sái tī tsit-ê lāi-bûn tsip-hîng tóng-àn."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr "Tîng-sik \"%1\" su-iàu ū tsip-hîng khuân-hān tsiah ē-sái khé-tōng."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -3977,12 +3977,12 @@ msgstr ""
 "Bô-huat-tōo kā tóng-àn \"%1\" piau tsò ē-sái tsip-hîng.\n"
 "%2."
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "desktop hāng-bo̍k tóng-àn %1 bô Type=... ti̍t."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -3993,12 +3993,12 @@ msgstr ""
 "Tshiánn kiám-tsa lí khui-ê ìng-iōng-tîng-sik kap thong-ti tiong-sim, khak-"
 "tīng kám ū koh leh tsìn-hîng ê khang-khuè á-sī hā-tsài."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Khui tóng-àn sit-pāi."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "Tîng-sik \"%1\" bô-huat-tōo khé-tōng."

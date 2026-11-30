@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:02+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2026-10-06 12:50+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -3932,7 +3932,7 @@ msgstr ""
 "Palvelusta %1 ei voitu tehdä suoritettavaa: keskeytetään suoritus.\n"
 "%2"
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:757
+#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr ""
@@ -4029,7 +4029,7 @@ msgstr ""
 "%1\n"
 "on Link-tyyppinen mutta siitä puuttuu URL=-kenttä."
 
-#: gui/openurljob.cpp:474
+#: gui/openurljob.cpp:484
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -4038,7 +4038,7 @@ msgstr ""
 "Ohjelmatiedosto ”%1” sijaitsee etätiedostojärjestelmässä. Turvallisuussyistä "
 "sitä ei käynnistetä."
 
-#: gui/openurljob.cpp:514
+#: gui/openurljob.cpp:528
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
@@ -4046,7 +4046,7 @@ msgstr ""
 "Turvallisuussyistä tässä ympäristössä ei sallita ohjelmatiedostojen "
 "suorittamista."
 
-#: gui/openurljob.cpp:544
+#: gui/openurljob.cpp:558
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
@@ -4054,7 +4054,7 @@ msgid ""
 msgstr ""
 "Ohjelma ”%1” tarvitsee suoritusoikeudet, ennen kuin sen voi käynnistää."
 
-#: gui/openurljob.cpp:555
+#: gui/openurljob.cpp:569
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4063,12 +4063,12 @@ msgstr ""
 "Tiedostosta ”%1” ei voitu tehdä suoritettavaa.\n"
 "%2"
 
-#: gui/openurljob.cpp:641
+#: gui/openurljob.cpp:655
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "Työpöytätietueen tiedostossa %1 ei ole Type-tietoa."
 
-#: gui/openurljob.cpp:743
+#: gui/openurljob.cpp:757
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4079,12 +4079,12 @@ msgstr ""
 "Tarkista avoinna olevat sovellukset sekä ilmoitusalueelta jonossa olevat "
 "tehtävät ja lataukset."
 
-#: gui/openurljob.cpp:769
+#: gui/openurljob.cpp:783
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Tiedoston avaaminen epäonnistui."
 
-#: gui/openurljob.cpp:803
+#: gui/openurljob.cpp:817
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "Ohjelmaa ”%1” ei voitu käynnistää."
