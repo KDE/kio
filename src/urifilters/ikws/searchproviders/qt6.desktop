@@ -68,6 +68,7 @@ Name[th]=เอกสารอธิบาย Qt6
 Name[tr]=Qt6 Çevrim İçi Belgelendirmesi
 Name[ug]=Qt6 توردىكى قوللانما
 Name[uk]=Документація з Qt6 у мережі
+Name[uz]=Qt6 onlayn hujjatlari
 Name[vi]=Tài liệu trực tuyến Qt6
 Name[zh_CN]=Qt6 在线文档
 Name[zh_TW]=Qt6 線上說明文件
@@ -137,6 +138,7 @@ Query[th]=https://doc.qt.io/qt-6/search-results.html?q=\\{@}
 Query[tr]=https://doc.qt.io/qt-6/search-results.html?q=\\{@}
 Query[ug]=https://doc.qt.io/qt-6/search-results.html?q=\\{@}
 Query[uk]=https://doc.qt.io/qt-6/search-results.html?q=\\{@}
+Query[uz]=https://doc.qt.io/qt-6/search-results.html?q=\\{@}
 Query[vi]=https://doc.qt.io/qt-6/search-results.html?q=\\{@}
 Query[zh_CN]=https://doc.qt.io/qt-6/search-results.html?q=\\{@}
 Query[zh_TW]=https://doc.qt.io/qt-6/search-results.html?q=\\{@}

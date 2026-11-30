@@ -72,6 +72,7 @@ Name[tok]=ilo GitLab
 Name[tr]=GitLab
 Name[ug]=GitLab
 Name[uk]=GitLab
+Name[uz]=GitLab
 Name[vi]=GitLab
 Name[zh_CN]=GitLab
 Name[zh_TW]=GitLab
@@ -144,6 +145,7 @@ Query[tok]=https://gitlab.com/search?search=\\{@}
 Query[tr]=https://gitlab.com/search?search=\\{@}
 Query[ug]=https://gitlab.com/search?search=\\{@}
 Query[uk]=https://gitlab.com/search?search=\\{@}
+Query[uz]=https://gitlab.com/search?search=\\{@}
 Query[vi]=https://gitlab.com/search?search=\\{@}
 Query[zh_CN]=https://gitlab.com/search?search=\\{@}
 Query[zh_TW]=https://gitlab.com/search?search=\\{@}

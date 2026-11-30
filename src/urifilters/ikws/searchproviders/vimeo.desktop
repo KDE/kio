@@ -82,6 +82,7 @@ Name[tok]=ilo pi sitelen tawa Vimeo
 Name[tr]=Vimeo
 Name[ug]=Vimeo
 Name[uk]=Vimeo
+Name[uz]=Vimeo
 Name[vi]=Vimeo
 Name[wa]=Vimeo
 Name[zh_CN]=Vimeo
@@ -154,6 +155,7 @@ Query[tok]=https://vimeo.com/search?q=\\{@}
 Query[tr]=https://vimeo.com/search?q=\\{@}
 Query[ug]=https://vimeo.com/search?q=\\{@}
 Query[uk]=https://vimeo.com/search?q=\\{@}
+Query[uz]=https://vimeo.com/search?q=\\{@}
 Query[vi]=https://vimeo.com/search?q=\\{@}
 Query[zh_CN]=https://vimeo.com/search?q=\\{@}
 Query[zh_TW]=https://vimeo.com/search?q=\\{@}

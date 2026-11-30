@@ -66,6 +66,7 @@ Name[th]=ฐานข้อมูล WineHQ
 Name[tr]=WineHQ Veri Tabanı
 Name[ug]=WineHQ ساندان
 Name[uk]=База даних WineHQ
+Name[uz]=WineHQ bazasi
 Name[vi]=Cơ sở dữ liệu WineHQ
 Name[zh_CN]=WineHQ 数据库
 Name[zh_TW]=WineHQ 資料庫
@@ -138,6 +139,7 @@ Query[th]=https://www.winehq.org/search?q=\\{@}
 Query[tr]=https://www.winehq.org/search?q=\\{@}
 Query[ug]=https://www.winehq.org/search?q=\\{@}
 Query[uk]=https://www.winehq.org/search?q=\\{@}
+Query[uz]=https://www.winehq.org/search?q=\\{@}
 Query[vi]=https://www.winehq.org/search?q=\\{@}
 Query[zh_CN]=https://www.winehq.org/search?q=\\{@}
 Query[zh_TW]=https://www.winehq.org/search?q=\\{@}

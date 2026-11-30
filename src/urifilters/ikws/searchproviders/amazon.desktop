@@ -81,6 +81,7 @@ Name[tok]=ilo esun Amazon
 Name[tr]=Amazon
 Name[ug]=ئامازون
 Name[uk]=Amazon
+Name[uz]=Amazon
 Name[vi]=Amazon
 Name[wa]=Amazon
 Name[zh_CN]=Amazon
@@ -155,6 +156,7 @@ Query[tok]=https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias=aps&field-ke
 Query[tr]=https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias=aps&field-keywords=\\{@}&x=0&y=0
 Query[ug]=https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias=aps&field-keywords=\\{@}&x=0&y=0
 Query[uk]=https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias=aps&field-keywords=\\{@}&x=0&y=0
+Query[uz]=https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias=aps&field-keywords=\\{@}&x=0&y=0
 Query[vi]=https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias=aps&field-keywords=\\{@}&x=0&y=0
 Query[zh_CN]=https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias=aps&field-keywords=\\{@}&x=0&y=0
 Query[zh_TW]=https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias=aps&field-keywords=\\{@}&x=0&y=0

@@ -96,7 +96,7 @@ Name[tok]=alasa sona pi leko ilo tan kulupu KDE
 Name[tr]=KDE API Belgeleri
 Name[ug]=KDE API قوللانمىسى
 Name[uk]=Документація по API KDE
-Name[uz]=KDE API boʻyicha qoʻllanmalar
+Name[uz]=KDE API hujjatlari
 Name[uz@cyrillic]=KDE API бўйича қўлланмалар
 Name[vi]=Tài liệu về API của KDE
 Name[wa]=Documintåcion di l' API di KDE
@@ -168,6 +168,7 @@ Query[th]=https://api.kde.org/search.html?query=\\{@}
 Query[tr]=https://api.kde.org/search.html?query=\\{@}
 Query[ug]=https://api.kde.org/search.html?query=\\{@}
 Query[uk]=https://api.kde.org/search.html?query=\\{@}
+Query[uz]=https://api.kde.org/search.html?query=\\{@}
 Query[vi]=https://api.kde.org/search.html?query=\\{@}
 Query[zh_CN]=https://api.kde.org/search.html?query=\\{@}
 Query[zh_TW]=https://api.kde.org/search.html?query=\\{@}

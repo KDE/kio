@@ -81,6 +81,7 @@ Name[tok]=ilo pi alasa esun DuckDuckGo
 Name[tr]=Duck Duck Go Alışveriş
 Name[ug]=Duck Duck Go سودىلىق
 Name[uk]=Duck Duck Go Shopping
+Name[uz]=Duck Duck Go xarid
 Name[vi]=Duck Duck Go Mua sắm
 Name[wa]=Duck Duck Go Botikes
 Name[zh_CN]=Duck Duck Go 购物
@@ -158,6 +159,7 @@ Query[tok]=https://duckduckgo.com/?q=\\{@}&v=s&t=kde
 Query[tr]=https://duckduckgo.com/?q=\\{@}&v=s&t=kde
 Query[ug]=https://duckduckgo.com/?q=\\{@}&v=s&t=kde
 Query[uk]=https://duckduckgo.com/?q=\\{@}&v=s&t=kde
+Query[uz]=https://duckduckgo.com/?q=\\{@}&v=s&t=kde
 Query[vi]=https://duckduckgo.com/?q=\\{@}&v=s&t=kde
 Query[wa]=https://duckduckgo.com/?q=\\{@}&v=s&t=kde
 Query[zh_CN]=https://duckduckgo.com/?q=\\{@}&v=s&t=kde

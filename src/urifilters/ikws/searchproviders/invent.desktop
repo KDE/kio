@@ -68,6 +68,7 @@ Name[tok]=tomo pali KDE Invent
 Name[tr]=KDE Invent
 Name[ug]=KDE Invent
 Name[uk]=KDE Invent
+Name[uz]=KDE Invent
 Name[vi]=Invent KDE
 Name[zh_CN]=KDE Invent
 Name[zh_TW]=KDE Invent
@@ -138,6 +139,7 @@ Query[tok]=https://invent.kde.org/search?search=\\{@}
 Query[tr]=https://invent.kde.org/search?search=\\{@}
 Query[ug]=https://invent.kde.org/search?search=\\{@}
 Query[uk]=https://invent.kde.org/search?search=\\{@}
+Query[uz]=https://invent.kde.org/search?search=\\{@}
 Query[vi]=https://invent.kde.org/search?search=\\{@}
 Query[zh_CN]=https://invent.kde.org/search?search=\\{@}
 Query[zh_TW]=https://invent.kde.org/search?search=\\{@}

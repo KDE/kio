@@ -65,6 +65,7 @@ Name[th]=คู่มืออ้างอิง C++
 Name[tr]=CPP Başvuru
 Name[ug]=CPP نەقىل
 Name[uk]=Довідник з C++
+Name[uz]=CPP malumotnomasi
 Name[vi]=CPP Reference
 Name[zh_CN]=CPP 参考
 Name[zh_TW]=CPP Reference
@@ -118,5 +119,6 @@ Query[sv]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[tr]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[ug]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[uk]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
+Query[uz]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[zh_CN]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[zh_TW]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}

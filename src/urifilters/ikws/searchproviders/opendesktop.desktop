@@ -81,6 +81,7 @@ Name[tok]=ilo alasa pi namako ilo openDesktop.org
 Name[tr]=openDesktop.org
 Name[ug]=openDesktop.org
 Name[uk]=openDesktop.org
+Name[uz]=openDesktop.org
 Name[vi]=openDesktop.org
 Name[wa]=openDesktop.org
 Name[zh_CN]=openDesktop.org
@@ -154,6 +155,7 @@ Query[tok]=https://www.opendesktop.org/content/search.php?search=Search&name=\\{
 Query[tr]=https://www.opendesktop.org/content/search.php?search=Search&name=\\{@}
 Query[ug]=https://www.opendesktop.org/content/search.php?search=Search&name=\\{@}
 Query[uk]=https://www.opendesktop.org/content/search.php?search=Search&name=\\{@}
+Query[uz]=https://www.opendesktop.org/content/search.php?search=Search&name=\\{@}
 Query[vi]=https://www.opendesktop.org/content/search.php?search=Search&name=\\{@}
 Query[zh_CN]=https://www.opendesktop.org/content/search.php?search=Search&name=\\{@}
 Query[zh_TW]=https://www.opendesktop.org/content/search.php?search=Search&name=\\{@}

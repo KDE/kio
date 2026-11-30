@@ -94,7 +94,7 @@ Name[tok]=ilo alasa pi sona Python
 Name[tr]=Python Başvuru El Kitabı
 Name[ug]=Python پايدىلىنىش قوللانمىسى
 Name[uk]=Довідник з Python
-Name[uz]=Python uchun koʻllanma
+Name[uz]=Python malumotnoma qöllanmasi
 Name[uz@cyrillic]=Python учун кўлланма
 Name[vi]=Sổ tay tham khảo Python
 Name[wa]=Manuel di referince di Python
@@ -174,6 +174,7 @@ Query[tok]=https://www.google.com/search?sourceid=python-search&q=\\{@}&submit=S
 Query[tr]=https://www.google.com/search?sourceid=python-search&q=\\{@}&submit=Search&q=site%3Apython.org
 Query[ug]=https://www.google.com/search?sourceid=python-search&q=\\{@}&submit=Search&q=site%3Apython.org
 Query[uk]=https://www.google.com/search?sourceid=python-search&q=\\{@}&submit=Search&q=site%3Apython.org
+Query[uz]=https://www.google.com/search?sourceid=python-search&q=\\{@}&submit=Search&q=site%3Apython.org
 Query[vi]=https://www.google.com.vn/search?sourceid=python-search&q=\\{@}&submit=Search&q=site%3Apython.org
 Query[wa]=https://www.google.com/search?sourceid=python-search&q=\\{@}&submit=Search&q=site%3Apython.org
 Query[zh_CN]=https://www.google.com/search?sourceid=python-search&q=\\{@}&submit=Search&q=site%3Apython.org

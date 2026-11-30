@@ -53,6 +53,7 @@ Name[th]=Mozilla Developer Network (MDN)
 Name[tr]=Mozilla Developer Network (MDN)
 Name[ug]=Mozilla ئىجادكارلار تورى
 Name[uk]=Мережа розробників Mozilla (MDN)
+Name[uz]=Mozilla dasturçilar tarmoği (MDN)
 Name[zh_CN]=Mozilla 开发者网络 (MDN)
 Name[zh_TW]=Mozilla 開發者文件 (MDN)
 Keys=mdn
@@ -109,6 +110,7 @@ Query[th]=https://developer.mozilla.org/en-US/search?q=\\{@}
 Query[tr]=https://developer.mozilla.org/en-US/search?q=\\{@}
 Query[ug]=https://developer.mozilla.org/en-US/search?q=\\{@}
 Query[uk]=https://developer.mozilla.org/en-US/search?q=\\{@}
+Query[uz]=https://developer.mozilla.org/en-US/search?q=\\{@}
 Query[zh_CN]=https://developer.mozilla.org/en-US/search?q=\\{@}
 Query[zh_TW]=https://developer.mozilla.org/zh-TW/search?q=\\{@}
 Charset=utf8

@@ -90,7 +90,7 @@ Name[tok]=ilo pi ante toki Multitran: toki Tosi en toki Losi
 Name[tr]=Multitran — Almanca–Rusça Çeviri
 Name[ug]=Multitran - گېرمانچە بىلەن رۇسچە ئارىسىدا تەرجىمە
 Name[uk]=Multitran — переклад з німецької російською
-Name[uz]=Multitran - Nemischadan Ruschaga tarjima
+Name[uz]=Multitran - Nemis va rus tillari örtasida tarjima
 Name[uz@cyrillic]=Multitran - Немисчадан Русчага таржима
 Name[vi]=Multitran - Dịch giữa tiếng Đức và tiếng Nga
 Name[wa]=Multitran - Ratoûne inte l' Almand eyet l' Russe
@@ -165,6 +165,7 @@ Query[tok]=https://multitran.ru/c/m.exe?l1=3&s=\\{@}
 Query[tr]=https://multitran.ru/c/m.exe?l1=3&s=\\{@}
 Query[ug]=https://multitran.ru/c/m.exe?l1=3&s=\\{@}
 Query[uk]=https://multitran.ru/c/m.exe?l1=3&s=\\{@}
+Query[uz]=https://multitran.ru/c/m.exe?l1=3&s=\\{@}
 Query[vi]=https://multitran.ru/c/m.exe?l1=3&s=\\{@}
 Query[zh_CN]=https://multitran.ru/c/m.exe?l1=3&s=\\{@}
 Query[zh_TW]=https://multitran.ru/c/m.exe?l1=3&s=\\{@}

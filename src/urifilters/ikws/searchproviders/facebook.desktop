@@ -82,6 +82,7 @@ Name[tok]=ilo Facebook
 Name[tr]=Facebook
 Name[ug]=Facebook
 Name[uk]=Facebook
+Name[uz]=Facebook
 Name[vi]=Facebook
 Name[wa]=Facebook
 Name[zh_CN]=Facebook
@@ -159,6 +160,7 @@ Query[tok]=https://www.facebook.com/search/?q=\\{@}&init=quick
 Query[tr]=https://www.facebook.com/search/?q=\\{@}&init=quick
 Query[ug]=https://www.facebook.com/search/?q=\\{@}&init=quick
 Query[uk]=https://www.facebook.com/search/?q=\\{@}&init=quick
+Query[uz]=https://www.facebook.com/search/?q=\\{@}&init=quick
 Query[vi]=https://www.facebook.com/search/?q=\\{@}&init=quick
 Query[wa]=https://www.facebook.com/search/?q=\\{@}&init=quick
 Query[zh_CN]=https://www.facebook.com/search/?q=\\{@}&init=quick

@@ -65,6 +65,7 @@ Name[th]=เอกสารอธิบาย C++ Microsoft
 Name[tr]=Microsoft C++ Belgelendirmesi
 Name[ug]=Microsoft C++ قوللانمىسى
 Name[uk]=Документація з C++ Microsoft
+Name[uz]=Microsoft C++ hujjatlari
 Name[vi]=Tài liệu C++ Microsoft
 Name[zh_CN]=微软 C++ 文档
 Name[zh_TW]=Microsoft C++ 說明文件
@@ -136,6 +137,7 @@ Query[th]=https://docs.microsoft.com/search/?terms=\\{@}&scope=C%2B%2B
 Query[tr]=https://docs.microsoft.com/search/?terms=\\{@}&scope=C%2B%2B
 Query[ug]=https://docs.microsoft.com/search/?terms=\\{@}&scope=C%2B%2B
 Query[uk]=https://docs.microsoft.com/search/?terms=\\{@}&scope=C%2B%2B
+Query[uz]=https://docs.microsoft.com/search/?terms=\\{@}&scope=C%2B%2B
 Query[vi]=https://docs.microsoft.com/search/?terms=\\{@}&scope=C%2B%2B
 Query[zh_CN]=https://docs.microsoft.com/search/?terms=\\{@}&scope=C%2B%2B
 Query[zh_TW]=https://docs.microsoft.com/search/?terms=\\{@}&scope=C%2B%2B

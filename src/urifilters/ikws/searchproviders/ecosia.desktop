@@ -79,6 +79,7 @@ Name[tok]=ilo alasa Ecosia
 Name[tr]=Ecosia arama motoru
 Name[ug]=Ecosia ئىزدەش موتورى
 Name[uk]=Рушій пошуку Ecosia
+Name[uz]=Ecosia qidiruv tizimi
 Name[vi]=Dụng cụ tìm kiếm Ecosia
 Name[wa]=Ricwerrece Ecosia
 Name[zh_CN]=Ecosia 搜索引擎
@@ -153,6 +154,7 @@ Query[tok]=https://ecosia.org/search.php?q=\\{@}&meta=normal
 Query[tr]=https://ecosia.org/search.php?q=\\{@}&meta=normal
 Query[ug]=https://ecosia.org/search.php?q=\\{@}&meta=normal
 Query[uk]=https://ecosia.org/search.php?q=\\{@}&meta=normal
+Query[uz]=https://ecosia.org/search.php?q=\\{@}&meta=normal
 Query[vi]=https://ecosia.org/search.php?q=\\{@}&meta=normal
 Query[zh_CN]=https://ecosia.org/search.php?q=\\{@}&meta=normal
 Query[zh_TW]=https://ecosia.org/search.php?q=\\{@}&meta=normal

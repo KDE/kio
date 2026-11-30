@@ -94,7 +94,7 @@ Name[tok]=lipu nimi pi toki inli tan lipu WordReference.com
 Name[tr]=WordReference.com İngilizce Sözlük
 Name[ug]=WordReference.com ئىنگلىزچە لۇغەت
 Name[uk]=Англійський словник WordReference.com
-Name[uz]=WordReference.com Inglizcha lugʻat
+Name[uz]=WordReference.com inglizça luğati
 Name[uz@cyrillic]=WordReference.com Инглизча луғат
 Name[vi]=Từ điển tiếng Anh WordReference.com
 Name[wa]=WordReference.com diccionaire inglès
@@ -169,6 +169,7 @@ Query[tok]=https://www.wordreference.com/english/definition.asp?en=\\{@}
 Query[tr]=https://www.wordreference.com/english/definition.asp?en=\\{@}
 Query[ug]=https://www.wordreference.com/english/definition.asp?en=\\{@}
 Query[uk]=https://www.wordreference.com/english/definition.asp?en=\\{@}
+Query[uz]=https://www.wordreference.com/english/definition.asp?en=\\{@}
 Query[vi]=https://www.wordreference.com/english/definition.asp?en=\\{@}
 Query[zh_CN]=https://www.wordreference.com/english/definition.asp?en=\\{@}
 Query[zh_TW]=https://www.wordreference.com/english/definition.asp?en=\\{@}

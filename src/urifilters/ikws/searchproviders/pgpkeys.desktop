@@ -92,7 +92,7 @@ Name[tok]=ilo alasa OpenPGP
 Name[tr]=OpenPGP anahtar Arayıcı
 Name[ug]=OpenPGP ئاچقۇچلۇق سۆز بويىچە ئىزدە
 Name[uk]=Пошук ключів OpenPGP
-Name[uz]=OpenPGP kalitlarni qidirish
+Name[uz]=OpenPGP kalitlarini qidiriş
 Name[uz@cyrillic]=OpenPGP калитларни қидириш
 Name[vi]=Tìm kiếm khoá OpenPGP
 Name[wa]=Cweraedje d' ene clé OpenPGP
@@ -167,6 +167,7 @@ Query[tok]=https://pgp.mit.edu/pks/lookup?search=\\{@}&op=vindex
 Query[tr]=https://pgp.mit.edu/pks/lookup?search=\\{@}&op=vindex
 Query[ug]=https://pgp.mit.edu/pks/lookup?search=\\{@}&op=vindex
 Query[uk]=https://pgp.mit.edu/pks/lookup?search=\\{@}&op=vindex
+Query[uz]=https://pgp.mit.edu/pks/lookup?search=\\{@}&op=vindex
 Query[vi]=https://pgp.mit.edu/pks/lookup?search=\\{@}&op=vindex
 Query[zh_CN]=https://pgp.mit.edu/pks/lookup?search=\\{@}&op=vindex
 Query[zh_TW]=https://pgp.mit.edu/pks/lookup?search=\\{@}&op=vindex

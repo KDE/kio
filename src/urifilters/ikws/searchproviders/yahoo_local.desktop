@@ -81,6 +81,7 @@ Name[tok]=ilo alasa Yahoo Local
 Name[tr]=Yahoo Yerel
 Name[ug]=Yahoo يەرلىك ئۇچۇر
 Name[uk]=Yahoo Local
+Name[uz]=Yahoo mahalliy
 Name[vi]=Yahoo Địa phương
 Name[wa]=Yahoo Coinrece
 Name[zh_CN]=Yahoo 本地信息
@@ -154,6 +155,7 @@ Query[tok]=https://local.yahoo.com/results?stx=\\{@}&ei=UTF-8&fr=yfp-t-701&fr2=t
 Query[tr]=https://local.yahoo.com/results?stx=\\{@}&ei=UTF-8&fr=yfp-t-701&fr2=tab-img
 Query[ug]=https://local.yahoo.com/results?stx=\\{@}&ei=UTF-8&fr=yfp-t-701&fr2=tab-img
 Query[uk]=https://local.yahoo.com/results?stx=\\{@}&ei=UTF-8&fr=yfp-t-701&fr2=tab-img
+Query[uz]=https://local.yahoo.com/results?stx=\\{@}&ei=UTF-8&fr=yfp-t-701&fr2=tab-img
 Query[vi]=https://local.yahoo.com/results?stx=\\{@}&ei=UTF-8&fr=yfp-t-701&fr2=tab-img
 Query[zh_CN]=https://local.yahoo.com/results?stx=\\{@}&ei=UTF-8&fr=yfp-t-701&fr2=tab-img
 Query[zh_TW]=https://local.yahoo.com/results?stx=\\{@}&ei=UTF-8&fr=yfp-t-701&fr2=tab-img

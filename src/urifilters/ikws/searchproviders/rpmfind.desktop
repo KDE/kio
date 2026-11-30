@@ -93,7 +93,7 @@ Name[tok]=ilo alasa pi poki RPM
 Name[tr]=RPM–Find
 Name[ug]=RPM ئىزدە
 Name[uk]=RPM-Find
-Name[uz]=RPM qidirish
+Name[uz]=RPM-Find
 Name[uz@cyrillic]=RPM қидириш
 Name[vi]=Tìm RPM
 Name[wa]=RPM-Find
@@ -169,6 +169,7 @@ Query[tok]=https://www.rpmfind.net/linux/rpm2html/search.php?query=\\{@}
 Query[tr]=https://www.rpmfind.net/linux/rpm2html/search.php?query=\\{@}
 Query[ug]=https://www.rpmfind.net/linux/rpm2html/search.php?query=\\{@}
 Query[uk]=https://www.rpmfind.net/linux/rpm2html/search.php?query=\\{@}
+Query[uz]=https://www.rpmfind.net/linux/rpm2html/search.php?query=\\{@}
 Query[vi]=https://www.rpmfind.net/linux/rpm2html/search.php?query=\\{@}
 Query[zh_CN]=https://www.rpmfind.net/linux/rpm2html/search.php?query=\\{@}
 Query[zh_TW]=https://www.rpmfind.net/linux/rpm2html/search.php?query=\\{@}

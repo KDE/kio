@@ -82,6 +82,7 @@ Name[tok]=ilo pi kalama musi Magnatune
 Name[tr]=Magnatune
 Name[ug]=Magnatune
 Name[uk]=Magnatune
+Name[uz]=Magnatune
 Name[vi]=Magnatune
 Name[wa]=Magnatune
 Name[zh_CN]=Magnatune
@@ -155,6 +156,7 @@ Query[tok]=https://my.magnatune.com/search?w=\\{@}&t=m&x=0&y=0
 Query[tr]=https://my.magnatune.com/search?w=\\{@}&t=m&x=0&y=0
 Query[ug]=https://my.magnatune.com/search?w=\\{@}&t=m&x=0&y=0
 Query[uk]=https://my.magnatune.com/search?w=\\{@}&t=m&x=0&y=0
+Query[uz]=https://my.magnatune.com/search?w=\\{@}&t=m&x=0&y=0
 Query[vi]=https://my.magnatune.com/search?w=\\{@}&t=m&x=0&y=0
 Query[zh_CN]=https://my.magnatune.com/search?w=\\{@}&t=m&x=0&y=0
 Query[zh_TW]=https://my.magnatune.com/search?w=\\{@}&t=m&x=0&y=0

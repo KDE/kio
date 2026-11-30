@@ -93,6 +93,7 @@ Name[tok]=lipu pi ilo pona tan FSF/UNESCO
 Name[tr]=FSF/UNESCO Ücretsiz Yazılım Dizini
 Name[ug]=FSF/UNESCO ھەقسىز يۇمشاق دېتاللار مۇندەرىجىسى
 Name[uk]=Словник з вільного програмного забезпечення FSF/UNESCO
+Name[uz]=FSF/UNESCO Erkin dasturiy taminot katalogi
 Name[vi]=Thư mục phần mềm tự do FSF/UNESCO
 Name[wa]=Indecse des libes programes FSF/UNESCO
 Name[zh_CN]=FSF/UNESCO 自由软件目录
@@ -167,6 +168,7 @@ Query[tok]=https://directory.fsf.org/search/?query=\\{@}
 Query[tr]=https://directory.fsf.org/search/?query=\\{@}
 Query[ug]=https://directory.fsf.org/search/?query=\\{@}
 Query[uk]=https://directory.fsf.org/search/?query=\\{@}
+Query[uz]=https://directory.fsf.org/search/?query=\\{@}
 Query[vi]=https://directory.fsf.org/search/?query=\\{@}
 Query[zh_CN]=https://directory.fsf.org/search/?query=\\{@}
 Query[zh_TW]=https://directory.fsf.org/search/?query=\\{@}

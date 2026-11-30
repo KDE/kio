@@ -90,7 +90,7 @@ Name[tok]=ilo pi ante toki Multitran: toki Netalan en toki Losi
 Name[tr]=Multitran — Hollandaca–Rusça Çeviri
 Name[ug]=Multitran - گوللاندىيەچە بىلەن رۇسچە ئارىسىدا تەرجىمە
 Name[uk]=Multitran — переклад з голландської російською
-Name[uz]=Multitran - Gollanchadan Ruschaga tarjima
+Name[uz]=Multitran - Niderland va rus tillari örtasida tarjima
 Name[uz@cyrillic]=Multitran - Голланчадан Русчага таржима
 Name[vi]=Multitran - Dịch giữa tiếng Hà Lan và tiếng Nga
 Name[wa]=Multitran - Ratoûne inte li Neyerlandès eyet l' Russe
@@ -165,6 +165,7 @@ Query[tok]=https://multitran.ru/c/m.exe?l1=24&s=\\{@}
 Query[tr]=https://multitran.ru/c/m.exe?l1=24&s=\\{@}
 Query[ug]=https://multitran.ru/c/m.exe?l1=24&s=\\{@}
 Query[uk]=https://multitran.ru/c/m.exe?l1=24&s=\\{@}
+Query[uz]=https://multitran.ru/c/m.exe?l1=24&s=\\{@}
 Query[vi]=https://multitran.ru/c/m.exe?l1=24&s=\\{@}
 Query[zh_CN]=https://multitran.ru/c/m.exe?l1=24&s=\\{@}
 Query[zh_TW]=https://multitran.ru/c/m.exe?l1=24&s=\\{@}

@@ -93,7 +93,7 @@ Name[tok]=ilo pi ante toki WordReference.com: toki Inli tawa toki Epanja
 Name[tr]=WordReference.com Çevirisi: İngilizceden İspanyolcaya
 Name[ug]=WordReference.com تەرجىمە: ئىنگلىزچىدىن ئىسپانچىغا
 Name[uk]=WordReference.com — переклад з англійської іспанською
-Name[uz]=WordReference.com tarjima: Inglizchadan Ispanchaga
+Name[uz]=WordReference.com tarjimasi: inglizçadan ispançaga
 Name[uz@cyrillic]=WordReference.com таржима: Инглизчадан Испанчага
 Name[vi]=WordReference.com Dịch: Tiếng Anh sang tiếng Tây Ban Nha
 Name[wa]=WordReference.com ratournaedje di l' inglès viè l' espagnol
@@ -167,6 +167,7 @@ Query[tok]=https://www.wordreference.com/es/translation.asp?tranword=\\{@}
 Query[tr]=https://www.wordreference.com/es/translation.asp?tranword=\\{@}
 Query[ug]=https://www.wordreference.com/es/translation.asp?tranword=\\{@}
 Query[uk]=https://www.wordreference.com/es/translation.asp?tranword=\\{@}
+Query[uz]=https://www.wordreference.com/es/translation.asp?tranword=\\{@}
 Query[vi]=https://www.wordreference.com/es/translation.asp?tranword=\\{@}
 Query[zh_CN]=https://www.wordreference.com/es/translation.asp?tranword=\\{@}
 Query[zh_TW]=https://www.wordreference.com/es/translation.asp?tranword=\\{@}

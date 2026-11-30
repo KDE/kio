@@ -90,7 +90,7 @@ Name[tok]=ilo pi ante toki Multitran: toki Inli en toki Losi
 Name[tr]=Multitran — İngilizce–Rusça Çeviri
 Name[ug]=Multitran - ئىنگلىزچە بىلەن رۇسچە ئارىسىدا تەرجىمە
 Name[uk]=Multitran — переклад з англійської російською
-Name[uz]=Multitran - Inglizchadan Ruschaga tarjima
+Name[uz]=Multitran - Ingliz va rus tillari örtasida tarjima
 Name[uz@cyrillic]=Multitran - Инглизчадан Русчага таржима
 Name[vi]=Multitran - Dịch giữa tiếng Anh và tiếng Nga
 Name[wa]=Multitran - Ratoûne inte l' Inglès eyet l' Russe
@@ -165,6 +165,7 @@ Query[tok]=https://multitran.ru/c/m.exe?l1=1&l2=2&s=\\{@}
 Query[tr]=https://multitran.ru/c/m.exe?l1=1&l2=2&s=\\{@}
 Query[ug]=https://multitran.ru/c/m.exe?l1=1&l2=2&s=\\{@}
 Query[uk]=https://multitran.ru/c/m.exe?l1=1&l2=2&s=\\{@}
+Query[uz]=https://multitran.ru/c/m.exe?l1=1&l2=2&s=\\{@}
 Query[vi]=https://multitran.ru/c/m.exe?l1=1&l2=2&s=\\{@}
 Query[zh_CN]=https://multitran.ru/c/m.exe?l1=1&l2=2&s=\\{@}
 Query[zh_TW]=https://multitran.ru/c/m.exe?l1=1&l2=2&s=\\{@}

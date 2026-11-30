@@ -294,6 +294,10 @@
                 "Шлях",
                 "Дата вилучення"
             ],
+            "ExtraNames[uz]": [
+                "Asl yöl",
+                "Öçirilgan sana"
+            ],
             "ExtraNames[vi]": [
                 "Đường dẫn ban đầu",
                 "Ngày xoá"

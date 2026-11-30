@@ -81,6 +81,7 @@ Name[tok]=alasa sona pi ilo tan kulupu KDE (TechBase)
 Name[tr]=KDE TechBase
 Name[ug]=KDE تېخنىكا ئۇچۇر ساندانى
 Name[uk]=TechBase KDE
+Name[uz]=KDE TechBase
 Name[vi]=Cơ sở Kĩ thuật KDE
 Name[wa]=KDE TechBase (Tecnike)
 Name[zh_CN]=KDE 技术信息库
@@ -153,6 +154,7 @@ Query[tok]=https://techbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[tr]=https://techbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[ug]=https://techbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[uk]=https://techbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
+Query[uz]=https://techbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[vi]=https://techbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[zh_CN]=https://techbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[zh_TW]=https://techbase.kde.org/Special:Search?search=\\{@}&fulltext=Search

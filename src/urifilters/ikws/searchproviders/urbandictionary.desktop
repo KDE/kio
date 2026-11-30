@@ -80,6 +80,7 @@ Name[tok]=lipu nimi Urban Dictionary
 Name[tr]=Urban Dictionary
 Name[ug]=Urban لۇغىتى
 Name[uk]=Urban Dictionary
+Name[uz]=Urban Dictionary
 Name[vi]=Từ điển Thành thị
 Name[wa]=Urban Dictionary
 Name[zh_CN]=Urban Dictionary 俚语词典
@@ -152,6 +153,7 @@ Query[tok]=https://www.urbandictionary.com/define.php?term=\\{@}
 Query[tr]=https://www.urbandictionary.com/define.php?term=\\{@}
 Query[ug]=https://www.urbandictionary.com/define.php?term=\\{@}
 Query[uk]=https://www.urbandictionary.com/define.php?term=\\{@}
+Query[uz]=https://www.urbandictionary.com/define.php?term=\\{@}
 Query[vi]=https://www.urbandictionary.com/define.php?term=\\{@}
 Query[zh_CN]=https://www.urbandictionary.com/define.php?term=\\{@}
 Query[zh_TW]=https://www.urbandictionary.com/define.php?term=\\{@}

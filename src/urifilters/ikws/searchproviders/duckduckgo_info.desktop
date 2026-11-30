@@ -80,6 +80,7 @@ Name[tok]=ilo pi alasa sona DuckDuckGo
 Name[tr]=DuckDuckGo Bilgisi
 Name[ug]=Duck Duck Go ئۇچۇرى
 Name[uk]=Duck Duck Go Info
+Name[uz]=Duck Duck Go malumot
 Name[vi]=Duck Duck Go Thông tin
 Name[wa]=Duck Duck Go Info
 Name[zh_CN]=Duck Duck Go 信息
@@ -157,6 +158,7 @@ Query[tok]=https://duckduckgo.com/?q=\\{@}&v=r&t=kde
 Query[tr]=https://duckduckgo.com/?q=\\{@}&v=r&t=kde
 Query[ug]=https://duckduckgo.com/?q=\\{@}&v=r&t=kde
 Query[uk]=https://duckduckgo.com/?q=\\{@}&v=r&t=kde
+Query[uz]=https://duckduckgo.com/?q=\\{@}&v=r&t=kde
 Query[vi]=https://duckduckgo.com/?q=\\{@}&v=r&t=kde
 Query[wa]=https://duckduckgo.com/?q=\\{@}&v=r&t=kde
 Query[zh_CN]=https://duckduckgo.com/?q=\\{@}&v=r&t=kde

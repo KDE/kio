@@ -93,7 +93,7 @@ Name[tok]=ilo pi ante toki dict.cc: toki Tosi tawa toki Inli
 Name[tr]=dict.cc Çevirisi: Almancadan İngilizceye
 Name[ug]=dict.cc تەرجىمە: گېرمانچىدىن ئىنگلىزچىگە
 Name[uk]=dict.cc — переклад з німецької англійською
-Name[uz]=dict.cc tarjima: Olmonchadan Inglizchaga
+Name[uz]=dict.cc tarjimasi: nemisçadan inglizçaga
 Name[uz@cyrillic]=dict.cc таржима: Олмончадан Инглизчага
 Name[vi]=dict.cc Dịch: Tiếng Đức sang tiếng Anh
 Name[wa]=Ratournaedje dict.cc: di l' almand viè l' inglès
@@ -168,6 +168,7 @@ Query[tok]=https://www.dict.cc/?s=\\{@}
 Query[tr]=https://www.dict.cc/?s=\\{@}
 Query[ug]=https://www.dict.cc/?s=\\{@}
 Query[uk]=https://www.dict.cc/?s=\\{@}
+Query[uz]=https://www.dict.cc/?s=\\{@}
 Query[vi]=https://www.dict.cc/?s=\\{@}
 Query[zh_CN]=https://www.dict.cc/?s=\\{@}
 Query[zh_TW]=https://www.dict.cc/?s=\\{@}

@@ -92,7 +92,7 @@ Name[tok]=ilo alasa CTAN
 Name[tr]=CTAN — Detaylı TeX Arşivi Ağı
 Name[ug]=CTAN - كەڭ دائىرىلىك TeX ئارخىپ تورى
 Name[uk]=CTAN — всеосяжна мережа архівів TeX
-Name[uz]=CTAN - TeX boʻyicha mukammal arxiv tarmogʻi
+Name[uz]=CTAN - Keng qamrovli TeX arxivi tarmoği
 Name[uz@cyrillic]=CTAN - TeX бўйича мукаммал архив тармоғи
 Name[vi]=CTAN - Mạng kho trữ TeX tổng hợp (Comprehensive TeX Archive Network)
 Name[wa]=CPAN - Rantoele d' Årtchives TeX avou ttafwait
@@ -168,6 +168,7 @@ Query[tok]=https://ctan.org/search?phrase=\\{@}
 Query[tr]=https://ctan.org/search?phrase=\\{@}
 Query[ug]=https://ctan.org/search?phrase=\\{@}
 Query[uk]=https://ctan.org/search?phrase=\\{@}
+Query[uz]=https://ctan.org/search?phrase=\\{@}
 Query[vi]=https://ctan.org/search?phrase=\\{@}
 Query[zh_CN]=https://ctan.org/search?phrase=\\{@}
 Query[zh_TW]=https://ctan.org/search?phrase=\\{@}

@@ -81,6 +81,7 @@ Name[tok]=alasa sona pi ilo tan kulupu KDE (UserBase)
 Name[tr]=KDE UserBase
 Name[ug]=KDE ئىشلەتكۈچى قامۇسى ساندانى
 Name[uk]=UserBase KDE
+Name[uz]=KDE UserBase
 Name[vi]=Cơ sở Người dùng KDE
 Name[wa]=KDE UserBase (Uzeus)
 Name[zh_CN]=KDE 用户百科网站
@@ -153,6 +154,7 @@ Query[tok]=https://userbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[tr]=https://userbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[ug]=https://userbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[uk]=https://userbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
+Query[uz]=https://userbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[vi]=https://userbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[zh_CN]=https://userbase.kde.org/Special:Search?search=\\{@}&fulltext=Search
 Query[zh_TW]=https://userbase.kde.org/Special:Search?search=\\{@}&fulltext=Search

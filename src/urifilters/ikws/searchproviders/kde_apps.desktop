@@ -53,6 +53,7 @@ Name[th]=Plasma Add-Ons and Extensions
 Name[tr]=Plasma Eklentileri ve Genişletmeleri
 Name[ug]=Plasma قوشۇلما ۋە كېڭەيتىلمە
 Name[uk]=Додатки і розширення Плазми
+Name[uz]=Plasma qöşimçalari va kengaytmalari
 Name[zh_CN]=Plasma 附加组件和扩展
 Name[zh_TW]=Plasma 延伸元件與擴充功能
 Keys=ext,extension
@@ -109,5 +110,6 @@ Query[th]=https://store.kde.org/browse?tag=\\{@}
 Query[tr]=https://store.kde.org/browse?tag=\\{@}
 Query[ug]=https://store.kde.org/browse?tag=\\{@}
 Query[uk]=https://store.kde.org/browse?tag=\\{@}
+Query[uz]=https://store.kde.org/browse?tag=\\{@}
 Query[zh_CN]=https://store.kde.org/browse?tag=\\{@}
 Query[zh_TW]=https://store.kde.org/browse?tag=\\{@}

@@ -53,6 +53,7 @@ Name[th]=Docker Hub
 Name[tr]=Docker Hub
 Name[ug]=Docker Hub
 Name[uk]=Docker Hub
+Name[uz]=Docker Hub
 Name[zh_CN]=Docker Hub
 Name[zh_TW]=Docker Hub
 Keys=docker,dockerhub,dh,dk,dhub,dkstore
@@ -109,6 +110,7 @@ Query[th]=https://hub.docker.com/search?q=\\{@}
 Query[tr]=https://hub.docker.com/search?q=\\{@}
 Query[ug]=https://hub.docker.com/search?q=\\{@}
 Query[uk]=https://hub.docker.com/search?q=\\{@}
+Query[uz]=https://hub.docker.com/search?q=\\{@}
 Query[zh_CN]=https://hub.docker.com/search?q=\\{@}
 Query[zh_TW]=https://hub.docker.com/search?q=\\{@}
 Charset=utf8

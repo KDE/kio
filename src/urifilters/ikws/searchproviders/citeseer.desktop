@@ -93,7 +93,7 @@ Name[tok]=ilo CiteSeer
 Name[tr]=CiteSeer: Bilimsel Literatür Kitaplığı
 Name[ug]=CiteSeer: پەن-تېخنىكا ئەسەرلىرى رەقەملىك كۇتۇپخانىسى
 Name[uk]=CiteSeer: цифрова бібліотека наукової літератури
-Name[uz]=CiteSeer: Aniq fanlar uchun elektron kutubxona
+Name[uz]=CiteSeer: Ilmiy adabiyotlar raqamli kutubxonasi
 Name[uz@cyrillic]=CiteSeer: Аниқ фанлар учун электрон кутубхона
 Name[vi]=CiteSeer: Thư viện số tài liệu khoa học
 Name[wa]=Cite Seer: Livreye limerike di scrijhaedjes syintifikes
@@ -168,6 +168,7 @@ Query[tok]=https://citeseer.ist.psu.edu/search?q=\\{@}&submit=Search&sort=rlv&t=
 Query[tr]=https://citeseer.ist.psu.edu/search?q=\\{@}&submit=Search&sort=rlv&t=doc
 Query[ug]=https://citeseer.ist.psu.edu/search?q=\\{@}&submit=Search&sort=rlv&t=doc
 Query[uk]=https://citeseer.ist.psu.edu/search?q=\\{@}&submit=Search&sort=rlv&t=doc
+Query[uz]=https://citeseer.ist.psu.edu/search?q=\\{@}&submit=Search&sort=rlv&t=doc
 Query[vi]=https://citeseer.ist.psu.edu/search?q=\\{@}&submit=Search&sort=rlv&t=doc
 Query[zh_CN]=https://citeseer.ist.psu.edu/search?q=\\{@}&submit=Search&sort=rlv&t=doc
 Query[zh_TW]=https://citeseer.ist.psu.edu/search?q=\\{@}&submit=Search&sort=rlv&t=doc

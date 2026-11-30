@@ -67,6 +67,7 @@ Name[th]=ปัญหา KDE Invent
 Name[tr]=KDE Invent Sorunları
 Name[ug]=KDE Invent مەسىلە
 Name[uk]=Вади на KDE Invent
+Name[uz]=KDE Invent muammolari
 Name[vi]=Các vấn đề ở Invent KDE
 Name[zh_CN]=KDE Invent 问题
 Name[zh_TW]=KDE Invent 議題
@@ -137,6 +138,7 @@ Query[th]=https://invent.kde.org/search?scope=issues&search=\\{@}
 Query[tr]=https://invent.kde.org/search?scope=issues&search=\\{@}
 Query[ug]=https://invent.kde.org/search?scope=issues&search=\\{@}
 Query[uk]=https://invent.kde.org/search?scope=issues&search=\\{@}
+Query[uz]=https://invent.kde.org/search?scope=issues&search=\\{@}
 Query[vi]=https://invent.kde.org/search?scope=issues&search=\\{@}
 Query[zh_CN]=https://invent.kde.org/search?scope=issues&search=\\{@}
 Query[zh_TW]=https://invent.kde.org/search?scope=issues&search=\\{@}

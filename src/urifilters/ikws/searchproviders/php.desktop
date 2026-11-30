@@ -93,7 +93,7 @@ Name[tok]=ilo alasa PHP
 Name[tr]=PHP Arayıcı
 Name[ug]=PHP ئىزدە
 Name[uk]=Пошук PHP
-Name[uz]=PHP qidirish
+Name[uz]=PHP qidiruvi
 Name[uz@cyrillic]=PHP қидириш
 Name[vi]=Tìm kiếm PHP
 Name[wa]=Cweraedje PHP
@@ -168,6 +168,7 @@ Query[tok]=https://secure.php.net/manual-lookup.php?pattern=\\{@}
 Query[tr]=https://secure.php.net/manual-lookup.php?pattern=\\{@}
 Query[ug]=https://secure.php.net/manual-lookup.php?pattern=\\{@}
 Query[uk]=https://secure.php.net/manual-lookup.php?pattern=\\{@}
+Query[uz]=https://secure.php.net/manual-lookup.php?pattern=\\{@}
 Query[vi]=https://secure.php.net/manual-lookup.php?pattern=\\{@}
 Query[zh_CN]=https://secure.php.net/manual-lookup.php?pattern=\\{@}
 Query[zh_TW]=https://secure.php.net/manual-lookup.php?pattern=\\{@}

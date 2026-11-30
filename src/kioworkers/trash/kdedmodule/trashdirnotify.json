@@ -37,6 +37,7 @@
         "Description[tr]": "Çöp kutusu için değişiklik bildirimleri sağlar",
         "Description[ug]": "ئەخلەتخانىغا ئۆزگىرىش ئۇقتۇرۇشى تەمىنلەيدۇ",
         "Description[uk]": "Сповіщення про зміну стану смітника",
+        "Description[uz]": "Çiqindi qutisi uçun özgarişlar haqida bildirişnoma taqdim etadi",
         "Description[zh_CN]": "提供回收站变动的通知",
         "Description[zh_TW]": "為垃圾桶提供變更通知",
         "Name": "Trash Change Notifier",
@@ -77,6 +78,7 @@
         "Name[tr]": "Çöp Kutusu Değişim Bildiricisi",
         "Name[ug]": "ئەخلەتخانا ئۆزگىرىشىنى ئەسكەرتكۈچ",
         "Name[uk]": "Сповіщення про зміну смітника",
+        "Name[uz]": "Çiqindi özgarişi xabarçisi",
         "Name[zh_CN]": "回收站变动通知",
         "Name[zh_TW]": "垃圾桶變更通知工具"
     },

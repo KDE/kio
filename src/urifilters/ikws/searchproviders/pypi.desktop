@@ -61,6 +61,7 @@ Name[th]=PyPi
 Name[tr]=PyPI
 Name[ug]=PyPI
 Name[uk]=PyPI
+Name[uz]=PyPI
 Name[zh_CN]=PyPI
 Name[zh_TW]=PyPI
 Query=https://pypi.org/search/?q=\\{@}
@@ -123,6 +124,7 @@ Query[th]=https://pypi.org/search/?q=\\{@}
 Query[tr]=https://pypi.org/search/?q=\\{@}
 Query[ug]=https://pypi.org/search/?q=\\{@}
 Query[uk]=https://pypi.org/search/?q=\\{@}
+Query[uz]=https://pypi.org/search/?q=\\{@}
 Query[zh_CN]=https://pypi.org/search/?q=\\{@}
 Query[zh_TW]=https://pypi.org/search/?q=\\{@}
 Type=Service

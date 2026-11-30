@@ -73,6 +73,7 @@ Name[tok]=ilo toki Qwant
 Name[tr]=Qwant Sosyal
 Name[ug]=Qwant ئىجتىمائىي تاراتقۇ
 Name[uk]=Соціальне Qwant
+Name[uz]=Qwant ijtimoiy
 Name[vi]=Qwant Xã hội
 Name[zh_CN]=Qwant 社交
 Name[zh_TW]=Qwant Social
@@ -144,6 +145,7 @@ Query[tok]=https://www.qwant.com/?q=\\{@}&client=kde&t=social
 Query[tr]=https://www.qwant.com/?q=\\{@}&client=kde&t=social
 Query[ug]=https://www.qwant.com/?q=\\{@}&client=kde&t=social
 Query[uk]=https://www.qwant.com/?q=\\{@}&client=kde&t=social
+Query[uz]=https://www.qwant.com/?q=\\{@}&client=kde&t=social
 Query[vi]=https://www.qwant.com/?q=\\{@}&client=kde&t=social
 Query[zh_CN]=https://www.qwant.com/?q=\\{@}&client=kde&t=social
 Query[zh_TW]=https://www.qwant.com/?q=\\{@}&client=kde&t=social

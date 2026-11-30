@@ -92,7 +92,7 @@ Name[tok]=ilo CPAN
 Name[tr]=CPAN — Detaylı Perl Arşiv Ağı
 Name[ug]=CPAN - كەڭ دائىرىلىك Perl ئارخىپ تورى
 Name[uk]=CPAN — всеосяжна мережа архівів Perl
-Name[uz]=CPAN - Perl boʻyicha mukammal arxiv tarmogʻi
+Name[uz]=CPAN - Keng qamrovli Perl arxivi tarmoği
 Name[uz@cyrillic]=CPAN - Perl бўйича мукаммал архив тармоғи
 Name[vi]=CPAN - Mạng kho trữ Perl tổng hợp (Comprehensive Perl Archive Network)
 Name[wa]=CPAN - Rantoele d' Årtchives Perl avou ttafwait
@@ -168,6 +168,7 @@ Query[tok]=https://search.cpan.org/search?mode=\\{mode,2,""}&query=\\{query,q,1}
 Query[tr]=https://search.cpan.org/search?mode=\\{mode,2,""}&query=\\{query,q,1}
 Query[ug]=https://search.cpan.org/search?mode=\\{mode,2,""}&query=\\{query,q,1}
 Query[uk]=https://search.cpan.org/search?mode=\\{mode,2,""}&query=\\{query,q,1}
+Query[uz]=https://search.cpan.org/search?mode=\\{mode,2,""}&query=\\{query,q,1}
 Query[vi]=https://search.cpan.org/search?mode=\\{mode,2,""}&query=\\{query,q,1}
 Query[zh_CN]=https://search.cpan.org/search?mode=\\{mode,2,""}&query=\\{query,q,1}
 Query[zh_TW]=https://search.cpan.org/search?mode=\\{mode,2,""}&query=\\{query,q,1}

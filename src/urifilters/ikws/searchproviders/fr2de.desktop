@@ -91,7 +91,7 @@ Name[tok]=ilo pi ante toki LEO: toki Kanse en toki Tosi
 Name[tr]=LEO — Fransızcadan Almancaya Çeviri
 Name[ug]=LEO - فىرانسۇزچە گېرمانچە ئارىسىدا تەرجىمە
 Name[uk]=LEO — переклад з французької німецькою
-Name[uz]=LEO - Fransuzchadan Olmonchaga tarjima
+Name[uz]=LEO - Fransuz va nemis tillari örtasida tarjima
 Name[uz@cyrillic]=LEO - Французчадан Олмончага таржима
 Name[vi]=LEO - Dịch giữa tiếng Pháp và tiếng Đức
 Name[wa]=LEO - Ratoûne inte li francès eyet l' almand
@@ -166,6 +166,7 @@ Query[tok]=https://dict.leo.org/?lp=frde&search=\\{@}
 Query[tr]=https://dict.leo.org/?lp=frde&search=\\{@}
 Query[ug]=https://dict.leo.org/?lp=frde&search=\\{@}
 Query[uk]=https://dict.leo.org/?lp=frde&search=\\{@}
+Query[uz]=https://dict.leo.org/?lp=frde&search=\\{@}
 Query[vi]=https://dict.leo.org/?lp=frde&search=\\{@}
 Query[zh_CN]=https://dict.leo.org/?lp=frde&search=\\{@}
 Query[zh_TW]=https://dict.leo.org/?lp=frde&search=\\{@}

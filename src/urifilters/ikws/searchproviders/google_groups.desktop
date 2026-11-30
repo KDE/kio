@@ -95,7 +95,7 @@ Name[tok]=ilo toki Google Groups
 Name[tr]=Google Gruplar
 Name[ug]=Google گۇرۇپپا
 Name[uk]=Групи Google
-Name[uz]=Google - Guruhlar
+Name[uz]=Google guruhlari
 Name[uz@cyrillic]=Google - Гуруҳлар
 Name[vi]=Google Nhóm
 Name[wa]=Google Groups
@@ -176,6 +176,7 @@ Query[tok]=https://groups.google.com/groups?oi=djq&as_q=\\{@}
 Query[tr]=https://groups.google.com/groups?oi=djq&as_q=\\{@}
 Query[ug]=https://groups.google.com/groups?oi=djq&as_q=\\{@}
 Query[uk]=https://groups.google.com/groups?oi=djq&as_q=\\{@}
+Query[uz]=https://groups.google.com/groups?oi=djq&as_q=\\{@}
 Query[vi]=https://groups.google.com/groups?oi=djq&as_q=\\{@}
 Query[wa]=https://groups.google.com/groups?oi=djq&as_q=\\{@}
 Query[zh_CN]=https://groups.google.com/groups?oi=djq&as_q=\\{@}

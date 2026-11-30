@@ -54,6 +54,7 @@ Name[th]=Wikipedia
 Name[tr]=Vikipedi
 Name[ug]=ۋىكى قامۇسى
 Name[uk]=Вікіпедія
+Name[uz]=Vikipediya
 Name[zh_CN]=维基百科
 Name[zh_TW]=維基百科
 Keys=wp,wikipedia
@@ -131,6 +132,7 @@ Query[tok]=https://en.wikipedia.org/wiki/Special:Search?search=\\{@}&go=Go
 Query[tr]=https://en.wikipedia.org/wiki/Special:Search?search=\\{@}&go=Go
 Query[ug]=https://en.wikipedia.org/wiki/Special:Search?search=\\{@}&go=Go
 Query[uk]=https://uk.wikipedia.org/wiki/Special:Search?search=\\{@}&go=Go
+Query[uz]=https://en.wikipedia.org/wiki/Special:Search?search=\\{@}&go=Go
 Query[vi]=https://vi.wikipedia.org/wiki/Special:Search?search=\\{@}&go=Go
 Query[wa]=https://wa.wikipedia.org/wiki/Special:Search?search=\\{@}&go=Potch%C3%AE
 Query[zh_CN]=https://en.wikipedia.org/wiki/Special:Search?search=\\{@}&go=Go

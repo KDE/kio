@@ -43,6 +43,7 @@ Name[sv]=OpenStreetMap
 Name[tr]=OpenStreetMap
 Name[ug]=OpenStreetMap ئوچۇق كوچا خەرىتىسى
 Name[uk]=OpenStreetMap
+Name[uz]=OpenStreetMap
 Name[zh_CN]=OpenStreetMap
 Name[zh_TW]=OpenStreetMap
 Query=https://www.openstreetmap.org/search?query=\\{@}
@@ -87,6 +88,7 @@ Query[sv]=https://www.openstreetmap.org/search?query=\\{@}
 Query[tr]=https://www.openstreetmap.org/search?query=\\{@}
 Query[ug]=https://www.openstreetmap.org/search?query=\\{@}
 Query[uk]=https://www.openstreetmap.org/search?query=\\{@}
+Query[uz]=https://www.openstreetmap.org/search?query=\\{@}
 Query[zh_CN]=https://www.openstreetmap.org/search?query=\\{@}
 Query[zh_TW]=https://www.openstreetmap.org/search?query=\\{@}
 Type=Service

@@ -74,6 +74,7 @@ Name[tok]=ilo Freecode
 Name[tr]=Freecode
 Name[ug]=Freecode
 Name[uk]=Freecode
+Name[uz]=Freecode
 Name[vi]=Freecode
 Name[wa]=Freecode
 Name[zh_CN]=Freecode
@@ -152,6 +153,7 @@ Query[tok]=http://freecode.com/search?q=\\{@}
 Query[tr]=http://freecode.com/search?q=\\{@}
 Query[ug]=http://freecode.com/search?q=\\{@}
 Query[uk]=http://freecode.com/search?q=\\{@}
+Query[uz]=http://freecode.com/search?q=\\{@}
 Query[vi]=http://freecode.com/search?q=\\{@}
 Query[wa]=http://freecode.com/search?q=\\{@}
 Query[zh_CN]=http://freecode.com/search?q=\\{@}

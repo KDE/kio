@@ -65,6 +65,7 @@ Name[th]=Reddit
 Name[tr]=Reddit
 Name[ug]=Reddit
 Name[uk]=Reddit
+Name[uz]=Reddit
 Name[vi]=Reddit
 Name[zh_CN]=Reddit
 Name[zh_TW]=Reddit
@@ -136,6 +137,7 @@ Query[th]=https://www.reddit.com/search/?q=\\{@}
 Query[tr]=https://www.reddit.com/search/?q=\\{@}
 Query[ug]=https://www.reddit.com/search/?q=\\{@}
 Query[uk]=https://www.reddit.com/search/?q=\\{@}
+Query[uz]=https://www.reddit.com/search/?q=\\{@}
 Query[vi]=https://www.reddit.com/search/?q=\\{@}
 Query[zh_CN]=https://www.reddit.com/search/?q=\\{@}
 Query[zh_TW]=https://www.reddit.com/search/?q=\\{@}

@@ -72,6 +72,7 @@ Name[tok]=ilo pi alasa sitelen Qwant
 Name[tr]=Qwant Görseller
 Name[ug]=Qwant سۈرەتلىرى
 Name[uk]=Зображення Qwant
+Name[uz]=Qwant tasvirlar
 Name[vi]=Qwant Ảnh
 Name[zh_CN]=Qwant 图像
 Name[zh_TW]=Qwant Images
@@ -143,6 +144,7 @@ Query[tok]=https://www.qwant.com/?q=\\{@}&client=kde&t=images
 Query[tr]=https://www.qwant.com/?q=\\{@}&client=kde&t=images
 Query[ug]=https://www.qwant.com/?q=\\{@}&client=kde&t=images
 Query[uk]=https://www.qwant.com/?q=\\{@}&client=kde&t=images
+Query[uz]=https://www.qwant.com/?q=\\{@}&client=kde&t=images
 Query[vi]=https://www.qwant.com/?q=\\{@}&client=kde&t=images
 Query[zh_CN]=https://www.qwant.com/?q=\\{@}&client=kde&t=images
 Query[zh_TW]=https://www.qwant.com/?q=\\{@}&client=kde&t=images

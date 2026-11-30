@@ -82,6 +82,7 @@ Name[tok]=ilo alasa 7Digital
 Name[tr]=7Digital
 Name[ug]=7Digital
 Name[uk]=7Digital
+Name[uz]=7Digital
 Name[vi]=7Digital
 Name[wa]=7Digital
 Name[zh_CN]=7Digital
@@ -155,6 +156,7 @@ Query[tok]=https://us.7digital.com/Search?search=\\{@}&searchtype=global&submit=
 Query[tr]=https://us.7digital.com/Search?search=\\{@}&searchtype=global&submit=Search
 Query[ug]=https://us.7digital.com/Search?search=\\{@}&searchtype=global&submit=Search
 Query[uk]=https://us.7digital.com/Search?search=\\{@}&searchtype=global&submit=Search
+Query[uz]=https://us.7digital.com/Search?search=\\{@}&searchtype=global&submit=Search
 Query[vi]=https://us.7digital.com/Search?search=\\{@}&searchtype=global&submit=Search
 Query[zh_CN]=https://us.7digital.com/Search?search=\\{@}&searchtype=global&submit=Search
 Query[zh_TW]=https://us.7digital.com/Search?search=\\{@}&searchtype=global&submit=Search

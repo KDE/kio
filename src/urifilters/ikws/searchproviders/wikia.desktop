@@ -81,6 +81,7 @@ Name[tok]=lipu Wikia
 Name[tr]=Wikia
 Name[ug]=Wikia
 Name[uk]=Wikia
+Name[uz]=Wikia
 Name[vi]=Wikia
 Name[wa]=Wikia
 Name[zh_CN]=Wikia
@@ -153,6 +154,7 @@ Query[tok]=https://www.wikia.com/Special:Search?search=\\{@}&wikia_search_submit
 Query[tr]=https://www.wikia.com/Special:Search?search=\\{@}&wikia_search_submit=Search
 Query[ug]=https://www.wikia.com/Special:Search?search=\\{@}&wikia_search_submit=Search
 Query[uk]=https://www.wikia.com/Special:Search?search=\\{@}&wikia_search_submit=Search
+Query[uz]=https://www.wikia.com/Special:Search?search=\\{@}&wikia_search_submit=Search
 Query[vi]=https://www.wikia.com/Special:Search?search=\\{@}&wikia_search_submit=Search
 Query[zh_CN]=https://www.wikia.com/Special:Search?search=\\{@}&wikia_search_submit=Search
 Query[zh_TW]=https://www.wikia.com/Special:Search?search=\\{@}&wikia_search_submit=Search

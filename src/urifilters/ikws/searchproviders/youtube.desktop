@@ -82,6 +82,7 @@ Name[tok]=ilo YouTube
 Name[tr]=YouTube
 Name[ug]=YouTube
 Name[uk]=YouTube
+Name[uz]=YouTube
 Name[vi]=YouTube
 Name[wa]=YouTube
 Name[zh_CN]=YouTube
@@ -160,6 +161,7 @@ Query[tok]=https://www.youtube.com/results?search_query=\\{@}&search_type=&aq=f
 Query[tr]=https://www.youtube.com/results?search_query=\\{@}&search_type=&aq=f
 Query[ug]=https://www.youtube.com/results?search_query=\\{@}&search_type=&aq=f
 Query[uk]=https://www.youtube.com/results?search_query=\\{@}&search_type=&aq=f
+Query[uz]=https://www.youtube.com/results?search_query=\\{@}&search_type=&aq=f
 Query[vi]=https://www.youtube.com/results?search_query=\\{@}&search_type=&aq=f
 Query[wa]=https://www.youtube.com/results?search_query=\\{@}&search_type=&aq=f
 Query[zh_CN]= http://www.youtube.com/results?search_query=\\{@}&search_type=&aq=f

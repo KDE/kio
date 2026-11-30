@@ -68,6 +68,7 @@ Name[tok]=tomo lon ma tomo pali KDE Invent
 Name[tr]=KDE Invent Depoları
 Name[ug]=KDE Invent خەزىنە
 Name[uk]=Сховища KDE Invent
+Name[uz]=KDE Invent repozitoriylari
 Name[vi]=Các kho ở Invent KDE
 Name[zh_CN]=KDE Invent 仓库
 Name[zh_TW]=KDE Invent 軟體庫
@@ -138,6 +139,7 @@ Query[tok]=https://invent.kde.org/explore/projects/starred?name=\\{@}
 Query[tr]=https://invent.kde.org/explore/projects/starred?name=\\{@}
 Query[ug]=https://invent.kde.org/explore/projects/starred?name=\\{@}
 Query[uk]=https://invent.kde.org/explore/projects/starred?name=\\{@}
+Query[uz]=https://invent.kde.org/explore/projects/starred?name=\\{@}
 Query[vi]=https://invent.kde.org/explore/projects/starred?name=\\{@}
 Query[zh_CN]=https://invent.kde.org/explore/projects/starred?name=\\{@}
 Query[zh_TW]=https://invent.kde.org/explore/projects/starred?name=\\{@}

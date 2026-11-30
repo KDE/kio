@@ -93,7 +93,7 @@ Name[tok]=ilo alasa pi ilo lon toki ilo Ruby
 Name[tr]=Ruby Uygulama Arşivi
 Name[ug]=Ruby پىروگرامما ئارخىپى
 Name[uk]=Архів програм мовою Ruby
-Name[uz]=Ruby dastur arxivi
+Name[uz]=Ruby ilovalar arxivi
 Name[uz@cyrillic]=Ruby дастур архиви
 Name[vi]=Kho trữ ứng dụng Ruby
 Name[wa]=Årtchives di programes Ruby
@@ -169,6 +169,7 @@ Query[tok]=https://www.ruby-lang.org/en/raa-list.rhtml?name=\\{@}
 Query[tr]=https://www.ruby-lang.org/en/raa-list.rhtml?name=\\{@}
 Query[ug]=https://www.ruby-lang.org/en/raa-list.rhtml?name=\\{@}
 Query[uk]=https://www.ruby-lang.org/en/raa-list.rhtml?name=\\{@}
+Query[uz]=https://www.ruby-lang.org/en/raa-list.rhtml?name=\\{@}
 Query[vi]=https://www.ruby-lang.org/en/raa-list.rhtml?name=\\{@}
 Query[zh_CN]=https://www.ruby-lang.org/en/raa-list.rhtml?name=\\{@}
 Query[zh_TW]=https://www.ruby-lang.org/en/raa-list.rhtml?name=\\{@}

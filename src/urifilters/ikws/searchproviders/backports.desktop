@@ -92,6 +92,7 @@ Name[tok]=ilo pi alasa ilo pi ma ilo Debian Backports
 Name[tr]=Debian Backport Arama
 Name[ug]=Debian Backports ئىزدە
 Name[uk]=Пошук серед додаткових пакетів Debian
+Name[uz]=Debian Backports qidiruvi
 Name[vi]=Tìm kiếm Debian Backports
 Name[wa]=Cweraedje di backports Debian
 Name[zh_CN]=Debian 向后移植软件包搜索
@@ -166,6 +167,7 @@ Query[tok]=https://packages.debian.org/search?suite=squeeze-backports&section=al
 Query[tr]=https://packages.debian.org/search?suite=squeeze-backports&section=all&arch=any&searchon=names&keywords=\\{@}
 Query[ug]=https://packages.debian.org/search?suite=squeeze-backports&section=all&arch=any&searchon=names&keywords=\\{@}
 Query[uk]=https://packages.debian.org/search?suite=squeeze-backports&section=all&arch=any&searchon=names&keywords=\\{@}
+Query[uz]=https://packages.debian.org/search?suite=squeeze-backports&section=all&arch=any&searchon=names&keywords=\\{@}
 Query[vi]=https://packages.debian.org/search?suite=squeeze-backports&section=all&arch=any&searchon=names&keywords=\\{@}
 Query[zh_CN]=https://packages.debian.org/search?suite=squeeze-backports&section=all&arch=any&searchon=names&keywords=\\{@}
 Query[zh_TW]=https://packages.debian.org/search?suite=squeeze-backports&section=all&arch=any&searchon=names&keywords=\\{@}

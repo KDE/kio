@@ -72,6 +72,7 @@ Name[tok]=ilo pi alasa esun Qwant
 Name[tr]=Qwant Alışveriş
 Name[ug]=Qwant سودىلىق
 Name[uk]=Торгівля Qwant
+Name[uz]=Qwant xaridlar
 Name[vi]=Qwant Mua sắm
 Name[zh_CN]=Qwant 购物
 Name[zh_TW]=Qwant Shopping
@@ -143,6 +144,7 @@ Query[tok]=https://www.qwant.com/?q=\\{@}&client=kde&t=shopping
 Query[tr]=https://www.qwant.com/?q=\\{@}&client=kde&t=shopping
 Query[ug]=https://www.qwant.com/?q=\\{@}&client=kde&t=shopping
 Query[uk]=https://www.qwant.com/?q=\\{@}&client=kde&t=shopping
+Query[uz]=https://www.qwant.com/?q=\\{@}&client=kde&t=shopping
 Query[vi]=https://www.qwant.com/?q=\\{@}&client=kde&t=shopping
 Query[zh_CN]=https://www.qwant.com/?q=\\{@}&client=kde&t=shopping
 Query[zh_TW]=https://www.qwant.com/?q=\\{@}&client=kde&t=shopping

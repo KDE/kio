@@ -69,6 +69,7 @@ Name[tok]=tomo sona ArchWiki
 Name[tr]=ArchWiki
 Name[ug]=ArchWiki
 Name[uk]=ArchWiki
+Name[uz]=ArchWiki
 Name[vi]=ArchWiki
 Name[zh_CN]=ArchWiki
 Name[zh_TW]=ArchWiki
@@ -141,6 +142,7 @@ Query[tok]=https://wiki.archlinux.org/index.php?search=\\{@}
 Query[tr]=https://wiki.archlinux.org/index.php?search=\\{@}
 Query[ug]=https://wiki.archlinux.org/index.php?search=\\{@}
 Query[uk]=https://wiki.archlinux.org/index.php?search=\\{@}
+Query[uz]=https://wiki.archlinux.org/index.php?search=\\{@}
 Query[vi]=https://wiki.archlinux.org/index.php?search=\\{@}
 Query[zh_CN]=https://wiki.archlinux.org/index.php?search=\\{@}
 Query[zh_TW]=https://wiki.archlinux.org/index.php?search=\\{@}

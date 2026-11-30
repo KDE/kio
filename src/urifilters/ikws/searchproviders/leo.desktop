@@ -93,7 +93,7 @@ Name[tok]=ilo pi ante toki LEO
 Name[tr]=LEO–Translate
 Name[ug]=LEO تەرجىمە
 Name[uk]=LEO-Translate
-Name[uz]=LEO tarjima
+Name[uz]=LEO-Tarjima
 Name[uz@cyrillic]=LEO таржима
 Name[vi]=LEO-Dịch
 Name[wa]=LEO-Translate
@@ -170,6 +170,7 @@ Query[tok]=https://dict.leo.org/?search=\\{@}
 Query[tr]=https://dict.leo.org/?search=\\{@}
 Query[ug]=https://dict.leo.org/?search=\\{@}
 Query[uk]=https://dict.leo.org/?search=\\{@}
+Query[uz]=https://dict.leo.org/?search=\\{@}
 Query[vi]=https://dict.leo.org/?search=\\{@}
 Query[zh_CN]=https://dict.leo.org/?search=\\{@}
 Query[zh_TW]=https://dict.leo.org/?search=\\{@}

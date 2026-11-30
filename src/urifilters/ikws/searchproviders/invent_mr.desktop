@@ -66,6 +66,7 @@ Name[th]=KDE Invent คําขอ Merge
 Name[tr]=KDE Invent Birleştirme İstekleri
 Name[ug]=KDE Invent بىرلەشتۈرۈش ئىلتىماسى
 Name[uk]=Запити щодо об'єднання на KDE Invent
+Name[uz]=KDE Invent birlaştiriş sörovlari
 Name[vi]=Các đề nghị hoà trộn ở Invent KDE
 Name[zh_CN]=KDE Invent 合并请求
 Name[zh_TW]=KDE Invent 合併請求
@@ -135,6 +136,7 @@ Query[th]=https://invent.kde.org/search?scope=merge_requests&search=\\{@}
 Query[tr]=https://invent.kde.org/search?scope=merge_requests&search=\\{@}
 Query[ug]=https://invent.kde.org/search?scope=merge_requests&search=\\{@}
 Query[uk]=https://invent.kde.org/search?scope=merge_requests&search=\\{@}
+Query[uz]=https://invent.kde.org/search?scope=merge_requests&search=\\{@}
 Query[vi]=https://invent.kde.org/search?scope=merge_requests&search=\\{@}
 Query[zh_CN]=https://invent.kde.org/search?scope=merge_requests&search=\\{@}
 Query[zh_TW]=https://invent.kde.org/search?scope=merge_requests&search=\\{@}

@@ -43,6 +43,7 @@ Name[sv]=Startpage
 Name[tr]=Startpage
 Name[ug]=Startpage
 Name[uk]=Startpage
+Name[uz]=Startpage
 Name[zh_CN]=Startpage
 Name[zh_TW]=Startpage
 Keys=sp,startpage
@@ -89,5 +90,6 @@ Query[sv]=https://www.startpage.com/sp/search?query=\\{@}
 Query[tr]=https://www.startpage.com/sp/search?query=\\{@}
 Query[ug]=https://www.startpage.com/sp/search?query=\\{@}
 Query[uk]=https://www.startpage.com/sp/search?query=\\{@}
+Query[uz]=https://www.startpage.com/sp/search?query=\\{@}
 Query[zh_CN]=https://www.startpage.com/sp/search?query=\\{@}
 Query[zh_TW]=https://www.startpage.com/sp/search?query=\\{@}

@@ -81,6 +81,7 @@ Name[tok]=jan lon ilo Identi.ca
 Name[tr]=Identi.ca Kişi
 Name[ug]=Identi.ca كىشى
 Name[uk]=Постаті Identi.ca
+Name[uz]=Identi.ca odamlari
 Name[vi]=Identi.ca Mọi người
 Name[wa]=Identi.ca Djins
 Name[zh_CN]=Identi.ca 人物
@@ -158,6 +159,7 @@ Query[tok]=https://identi.ca/search/people?q=\\{@}&search=Search
 Query[tr]=https://identi.ca/search/people?q=\\{@}&search=Search
 Query[ug]=https://identi.ca/search/people?q=\\{@}&search=Search
 Query[uk]=https://identi.ca/search/people?q=\\{@}&search=Search
+Query[uz]=https://identi.ca/search/people?q=\\{@}&search=Search
 Query[vi]=https://identi.ca/search/people?q=\\{@}&search=Search
 Query[wa]=https://identi.ca/search/people?q=\\{@}&search=Search
 Query[zh_CN]= http://identi.ca/search/people?q=\\{@}&search=Search

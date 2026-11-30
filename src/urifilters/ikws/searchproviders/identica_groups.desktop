@@ -81,6 +81,7 @@ Name[tok]=kulupu lon ilo Identi.ca
 Name[tr]=Identi.ca Grupları
 Name[ug]=Identi.ca گۇرۇپپا
 Name[uk]=Групи Identi.ca
+Name[uz]=Identi.ca guruhlari
 Name[vi]=Identi.ca Nhóm
 Name[wa]=Identi.ca Groupes
 Name[zh_CN]=Identi.ca 群组
@@ -158,6 +159,7 @@ Query[tok]=https://identi.ca/search/group?q=\\{@}
 Query[tr]=https://identi.ca/search/group?q=\\{@}
 Query[ug]=https://identi.ca/search/group?q=\\{@}
 Query[uk]=https://identi.ca/search/group?q=\\{@}
+Query[uz]=https://identi.ca/search/group?q=\\{@}
 Query[vi]=https://identi.ca/search/group?q=\\{@}
 Query[wa]=https://identi.ca/search/group?q=\\{@}
 Query[zh_CN]=https://identi.ca/search/group?q=\\{@}

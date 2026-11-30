@@ -66,6 +66,7 @@ Name[th]=ProtonDB
 Name[tr]=ProtonDB
 Name[ug]=ProtonDB
 Name[uk]=ProtonDB
+Name[uz]=ProtonDB
 Name[vi]=ProtonDB
 Name[zh_CN]=ProtonDB
 Name[zh_TW]=ProtonDB
@@ -138,6 +139,7 @@ Query[th]=https://www.protondb.com/search?q=\\{@}
 Query[tr]=https://www.protondb.com/search?q=\\{@}
 Query[ug]=https://www.protondb.com/search?q=\\{@}
 Query[uk]=https://www.protondb.com/search?q=\\{@}
+Query[uz]=https://www.protondb.com/search?q=\\{@}
 Query[vi]=https://www.protondb.com/search?q=\\{@}
 Query[zh_CN]=https://www.protondb.com/search?q=\\{@}
 Query[zh_TW]=https://www.protondb.com/search?q=\\{@}

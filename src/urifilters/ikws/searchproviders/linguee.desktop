@@ -66,6 +66,7 @@ Name[th]=Linguee
 Name[tr]=Linguee
 Name[ug]=Linguee
 Name[uk]=Linguee
+Name[uz]=Linguee
 Name[vi]=Linguee
 Name[zh_CN]=Linguee
 Name[zh_TW]=Linguee
@@ -138,6 +139,7 @@ Query[th]=https://www.linguee.com/search?source=auto&query=\\{@}
 Query[tr]=https://www.linguee.com/search?source=auto&query=\\{@}
 Query[ug]=https://www.linguee.com/search?source=auto&query=\\{@}
 Query[uk]=https://www.linguee.com/search?source=auto&query=\\{@}
+Query[uz]=https://www.linguee.com/search?source=auto&query=\\{@}
 Query[vi]=https://www.linguee.com/search?source=auto&query=\\{@}
 Query[zh_CN]=https://www.linguee.com/search?source=auto&query=\\{@}
 Query[zh_TW]=https://www.linguee.com/search?source=auto&query=\\{@}

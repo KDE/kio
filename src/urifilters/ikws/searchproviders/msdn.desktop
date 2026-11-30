@@ -92,7 +92,7 @@ Name[tok]=ilo alasa Microsoft Developer Network
 Name[tr]=Microsoft Developer Network Arama
 Name[ug]=Microsoft ئىجادكارلار تورىدىن ئىزدە
 Name[uk]=Пошук в Microsoft Developer Network
-Name[uz]=Microsoft Developer Network'da qidirish
+Name[uz]=Microsoft dasturçilar tarmoği qidiruvi
 Name[uz@cyrillic]=Microsoft Developer Network'да қидириш
 Name[vi]=Tìm kiếm Mạng Nhà phát triển Microsoft
 Name[wa]=Cweraedje del rantoele des programeus Microsoft
@@ -173,6 +173,7 @@ Query[tok]=https://social.msdn.microsoft.com/Search/en-US?query=\\{@}
 Query[tr]=https://social.msdn.microsoft.com/Search/en-US?query=\\{@}
 Query[ug]=https://social.msdn.microsoft.com/Search/en-US?query=\\{@}
 Query[uk]=https://social.msdn.microsoft.com/Search/en-US?query=\\{@}
+Query[uz]=https://social.msdn.microsoft.com/Search/en-US?query=\\{@}
 Query[vi]=https://social.msdn.microsoft.com/Search/en-US?query=\\{@}
 Query[wa]=https://social.msdn.microsoft.com/Search/fr-BE?query=\\{@}
 Query[zh_CN]=https://social.msdn.microsoft.com/Search/en-US?query=\\{@}

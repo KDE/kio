@@ -66,6 +66,7 @@ Name[th]=CPlusPlus
 Name[tr]=CPlusPlus
 Name[ug]=CPlusPlus
 Name[uk]=CPlusPlus
+Name[uz]=CPlusPlus
 Name[vi]=CPlusPlus
 Name[zh_CN]=CPlusPlus
 Name[zh_TW]=CPlusPlus
@@ -138,6 +139,7 @@ Query[th]=http://cplusplus.com/search.do?q=\\{@}
 Query[tr]=http://cplusplus.com/search.do?q=\\{@}
 Query[ug]=http://cplusplus.com/search.do?q=\\{@}
 Query[uk]=http://cplusplus.com/search.do?q=\\{@}
+Query[uz]=http://cplusplus.com/search.do?q=\\{@}
 Query[vi]=http://cplusplus.com/search.do?q=\\{@}
 Query[zh_CN]=http://cplusplus.com/search.do?q=\\{@}
 Query[zh_TW]=http://cplusplus.com/search.do?q=\\{@}

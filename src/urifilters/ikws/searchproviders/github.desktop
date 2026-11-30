@@ -82,6 +82,7 @@ Name[tok]=ilo GitHub
 Name[tr]=GitHub
 Name[ug]=GitHub
 Name[uk]=GitHub
+Name[uz]=GitHub
 Name[vi]=GitHub
 Name[wa]=GitHub
 Name[zh_CN]=GitHub
@@ -160,6 +161,7 @@ Query[tok]=https://github.com/search?q=\\{@}&x=0&y=0
 Query[tr]=https://github.com/search?q=\\{@}&x=0&y=0
 Query[ug]=https://github.com/search?q=\\{@}&x=0&y=0
 Query[uk]=https://github.com/search?q=\\{@}&x=0&y=0
+Query[uz]=https://github.com/search?q=\\{@}&x=0&y=0
 Query[vi]=https://github.com/search?q=\\{@}&x=0&y=0
 Query[wa]=https://github.com/search?q=\\{@}&x=0&y=0
 Query[zh_CN]=https://github.com/search?q=\\{@}&x=0&y=0
