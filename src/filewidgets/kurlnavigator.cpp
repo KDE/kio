@@ -378,7 +378,7 @@ std::optional<QUrl> KUrlNavigatorPrivate::checkFilters(const QString &text)
     // Using kshorturifilter to fix up e.g. "ftp.kde.org" ---> "ftp://ftp.kde.org"
     const auto filtersList = QStringList{QStringLiteral("kshorturifilter")};
     const bool wasFiltered = KUriFilter::self()->filterUri(filteredData, filtersList);
-    if (wasFiltered) {
+    if (wasFiltered && filteredData.uriType() != KUriFilterData::Error) {
         return filteredData.uri(); // The text was filtered
     }
     return std::nullopt;
