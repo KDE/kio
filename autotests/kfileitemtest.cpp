@@ -1196,4 +1196,27 @@ void KFileItemTest::testItemOnUnknownMountIsSlow()
     QVERIFY(!KFileItem(entry, QUrl::fromLocalFile(path)).isOnRemoteStorage());
 }
 
+// access() on a network mount waits for the server, so such an item is judged from its permission
+// bits. The path does not exist, so access() would refuse both.
+void KFileItemTest::testPermissionsOnNetworkMount()
+{
+    QTemporaryDir tempDir;
+    const QString path = tempDir.filePath(QStringLiteral("missing"));
+    KIO::UDSEntry entry;
+    entry.fastInsert(KIO::UDSEntry::UDS_NAME, QStringLiteral("missing"));
+    entry.fastInsert(KIO::UDSEntry::UDS_FILE_TYPE, S_IFDIR);
+    entry.fastInsert(KIO::UDSEntry::UDS_ACCESS, 0755);
+    // Unique mount ids start above 2^31, so 1 names no mount, which counts as remote storage.
+    entry.fastInsert(KIO::UDSEntry::UDS_MOUNT_ID, 1);
+    const KFileItem item(entry, QUrl::fromLocalFile(path));
+    QVERIFY(item.isOnRemoteStorage());
+    QVERIFY(item.isReadable());
+    QVERIFY(item.isWritable());
+
+    entry.replace(KIO::UDSEntry::UDS_ACCESS, 0);
+    const KFileItem noAccessItem(entry, QUrl::fromLocalFile(path));
+    QVERIFY(!noAccessItem.isReadable());
+    QVERIFY(!noAccessItem.isWritable());
+}
+
 #include "moc_kfileitemtest.cpp"

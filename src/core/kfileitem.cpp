@@ -1412,7 +1412,8 @@ bool KFileItem::isReadable() const
     d->ensureInitialized();
 
     // Or if we can't read it - not network transparent
-    if (d->m_bIsLocalUrl) {
+    // On a network mount, access() waits for the server, so the permission bits decide instead.
+    if (d->m_bIsLocalUrl && !d->isSlow()) {
         return QFileInfo(d->m_url.toLocalFile()).isReadable();
     }
 
@@ -1441,7 +1442,8 @@ bool KFileItem::isWritable() const
     d->ensureInitialized();
 
     // Or if we can't write it - not network transparent
-    if (d->m_bIsLocalUrl) {
+    // On a network mount, access() waits for the server, so the permission bits decide instead.
+    if (d->m_bIsLocalUrl && !d->isSlow()) {
         return QFileInfo(d->m_url.toLocalFile()).isWritable();
     }
 
