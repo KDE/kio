@@ -1219,4 +1219,25 @@ void KFileItemTest::testPermissionsOnNetworkMount()
     QVERIFY(!noAccessItem.isWritable());
 }
 
+// access() on a network mount waits for the server, so the folder of such an item is not checked
+// before deleting or moving is allowed. The folder does not exist, so access() would refuse both.
+void KFileItemTest::testListPropertiesOnNetworkMount()
+{
+    QTemporaryDir tempDir;
+    const QString path = tempDir.filePath(QStringLiteral("missing/file"));
+    KIO::UDSEntry entry;
+    entry.fastInsert(KIO::UDSEntry::UDS_NAME, QStringLiteral("file"));
+    entry.fastInsert(KIO::UDSEntry::UDS_FILE_TYPE, S_IFREG);
+    entry.fastInsert(KIO::UDSEntry::UDS_ACCESS, 0644);
+    const KFileItemListProperties localProps(KFileItemList{KFileItem(entry, QUrl::fromLocalFile(path))});
+    QVERIFY(!localProps.supportsDeleting());
+    QVERIFY(!localProps.supportsMoving());
+
+    // Unique mount ids start above 2^31, so 1 names no mount, which counts as remote storage.
+    entry.fastInsert(KIO::UDSEntry::UDS_MOUNT_ID, 1);
+    const KFileItemListProperties props(KFileItemList{KFileItem(entry, QUrl::fromLocalFile(path))});
+    QVERIFY(props.supportsDeleting());
+    QVERIFY(props.supportsMoving());
+}
+
 #include "moc_kfileitemtest.cpp"

@@ -15,6 +15,7 @@ class KFileItemTest : public QObject
 private Q_SLOTS:
     void testItemOnUnknownMountIsSlow();
     void testPermissionsOnNetworkMount();
+    void testListPropertiesOnNetworkMount();
     void initTestCase();
     void testPermissionsString();
     void testRelativeSymlinkGetStatusBarInfo();

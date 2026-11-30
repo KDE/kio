@@ -85,8 +85,9 @@ void KFileItemListPropertiesPrivate::setItems(const KFileItemList &items)
 
         // For local files we can do better: check if we have write permission in parent directory
         // TODO: if we knew about the parent KFileItem, we could even do that for remote protocols too
+        // On a network mount, access() waits for the server, so the folder is not checked there.
 #ifndef Q_OS_WIN
-        if (m_isLocal && (m_supportsDeleting || m_supportsMoving)) {
+        if (m_isLocal && (m_supportsDeleting || m_supportsMoving) && !item.isOnRemoteStorage()) {
             const QString directory = localUrl.adjusted(QUrl::RemoveFilename | QUrl::StripTrailingSlash).toLocalFile();
             if (parentDirInfo.filePath() != directory) {
                 parentDirInfo.setFile(directory);
