@@ -30,14 +30,26 @@ if(WIN32)
         ${kio_trash_PART_DEBUG_SRCS}
     )
 else()
-    # Files that are shared with the KCM. Unix specific.
-    add_library(trash_common_unix INTERFACE)
-    target_sources(trash_common_unix INTERFACE
-        ${CMAKE_CURRENT_SOURCE_DIR}/trashimpl.cpp
-        ${CMAKE_CURRENT_SOURCE_DIR}/discspaceutil.cpp
-        ${CMAKE_CURRENT_SOURCE_DIR}/trashsizecache.cpp
+    # Files that the worker shares with the KDED module and the tests. Unix specific.
+    add_library(trash_common_unix STATIC)
+    set_target_properties(trash_common_unix PROPERTIES POSITION_INDEPENDENT_CODE ON)
+    target_sources(trash_common_unix PRIVATE
+        trashimpl.cpp
+        discspaceutil.cpp
+        trashsizecache.cpp
         ${kio_trash_PART_DEBUG_SRCS}
     )
+    target_include_directories(trash_common_unix PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_BINARY_DIR})
+    target_link_libraries(trash_common_unix PUBLIC
+        KF6::KIOCore
+        KF6::I18n
+        KF6::ConfigCore
+        Qt6::Network
+        ${DBUS_LIB}
+    )
+    if(APPLE)
+        target_link_libraries(trash_common_unix PUBLIC "-framework DiskArbitration -framework CoreFoundation")
+    endif()
     target_link_libraries(kio_trash trash_common_unix)
 
     target_sources(kio_trash PRIVATE

@@ -6,18 +6,9 @@ ecm_qt_declare_logging_category(testtrashdirnotify_DEBUG_SRCS
     CATEGORY_NAME kf.kio.workers.trash.notify
 )
 
-ecm_qt_declare_logging_category(testtrashdirnotify_DEBUG_SRCS
-    HEADER kiotrashdebug.h
-    IDENTIFIER KIO_TRASH
-    CATEGORY_NAME kf.kio.workers.trash
-)
-
 set(testtrashdirnotify_SRCS
     testtrashdirnotify.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/../trashdirnotify.cpp
-    ${CMAKE_CURRENT_SOURCE_DIR}/../../trashimpl.cpp
-    ${CMAKE_CURRENT_SOURCE_DIR}/../../trashsizecache.cpp
-    ${CMAKE_CURRENT_SOURCE_DIR}/../../discspaceutil.cpp
     ${testtrashdirnotify_DEBUG_SRCS}
 )
 
@@ -26,6 +17,7 @@ include(ECMAddTests)
 ecm_add_test(${testtrashdirnotify_SRCS}
     TEST_NAME testtrashdirnotify
     LINK_LIBRARIES
+        trash_common_unix
         KF6::ConfigCore
         KF6::DBusAddons
         KF6::I18n
