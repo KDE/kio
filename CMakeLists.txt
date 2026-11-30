@@ -52,6 +52,7 @@ option(KIO_ASSERT_WORKER_STATES
     ${ASSERT_WORKER_STATES_DEFAULT})
 
 option(BUILD_DESIGNERPLUGIN "Build plugin for Qt Designer" ON)
+option(ENABLE_PCH "Enable Precompiled Headers support" ON)
 add_feature_info(DESIGNERPLUGIN ${BUILD_DESIGNERPLUGIN} "Build plugin for Qt Designer")
 
 option(USE_FTPD_WSGIDAV_UNITTEST "Use ftpd Ruby Gem (for ftptest) and wsgidav Python module (for webdavtest) in unittests. Note that this is a temporary option that will be removed when distros add those packages in their repos." OFF)
@@ -174,6 +175,9 @@ if(BUILD_TESTING)
 endif()
 
 add_subdirectory(templates)
+
+include(KIOPrecompiledHeaders)
+kio_share_precompiled_headers()
 
 # create a Config.cmake and a ConfigVersion.cmake file and install them
 set(CMAKECONFIG_INSTALL_DIR "${KDE_INSTALL_CMAKEPACKAGEDIR}/KF6KIO")
