@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 86ff119b1606fcaa910d6b44fc14b611\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 00:56+0000\n"
+"POT-Creation-Date: 2026-12-01 00:56+0000\n"
 "PO-Revision-Date: 2022-08-29 08:53\n"
 "Last-Translator: Darafei Praliaskouski <komzpa@licei2.com>\n"
 "Language-Team: Belarusian\n"
@@ -3947,46 +3947,46 @@ msgstr "&Abrać značok:"
 msgid "You can change the icon later in folder properties."
 msgstr ""
 
-#: filewidgets/kurlnavigator.cpp:627
+#: filewidgets/kurlnavigator.cpp:635
 #, fuzzy, kde-format
 #| msgid "Location:"
 msgid "Copy Location"
 msgstr "Razmiaščennie:"
 
 #. i18n: ectx: property (text), widget (QPushButton, pasteButton)
-#: filewidgets/kurlnavigator.cpp:631 widgets/checksumswidget.ui:42
+#: filewidgets/kurlnavigator.cpp:639 widgets/checksumswidget.ui:42
 #, kde-format
 msgid "Paste"
 msgstr "Ustavić"
 
-#: filewidgets/kurlnavigator.cpp:651
+#: filewidgets/kurlnavigator.cpp:659
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Tab"
 msgstr "Adkryć \"%1\" u novaj ukladcy"
 
-#: filewidgets/kurlnavigator.cpp:659
+#: filewidgets/kurlnavigator.cpp:667
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Window"
 msgstr "Adkryć \"%1\" u novym aknie"
 
-#: filewidgets/kurlnavigator.cpp:668
+#: filewidgets/kurlnavigator.cpp:676
 #, kde-format
 msgid "Edit"
 msgstr "Redahavannie"
 
-#: filewidgets/kurlnavigator.cpp:671
+#: filewidgets/kurlnavigator.cpp:679
 #, kde-format
 msgid "Navigate"
 msgstr "Navihacyja"
 
-#: filewidgets/kurlnavigator.cpp:686
+#: filewidgets/kurlnavigator.cpp:694
 #, kde-format
 msgid "Show Full Path"
 msgstr "Pakazać poŭny šliach"
 
-#: filewidgets/kurlnavigator.cpp:863
+#: filewidgets/kurlnavigator.cpp:871
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid "Cannot transfer <filename>%1</filename>"

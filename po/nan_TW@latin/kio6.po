@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 00:56+0000\n"
+"POT-Creation-Date: 2026-12-01 00:56+0000\n"
 "PO-Revision-Date: 2026-10-16 20:09+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Min Nan Chinese Latin <zh-l10n@lists.slat.org>\n"
@@ -3729,45 +3729,45 @@ msgid "You can change the icon later in folder properties."
 msgstr ""
 "Lí ē-sái tsi-āu tī tsu-liāu-giap-á sio̍k-sìng tuì-uē-khing kái-piàn tôo-sī."
 
-#: filewidgets/kurlnavigator.cpp:627
+#: filewidgets/kurlnavigator.cpp:635
 #, kde-format
 msgid "Copy Location"
 msgstr "Khóo-pih Uī-tì"
 
 #. i18n: ectx: property (text), widget (QPushButton, pasteButton)
-#: filewidgets/kurlnavigator.cpp:631 widgets/checksumswidget.ui:42
+#: filewidgets/kurlnavigator.cpp:639 widgets/checksumswidget.ui:42
 #, kde-format
 msgid "Paste"
 msgstr "Tah--khí-khì"
 
-#: filewidgets/kurlnavigator.cpp:651
+#: filewidgets/kurlnavigator.cpp:659
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Tab"
 msgstr "Tī Sin ê Hun-ia̍h Khui \"%1\""
 
-#: filewidgets/kurlnavigator.cpp:659
+#: filewidgets/kurlnavigator.cpp:667
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Window"
 msgstr "Tī Sin ê Sī-thang Khui \"%1\""
 
-#: filewidgets/kurlnavigator.cpp:668
+#: filewidgets/kurlnavigator.cpp:676
 #, kde-format
 msgid "Edit"
 msgstr "Pian-tsi̍p"
 
-#: filewidgets/kurlnavigator.cpp:671
+#: filewidgets/kurlnavigator.cpp:679
 #, kde-format
 msgid "Navigate"
 msgstr "Liû-lán"
 
-#: filewidgets/kurlnavigator.cpp:686
+#: filewidgets/kurlnavigator.cpp:694
 #, kde-format
 msgid "Show Full Path"
 msgstr "Hián-sī Uân-tsíng Lōo-kìng"
 
-#: filewidgets/kurlnavigator.cpp:863
+#: filewidgets/kurlnavigator.cpp:871
 #, kde-kuit-format
 msgctxt "@info:tooltip for button. 1 is path"
 msgid "Go to any location on the path <filename>%1</filename>"

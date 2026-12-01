@@ -22,8 +22,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 00:56+0000\n"
-"PO-Revision-Date: 2026-11-06 08:52+0100\n"
+"POT-Creation-Date: 2026-12-01 00:56+0000\n"
+"PO-Revision-Date: 2026-11-26 18:16+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -33,7 +33,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Accelerator-Marker: &\n"
 "X-Environment: kde\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Text-Markup: kde4\n"
 
 #, kde-format
@@ -199,7 +199,7 @@ msgstr[1] "%1 jours %2"
 #, kde-format
 msgid "%1 Item"
 msgid_plural "%1 Items"
-msgstr[0] "%1 élément"
+msgstr[0] "Élément %1"
 msgstr[1] "%1 éléments"
 
 #: core/global.cpp:92
@@ -213,7 +213,7 @@ msgstr[1] "%1 dossiers"
 #, kde-format
 msgid "1 File"
 msgid_plural "%1 Files"
-msgstr[0] "1 fichier"
+msgstr[0] "Un fichier"
 msgstr[1] "%1 fichiers"
 
 #: core/global.cpp:95
@@ -3236,7 +3236,7 @@ msgid_plural ""
 "One or more files on this device are opened in following applications: "
 "<application>%2</application>."
 msgstr[0] ""
-"Un ou plusieurs fichiers sur ce périphérique sont ouverts par "
+"Un ou plusieurs fichiers présents sur ce périphérique sont ouverts par "
 "l'application<application> « %2 »</application>."
 msgstr[1] ""
 "Un ou plusieurs fichiers présents sur ce périphérique sont ouverts dans les "
@@ -3396,7 +3396,13 @@ msgid "Remote files not accepted"
 msgstr "Fichiers distants non acceptés"
 
 #: filewidgets/kfilewidget.cpp:820
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "The selected URL uses an unsupported scheme. Please use the following "
+#| "scheme: %2"
+#| msgid_plural ""
+#| "The selected URL uses an unsupported scheme. Please use one of the "
+#| "following schemes: %2"
 msgid ""
 "The selected URL uses an unsupported scheme. Please use the following "
 "scheme: %2"
@@ -3905,45 +3911,45 @@ msgstr "Veuillez sélectionner une autre icône..."
 msgid "You can change the icon later in folder properties."
 msgstr "Vous pouvez modifier l'icône plus tard dans les propriétés du dossier."
 
-#: filewidgets/kurlnavigator.cpp:627
+#: filewidgets/kurlnavigator.cpp:635
 #, kde-format
 msgid "Copy Location"
 msgstr "Copier l'emplacement"
 
 #. i18n: ectx: property (text), widget (QPushButton, pasteButton)
-#: filewidgets/kurlnavigator.cpp:631 widgets/checksumswidget.ui:42
+#: filewidgets/kurlnavigator.cpp:639 widgets/checksumswidget.ui:42
 #, kde-format
 msgid "Paste"
 msgstr "Coller"
 
-#: filewidgets/kurlnavigator.cpp:651
+#: filewidgets/kurlnavigator.cpp:659
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Tab"
 msgstr "Ouvrir « %1 » dans un nouvel onglet"
 
-#: filewidgets/kurlnavigator.cpp:659
+#: filewidgets/kurlnavigator.cpp:667
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Window"
 msgstr "Ouvrir « %1 » dans une nouvelle fenêtre"
 
-#: filewidgets/kurlnavigator.cpp:668
+#: filewidgets/kurlnavigator.cpp:676
 #, kde-format
 msgid "Edit"
 msgstr "Modifier"
 
-#: filewidgets/kurlnavigator.cpp:671
+#: filewidgets/kurlnavigator.cpp:679
 #, kde-format
 msgid "Navigate"
 msgstr "Naviguer"
 
-#: filewidgets/kurlnavigator.cpp:686
+#: filewidgets/kurlnavigator.cpp:694
 #, kde-format
 msgid "Show Full Path"
 msgstr "Afficher l'emplacement complet"
 
-#: filewidgets/kurlnavigator.cpp:863
+#: filewidgets/kurlnavigator.cpp:871
 #, kde-kuit-format
 msgctxt "@info:tooltip for button. 1 is path"
 msgid "Go to any location on the path <filename>%1</filename>"
@@ -5267,7 +5273,14 @@ msgid "Delete Permanently"
 msgstr "Supprimer définitivement"
 
 #: widgets/jobuidelegate.cpp:243
-#, kde-kuit-format
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Do you really want to permanently delete this item?<nl/><nl/><emphasis "
+#| "strong='true'>This action cannot be undone.</emphasis>"
+#| msgid_plural ""
+#| "Do you really want to permanently delete these %1 items?<nl/><nl/"
+#| "><emphasis strong='true'>This action cannot be undone.</emphasis>"
 msgctxt "@info"
 msgid ""
 "Do you really want to permanently delete this item?<nl/><nl/><emphasis "
@@ -5310,7 +5323,9 @@ msgstr ""
 "%1</filename>"
 
 #: widgets/jobuidelegate.cpp:279
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Do you really want to move this item to the Trash?"
+#| msgid_plural "Do you really want to move these %1 items to the Trash?"
 msgid "Do you really want to move this item to the Trash?"
 msgid_plural "Do you really want to move these %1 items to the Trash?"
 msgstr[0] "Voulez-vous vraiment mettre cet élément à la corbeille ?"
@@ -5527,7 +5542,10 @@ msgid "%1"
 msgstr "%1"
 
 #: widgets/kfileitemactions.cpp:777
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "&Open Folder With…"
+#| msgid_plural "&Open Folders With…"
 msgctxt "@action:inmenu"
 msgid "&Open Folder With…"
 msgid_plural "&Open Folders With…"
@@ -5547,7 +5565,10 @@ msgid "&Run Executable"
 msgstr "Lancer un &Exécutable"
 
 #: widgets/kfileitemactions.cpp:857
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "&Open folder with %2"
+#| msgid_plural "&Open folders with %2"
 msgctxt "@action:inmenu"
 msgid "&Open folder with %2"
 msgid_plural "&Open folders with %2"
@@ -5560,7 +5581,10 @@ msgid "&Open with %1"
 msgstr "&Ouvrir avec %1"
 
 #: widgets/kfileitemactions.cpp:891
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:menu"
+#| msgid "&Open Folder With"
+#| msgid_plural "&Open Folders With"
 msgctxt "@title:menu"
 msgid "&Open Folder With"
 msgid_plural "&Open Folders With"
@@ -5580,7 +5604,10 @@ msgid "&Other Application…"
 msgstr "A&utre application..."
 
 #: widgets/kfileitemdelegate.cpp:211
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Items in a folder"
+#| msgid "1 item"
+#| msgid_plural "%1 items"
 msgctxt "Items in a folder"
 msgid "1 item"
 msgid_plural "%1 items"
@@ -5753,7 +5780,10 @@ msgstr ""
 "fichier<br/>%1</qt>"
 
 #: widgets/kopenwithdialog.cpp:600
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "<qt>Select the program you want to use to open the file.</qt>"
+#| msgid_plural ""
+#| "<qt>Select the program you want to use to open the %1 files.</qt>"
 msgid "<qt>Select the program you want to use to open the file.</qt>"
 msgid_plural ""
 "<qt>Select the program you want to use to open the %1 files.</qt>"
@@ -6265,7 +6295,9 @@ msgid "Properties for %1"
 msgstr "Propriétés de %1"
 
 #: widgets/kpropertiesdialog.cpp:170 widgets/kpropertiesdialog.cpp:206
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Properties for 1 item"
+#| msgid_plural "Properties for %1 Selected Items"
 msgid "Properties for 1 item"
 msgid_plural "Properties for %1 Selected Items"
 msgstr[0] "Propriétés de l'élément"
@@ -6295,7 +6327,10 @@ msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:169
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item the exact size of a file or folder"
+#| msgid "%1 byte"
+#| msgid_plural "%1 bytes"
 msgctxt "@item the exact size of a file or folder"
 msgid "%1 byte"
 msgid_plural "%1 bytes"
@@ -6361,7 +6396,9 @@ msgstr ""
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:749
 #: widgets/kpropertiesdialogbuiltin_p.cpp:764
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "1 file"
+#| msgid_plural "%1 files"
 msgid "1 file"
 msgid_plural "%1 files"
 msgstr[0] "1 fichier"
@@ -6369,7 +6406,9 @@ msgstr[1] "%1 fichiers"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:750
 #: widgets/kpropertiesdialogbuiltin_p.cpp:765
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "1 sub-folder"
+#| msgid_plural "%1 sub-folders"
 msgid "1 sub-folder"
 msgid_plural "%1 sub-folders"
 msgstr[0] "1 sous-dossier"
@@ -6462,7 +6501,9 @@ msgid "Access Permissions"
 msgstr "Droits d'accès"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1253
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "This file is a link and does not have permissions."
+#| msgid_plural "All files are links and do not have permissions."
 msgid "This file is a link and does not have permissions."
 msgid_plural "All files are links and do not have permissions."
 msgstr[0] "Ce fichier est un lien et n'a pas de permissions."
@@ -6770,14 +6811,18 @@ msgid "Varying (No Change)"
 msgstr "Variant (pas de changement)"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1864
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "This file uses advanced permissions"
+#| msgid_plural "These files use advanced permissions."
 msgid "This file uses advanced permissions"
 msgid_plural "These files use advanced permissions."
 msgstr[0] "Ce fichier utilise des droits d'accès avancés."
 msgstr[1] "Ces fichiers utilisent des droits d'accès avancés."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1886
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "This folder uses advanced permissions."
+#| msgid_plural "These folders use advanced permissions."
 msgid "This folder uses advanced permissions."
 msgid_plural "These folders use advanced permissions."
 msgstr[0] "Ce dossier utilise des droits d'accès avancés."
@@ -6971,7 +7016,10 @@ msgid "%1, %2 %3"
 msgstr "%1, %2 %3"
 
 #: widgets/ksslinfodialog.cpp:141
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Part of: %1, using %2 bits of a %3 bit key"
+#| msgid "using %1 bit"
+#| msgid_plural "using %1 bits"
 msgctxt "Part of: %1, using %2 bits of a %3 bit key"
 msgid "using %1 bit"
 msgid_plural "using %1 bits"
@@ -6979,7 +7027,10 @@ msgstr[0] "utilise %1 bit"
 msgstr[1] "utilise %1 bits"
 
 #: widgets/ksslinfodialog.cpp:142
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Part of: %1, using %2 bits of a %3 bit key"
+#| msgid "of a %1 bit key"
+#| msgid_plural "of a %1 bit key"
 msgctxt "Part of: %1, using %2 bits of a %3 bit key"
 msgid "of a %1 bit key"
 msgid_plural "of a %1 bit key"
@@ -7061,7 +7112,10 @@ msgid "Paste One File"
 msgstr "Coller un fichier"
 
 #: widgets/paste.cpp:259
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Paste One Item"
+#| msgid_plural "Paste %1 Items"
 msgctxt "@action:inmenu"
 msgid "Paste One Item"
 msgid_plural "Paste %1 Items"
@@ -7346,7 +7400,10 @@ msgstr ""
 "correcte."
 
 #: widgets/renamefiledialog.cpp:265
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Rename the %1 selected item to:"
+#| msgid_plural "Rename the %1 selected items to:"
 msgctxt "@label:textbox"
 msgid "Rename the %1 selected item to:"
 msgid_plural "Rename the %1 selected items to:"
@@ -7413,7 +7470,10 @@ msgstr ""
 "différentes."
 
 #: widgets/renamefiledialog.cpp:447
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox by: [Replacing: xx] [With: yy]"
+#| msgid "Rename the %1 selected item by:"
+#| msgid_plural "Rename the %1 selected items by:"
 msgctxt "@label:textbox by: [Replacing: xx] [With: yy]"
 msgid "Rename the %1 selected item by:"
 msgid_plural "Rename the %1 selected items by:"
@@ -7461,7 +7521,10 @@ msgstr ""
 "un nom de fichier vide pour <filename>%2</filename>."
 
 #: widgets/renamefiledialog.cpp:541
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Rename the %1 selected item:"
+#| msgid_plural "Rename the %1 selected items:"
 msgctxt "@label:textbox"
 msgid "Rename the %1 selected item:"
 msgid_plural "Rename the %1 selected items:"
@@ -7768,7 +7831,14 @@ msgstr ""
 "irréversible.</emphasis>"
 
 #: widgets/widgetsaskuseractionhandler.cpp:242
-#, kde-kuit-format
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Do you really want to permanently delete this %1 item?<nl/><nl/><emphasis "
+#| "strong='true'>This action cannot be undone.</emphasis>"
+#| msgid_plural ""
+#| "Do you really want to permanently delete these %1 items?<nl/><nl/"
+#| "><emphasis strong='true'>This action cannot be undone.</emphasis>"
 msgctxt "@info"
 msgid ""
 "Do you really want to permanently delete this %1 item?<nl/><nl/><emphasis "
@@ -7797,7 +7867,16 @@ msgstr ""
 "cette action.</emphasis>"
 
 #: widgets/widgetsaskuseractionhandler.cpp:262
-#, kde-kuit-format
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "The trash is too full to accept this %1 file. Permanently delete it "
+#| "instead?<nl/><emphasis strong='true'>This action cannot be undone.</"
+#| "emphasis>"
+#| msgid_plural ""
+#| "The trash is too full to accept these %1 files. Permanently delete them "
+#| "instead?<nl/><nl/><emphasis strong='true'>This action cannot be undone.</"
+#| "emphasis>"
 msgctxt "@info"
 msgid ""
 "The trash is too full to accept this %1 file. Permanently delete it instead?"
@@ -7829,7 +7908,16 @@ msgstr ""
 "emphasis>"
 
 #: widgets/widgetsaskuseractionhandler.cpp:284
-#, kde-kuit-format
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "The trash is not available for the location of this %1 item. Permanently "
+#| "delete it instead?<nl/><emphasis strong='true'>This action cannot be "
+#| "undone.</emphasis>"
+#| msgid_plural ""
+#| "The trash is not available for the location of these %1 items. "
+#| "Permanently delete them instead?<nl/><nl/><emphasis strong='true'>This "
+#| "action cannot be undone.</emphasis>"
 msgctxt "@info"
 msgid ""
 "The trash is not available for the location of this %1 item. Permanently "
@@ -7851,7 +7939,10 @@ msgstr[1] ""
 "cette action.</emphasis>"
 
 #: widgets/widgetsaskuseractionhandler.cpp:312
-#, kde-kuit-format
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid "Do you really want to move this %1 item to the Trash?"
+#| msgid_plural "Do you really want to move these %1 items to the Trash?"
 msgctxt "@info"
 msgid "Do you really want to move this %1 item to the Trash?"
 msgid_plural "Do you really want to move these %1 items to the Trash?"
