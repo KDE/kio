@@ -15,14 +15,17 @@
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
+#include <QDBusUnixFileDescriptor>
 #endif
 #if defined(Q_OS_WINDOWS)
 #include <QDir>
 #include <shlobj.h>
 #include <vector>
 #endif
+#include <QFile>
 #include <QGuiApplication>
 
+#include <KSandbox>
 #include <KWindowSystem>
 
 #include "config-kiogui.h"
@@ -31,6 +34,10 @@
 #endif
 
 #include <KIO/OpenUrlJob>
+
+#include <fcntl.h>
+
+using namespace Qt::StringLiterals;
 
 namespace KIO
 {
@@ -49,6 +56,10 @@ public:
     void createDBusStrategy()
     {
         strategy = std::make_unique<OpenFileManagerWindowDBusStrategy>();
+    }
+    void createPortalStrategy()
+    {
+        strategy = std::make_unique<OpenDirectoryPortalStrategy>();
     }
 #endif
 #if defined(Q_OS_WINDOWS)
@@ -75,7 +86,11 @@ OpenFileManagerWindowJob::OpenFileManagerWindowJob(QObject *parent)
     , d(new OpenFileManagerWindowJobPrivate(this))
 {
 #ifdef WITH_QTDBUS
-    d->createDBusStrategy();
+    if (KSandbox::isInside()) {
+        d->createPortalStrategy();
+    } else {
+        d->createDBusStrategy();
+    }
 #elif defined(Q_OS_WINDOWS)
     d->createWindowsShellStrategy();
 #else
@@ -178,6 +193,28 @@ void OpenFileManagerWindowDBusStrategy::start(const QList<QUrl> &urls, const QBy
         QDBusPendingReply<void> reply = *watcher;
         watcher->deleteLater();
         Q_EMIT finished(reply.isError() ? KJob::UserDefinedError : KJob::NoError);
+    });
+}
+
+void OpenDirectoryPortalStrategy::start(const QList<QUrl> &urls, const QByteArray &asn)
+{
+    QDBusMessage msg = QDBusMessage::createMethodCall(u"org.freedesktop.portal.Desktop"_s,
+                                                      u"/org/freedesktop/portal/desktop"_s,
+                                                      u"org.freedesktop.portal.OpenURI"_s,
+                                                      u"OpenDirectory"_s);
+    const auto fd = open(QFile::encodeName(urls.at(0).toLocalFile()).constData(), O_RDONLY);
+    if (fd < 0) {
+        Q_EMIT finished(KJob::UserDefinedError);
+        return;
+    }
+    QDBusUnixFileDescriptor dbusFd;
+    dbusFd.giveFileDescriptor(fd);
+
+    msg << QString() /* parent_window */ << QVariant::fromValue(dbusFd) << QVariantMap{{u"activation_token"_s, QString::fromUtf8(asn)}};
+    QDBusPendingReply reply = QDBusConnection::sessionBus().asyncCall(msg);
+    auto *watcher = new QDBusPendingCallWatcher(reply, this);
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *watcher) {
+        Q_EMIT finished(watcher->isError() ? KJob::UserDefinedError : KJob::NoError);
     });
 }
 #endif

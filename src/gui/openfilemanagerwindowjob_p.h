@@ -42,6 +42,16 @@ public:
     }
     void start(const QList<QUrl> &urls, const QByteArray &asn) override;
 };
+
+class OpenDirectoryPortalStrategy : public AbstractOpenFileManagerWindowStrategy
+{
+public:
+    explicit OpenDirectoryPortalStrategy()
+        : AbstractOpenFileManagerWindowStrategy()
+    {
+    }
+    void start(const QList<QUrl> &urls, const QByteArray &asn) override;
+};
 #endif
 
 class OpenFileManagerWindowKRunStrategy : public AbstractOpenFileManagerWindowStrategy
