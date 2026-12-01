@@ -35,6 +35,7 @@ Q_SIGNALS:
 #ifdef WITH_QTDBUS
 class OpenFileManagerWindowDBusStrategy : public AbstractOpenFileManagerWindowStrategy
 {
+    Q_OBJECT
 public:
     explicit OpenFileManagerWindowDBusStrategy()
         : AbstractOpenFileManagerWindowStrategy()
@@ -45,6 +46,7 @@ public:
 
 class OpenDirectoryPortalStrategy : public AbstractOpenFileManagerWindowStrategy
 {
+    Q_OBJECT
 public:
     explicit OpenDirectoryPortalStrategy()
         : AbstractOpenFileManagerWindowStrategy()
@@ -56,6 +58,7 @@ public:
 
 class OpenFileManagerWindowKRunStrategy : public AbstractOpenFileManagerWindowStrategy
 {
+    Q_OBJECT
 public:
     explicit OpenFileManagerWindowKRunStrategy(OpenFileManagerWindowJob *job)
         : AbstractOpenFileManagerWindowStrategy()

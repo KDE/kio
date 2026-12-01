@@ -104,6 +104,7 @@ private:
     friend class AbstractOpenFileManagerWindowStrategy;
     friend class OpenFileManagerWindowDBusStrategy;
     friend class OpenFileManagerWindowKRunStrategy;
+    friend class OpenFileManagerWindowJobPrivate;
 
     std::unique_ptr<OpenFileManagerWindowJobPrivate> const d;
 };

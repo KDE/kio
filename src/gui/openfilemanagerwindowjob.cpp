@@ -74,6 +74,8 @@ public:
         strategy = std::make_unique<OpenFileManagerWindowKRunStrategy>(q);
     }
 
+    void runStrategyWithFallback();
+
     OpenFileManagerWindowJob *const q;
     QList<QUrl> highlightUrls;
     QByteArray startupId;
@@ -96,26 +98,6 @@ OpenFileManagerWindowJob::OpenFileManagerWindowJob(QObject *parent)
 #else
     d->createKRunStrategy();
 #endif
-
-    connect(d->strategy.get(), &AbstractOpenFileManagerWindowStrategy::finished, this, [this](int result) {
-        if (result == KJob::NoError) {
-            emitResult();
-        } else {
-#ifdef WITH_QTDBUS
-            // DBus strategy failed, fall back to KRun strategy
-            d->strategy = std::make_unique<OpenFileManagerWindowKRunStrategy>(this);
-            d->strategy->start(d->highlightUrls, d->startupId);
-
-            connect(d->strategy.get(), &KIO::AbstractOpenFileManagerWindowStrategy::finished, this, [this](int result) {
-                setError(result);
-                emitResult();
-            });
-#else
-            setError(result);
-            emitResult();
-#endif
-        }
-    });
 }
 
 OpenFileManagerWindowJob::~OpenFileManagerWindowJob() = default;
@@ -157,13 +139,36 @@ void OpenFileManagerWindowJob::start()
         auto tokenFuture = KWaylandExtras::xdgActivationToken(window, {});
         tokenFuture.then(this, [this](const QString &token) {
             d->startupId = token.toUtf8();
-            d->strategy->start(d->highlightUrls, d->startupId);
+            d->runStrategyWithFallback();
         });
         return;
     }
 #endif
+    d->runStrategyWithFallback();
+}
 
-    d->strategy->start(d->highlightUrls, d->startupId);
+void OpenFileManagerWindowJobPrivate::runStrategyWithFallback()
+{
+    QObject::connect(strategy.get(), &AbstractOpenFileManagerWindowStrategy::finished, q, [this](int result) {
+        if (result == KJob::NoError) {
+            q->emitResult();
+            return;
+        }
+#ifdef WITH_QTDBUS
+        if (qobject_cast<OpenDirectoryPortalStrategy *>(strategy.get())) {
+            createDBusStrategy();
+            runStrategyWithFallback();
+        } else if (qobject_cast<OpenFileManagerWindowDBusStrategy *>(strategy.get())) {
+            createKRunStrategy();
+            runStrategyWithFallback();
+        } else
+#endif
+        {
+            q->setError(result);
+            q->emitResult();
+        }
+    });
+    strategy->start(highlightUrls, startupId);
 }
 
 OpenFileManagerWindowJob *highlightInFileManager(const QList<QUrl> &urls, const QByteArray &asn)
