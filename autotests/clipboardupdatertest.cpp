@@ -20,6 +20,7 @@
 #include <QApplication>
 #include <QClipboard>
 #include <QMimeData>
+#include <QSignalSpy>
 #include <QTemporaryDir>
 
 QTEST_MAIN(ClipboardUpdaterTest)
@@ -108,6 +109,31 @@ void ClipboardUpdaterTest::testPasteAfterMoveFiles()
     KIO::Job *job = KIO::paste(clipboard->mimeData(), QUrl::fromLocalFile(pasteDir));
     QVERIFY2(job->exec(), qPrintable(job->errorString()));
     QCOMPARE(job->error(), 0);
+}
+
+void ClipboardUpdaterTest::testMoveFilesUpdatesClipboardOnce()
+{
+    QTemporaryDir dir;
+    const QList<QUrl> urls = tempFiles(dir, QStringLiteral("mfile"));
+
+    QClipboard *clipboard = QApplication::clipboard();
+    QMimeData *mimeData = new QMimeData();
+    mimeData->setUrls(urls);
+    clipboard->setMimeData(mimeData);
+    QSignalSpy spy(clipboard, &QClipboard::dataChanged);
+
+    const QString moveDir = dir.path() + QLatin1String("/movedir");
+    createTestDirectory(moveDir, NoSymlink);
+    KIO::CopyJob *mJob = KIO::move(urls, QUrl::fromLocalFile(moveDir), KIO::HideProgressInfo);
+    QVERIFY(mJob->exec());
+
+    // Bug 469753: the clipboard used to be rewritten once per moved file
+    QCOMPARE(spy.count(), 1);
+    QList<QUrl> movedUrls;
+    for (const QUrl &url : urls) {
+        movedUrls << QUrl::fromLocalFile(moveDir + QLatin1Char('/') + url.fileName());
+    }
+    QCOMPARE(clipboard->mimeData()->urls(), movedUrls);
 }
 
 void ClipboardUpdaterTest::testPasteAfterDeleteFile()

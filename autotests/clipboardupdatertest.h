@@ -18,6 +18,7 @@ private Q_SLOTS:
     void testPasteAfterRenameFiles();
     void testPasteAfterMoveFile();
     void testPasteAfterMoveFiles();
+    void testMoveFilesUpdatesClipboardOnce();
     void testPasteAfterDeleteFile();
     void testPasteAfterDeleteFiles();
 };

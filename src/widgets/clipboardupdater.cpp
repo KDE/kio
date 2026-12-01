@@ -47,7 +47,7 @@ static void overwriteUrlsInClipboard(KJob *job)
     QGuiApplication::clipboard()->setMimeData(mime);
 }
 
-static void updateUrlsInClipboard(KJob *job)
+static void updateUrlsInClipboard(KJob *job, const QHash<QUrl, QUrl> &movedUrls)
 {
     CopyJob *copyJob = qobject_cast<CopyJob *>(job);
     FileCopyJob *fileCopyJob = qobject_cast<FileCopyJob *>(job);
@@ -65,9 +65,19 @@ static void updateUrlsInClipboard(KJob *job)
     QList<QUrl> clipboardUrls = KUrlMimeData::urlsFromMimeData(mimeData);
     bool update = false;
 
-    if (copyJob) {
+    for (QUrl &url : clipboardUrls) {
+        if (const auto it = movedUrls.constFind(url); it != movedUrls.cend()) {
+            url = it.value();
+            update = true;
+        }
+    }
+
+    if (copyJob && !copyJob->error()) {
         const QList<QUrl> urls = copyJob->srcUrls();
         for (const QUrl &url : urls) {
+            if (movedUrls.contains(url)) {
+                continue;
+            }
             const int index = clipboardUrls.indexOf(url);
             if (index > -1) {
                 QUrl dUrl = copyJob->destUrl().adjusted(QUrl::StripTrailingSlash);
@@ -76,7 +86,7 @@ static void updateUrlsInClipboard(KJob *job)
                 update = true;
             }
         }
-    } else if (fileCopyJob) {
+    } else if (fileCopyJob && !fileCopyJob->error()) {
         const int index = clipboardUrls.indexOf(fileCopyJob->srcUrl());
         if (index > -1) {
             clipboardUrls.replace(index, fileCopyJob->destUrl());
@@ -135,13 +145,14 @@ static void removeUrlsFromClipboard(KJob *job)
 
 void ClipboardUpdater::slotResult(KJob *job)
 {
-    if (job->error()) {
+    // What a failed or cancelled CopyJob did move is no longer at its old place
+    if (job->error() && (m_mode != JobUiDelegateExtension::UpdateContent || m_movedUrls.isEmpty())) {
         return;
     }
 
     switch (m_mode) {
     case JobUiDelegateExtension::UpdateContent:
-        updateUrlsInClipboard(job);
+        updateUrlsInClipboard(job, m_movedUrls);
         break;
     case JobUiDelegateExtension::OverwriteContent:
         overwriteUrlsInClipboard(job);
@@ -179,6 +190,11 @@ ClipboardUpdater::ClipboardUpdater(Job *job, JobUiDelegateExtension::ClipboardUp
 {
     Q_ASSERT(job);
     connect(job, &KJob::result, this, &ClipboardUpdater::slotResult);
+    if (auto copyJob = qobject_cast<CopyJob *>(job)) {
+        connect(copyJob, &CopyJob::copyingDone, this, [this](KIO::Job *, const QUrl &from, const QUrl &to) {
+            m_movedUrls.insert(from, to);
+        });
+    }
 }
 
 #include "moc_clipboardupdater_p.cpp"

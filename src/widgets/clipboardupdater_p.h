@@ -8,11 +8,12 @@
 #ifndef KIO_CLIPBOARDUPDATER_P_H
 #define KIO_CLIPBOARDUPDATER_P_H
 
+#include <QHash>
 #include <QObject>
+#include <QUrl>
 #include <jobuidelegateextension.h>
 
 class KJob;
-class QUrl;
 
 namespace KIO
 {
@@ -61,6 +62,7 @@ private:
     explicit ClipboardUpdater(Job *job, JobUiDelegateExtension::ClipboardUpdaterMode mode);
     friend class JobUiDelegate;
     JobUiDelegateExtension::ClipboardUpdaterMode m_mode;
+    QHash<QUrl, QUrl> m_movedUrls; // where a CopyJob put each url, to update the clipboard once at the end
 };
 }
 

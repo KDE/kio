@@ -7,6 +7,7 @@
 */
 
 #include "simplejob.h"
+#include "copyjob.h"
 #include "job_p.h"
 #include "kprotocolinfo.h"
 #include "scheduler.h"
@@ -216,7 +217,8 @@ void SimpleJob::slotFinished()
 #ifdef WITH_QTDBUS
                 org::kde::KDirNotify::emitFileMoved(src, dst);
 #endif
-                if (d->m_uiDelegateExtension) {
+                // A parent CopyJob updates the clipboard itself, once when it is done
+                if (d->m_uiDelegateExtension && !qobject_cast<CopyJob *>(d->m_parentJob)) {
                     d->m_uiDelegateExtension->updateUrlInClipboard(src, dst);
                 }
             }
