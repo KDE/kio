@@ -133,6 +133,21 @@ void OpenFileManagerWindowJob::start()
         return;
     }
 
+#if HAVE_WAYLAND
+    if (KWindowSystem::isPlatformWayland() && d->startupId.isEmpty()) {
+        auto window = qGuiApp->focusWindow();
+        if (!window && !qGuiApp->allWindows().isEmpty()) {
+            window = qGuiApp->allWindows().constFirst();
+        }
+        auto tokenFuture = KWaylandExtras::xdgActivationToken(window, {});
+        tokenFuture.then(this, [this](const QString &token) {
+            d->startupId = token.toUtf8();
+            d->strategy->start(d->highlightUrls, d->startupId);
+        });
+        return;
+    }
+#endif
+
     d->strategy->start(d->highlightUrls, d->startupId);
 }
 
@@ -150,45 +165,20 @@ OpenFileManagerWindowJob *highlightInFileManager(const QList<QUrl> &urls, const 
 void OpenFileManagerWindowDBusStrategy::start(const QList<QUrl> &urls, const QByteArray &asn)
 {
     // see the spec at: https://www.freedesktop.org/wiki/Specifications/file-manager-interface/
+    QDBusMessage msg = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.FileManager1"),
+                                                      QStringLiteral("/org/freedesktop/FileManager1"),
+                                                      QStringLiteral("org.freedesktop.FileManager1"),
+                                                      QStringLiteral("ShowItems"));
 
-    auto runWithToken = [this, urls](const QByteArray &asn) {
-        QDBusMessage msg = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.FileManager1"),
-                                                          QStringLiteral("/org/freedesktop/FileManager1"),
-                                                          QStringLiteral("org.freedesktop.FileManager1"),
-                                                          QStringLiteral("ShowItems"));
+    msg << QUrl::toStringList(urls) << QString::fromUtf8(asn);
 
-        msg << QUrl::toStringList(urls) << QString::fromUtf8(asn);
-
-        QDBusPendingReply<void> reply = QDBusConnection::sessionBus().asyncCall(msg);
-        QDBusPendingCallWatcher *watcher = new QDBusPendingCallWatcher(reply, this);
-        QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [urls, asn, this](QDBusPendingCallWatcher *watcher) {
-            QDBusPendingReply<void> reply = *watcher;
-            watcher->deleteLater();
-
-            Q_EMIT finished(reply.isError() ? KJob::UserDefinedError : KJob::NoError);
-        });
-    };
-
-    if (asn.isEmpty()) {
-#if HAVE_WAYLAND
-        if (KWindowSystem::isPlatformWayland()) {
-            auto window = qGuiApp->focusWindow();
-            if (!window && !qGuiApp->allWindows().isEmpty()) {
-                window = qGuiApp->allWindows().constFirst();
-            }
-            auto tokenFuture = KWaylandExtras::xdgActivationToken(window, {});
-            tokenFuture.then([runWithToken](const QString &token) {
-                runWithToken(token.toUtf8());
-            });
-        } else {
-            runWithToken({});
-        }
-#else
-        runWithToken({});
-#endif
-    } else {
-        runWithToken(asn);
-    }
+    QDBusPendingReply<void> reply = QDBusConnection::sessionBus().asyncCall(msg);
+    QDBusPendingCallWatcher *watcher = new QDBusPendingCallWatcher(reply, this);
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [urls, asn, this](QDBusPendingCallWatcher *watcher) {
+        QDBusPendingReply<void> reply = *watcher;
+        watcher->deleteLater();
+        Q_EMIT finished(reply.isError() ? KJob::UserDefinedError : KJob::NoError);
+    });
 }
 #endif
 
