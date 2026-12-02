@@ -138,7 +138,7 @@ msgstr "%2 的命令 %1 有语法错误"
 #: core/desktopexecparser.cpp:450
 #, kde-format
 msgid "Mounting the network location was interrupted."
-msgstr ""
+msgstr "此网络位置的挂载被中断。"
 
 #: core/desktopexecparser.cpp:524
 #, kde-format
@@ -153,13 +153,13 @@ msgstr "尝试运行 %2 时在命令 %1 中遇到语法错误"
 #: core/fusemountjob.cpp:131
 #, kde-format
 msgid "Accessing %1 through a local path is not supported on this system."
-msgstr ""
+msgstr "此系统不支持通过本地路径访问 %1。"
 
 #: core/fusemountjob.cpp:153
 #, kde-format
 msgid ""
 "Accessing %1 through a local path requires kio-fuse, which is not available."
-msgstr ""
+msgstr "通过本地路径访问 %1 需要 kio-fuse，但它当前不可用。"
 
 #: core/global.cpp:79
 #, kde-format
