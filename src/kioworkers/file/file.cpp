@@ -10,6 +10,9 @@
 */
 
 #include "file.h"
+#if HAVE_LIBURING
+#include "file_unix_list_uring_p.h"
+#endif
 
 #include <QDirIterator>
 

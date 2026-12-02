@@ -15,6 +15,10 @@
 
 #include "config-kioworker-file.h"
 
+#if HAVE_LIBURING
+#include "file_unix_list_uring_p.h"
+#endif
+
 #include "../utils_p.h"
 
 #if HAVE_POSIX_ACL
@@ -22,6 +26,7 @@
 #endif
 
 #include <QDir>
+#include <QElapsedTimer>
 #include <QFile>
 #include <QMimeDatabase>
 #include <QRandomGenerator>
@@ -34,7 +39,9 @@
 #include <QDebug>
 #include <kmountpoint.h>
 
+#include <algorithm>
 #include <cerrno>
+#include <chrono>
 #include <cstdio>
 #include <fcntl.h>
 #include <stdint.h>
@@ -147,17 +154,66 @@ static QByteArray readlinkToBuffer(const StatStruct &buf, int dirFd, const char 
     return linkTargetBuffer;
 }
 
+namespace
+{
+struct EntryStat {
+    StatStruct buff;
+    bool isSymLink = false;
+    bool isBrokenSymLink = false;
+    QByteArray linkTarget;
+#if HAVE_POSIX_ACL
+    QByteArray aclPath;
+#endif
+};
+}
+
+// Returns false when the entry cannot be listed.
 // name is relative to dirFd, so a listing does not resolve the directory again for every entry.
 // path is the absolute path of the same file.
-static bool
-createUDSEntry(const QString &filename, int dirFd, const char *name, const QByteArray &path, UDSEntry &entry, KIO::StatDetails details, const QString &fullPath)
+static bool statEntry(int dirFd, const char *name, const QByteArray &path, KIO::StatDetails details, EntryStat &st)
 {
-    assert(entry.count() == 0); // by contract :-)    assert(entry.count() == 0); // by contract :-)
+    if (LSTATAT(dirFd, name, &st.buff, details) != 0) {
+        // qCWarning(KIO_FILE) << "lstat didn't work on " << path.data();
+        return false;
+    }
+    st.isSymLink = Utils::isLinkMask(stat_mode(st.buff));
+#if HAVE_POSIX_ACL
+    st.aclPath = path;
+#else
+    Q_UNUSED(path);
+#endif
+    if (st.isSymLink) {
+        if (details & (KIO::StatBasic | KIO::StatResolveSymlink)) {
+            st.linkTarget = readlinkToBuffer(st.buff, dirFd, name);
+            if (st.linkTarget.isEmpty()) {
+                return false;
+            }
+        }
+
+        // A symlink
+        if (details & KIO::StatResolveSymlink) {
+            if (STATAT(dirFd, name, &st.buff, details) == -1) {
+                st.isBrokenSymLink = true;
+            } else {
+#if HAVE_POSIX_ACL
+                if (details & KIO::StatAcl) {
+                    // valid symlink, will get the ACLs of the destination
+                    st.aclPath = st.linkTarget;
+                }
+#endif
+            }
+        }
+    }
+    return true;
+}
+
+static void fillUDSEntry(const QString &filename, const EntryStat &st, UDSEntry &entry, KIO::StatDetails details, const QString &fullPath)
+{
     int numberEntries = 0;
     int stringEntries = 0;
     if (details & KIO::StatBasic) {
         // access, type, size, and the filename. The link destination of a symlink is added
-        // to these once the lstat tells which entry is one.
+        // to these below.
         numberEntries += 3;
         stringEntries += 1;
     }
@@ -197,56 +253,23 @@ createUDSEntry(const QString &filename, int dirFd, const char *name, const QByte
         numberEntries += 1;
     }
 #endif
-    bool isBrokenSymLink = false;
-#if HAVE_POSIX_ACL
-    QByteArray targetPath = path;
-#endif
+    const bool hasLinkDest = st.isSymLink && (details & (KIO::StatBasic | KIO::StatResolveSymlink));
+    if (hasLinkDest) {
+        // the link destination
+        stringEntries += 1;
+    }
+    entry.reserveNumbers(numberEntries);
+    entry.reserveStrings(stringEntries);
 
-    StatStruct buff;
-
-    if (LSTATAT(dirFd, name, &buff, details) == 0) {
-        const bool isSymLink = Utils::isLinkMask(stat_mode(buff));
-        if (isSymLink && (details & (KIO::StatBasic | KIO::StatResolveSymlink))) {
-            // the link destination
-            stringEntries += 1;
-        }
-        entry.reserveNumbers(numberEntries);
-        entry.reserveStrings(stringEntries);
-
-        if (details & KIO::StatBasic) {
-            entry.fastInsert(KIO::UDSEntry::UDS_NAME, filename);
-        }
-
-        if (isSymLink) {
-            QByteArray linkTargetBuffer;
-            if (details & (KIO::StatBasic | KIO::StatResolveSymlink)) {
-                linkTargetBuffer = readlinkToBuffer(buff, dirFd, name);
-                if (linkTargetBuffer.isEmpty()) {
-                    return false;
-                }
-                const QString linkTarget = decodeFileName(linkTargetBuffer.constData());
-                entry.fastInsert(KIO::UDSEntry::UDS_LINK_DEST, linkTarget);
-            }
-
-            // A symlink
-            if (details & KIO::StatResolveSymlink) {
-                if (STATAT(dirFd, name, &buff, details) == -1) {
-                    isBrokenSymLink = true;
-                } else {
-#if HAVE_POSIX_ACL
-                    if (details & KIO::StatAcl) {
-                        // valid symlink, will get the ACLs of the destination
-                        targetPath = linkTargetBuffer;
-                    }
-#endif
-                }
-            }
-        }
-    } else {
-        // qCWarning(KIO_FILE) << "lstat didn't work on " << path.data();
-        return false;
+    if (details & KIO::StatBasic) {
+        entry.fastInsert(KIO::UDSEntry::UDS_NAME, filename);
+    }
+    if (hasLinkDest) {
+        entry.fastInsert(KIO::UDSEntry::UDS_LINK_DEST, decodeFileName(st.linkTarget.constData()));
     }
 
+    const StatStruct &buff = st.buff;
+    const bool isBrokenSymLink = st.isBrokenSymLink;
     mode_t type = 0;
     if (details & (KIO::StatBasic | KIO::StatAcl)) {
         mode_t access;
@@ -269,11 +292,13 @@ createUDSEntry(const QString &filename, int dirFd, const char *name, const QByte
         }
 
 #if HAVE_POSIX_ACL
-        if (details & KIO::StatAcl) {
+        // The lookup follows a symlink, so on one whose target stat failed it can only fail too,
+        // or hang again on a target that does not answer.
+        if ((details & KIO::StatAcl) && !isBrokenSymLink) {
             /* Append an atom indicating whether the file has extended acl information
              * and if withACL is specified also one with the acl itself. If it's a directory
              * and it has a default ACL, also append that. */
-            appendACLAtoms(targetPath, entry, type);
+            appendACLAtoms(st.aclPath, entry, type);
         }
 #endif
     }
@@ -361,7 +386,17 @@ createUDSEntry(const QString &filename, int dirFd, const char *name, const QByte
         entry.fastInsert(KIO::UDSEntry::UDS_MOUNT_ID, stat_mnt_id(buff));
     }
 #endif
+}
 
+static bool
+createUDSEntry(const QString &filename, int dirFd, const char *name, const QByteArray &path, UDSEntry &entry, KIO::StatDetails details, const QString &fullPath)
+{
+    assert(entry.count() == 0); // by contract :-)
+    EntryStat st;
+    if (!statEntry(dirFd, name, path, details, st)) {
+        return false;
+    }
+    fillUDSEntry(filename, st, entry, details, fullPath);
     return true;
 }
 
@@ -452,7 +487,42 @@ WorkerResult FileProtocol::listDir(const QUrl &url)
         return onNtfsMount;
     };
 #endif
+    const auto markNtfsHidden = [&](UDSEntry &entry, unsigned char dType, const QString &fullPath) {
+#if HAVE_SYS_XATTR_H && HAVE_DIRENT_D_TYPE
+        if (isOnNtfsMount(entry) && isNtfsHidden(fullPath)) {
+            bool ntfsHidden = true;
+
+            // Bug 392913: NTFS root volume is always "hidden", ignore this
+            if (dType == DT_DIR || dType == DT_UNKNOWN || dType == DT_LNK) {
+                const QString fullFilePath = QDir(fullPath).canonicalPath();
+                auto mountPoint = KMountPoint::currentMountPointForPath(fullFilePath);
+                if (mountPoint && mountPoint->mountPoint() == fullFilePath) {
+                    ntfsHidden = false;
+                }
+            }
+
+            if (ntfsHidden) {
+                entry.fastInsert(KIO::UDSEntry::UDS_HIDDEN, 1);
+            }
+        }
+#else
+        Q_UNUSED(entry);
+        Q_UNUSED(dType);
+        Q_UNUSED(fullPath);
+#endif
+    };
+
     // qDebug() << "========= LIST " << url << "details=" << details << " =========";
+
+#if HAVE_LIBURING
+    if (details != KIO::StatBasic) {
+        if (UringStatQueue *queue = statQueue()) {
+            const WorkerResult result = listQueued(*queue, dp, path, encodedBasePath, details, markNtfsHidden);
+            closedir(dp);
+            return result;
+        }
+    }
+#endif
 
     QT_DIRENT *ep;
     while ((ep = QT_READDIR(dp)) != nullptr) {
@@ -520,23 +590,10 @@ WorkerResult FileProtocol::listDir(const QUrl &url)
             }
             const QByteArray entryPath = (details & KIO::StatAcl) ? encodedBasePath + ep->d_name : QByteArray();
             if (createUDSEntry(filename, dirfd(dp), ep->d_name, entryPath, entry, details, fullPath)) {
-#if HAVE_SYS_XATTR_H && HAVE_DIRENT_D_TYPE
-                if (isOnNtfsMount(entry) && isNtfsHidden(fullPath)) {
-                    bool ntfsHidden = true;
-
-                    // Bug 392913: NTFS root volume is always "hidden", ignore this
-                    if (ep->d_type == DT_DIR || ep->d_type == DT_UNKNOWN || ep->d_type == DT_LNK) {
-                        const QString fullFilePath = QDir(fullPath).canonicalPath();
-                        auto mountPoint = KMountPoint::currentMountPointForPath(fullFilePath);
-                        if (mountPoint && mountPoint->mountPoint() == fullFilePath) {
-                            ntfsHidden = false;
-                        }
-                    }
-
-                    if (ntfsHidden) {
-                        entry.fastInsert(KIO::UDSEntry::UDS_HIDDEN, 1);
-                    }
-                }
+#if HAVE_DIRENT_D_TYPE
+                markNtfsHidden(entry, ep->d_type, fullPath);
+#else
+                markNtfsHidden(entry, 0, fullPath);
 #endif
                 listEntry(std::move(entry));
             }
@@ -547,6 +604,264 @@ WorkerResult FileProtocol::listDir(const QUrl &url)
 
     return WorkerResult::pass();
 }
+
+#if HAVE_LIBURING
+namespace
+{
+// A call's tag is (slot << 1) | QueuedCall.
+enum QueuedCall : quint64 {
+    LstatCall = 0,
+    TargetCall = 1,
+};
+
+struct QueuedEntry {
+    QByteArray name;
+    unsigned char dType = 0;
+    EntryStat st;
+    bool listable = true;
+};
+
+int queueWindow()
+{
+    static const int window = [] {
+        bool ok = false;
+        const int value = qEnvironmentVariableIntValue("KIO_LIST_URING_WINDOW", &ok);
+        return ok && value > 0 ? std::min(value, 64) : 32;
+    }();
+    return window;
+}
+
+// Past this many abandoned calls, each holding a kernel thread, listings go synchronous again.
+constexpr int MaxStrandedCalls = 16;
+
+// The same limits as SlaveBase::listEntry().
+constexpr int MaxEntriesPerBatch = 200;
+constexpr std::chrono::milliseconds MaxBatchTime{300};
+}
+
+UringStatQueue *FileProtocol::statQueue()
+{
+    if (!m_statQueueTried) {
+        m_statQueueTried = true;
+        m_statQueue = UringStatQueue::create();
+    }
+    if (m_statQueue && m_statQueue->stranded() > MaxStrandedCalls) {
+        m_statQueue->wait(std::chrono::milliseconds(0), [](const UringStatQueue::Completion &) { });
+        if (m_statQueue->stranded() > MaxStrandedCalls) {
+            return nullptr;
+        }
+    }
+    return m_statQueue.get();
+}
+
+WorkerResult FileProtocol::listQueued(UringStatQueue &queue,
+                                      QT_DIR *dp,
+                                      const QString &path,
+                                      const QByteArray &encodedBasePath,
+                                      KIO::StatDetails details,
+                                      const std::function<void(UDSEntry &, unsigned char, const QString &)> &markHidden)
+{
+    const int dirFd = dirfd(dp);
+    bool useQueue = queue.beginFolder(dirFd);
+    const auto endFolder = qScopeGuard([&queue] {
+        queue.endFolder();
+    });
+
+    const unsigned int mask = statxMask(details);
+
+    UDSEntryList batch;
+    QElapsedTimer batchAge;
+    const auto sendBatchWhenDue = [&] {
+        if (batch.size() > MaxEntriesPerBatch || (!batch.isEmpty() && std::chrono::milliseconds(batchAge.elapsed()) >= MaxBatchTime)) {
+            listEntries(batch);
+            batch.clear();
+        }
+    };
+
+    const auto fullPathOf = [&](const QString &filename) {
+        return (details & KIO::StatMimeType) ? Utils::slashAppended(path) + filename : QString();
+    };
+    bool listedDot = false;
+    const auto addToBatch = [&](UDSEntry &&entry, unsigned char dType, const QString &fullPath) {
+        markHidden(entry, dType, fullPath);
+        if (!listedDot && (details & KIO::StatBasic) && entry.stringValue(KIO::UDSEntry::UDS_NAME) == QLatin1Char('.')) {
+            listedDot = true;
+        }
+        if (batch.isEmpty()) {
+            batchAge.start();
+        }
+        batch.append(std::move(entry));
+    };
+    const auto listHere = [&](const QByteArray &name, unsigned char dType) {
+        const QString filename = decodeFileName(name.constData());
+        const QString fullPath = fullPathOf(filename);
+        const QByteArray entryPath = (details & KIO::StatAcl) ? encodedBasePath + name : QByteArray();
+        UDSEntry entry;
+        if (createUDSEntry(filename, dirFd, name.constData(), entryPath, entry, details, fullPath)) {
+            addToBatch(std::move(entry), dType, fullPath);
+        }
+    };
+
+    const int window = queueWindow();
+    std::vector<QueuedEntry> slots(window);
+    std::vector<int> freeSlots;
+    freeSlots.reserve(window);
+    for (int slot = window - 1; slot >= 0; --slot) {
+        freeSlots.push_back(slot);
+    }
+    const auto tag = [](int slot, QueuedCall call) {
+        return (quint64(slot) << 1) | call;
+    };
+
+    const auto finish = [&](int slot) {
+        QueuedEntry &e = slots[slot];
+        if (e.listable) {
+            const QString filename = decodeFileName(e.name.constData());
+            const QString fullPath = fullPathOf(filename);
+            UDSEntry entry;
+            fillUDSEntry(filename, e.st, entry, details, fullPath);
+            addToBatch(std::move(entry), e.dType, fullPath);
+        }
+        freeSlots.push_back(slot);
+    };
+
+    const auto onCompletion = [&](const UringStatQueue::Completion &c) {
+        const int slot = int(c.tag >> 1);
+        QueuedEntry &e = slots[slot];
+        switch (QueuedCall(c.tag & 1)) {
+        case LstatCall:
+            if (c.result < 0) {
+                e.listable = false;
+                finish(slot);
+                return;
+            }
+            e.st.buff = *c.stx;
+            e.st.isSymLink = Utils::isLinkMask(stat_mode(e.st.buff));
+            if (e.st.isSymLink) {
+                if (details & (KIO::StatBasic | KIO::StatResolveSymlink)) {
+                    // readlink doesn't follow the link, so it can't hang on the target.
+                    e.st.linkTarget = readlinkToBuffer(e.st.buff, dirFd, e.name.constData());
+                    if (e.st.linkTarget.isEmpty()) {
+                        e.listable = false;
+                        finish(slot);
+                        return;
+                    }
+                }
+                if (details & KIO::StatResolveSymlink) {
+                    if (queue.statx(tag(slot, TargetCall), e.name.constData(), AT_STATX_SYNC_AS_STAT, mask)) {
+                        return;
+                    }
+                    if (STATAT(dirFd, e.name.constData(), &e.st.buff, details) == -1) {
+                        e.st.isBrokenSymLink = true;
+#if HAVE_POSIX_ACL
+                    } else if (details & KIO::StatAcl) {
+                        e.st.aclPath = e.st.linkTarget;
+#endif
+                    }
+                }
+            }
+            finish(slot);
+            return;
+        case TargetCall:
+            if (c.result < 0) {
+                e.st.isBrokenSymLink = true;
+            } else {
+                e.st.buff = *c.stx;
+#if HAVE_POSIX_ACL
+                if (details & KIO::StatAcl) {
+                    // valid symlink, will get the ACLs of the destination
+                    e.st.aclPath = e.st.linkTarget;
+                }
+#endif
+            }
+            finish(slot);
+            return;
+        }
+    };
+
+    const auto start = [&](QT_DIRENT *ep) {
+        const int slot = freeSlots.back();
+        freeSlots.pop_back();
+        QueuedEntry &e = slots[slot];
+        e.name = ep->d_name;
+#if HAVE_DIRENT_D_TYPE
+        e.dType = ep->d_type;
+#endif
+        e.st = EntryStat();
+#if HAVE_POSIX_ACL
+        if (details & KIO::StatAcl) {
+            e.st.aclPath = encodedBasePath + e.name;
+        }
+#endif
+        e.listable = true;
+        if (queue.statx(tag(slot, LstatCall), e.name.constData(), AT_SYMLINK_NOFOLLOW, mask)) {
+            return;
+        }
+        freeSlots.push_back(slot);
+        listHere(e.name, e.dType);
+    };
+
+    const auto inFlight = [&] {
+        return window - int(freeSlots.size());
+    };
+
+    bool atEnd = false;
+    while (!atEnd || inFlight() > 0) {
+        while (!atEnd && !freeSlots.empty()) {
+            if (wasKilled()) {
+                return WorkerResult::pass();
+            }
+            QT_DIRENT *ep = QT_READDIR(dp);
+            if (!ep) {
+                atEnd = true;
+                break;
+            }
+            if (useQueue) {
+                start(ep);
+            } else {
+#if HAVE_DIRENT_D_TYPE
+                listHere(QByteArray(ep->d_name), ep->d_type);
+#else
+                listHere(QByteArray(ep->d_name), 0);
+#endif
+            }
+            sendBatchWhenDue();
+        }
+        if (inFlight() == 0) {
+            continue;
+        }
+        auto timeout = MaxBatchTime;
+        if (!batch.isEmpty()) {
+            timeout = std::max(std::chrono::milliseconds(0), MaxBatchTime - std::chrono::milliseconds(batchAge.elapsed()));
+        }
+        if (!queue.wait(timeout, onCompletion)) {
+            // io_uring failed: list the entries in flight, and the rest, synchronously.
+            useQueue = false;
+            for (int slot = 0; slot < window; ++slot) {
+                if (std::find(freeSlots.cbegin(), freeSlots.cend(), slot) == freeSlots.cend()) {
+                    listHere(slots[slot].name, slots[slot].dType);
+                    freeSlots.push_back(slot);
+                }
+            }
+        }
+        sendBatchWhenDue();
+        if (wasKilled()) {
+            return WorkerResult::pass();
+        }
+    }
+    if (!listedDot && !batch.isEmpty()) {
+        // SlaveBase::finished() adds a "." if listEntry() saw none, so send the last entry through it.
+        UDSEntry last = batch.takeLast();
+        if (!batch.isEmpty()) {
+            listEntries(batch);
+        }
+        listEntry(std::move(last));
+    } else if (!batch.isEmpty()) {
+        listEntries(batch);
+    }
+    return WorkerResult::pass();
+}
+#endif
 
 WorkerResult FileProtocol::rename(const QUrl &_srcUrl, const QUrl &_destUrl, KIO::JobFlags _flags)
 {

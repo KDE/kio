@@ -63,6 +63,9 @@ private:
 #endif
 
 class QDataStream;
+#if HAVE_LIBURING
+class UringStatQueue;
+#endif
 
 class FileProtocol : public QObject, public KIO::WorkerBase
 {
@@ -166,6 +169,19 @@ private:
 
     bool testMode = false;
     KIO::StatDetails getStatDetails();
+
+#if HAVE_LIBURING
+    KIO::WorkerResult listQueued(UringStatQueue &queue,
+                                 QT_DIR *dp,
+                                 const QString &path,
+                                 const QByteArray &encodedBasePath,
+                                 KIO::StatDetails details,
+                                 const std::function<void(KIO::UDSEntry &, unsigned char, const QString &)> &markHidden);
+    // Null if io_uring is unusable, or while too many abandoned calls are still pending.
+    UringStatQueue *statQueue();
+    std::unique_ptr<UringStatQueue> m_statQueue;
+    bool m_statQueueTried = false;
+#endif
 };
 
 #endif

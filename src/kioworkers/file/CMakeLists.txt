@@ -16,6 +16,15 @@ else()
     )
 endif()
 
+# io_uring, through liburing, is optional. The listing code using it fills in struct statx.
+if(CMAKE_SYSTEM_NAME MATCHES "Linux" AND HAVE_STATX)
+    find_package(PkgConfig)
+    if(PkgConfig_FOUND)
+        pkg_check_modules(LIBURING IMPORTED_TARGET liburing)
+    endif()
+endif()
+set(HAVE_LIBURING ${LIBURING_FOUND})
+
 check_include_files(sys/xattr.h HAVE_SYS_XATTR_H)
 
 configure_file(config-kioworker-file.h.in ${CMAKE_CURRENT_BINARY_DIR}/config-kioworker-file.h)
@@ -41,4 +50,9 @@ endif ()
 
 if(ACL_FOUND)
    target_link_libraries(kio_file ${ACL_LIBS})
+endif()
+
+if(LIBURING_FOUND)
+   target_sources(kio_file PRIVATE file_unix_list_uring.cpp)
+   target_link_libraries(kio_file PkgConfig::LIBURING)
 endif()
