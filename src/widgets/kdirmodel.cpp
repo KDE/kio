@@ -16,6 +16,7 @@
 #include <KJobUiDelegate>
 #include <KLocalizedString>
 #include <KUrlMimeData>
+#include <kguiaddons_version.h>
 #include <kio/copyjob.h>
 #include <kio/fileundomanager.h>
 #include <kio/simplejob.h>
@@ -972,7 +973,11 @@ QVariant KDirModel::data(const QModelIndex &index, int role) const
                         });
                     }
 #endif
+#if KGUIADDONS_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+                    return KIconUtils::addOverlays(icon, item.overlays(), Qt::BottomLeftCorner);
+#else
                     return KIconUtils::addOverlays(icon, item.overlays());
+#endif
                 }
             }
             break;

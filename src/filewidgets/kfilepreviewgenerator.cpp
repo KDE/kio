@@ -17,6 +17,7 @@
 #include <kdirlister.h>
 #include <kdirmodel.h>
 #include <kfileitem.h>
+#include <kguiaddons_version.h>
 #include <kio/paste.h>
 #include <kio/previewjob.h>
 
@@ -633,7 +634,11 @@ void KFilePreviewGeneratorPrivate::addToPreviewQueue(const KFileItem &item, cons
     }
 
     const QSize size = icon.size();
+#if KGUIADDONS_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    icon = KIconUtils::addOverlays(icon, item.overlays(), Qt::BottomLeftCorner).pixmap(size / pixmap.devicePixelRatio(), pixmap.devicePixelRatio());
+#else
     icon = KIconUtils::addOverlays(icon, item.overlays()).pixmap(size / pixmap.devicePixelRatio(), pixmap.devicePixelRatio());
+#endif
 
     // remember the preview and URL, so that it can be applied to the model
     // in KFilePreviewGenerator::dispatchIconUpdateQueue()

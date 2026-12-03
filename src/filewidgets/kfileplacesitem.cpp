@@ -17,6 +17,7 @@
 #include <KIconUtils>
 #include <KLocalizedString>
 #include <KMountPoint>
+#include <kguiaddons_version.h>
 #include <kprotocolinfo.h>
 #include <solid/block.h>
 #include <solid/genericinterface.h>
@@ -331,7 +332,11 @@ QVariant KFilePlacesItem::deviceData(int role) const
             return m_deviceDisplayName;
         case Qt::DecorationRole:
             // qDebug() << "adding emblems" << m_emblems << "to device icon" << m_deviceIconName;
+#if KGUIADDONS_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+            return KIconUtils::addOverlays(m_deviceIconName, m_emblems, Qt::BottomLeftCorner);
+#else
             return KIconUtils::addOverlays(m_deviceIconName, m_emblems);
+#endif
         case Qt::ToolTipRole: {
             if (m_access && m_isAccessible) {
                 // For loop devices, show backing file path rather than /dev/loop123.
