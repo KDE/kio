@@ -16,15 +16,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:56+0000\n"
-"PO-Revision-Date: 2026-11-24 20:48+0800\n"
-"Last-Translator: Jeff Huang <s8321414@gmail.com>\n"
-"Language-Team: Traditional Chinese\n"
+"POT-Creation-Date: 2026-12-03 00:57+0000\n"
+"PO-Revision-Date: 2026-12-02 17:23+0900\n"
+"Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
+"Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #, kde-format
@@ -92,28 +92,28 @@ msgstr ""
 "目標檔案系統 (%2) 不允許檔案名稱使用以下字元：%3\n"
 "選取「取代」將會把目的檔案名稱中所有無效字元取代為底線 \"_\"。"
 
-#: core/copyjob.cpp:1604 core/job_error.cpp:588
+#: core/copyjob.cpp:1611 core/job_error.cpp:588
 #, kde-format
 msgid "Folder Already Exists"
 msgstr "資料夾已存在"
 
-#: core/copyjob.cpp:1943 core/copyjob.cpp:3130 core/filecopyjob.cpp:394
+#: core/copyjob.cpp:1950 core/copyjob.cpp:3143 core/filecopyjob.cpp:394
 #: core/job_error.cpp:577 widgets/paste.cpp:50
 #, kde-format
 msgid "File Already Exists"
 msgstr "檔案已存在"
 
-#: core/copyjob.cpp:1943 core/copyjob.cpp:3130
+#: core/copyjob.cpp:1950 core/copyjob.cpp:3143
 #, kde-format
 msgid "Already Exists as Folder"
 msgstr "已存在以此為名的資料夾"
 
-#: core/copyjob.cpp:2101 kioworkers/trash/kio_trash.cpp:294
+#: core/copyjob.cpp:2108 kioworkers/trash/kio_trash.cpp:294
 #, kde-format
 msgid "Trash"
 msgstr "垃圾桶"
 
-#: core/copyjob.cpp:2850
+#: core/copyjob.cpp:2863
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
 msgstr "%1 在複製開始後改變了，因此沒有被刪除。"
@@ -147,7 +147,7 @@ msgstr "來自 %2 的命令 %1 內有語法錯誤"
 #: core/desktopexecparser.cpp:450
 #, kde-format
 msgid "Mounting the network location was interrupted."
-msgstr ""
+msgstr "掛載網路位置時被打斷了。"
 
 #: core/desktopexecparser.cpp:524
 #, kde-format
@@ -162,13 +162,13 @@ msgstr "嘗試執行 %2 時在命令 %1 內有語法錯誤"
 #: core/fusemountjob.cpp:131
 #, kde-format
 msgid "Accessing %1 through a local path is not supported on this system."
-msgstr ""
+msgstr "此系統不支援透過本地路徑存取 %1。"
 
 #: core/fusemountjob.cpp:153
 #, kde-format
 msgid ""
 "Accessing %1 through a local path requires kio-fuse, which is not available."
-msgstr ""
+msgstr "透過本地路徑存取 %1 的功能需要 kio-fuse，但它並不可用。"
 
 #: core/global.cpp:79
 #, kde-format
@@ -4108,15 +4108,15 @@ msgstr "無法取得使用者 %1 的代碼。"
 msgid "Could not get group id for given group name %1"
 msgstr "無法取得群組 %1 的代碼。"
 
-#: kioworkers/file/file_unix_copy.cpp:1155
+#: kioworkers/file/file_unix_copy.cpp:1156
 #, kde-format
 msgid "Writing the copied data to the device..."
 msgstr "正在將已複製的資料寫入裝置…"
 
-#: kioworkers/file/file_unix_copy.cpp:1453
+#: kioworkers/file/file_unix_copy.cpp:1481
 #, kde-format
 msgid "Malformed batch copy request"
-msgstr ""
+msgstr "錯誤的批次複製請求"
 
 #: kioworkers/ftp/ftp.cpp:361
 #, kde-format

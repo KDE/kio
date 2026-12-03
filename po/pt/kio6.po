@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:56+0000\n"
+"POT-Creation-Date: 2026-12-03 00:57+0000\n"
 "PO-Revision-Date: 2026-01-27 20:13+0000\n"
 "Last-Translator: César A. P. Cláudio <cesarapclaudio@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-doc@kde.org>\n"
@@ -157,28 +157,28 @@ msgstr ""
 "Se seleccionar Substituir, substituirá todos os caracteres inválidos (no "
 "nome do ficheiro de destino) por um sublinhado \"_\"."
 
-#: core/copyjob.cpp:1604 core/job_error.cpp:588
+#: core/copyjob.cpp:1611 core/job_error.cpp:588
 #, kde-format
 msgid "Folder Already Exists"
 msgstr "A Pasta Já Existe"
 
-#: core/copyjob.cpp:1943 core/copyjob.cpp:3130 core/filecopyjob.cpp:394
+#: core/copyjob.cpp:1950 core/copyjob.cpp:3143 core/filecopyjob.cpp:394
 #: core/job_error.cpp:577 widgets/paste.cpp:50
 #, kde-format
 msgid "File Already Exists"
 msgstr "O Ficheiro Já Existe"
 
-#: core/copyjob.cpp:1943 core/copyjob.cpp:3130
+#: core/copyjob.cpp:1950 core/copyjob.cpp:3143
 #, kde-format
 msgid "Already Exists as Folder"
 msgstr "Já Existe como Pasta"
 
-#: core/copyjob.cpp:2101 kioworkers/trash/kio_trash.cpp:294
+#: core/copyjob.cpp:2108 kioworkers/trash/kio_trash.cpp:294
 #, kde-format
 msgid "Trash"
 msgstr "Lixo"
 
-#: core/copyjob.cpp:2850
+#: core/copyjob.cpp:2863
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
 msgstr ""
@@ -4386,12 +4386,12 @@ msgstr "Não foi possível obter o ID do utilizador %1"
 msgid "Could not get group id for given group name %1"
 msgstr "Não foi possível obter o ID do grupo %1"
 
-#: kioworkers/file/file_unix_copy.cpp:1155
+#: kioworkers/file/file_unix_copy.cpp:1156
 #, kde-format
 msgid "Writing the copied data to the device..."
 msgstr ""
 
-#: kioworkers/file/file_unix_copy.cpp:1453
+#: kioworkers/file/file_unix_copy.cpp:1481
 #, kde-format
 msgid "Malformed batch copy request"
 msgstr ""

@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:56+0000\n"
+"POT-Creation-Date: 2026-12-03 00:57+0000\n"
 "PO-Revision-Date: 2026-11-19 16:10+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -91,28 +91,28 @@ msgstr ""
 "اختيار استبدال سيستبدل شرطة سفلية \"_\" (في اسم ملف المقصد)  بالمحارف غير "
 "الصالحة."
 
-#: core/copyjob.cpp:1604 core/job_error.cpp:588
+#: core/copyjob.cpp:1611 core/job_error.cpp:588
 #, kde-format
 msgid "Folder Already Exists"
 msgstr "المجلّد موجود فعلًا"
 
-#: core/copyjob.cpp:1943 core/copyjob.cpp:3130 core/filecopyjob.cpp:394
+#: core/copyjob.cpp:1950 core/copyjob.cpp:3143 core/filecopyjob.cpp:394
 #: core/job_error.cpp:577 widgets/paste.cpp:50
 #, kde-format
 msgid "File Already Exists"
 msgstr "الملفّ موجود فعلًا"
 
-#: core/copyjob.cpp:1943 core/copyjob.cpp:3130
+#: core/copyjob.cpp:1950 core/copyjob.cpp:3143
 #, kde-format
 msgid "Already Exists as Folder"
 msgstr "موجود كمجلّد فعلًا"
 
-#: core/copyjob.cpp:2101 kioworkers/trash/kio_trash.cpp:294
+#: core/copyjob.cpp:2108 kioworkers/trash/kio_trash.cpp:294
 #, kde-format
 msgid "Trash"
 msgstr "المهملات"
 
-#: core/copyjob.cpp:2850
+#: core/copyjob.cpp:2863
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
 msgstr "تغيّر %1 بعد نسخه، لذا لم يُحذف."
@@ -4213,12 +4213,12 @@ msgstr "تعذّر جلب معرّف المستخدم لاسم المستخدم 
 msgid "Could not get group id for given group name %1"
 msgstr "تعذّر جلب معرّف المجموعة لاسم المجموعة %1 المعطى"
 
-#: kioworkers/file/file_unix_copy.cpp:1155
+#: kioworkers/file/file_unix_copy.cpp:1156
 #, kde-format
 msgid "Writing the copied data to the device..."
 msgstr "تكتب البيانات المنسوخة إلى الجهاز..."
 
-#: kioworkers/file/file_unix_copy.cpp:1453
+#: kioworkers/file/file_unix_copy.cpp:1481
 #, kde-format
 msgid "Malformed batch copy request"
 msgstr ""
