@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 00:57+0000\n"
+"POT-Creation-Date: 2026-12-04 00:57+0000\n"
 "PO-Revision-Date: 2026-11-26 08:55+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -47,7 +47,7 @@ msgstr ""
 "Не вдалося змінити власника файла <filename>%1</filename>. Для цієї зміни у "
 "вас не вистачає прав доступу до файла."
 
-#: core/copyjob.cpp:173 kioworkers/file/file_unix.cpp:697
+#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:697
 #, kde-format
 msgctxt ""
 "The first arg is the path to the symlink that couldn't be created, the "
@@ -60,7 +60,7 @@ msgstr ""
 "У файловій системі призначення (%2) не передбачено підтримки символічних "
 "посилань."
 
-#: core/copyjob.cpp:185
+#: core/copyjob.cpp:201
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -75,7 +75,7 @@ msgstr ""
 "Вибір варіанта дій «Замінити» призведе до заміни некоректних символів (у "
 "назві теки призначення) на символ підкреслювання «_»."
 
-#: core/copyjob.cpp:193
+#: core/copyjob.cpp:209
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -90,28 +90,28 @@ msgstr ""
 "Вибір варіанта дій «Замінити» призведе до заміни некоректних символів (у "
 "назві файла призначення) на символ підкреслювання «_»."
 
-#: core/copyjob.cpp:1611 core/job_error.cpp:588
+#: core/copyjob.cpp:1649 core/job_error.cpp:588
 #, kde-format
 msgid "Folder Already Exists"
 msgstr "Тека вже існує"
 
-#: core/copyjob.cpp:1950 core/copyjob.cpp:3143 core/filecopyjob.cpp:394
+#: core/copyjob.cpp:1984 core/copyjob.cpp:3219 core/filecopyjob.cpp:394
 #: core/job_error.cpp:577 widgets/paste.cpp:50
 #, kde-format
 msgid "File Already Exists"
 msgstr "Файл вже існує"
 
-#: core/copyjob.cpp:1950 core/copyjob.cpp:3143
+#: core/copyjob.cpp:1984 core/copyjob.cpp:3219
 #, kde-format
 msgid "Already Exists as Folder"
 msgstr "Вже існує як тека"
 
-#: core/copyjob.cpp:2108 kioworkers/trash/kio_trash.cpp:294
+#: core/copyjob.cpp:2142 kioworkers/trash/kio_trash.cpp:294
 #, kde-format
 msgid "Trash"
 msgstr "Смітник"
 
-#: core/copyjob.cpp:2863
+#: core/copyjob.cpp:2939
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
 msgstr "%1 змінено після копіювання, тому його не було вилучено."
@@ -2300,17 +2300,17 @@ msgstr ""
 msgid "Undocumented Error"
 msgstr "Недокументована помилка"
 
-#: core/kfileitem.cpp:1564
+#: core/kfileitem.cpp:1576
 #, kde-format
 msgid "(Symbolic Link to %1)"
 msgstr "(Символічне посилання на %1)"
 
-#: core/kfileitem.cpp:1566
+#: core/kfileitem.cpp:1578
 #, kde-format
 msgid "(%1, Link to %2)"
 msgstr "(%1, посилання на %2)"
 
-#: core/kfileitem.cpp:1569
+#: core/kfileitem.cpp:1581
 #, kde-format
 msgid " (Points to %1)"
 msgstr " (Вказує до %1)"
@@ -2963,49 +2963,49 @@ msgstr ""
 "програмою (%1).<br /><br />Якщо пункт позначено не буде, доступ до запису "
 "можна буде отримати і за допомогою інших програм.</qt>"
 
-#: filewidgets/kfileplacesitem.cpp:221
+#: filewidgets/kfileplacesitem.cpp:222
 #, kde-format
 msgctxt "@item"
 msgid "Places"
 msgstr "Місця"
 
-#: filewidgets/kfileplacesitem.cpp:224
+#: filewidgets/kfileplacesitem.cpp:225
 #, kde-format
 msgctxt "@item"
 msgid "Remote"
 msgstr "Віддалене"
 
-#: filewidgets/kfileplacesitem.cpp:227
+#: filewidgets/kfileplacesitem.cpp:228
 #, kde-format
 msgctxt "@item The place group section name for recent dynamic lists"
 msgid "Recent"
 msgstr "Нещодавні"
 
-#: filewidgets/kfileplacesitem.cpp:230
+#: filewidgets/kfileplacesitem.cpp:231
 #, kde-format
 msgctxt "@item"
 msgid "Search For"
 msgstr "Об'єкти пошуку"
 
-#: filewidgets/kfileplacesitem.cpp:233
+#: filewidgets/kfileplacesitem.cpp:234
 #, kde-format
 msgctxt "@item"
 msgid "Devices"
 msgstr "Пристрої"
 
-#: filewidgets/kfileplacesitem.cpp:236
+#: filewidgets/kfileplacesitem.cpp:237
 #, kde-format
 msgctxt "@item"
 msgid "Removable Devices"
 msgstr "Портативні пристрої"
 
-#: filewidgets/kfileplacesitem.cpp:239
+#: filewidgets/kfileplacesitem.cpp:240
 #, kde-format
 msgctxt "@item"
 msgid "Tags"
 msgstr "Мітки"
 
-#: filewidgets/kfileplacesitem.cpp:344
+#: filewidgets/kfileplacesitem.cpp:349
 #, kde-format
 msgctxt "@info:tooltip path (mounted from)"
 msgid "%1 (from %2)"
@@ -4322,27 +4322,27 @@ msgstr "Записування скопійованих даних на прис
 msgid "Malformed batch copy request"
 msgstr "Помилкове форматування запиту на пакетне копіювання"
 
-#: kioworkers/ftp/ftp.cpp:361
+#: kioworkers/ftp/ftp.cpp:374
 #, kde-format
 msgid "Opening connection to host %1"
 msgstr "Відкривається з'єднання з машиною %1"
 
-#: kioworkers/ftp/ftp.cpp:376
+#: kioworkers/ftp/ftp.cpp:389
 #, kde-format
 msgid "Connected to host %1"
 msgstr "Приєднано до машини %1"
 
-#: kioworkers/ftp/ftp.cpp:484
+#: kioworkers/ftp/ftp.cpp:497
 #, kde-format
 msgid "%1 (Error %2)"
 msgstr "%1 (помилка %2)"
 
-#: kioworkers/ftp/ftp.cpp:514
+#: kioworkers/ftp/ftp.cpp:527
 #, kde-format
 msgid "Sending login information"
 msgstr "Надіслати реєстраційні дані"
 
-#: kioworkers/ftp/ftp.cpp:564
+#: kioworkers/ftp/ftp.cpp:577
 #, kde-format
 msgid ""
 "Message sent:\n"
@@ -4359,32 +4359,32 @@ msgstr ""
 "%2\n"
 "\n"
 
-#: kioworkers/ftp/ftp.cpp:575 kioworkers/http/http.cpp:199
+#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:199
 #, kde-format
 msgid "You need to supply a username and a password to access this site."
 msgstr "Щоб дістатися цього сайта, потрібно надати ім'я користувача та пароль."
 
-#: kioworkers/ftp/ftp.cpp:577 kioworkers/http/http.cpp:201
+#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:201
 #, kde-format
 msgid "Site:"
 msgstr "Сайт:"
 
-#: kioworkers/ftp/ftp.cpp:578 kioworkers/ftp/ftp.cpp:2652
+#: kioworkers/ftp/ftp.cpp:591 kioworkers/ftp/ftp.cpp:2748
 #, kde-format
 msgid "<b>%1</b>"
 msgstr "<b>%1</b>"
 
-#: kioworkers/ftp/ftp.cpp:671
+#: kioworkers/ftp/ftp.cpp:684
 #, kde-format
 msgid "Login OK"
 msgstr "Реєстрацію виконано"
 
-#: kioworkers/ftp/ftp.cpp:699
+#: kioworkers/ftp/ftp.cpp:712
 #, kde-format
 msgid "Could not login to %1."
 msgstr "Помилка реєстрації в %1."
 
-#: kioworkers/ftp/ftp.cpp:1084
+#: kioworkers/ftp/ftp.cpp:1097
 #, kde-format
 msgid ""
 "\n"
@@ -4393,7 +4393,7 @@ msgstr ""
 "\n"
 "Повідомлення сервера: «%1»"
 
-#: kioworkers/ftp/ftp.cpp:2647 kioworkers/http/http.cpp:223
+#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:223
 #, kde-format
 msgid ""
 "You need to supply a username and a password for the proxy server listed "
@@ -4402,12 +4402,12 @@ msgstr ""
 "Ви повинні надати ім'я користувача та пароль для сервера проксі, вказаного "
 "нижче, перед тим, як отримати дозвіл на доступ до будь-яких сайтів."
 
-#: kioworkers/ftp/ftp.cpp:2651 kioworkers/http/http.cpp:227
+#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:227
 #, kde-format
 msgid "Proxy:"
 msgstr "Проксі:"
 
-#: kioworkers/ftp/ftp.cpp:2654
+#: kioworkers/ftp/ftp.cpp:2750
 #, kde-format
 msgid "Proxy Authentication Failed."
 msgstr "Помилка розпізнавання на проксі-сервері."
@@ -5392,43 +5392,43 @@ msgstr "Оновлення налаштувань системи"
 msgid "Updating system configuration…"
 msgstr "Оновлення налаштувань системи…"
 
-#: widgets/kdirmodel.cpp:1313
+#: widgets/kdirmodel.cpp:1318
 #, kde-format
 msgctxt "@title:column"
 msgid "Name"
 msgstr "Назва"
 
-#: widgets/kdirmodel.cpp:1315
+#: widgets/kdirmodel.cpp:1320
 #, kde-format
 msgctxt "@title:column"
 msgid "Size"
 msgstr "Розмір"
 
-#: widgets/kdirmodel.cpp:1317
+#: widgets/kdirmodel.cpp:1322
 #, kde-format
 msgctxt "@title:column"
 msgid "Date"
 msgstr "Дата"
 
-#: widgets/kdirmodel.cpp:1319
+#: widgets/kdirmodel.cpp:1324
 #, kde-format
 msgctxt "@title:column"
 msgid "Permissions"
 msgstr "Права доступу"
 
-#: widgets/kdirmodel.cpp:1321
+#: widgets/kdirmodel.cpp:1326
 #, kde-format
 msgctxt "@title:column"
 msgid "Owner"
 msgstr "Власник"
 
-#: widgets/kdirmodel.cpp:1323
+#: widgets/kdirmodel.cpp:1328
 #, kde-format
 msgctxt "@title:column"
 msgid "Group"
 msgstr "Група"
 
-#: widgets/kdirmodel.cpp:1325
+#: widgets/kdirmodel.cpp:1330
 #, kde-format
 msgctxt "@title:column"
 msgid "Type"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 00:57+0000\n"
+"POT-Creation-Date: 2026-12-04 00:57+0000\n"
 "PO-Revision-Date: 2024-12-25 19:37+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -42,7 +42,7 @@ msgstr ""
 "<filename>%1</filename> सञ्चिकायाः स्वामित्वं परिवर्तयितुं न शक्तम्। परिवर्तनं कर्तुं भवतः "
 "सञ्चिकायाः अपर्याप्तप्रवेशः अस्ति ।."
 
-#: core/copyjob.cpp:173 kioworkers/file/file_unix.cpp:697
+#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:697
 #, kde-format
 msgctxt ""
 "The first arg is the path to the symlink that couldn't be created, the "
@@ -54,7 +54,7 @@ msgstr ""
 "\"%1\" इति symlink निर्मातुं न शक्तम् । \n"
 "गन्तव्यसञ्चिकातन्त्रम् (%2) प्रतीकसम्बद्धानि न समर्थयति ।."
 
-#: core/copyjob.cpp:185
+#: core/copyjob.cpp:201
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -68,7 +68,7 @@ msgstr ""
 "प्रतिस्थापनं चित्वा यत्किमपि अमान्यं वर्णं (गन्तव्यपुटनाम्नि) underscore \"_\" इत्यनेन "
 "प्रतिस्थाप्यते ।."
 
-#: core/copyjob.cpp:193
+#: core/copyjob.cpp:209
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -82,28 +82,28 @@ msgstr ""
 "प्रतिस्थापनं चित्वा यत्किमपि अमान्यं वर्णं (गन्तव्यपुटनाम्नि) underscore \"_\" इत्यनेन "
 "प्रतिस्थाप्यते ।."
 
-#: core/copyjob.cpp:1611 core/job_error.cpp:588
+#: core/copyjob.cpp:1649 core/job_error.cpp:588
 #, kde-format
 msgid "Folder Already Exists"
 msgstr "पुटं पूर्वमेव विद्यते"
 
-#: core/copyjob.cpp:1950 core/copyjob.cpp:3143 core/filecopyjob.cpp:394
+#: core/copyjob.cpp:1984 core/copyjob.cpp:3219 core/filecopyjob.cpp:394
 #: core/job_error.cpp:577 widgets/paste.cpp:50
 #, kde-format
 msgid "File Already Exists"
 msgstr "सञ्चिका पूर्वमेव विद्यते"
 
-#: core/copyjob.cpp:1950 core/copyjob.cpp:3143
+#: core/copyjob.cpp:1984 core/copyjob.cpp:3219
 #, kde-format
 msgid "Already Exists as Folder"
 msgstr "पूर्वमेव पुटं इति रूपेण विद्यते"
 
-#: core/copyjob.cpp:2108 kioworkers/trash/kio_trash.cpp:294
+#: core/copyjob.cpp:2142 kioworkers/trash/kio_trash.cpp:294
 #, kde-format
 msgid "Trash"
 msgstr "पुनःप्रयोगस्य कूपः"
 
-#: core/copyjob.cpp:2863
+#: core/copyjob.cpp:2939
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
 msgstr ""
@@ -2228,17 +2228,17 @@ msgstr ""
 msgid "Undocumented Error"
 msgstr "अदस्तावेजित त्रुटि"
 
-#: core/kfileitem.cpp:1564
+#: core/kfileitem.cpp:1576
 #, kde-format
 msgid "(Symbolic Link to %1)"
 msgstr "(%1 इत्यनेन सह प्रतीकात्मकं संबन्धम्)"
 
-#: core/kfileitem.cpp:1566
+#: core/kfileitem.cpp:1578
 #, kde-format
 msgid "(%1, Link to %2)"
 msgstr "(%1, %2 इत्यस्य सम्बन्धितुम्)"
 
-#: core/kfileitem.cpp:1569
+#: core/kfileitem.cpp:1581
 #, kde-format
 msgid " (Points to %1)"
 msgstr " (%1 प्रति सूचयति)"
@@ -2887,49 +2887,49 @@ msgstr ""
 "इति तर्हि एतत् विकल्पं चिनोतु ।<br /><br />यदि एषः विकल्पः न चयनितः तर्हि सर्वेषु "
 "अनुप्रयोगेषु निवेशः उपलब्धः भविष्यति ।</qt>"
 
-#: filewidgets/kfileplacesitem.cpp:221
+#: filewidgets/kfileplacesitem.cpp:222
 #, kde-format
 msgctxt "@item"
 msgid "Places"
 msgstr "स्थानाः"
 
-#: filewidgets/kfileplacesitem.cpp:224
+#: filewidgets/kfileplacesitem.cpp:225
 #, kde-format
 msgctxt "@item"
 msgid "Remote"
 msgstr "दूरस्थ"
 
-#: filewidgets/kfileplacesitem.cpp:227
+#: filewidgets/kfileplacesitem.cpp:228
 #, kde-format
 msgctxt "@item The place group section name for recent dynamic lists"
 msgid "Recent"
 msgstr "सद्यस्क"
 
-#: filewidgets/kfileplacesitem.cpp:230
+#: filewidgets/kfileplacesitem.cpp:231
 #, kde-format
 msgctxt "@item"
 msgid "Search For"
 msgstr "अन्वेष्टुम्"
 
-#: filewidgets/kfileplacesitem.cpp:233
+#: filewidgets/kfileplacesitem.cpp:234
 #, kde-format
 msgctxt "@item"
 msgid "Devices"
 msgstr "यन्त्राणि"
 
-#: filewidgets/kfileplacesitem.cpp:236
+#: filewidgets/kfileplacesitem.cpp:237
 #, kde-format
 msgctxt "@item"
 msgid "Removable Devices"
 msgstr "हटनीयानि यन्त्राणि"
 
-#: filewidgets/kfileplacesitem.cpp:239
+#: filewidgets/kfileplacesitem.cpp:240
 #, kde-format
 msgctxt "@item"
 msgid "Tags"
 msgstr "चिह्नानि"
 
-#: filewidgets/kfileplacesitem.cpp:344
+#: filewidgets/kfileplacesitem.cpp:349
 #, kde-format
 msgctxt "@info:tooltip path (mounted from)"
 msgid "%1 (from %2)"
@@ -4234,27 +4234,27 @@ msgstr ""
 msgid "Malformed batch copy request"
 msgstr ""
 
-#: kioworkers/ftp/ftp.cpp:361
+#: kioworkers/ftp/ftp.cpp:374
 #, kde-format
 msgid "Opening connection to host %1"
 msgstr "निमन्त्रक %1 प्रति संयोजनं उद्घाटयति"
 
-#: kioworkers/ftp/ftp.cpp:376
+#: kioworkers/ftp/ftp.cpp:389
 #, kde-format
 msgid "Connected to host %1"
 msgstr "निमन्त्रक %1 इत्यनेन सह सम्बद्धम्"
 
-#: kioworkers/ftp/ftp.cpp:484
+#: kioworkers/ftp/ftp.cpp:497
 #, kde-format
 msgid "%1 (Error %2)"
 msgstr "%1 (त्रुटि %2)"
 
-#: kioworkers/ftp/ftp.cpp:514
+#: kioworkers/ftp/ftp.cpp:527
 #, kde-format
 msgid "Sending login information"
 msgstr "प्रवेशसूचनाः प्रेषयन्"
 
-#: kioworkers/ftp/ftp.cpp:564
+#: kioworkers/ftp/ftp.cpp:577
 #, kde-format
 msgid ""
 "Message sent:\n"
@@ -4270,32 +4270,32 @@ msgstr ""
 "सर्वरः उत्तरितवान्:\n"
 "%2\n"
 
-#: kioworkers/ftp/ftp.cpp:575 kioworkers/http/http.cpp:199
+#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:199
 #, kde-format
 msgid "You need to supply a username and a password to access this site."
 msgstr "अस्मिन् स्थले प्रवेशार्थं भवद्भिः उपयोक्तृनाम गुप्तशब्दं च आपूर्तिः कर्तव्यः ।."
 
-#: kioworkers/ftp/ftp.cpp:577 kioworkers/http/http.cpp:201
+#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:201
 #, kde-format
 msgid "Site:"
 msgstr "क्षेत्र (Site):"
 
-#: kioworkers/ftp/ftp.cpp:578 kioworkers/ftp/ftp.cpp:2652
+#: kioworkers/ftp/ftp.cpp:591 kioworkers/ftp/ftp.cpp:2748
 #, kde-format
 msgid "<b>%1</b>"
 msgstr "<b>%1</b>"
 
-#: kioworkers/ftp/ftp.cpp:671
+#: kioworkers/ftp/ftp.cpp:684
 #, kde-format
 msgid "Login OK"
 msgstr "प्रवेशः ठीकः अस्ति"
 
-#: kioworkers/ftp/ftp.cpp:699
+#: kioworkers/ftp/ftp.cpp:712
 #, kde-format
 msgid "Could not login to %1."
 msgstr "%1 मध्ये प्रवेशं कर्तुं न शक्तम् ।."
 
-#: kioworkers/ftp/ftp.cpp:1084
+#: kioworkers/ftp/ftp.cpp:1097
 #, kde-format
 msgid ""
 "\n"
@@ -4304,7 +4304,7 @@ msgstr ""
 "\n"
 "वितारकः अवदत् - \"%1\" इति ।"
 
-#: kioworkers/ftp/ftp.cpp:2647 kioworkers/http/http.cpp:223
+#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:223
 #, kde-format
 msgid ""
 "You need to supply a username and a password for the proxy server listed "
@@ -4313,12 +4313,12 @@ msgstr ""
 "भवद्भिः कस्यापि साइट्-प्रवेशस्य अनुमतिः भवितुं पूर्वं अधोलिखितस्य प्रतिनिधि-वितारकस्य कृते "
 "उपयोक्तृनाम गुप्तशब्दं च प्रदातव्यम् ।."
 
-#: kioworkers/ftp/ftp.cpp:2651 kioworkers/http/http.cpp:227
+#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:227
 #, kde-format
 msgid "Proxy:"
 msgstr "प्रतिनिधि:"
 
-#: kioworkers/ftp/ftp.cpp:2654
+#: kioworkers/ftp/ftp.cpp:2750
 #, kde-format
 msgid "Proxy Authentication Failed."
 msgstr "प्रतिनिधिस्य प्रमाणीकरणं विफलम्।."
@@ -5308,43 +5308,43 @@ msgstr "सङ्गणकतन्त्राः विन्यासस्�
 msgid "Updating system configuration…"
 msgstr "सङ्गणकतन्त्राः विन्यासस्य अद्यतनीकरणम्…"
 
-#: widgets/kdirmodel.cpp:1313
+#: widgets/kdirmodel.cpp:1318
 #, kde-format
 msgctxt "@title:column"
 msgid "Name"
 msgstr "नामः"
 
-#: widgets/kdirmodel.cpp:1315
+#: widgets/kdirmodel.cpp:1320
 #, kde-format
 msgctxt "@title:column"
 msgid "Size"
 msgstr "आकृति"
 
-#: widgets/kdirmodel.cpp:1317
+#: widgets/kdirmodel.cpp:1322
 #, kde-format
 msgctxt "@title:column"
 msgid "Date"
 msgstr "तिथि"
 
-#: widgets/kdirmodel.cpp:1319
+#: widgets/kdirmodel.cpp:1324
 #, kde-format
 msgctxt "@title:column"
 msgid "Permissions"
 msgstr "अनुज्ञाः"
 
-#: widgets/kdirmodel.cpp:1321
+#: widgets/kdirmodel.cpp:1326
 #, kde-format
 msgctxt "@title:column"
 msgid "Owner"
 msgstr "स्वामी"
 
-#: widgets/kdirmodel.cpp:1323
+#: widgets/kdirmodel.cpp:1328
 #, kde-format
 msgctxt "@title:column"
 msgid "Group"
 msgstr "समूहम्"
 
-#: widgets/kdirmodel.cpp:1325
+#: widgets/kdirmodel.cpp:1330
 #, kde-format
 msgctxt "@title:column"
 msgid "Type"

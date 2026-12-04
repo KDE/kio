@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 00:57+0000\n"
+"POT-Creation-Date: 2026-12-04 00:57+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -45,7 +45,7 @@ msgid ""
 msgstr ""
 "无法修改文件 <filename>%1</filename> 的所有者。您没有足够的权限执行此操作。"
 
-#: core/copyjob.cpp:173 kioworkers/file/file_unix.cpp:697
+#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:697
 #, kde-format
 msgctxt ""
 "The first arg is the path to the symlink that couldn't be created, the "
@@ -57,7 +57,7 @@ msgstr ""
 "无法创建符号链接“%1”。\n"
 "目标文件系统 (%2) 不支持符号链接。"
 
-#: core/copyjob.cpp:185
+#: core/copyjob.cpp:201
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -70,7 +70,7 @@ msgstr ""
 "目标文件系统 (%2) 不允许文件夹名称包含以下字符：%3\n"
 "选择“替换”将把目标文件夹名称中的所有无效字符替换为下划线“_”。"
 
-#: core/copyjob.cpp:193
+#: core/copyjob.cpp:209
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -83,28 +83,28 @@ msgstr ""
 "目标文件系统 (%2) 不允许文件名称包含以下字符：%3\n"
 "选择“替换”将把目标文件名称中的所有无效字符替换为下划线“_”。"
 
-#: core/copyjob.cpp:1611 core/job_error.cpp:588
+#: core/copyjob.cpp:1649 core/job_error.cpp:588
 #, kde-format
 msgid "Folder Already Exists"
 msgstr "文件夹已存在"
 
-#: core/copyjob.cpp:1950 core/copyjob.cpp:3143 core/filecopyjob.cpp:394
+#: core/copyjob.cpp:1984 core/copyjob.cpp:3219 core/filecopyjob.cpp:394
 #: core/job_error.cpp:577 widgets/paste.cpp:50
 #, kde-format
 msgid "File Already Exists"
 msgstr "文件已存在"
 
-#: core/copyjob.cpp:1950 core/copyjob.cpp:3143
+#: core/copyjob.cpp:1984 core/copyjob.cpp:3219
 #, kde-format
 msgid "Already Exists as Folder"
 msgstr "已存在同名文件夹"
 
-#: core/copyjob.cpp:2108 kioworkers/trash/kio_trash.cpp:294
+#: core/copyjob.cpp:2142 kioworkers/trash/kio_trash.cpp:294
 #, kde-format
 msgid "Trash"
 msgstr "回收站"
 
-#: core/copyjob.cpp:2863
+#: core/copyjob.cpp:2939
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
 msgstr "%1 在复制后已被更改，所以它没有被删除。"
@@ -2155,17 +2155,17 @@ msgstr "请将目标驱动器重新格式化为支持此大小文件的文件系
 msgid "Undocumented Error"
 msgstr "程序文档中没有提及的错误"
 
-#: core/kfileitem.cpp:1564
+#: core/kfileitem.cpp:1576
 #, kde-format
 msgid "(Symbolic Link to %1)"
 msgstr "(指向 %1 的符号链接)"
 
-#: core/kfileitem.cpp:1566
+#: core/kfileitem.cpp:1578
 #, kde-format
 msgid "(%1, Link to %2)"
 msgstr "(%1，链接到 %2)"
 
-#: core/kfileitem.cpp:1569
+#: core/kfileitem.cpp:1581
 #, kde-format
 msgid " (Points to %1)"
 msgstr " (指向 %1)"
@@ -2805,49 +2805,49 @@ msgstr ""
 "<qt>如果您希望此项仅在当前应用程序 (%1) 中显示，请勾选此项。<br /><br />如果"
 "不勾选此项，它将在所有应用程序中显示。</qt>"
 
-#: filewidgets/kfileplacesitem.cpp:221
+#: filewidgets/kfileplacesitem.cpp:222
 #, kde-format
 msgctxt "@item"
 msgid "Places"
 msgstr "常用位置"
 
-#: filewidgets/kfileplacesitem.cpp:224
+#: filewidgets/kfileplacesitem.cpp:225
 #, kde-format
 msgctxt "@item"
 msgid "Remote"
 msgstr "远程位置"
 
-#: filewidgets/kfileplacesitem.cpp:227
+#: filewidgets/kfileplacesitem.cpp:228
 #, kde-format
 msgctxt "@item The place group section name for recent dynamic lists"
 msgid "Recent"
 msgstr "最近使用"
 
-#: filewidgets/kfileplacesitem.cpp:230
+#: filewidgets/kfileplacesitem.cpp:231
 #, kde-format
 msgctxt "@item"
 msgid "Search For"
 msgstr "搜索文件"
 
-#: filewidgets/kfileplacesitem.cpp:233
+#: filewidgets/kfileplacesitem.cpp:234
 #, kde-format
 msgctxt "@item"
 msgid "Devices"
 msgstr "存储设备"
 
-#: filewidgets/kfileplacesitem.cpp:236
+#: filewidgets/kfileplacesitem.cpp:237
 #, kde-format
 msgctxt "@item"
 msgid "Removable Devices"
 msgstr "可移动设备"
 
-#: filewidgets/kfileplacesitem.cpp:239
+#: filewidgets/kfileplacesitem.cpp:240
 #, kde-format
 msgctxt "@item"
 msgid "Tags"
 msgstr "标签"
 
-#: filewidgets/kfileplacesitem.cpp:344
+#: filewidgets/kfileplacesitem.cpp:349
 #, kde-format
 msgctxt "@info:tooltip path (mounted from)"
 msgid "%1 (from %2)"
@@ -4101,27 +4101,27 @@ msgstr "正在写入复制的数据到设备..."
 msgid "Malformed batch copy request"
 msgstr "格式错误的批量复制请求"
 
-#: kioworkers/ftp/ftp.cpp:361
+#: kioworkers/ftp/ftp.cpp:374
 #, kde-format
 msgid "Opening connection to host %1"
 msgstr "正在打开与主机 %1 的连接"
 
-#: kioworkers/ftp/ftp.cpp:376
+#: kioworkers/ftp/ftp.cpp:389
 #, kde-format
 msgid "Connected to host %1"
 msgstr "已连接到主机 %1"
 
-#: kioworkers/ftp/ftp.cpp:484
+#: kioworkers/ftp/ftp.cpp:497
 #, kde-format
 msgid "%1 (Error %2)"
 msgstr "%1 (错误 %2)"
 
-#: kioworkers/ftp/ftp.cpp:514
+#: kioworkers/ftp/ftp.cpp:527
 #, kde-format
 msgid "Sending login information"
 msgstr "正在发送登录信息"
 
-#: kioworkers/ftp/ftp.cpp:564
+#: kioworkers/ftp/ftp.cpp:577
 #, kde-format
 msgid ""
 "Message sent:\n"
@@ -4138,32 +4138,32 @@ msgstr ""
 "%2\n"
 "\n"
 
-#: kioworkers/ftp/ftp.cpp:575 kioworkers/http/http.cpp:199
+#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:199
 #, kde-format
 msgid "You need to supply a username and a password to access this site."
 msgstr "您需要提供用户名和密码来访问此网站。"
 
-#: kioworkers/ftp/ftp.cpp:577 kioworkers/http/http.cpp:201
+#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:201
 #, kde-format
 msgid "Site:"
 msgstr "网站："
 
-#: kioworkers/ftp/ftp.cpp:578 kioworkers/ftp/ftp.cpp:2652
+#: kioworkers/ftp/ftp.cpp:591 kioworkers/ftp/ftp.cpp:2748
 #, kde-format
 msgid "<b>%1</b>"
 msgstr "<b>%1</b>"
 
-#: kioworkers/ftp/ftp.cpp:671
+#: kioworkers/ftp/ftp.cpp:684
 #, kde-format
 msgid "Login OK"
 msgstr "登录成功"
 
-#: kioworkers/ftp/ftp.cpp:699
+#: kioworkers/ftp/ftp.cpp:712
 #, kde-format
 msgid "Could not login to %1."
 msgstr "无法登录到 %1。"
 
-#: kioworkers/ftp/ftp.cpp:1084
+#: kioworkers/ftp/ftp.cpp:1097
 #, kde-format
 msgid ""
 "\n"
@@ -4172,19 +4172,19 @@ msgstr ""
 "\n"
 "服务器消息：“%1”"
 
-#: kioworkers/ftp/ftp.cpp:2647 kioworkers/http/http.cpp:223
+#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:223
 #, kde-format
 msgid ""
 "You need to supply a username and a password for the proxy server listed "
 "below before you are allowed to access any sites."
 msgstr "您需要为下面列出的代理服务器提供用户名和密码才能够访问网站。"
 
-#: kioworkers/ftp/ftp.cpp:2651 kioworkers/http/http.cpp:227
+#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:227
 #, kde-format
 msgid "Proxy:"
 msgstr "代理服务器："
 
-#: kioworkers/ftp/ftp.cpp:2654
+#: kioworkers/ftp/ftp.cpp:2750
 #, kde-format
 msgid "Proxy Authentication Failed."
 msgstr "代理服务器身份验证失败。"
@@ -5141,43 +5141,43 @@ msgstr "正在更新系统配置"
 msgid "Updating system configuration…"
 msgstr "正在更新系统配置…"
 
-#: widgets/kdirmodel.cpp:1313
+#: widgets/kdirmodel.cpp:1318
 #, kde-format
 msgctxt "@title:column"
 msgid "Name"
 msgstr "名称"
 
-#: widgets/kdirmodel.cpp:1315
+#: widgets/kdirmodel.cpp:1320
 #, kde-format
 msgctxt "@title:column"
 msgid "Size"
 msgstr "大小"
 
-#: widgets/kdirmodel.cpp:1317
+#: widgets/kdirmodel.cpp:1322
 #, kde-format
 msgctxt "@title:column"
 msgid "Date"
 msgstr "日期"
 
-#: widgets/kdirmodel.cpp:1319
+#: widgets/kdirmodel.cpp:1324
 #, kde-format
 msgctxt "@title:column"
 msgid "Permissions"
 msgstr "权限"
 
-#: widgets/kdirmodel.cpp:1321
+#: widgets/kdirmodel.cpp:1326
 #, kde-format
 msgctxt "@title:column"
 msgid "Owner"
 msgstr "所有者"
 
-#: widgets/kdirmodel.cpp:1323
+#: widgets/kdirmodel.cpp:1328
 #, kde-format
 msgctxt "@title:column"
 msgid "Group"
 msgstr "所有组"
 
-#: widgets/kdirmodel.cpp:1325
+#: widgets/kdirmodel.cpp:1330
 #, kde-format
 msgctxt "@title:column"
 msgid "Type"
