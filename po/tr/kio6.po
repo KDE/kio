@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 00:57+0000\n"
-"PO-Revision-Date: 2026-11-26 16:58+0300\n"
+"PO-Revision-Date: 2026-12-05 20:51+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -149,7 +149,7 @@ msgstr "“%1” programında yürütme izinleri eksik."
 #: core/desktopexecparser.cpp:379
 #, kde-format
 msgid "Syntax error in command %1 coming from %2"
-msgstr "%2 konumundan gelen %1 komutunda sözdizim hatası"
+msgstr "%2 konumundan gelen %1 komutunda söz dizimi hatası"
 
 #: core/desktopexecparser.cpp:450
 #, kde-format
@@ -164,7 +164,7 @@ msgstr "%2 çalıştırılmaya çalışılırken %1 uçbirimi bulunamadı"
 #: core/desktopexecparser.cpp:541
 #, kde-format
 msgid "Syntax error in command %1 while trying to run %2"
-msgstr "%2 çalıştırılmaya çalışılırken %1 komutunda sözdizim hatası"
+msgstr "%2 çalıştırılmaya çalışılırken %1 komutunda söz dizimi hatası"
 
 #: core/fusemountjob.cpp:131
 #, kde-format

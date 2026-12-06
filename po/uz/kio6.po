@@ -32,7 +32,7 @@ msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 #: core/chmodjob.cpp:197
 #, kde-format
 msgid "Could not modify the ownership of file %1"
-msgstr "%1 faylining egaligini özgartirib bölmadi"
+msgstr "%1 faylining egasini özgartirib bölmadi"
 
 #: core/chmodjob.cpp:231
 #, kde-kuit-format
@@ -140,7 +140,7 @@ msgstr "%2 dan kelgan %1 buyruğida sintaksis xatosi"
 #: core/desktopexecparser.cpp:450
 #, kde-format
 msgid "Mounting the network location was interrupted."
-msgstr ""
+msgstr "Tarmoq manzilini ulaş uzilib qoldi."
 
 #: core/desktopexecparser.cpp:524
 #, kde-format
@@ -155,13 +155,15 @@ msgstr "%2 ni işga tuşirişga urinayotganda %1 buyruğida sintaksis xatosi"
 #: core/fusemountjob.cpp:131
 #, kde-format
 msgid "Accessing %1 through a local path is not supported on this system."
-msgstr ""
+msgstr "%1 ga mahalliy yöl orqali kiriş uşbu tizimda qöllab-quvvatlanmaydi."
 
 #: core/fusemountjob.cpp:153
 #, kde-format
 msgid ""
 "Accessing %1 through a local path requires kio-fuse, which is not available."
 msgstr ""
+"%1 ga mahalliy yöl orqali kiriş uçun kio-fuse talab qilinadi, ammo u mavjud "
+"emas."
 
 #: core/global.cpp:79
 #, kde-format
@@ -379,7 +381,7 @@ msgstr "Xost nomi körsatilmagan."
 #: core/job_error.cpp:77
 #, kde-format
 msgid "Unknown host %1"
-msgstr "Nomalum xost: %1"
+msgstr "Nomaʼlum xost: %1"
 
 #: core/job_error.cpp:80
 #, kde-format
@@ -505,7 +507,7 @@ msgstr "%1 jildini olib taşlab bölmadi."
 #: core/job_error.cpp:146
 #, kde-format
 msgid "Could not resume file %1."
-msgstr "%1 faylini davom ettirib bölmadi."
+msgstr "%1 fayli uzatişini davom ettirib bölmadi."
 
 #: core/job_error.cpp:149
 #, kde-format
@@ -520,7 +522,7 @@ msgstr "%1 uçun ruxsatlarni özgartirib bölmadi."
 #: core/job_error.cpp:155
 #, kde-format
 msgid "Could not change ownership for %1."
-msgstr "%1 uçun egalikni özgartirib bölmadi."
+msgstr "%1 ning egasini özgartirib bölmadi."
 
 #: core/job_error.cpp:158
 #, kde-format
@@ -547,7 +549,7 @@ msgid ""
 "Unknown proxy host\n"
 "%1"
 msgstr ""
-"Nomalum proksi xost\n"
+"Nomaʼlum proksi xost\n"
 "%1"
 
 #: core/job_error.cpp:170
@@ -589,7 +591,7 @@ msgid ""
 "Unknown error\n"
 "%1"
 msgstr ""
-"Nomalum xato\n"
+"Nomaʼlum xato\n"
 "%1"
 
 #: core/job_error.cpp:188
@@ -598,7 +600,7 @@ msgid ""
 "Unknown interrupt\n"
 "%1"
 msgstr ""
-"Nomalum uziliş\n"
+"Nomaʼlum uziliş\n"
 "%1"
 
 #: core/job_error.cpp:199
@@ -616,7 +618,7 @@ msgid ""
 "Could not delete partial file %1.\n"
 "Please check permissions."
 msgstr ""
-"Qisman %1 faylini öçirib bölmadi.\n"
+"Qisman yozilgan %1 faylini öçirib bölmadi.\n"
 "Iltimos, ruxsatlarni tekşiring."
 
 #: core/job_error.cpp:205
@@ -634,7 +636,7 @@ msgid ""
 "Could not rename partial file %1.\n"
 "Please check permissions."
 msgstr ""
-"Qisman %1 faylini qayta nomlab bölmadi.\n"
+"Qisman yozilgan %1 faylini qayta nomlab bölmadi.\n"
 "Iltimos, ruxsatlarni tekşiring."
 
 #: core/job_error.cpp:211
@@ -683,7 +685,8 @@ msgstr "POST da çeklangan portga kiriş rad etildi."
 #, kde-format
 msgid ""
 "The required content size information was not provided for a POST operation."
-msgstr "POST amali uçun talab qilingan tarkib ölçami malumoti taqdim etilmadi."
+msgstr ""
+"POST amali uçun talab qilingan tarkib ölçami maʼlumoti taqdim etilmadi."
 
 #: core/job_error.cpp:240
 #, kde-format
@@ -698,12 +701,12 @@ msgstr "Jildni öz içiga köçirib bölmaydi"
 #: core/job_error.cpp:246
 #, kde-format
 msgid "Communication with the local password server failed"
-msgstr "Mahalliy parol serveri bilan aloqa uzildi"
+msgstr "Mahalliy parol serveri bilan aloqa qilib bölmadi"
 
 #: core/job_error.cpp:249
 #, kde-format
 msgid "Unable to create KIO worker. %1"
-msgstr "KIO işçi yaratib bölmadi. %1"
+msgstr "KIO işçisini yaratib bölmadi. %1"
 
 #: core/job_error.cpp:253
 #, kde-kuit-format
@@ -743,7 +746,7 @@ msgid ""
 "%2\n"
 "Please send a full bug report at https://bugs.kde.org."
 msgstr ""
-"Nomalum xato kodi %1\n"
+"Nomaʼlum xato kodi %1\n"
 "%2\n"
 "Iltimos, https://bugs.kde.org manziliga töliq xato hisobotini yuboring."
 
@@ -751,7 +754,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info url"
 msgid "(unknown)"
-msgstr "(nomalum)"
+msgstr "(nomaʼlum)"
 
 #: core/job_error.cpp:304
 #, kde-format
@@ -787,7 +790,7 @@ msgstr "<li>Sana va vaqt: %1</li>"
 #: core/job_error.cpp:314
 #, kde-format
 msgid "<li>Additional information: %1</li>"
-msgstr "<li>Qöşimça malumot: %1</li>"
+msgstr "<li>Qöşimça maʼlumot: %1</li>"
 
 #: core/job_error.cpp:316
 #, kde-format
@@ -803,7 +806,7 @@ msgstr "<b>Ehtimoliy yeçimlar</b>:"
 #, kde-format
 msgctxt "@info protocol"
 msgid "(unknown)"
-msgstr "(nomalum)"
+msgstr "(nomaʼlum)"
 
 #: core/job_error.cpp:377
 #, kde-format
@@ -811,13 +814,13 @@ msgid ""
 "Contact your appropriate computer support system, whether the system "
 "administrator, or technical support group for further assistance."
 msgstr ""
-"Qöşimça yordam oliş uçun tegişli kompyuter yordam xizmatiga, tizim mamuriga "
+"Qöşimça yordam oliş uçun tegişli kompyuter yordam xizmatiga, tizim maʼmuriga "
 "yoki texnik yordam guruhiga murojaat qiling."
 
 #: core/job_error.cpp:381
 #, kde-format
 msgid "Contact the administrator of the server for further assistance."
-msgstr "Qöşimça yordam oliş uçun server mamuriga murojaat qiling."
+msgstr "Qöşimça yordam oliş uçun server maʼmuriga murojaat qiling."
 
 #: core/job_error.cpp:384
 #, kde-format
@@ -853,7 +856,7 @@ msgstr ""
 #: core/job_error.cpp:395
 #, kde-format
 msgid "Although unlikely, a hardware error may have occurred."
-msgstr "Ehtimoliy bölmasa-da, apparat xatosi yuz bergan bölişi mumkin."
+msgstr "Apparat xatosi yuz bergan bölişi mumkin, lekin buning ehtimoli kam."
 
 #: core/job_error.cpp:397
 #, kde-format
@@ -875,7 +878,7 @@ msgid ""
 "Update your software to the latest version. Your distribution should provide "
 "tools to update your software."
 msgstr ""
-"Dasturiy taminotingizni eng sönggi versiyaga yangilang. Distributivingiz "
+"Dasturiy taʼminotingizni eng sönggi versiyaga yangilang. Distributivingiz "
 "dasturlarni yangilaş vositalarini taqdim etişi kerak."
 
 #: core/job_error.cpp:405
@@ -890,7 +893,7 @@ msgid ""
 "in your bug report, along with as many other details as you think might help."
 msgstr ""
 "Agar boşqa barça çoralar yordam bermasa, sifatli xato hisoboti yuboriş "
-"orqali KDE jamoasiga yoki uşbu dasturning uçinçi tomon taminotçisiga yordam "
+"orqali KDE jamoasiga yoki uşbu dasturning uçinçi tomon taʼminotçisiga yordam "
 "berişni öylab köring. Agar dastur uçinçi tomon tomonidan taqdim etilgan "
 "bölsa, bevosita ularga murojaat qiling. Aks holda, avval <a href=\"https://"
 "bugs.kde.org/\">KDE xato xabarlari veb-saytidan</a> qidirib, xuddi şu xato "
@@ -930,7 +933,7 @@ msgstr "Hozir yoki keyinroq qayta urinib köring."
 #: core/job_error.cpp:425
 #, kde-format
 msgid "A protocol error or incompatibility may have occurred."
-msgstr "Protokol xatosi yoki nomutanosiblik yuz bergan bölişi mumkin."
+msgstr "Protokol xatosi yoki mos kelmaslik yuz bergan bölişi mumkin."
 
 #: core/job_error.cpp:426
 #, kde-format
@@ -983,7 +986,7 @@ msgid ""
 "requested, because access with permission to write could not be obtained."
 msgstr ""
 "Bu <strong>%1</strong> fayliga söralganidek yozib bölmaganini anglatadi, "
-"çunki yoziş ruxsati bilan kiriş olinmadi."
+"çunki yoziş uçun ruxsat olinmadi."
 
 #: core/job_error.cpp:460
 #, kde-format
@@ -1002,8 +1005,9 @@ msgid ""
 "strong> protocol could not be found or started. This is usually due to "
 "technical reasons."
 msgstr ""
-"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taminlovçi dastur "
-"topilmadi yoki işga tuşirilmadi. Bu odatda texnik sabablarga köra yuz beradi."
+"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi "
+"dastur topilmadi yoki işga tuşirilmadi. Bu odatda texnik sabablarga köra yuz "
+"beradi."
 
 #: core/job_error.cpp:468
 #, kde-format
@@ -1012,7 +1016,7 @@ msgid ""
 "been updated with your last update of KDE. This can cause the program to be "
 "incompatible with the current version and thus not start."
 msgstr ""
-"Uşbu protokol bilan moslikni taminlovçi dastur sönggi KDE yangilanişingizda "
+"Uşbu protokol bilan moslikni taʼminlovçi dastur sönggi KDE yangilanişingizda "
 "yangilanmagan bölişi mumkin. Bu dasturning joriy versiya bilan mos "
 "kelmasligiga va işga tuşmasligiga olib kelişi mumkin."
 
@@ -1027,8 +1031,8 @@ msgid ""
 "The program on your computer which provides access to the <strong>%1</"
 "strong> protocol has reported an internal error."
 msgstr ""
-"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taminlovçi dastur "
-"içki xato haqida xabar berdi."
+"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi "
+"dastur içki xato haqida xabar berdi."
 
 #: core/job_error.cpp:487
 #, kde-format
@@ -1084,7 +1088,7 @@ msgid ""
 "\"KIO worker\") which supports this protocol. Places to search include <a "
 "href=\"https://store.kde.org/\">https://store.kde.org</a>."
 msgstr ""
-"Uşbu protokolni qöllab-quvvatlaydigan dasturiy plagin (\"KIO işçi\" deb "
+"Uşbu protokolni qöllab-quvvatlaydigan dasturiy plagin (\"KIO işçisi\" deb "
 "ataladi) uçun Internetdan qidiruv amalga oşirişingiz mumkin. Qidiriş mumkin "
 "bölgan joylarga <a href=\"https://store.kde.org/\">https://store.kde.org</a> "
 "kiradi."
@@ -1106,7 +1110,7 @@ msgid ""
 "strong>ocator (URL) that you entered did not refer to a specific resource."
 msgstr ""
 "Siz kiritgan <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
-"strong>ocator (URL) malum bir resursga işora qilmaydi."
+"strong>ocator (URL) muayyan bir resursga işora qilmaydi."
 
 #: core/job_error.cpp:524
 #, kde-format
@@ -1142,8 +1146,8 @@ msgid ""
 "information should give you more information than is available to the KDE "
 "input/output architecture."
 msgstr ""
-"Uşbu xato KDE dasturiga juda boğliq. Qöşimça malumotlar sizga KDE kiritiş/"
-"çiqariş arxitekturasida mavjud bölganidan köproq malumot berişi kerak."
+"Uşbu xato KDE dasturiga juda boğliq. Qöşimça maʼlumotlar sizga KDE kiritiş/"
+"çiqariş arxitekturasida mavjud bölganidan köproq maʼlumot berişi kerak."
 
 #: core/job_error.cpp:542
 #, kde-format
@@ -1246,7 +1250,7 @@ msgstr "Yangi jild uçun muqobil nom tanlang."
 #: core/job_error.cpp:599
 #, kde-format
 msgid "Unknown Host"
-msgstr "Nomalum xost"
+msgstr "Nomaʼlum xost"
 
 #: core/job_error.cpp:601
 #, kde-format
@@ -1254,7 +1258,7 @@ msgid ""
 "An unknown host error indicates that the server with the requested name, "
 "<strong>%1</strong>, could not be located on the Internet."
 msgstr ""
-"Nomalum xost xatosi söralgan <strong>%1</strong> nomli serverni Internetda "
+"Nomaʼlum xost xatosi söralgan <strong>%1</strong> nomli serverni Internetda "
 "topib bölmaganligini bildiradi."
 
 #: core/job_error.cpp:606
@@ -1279,7 +1283,7 @@ msgstr "Körsatilgan <strong>%1</strong> resursiga kiriş rad etildi."
 #, kde-format
 msgid "You may have supplied incorrect authentication details or none at all."
 msgstr ""
-"Siz notöğri autentifikatsiya malumotlarini kiritgan bölişingiz yoki umuman "
+"Siz notöğri autentifikatsiya maʼlumotlarini kiritgan bölişingiz yoki umuman "
 "kiritmagan bölişingiz mumkin."
 
 #: core/job_error.cpp:623 core/job_error.cpp:899
@@ -1293,7 +1297,7 @@ msgid ""
 "Retry the request and ensure your authentication details are entered "
 "correctly."
 msgstr ""
-"Sörovni qayta urinib köring va autentifikatsiya malumotlaringiz töğri "
+"Sörovni qayta yuboring va autentifikatsiya maʼlumotlaringiz töğri "
 "kiritilganligiga işonç hosil qiling."
 
 #: core/job_error.cpp:635
@@ -1326,7 +1330,7 @@ msgstr ""
 #: core/job_error.cpp:655
 #, kde-format
 msgid "Folder Listing Unavailable"
-msgstr "Jild röyxati mavjud emas"
+msgstr "Jild tarkibi röyxati mavjud emas"
 
 #: core/job_error.cpp:656
 #, kde-format
@@ -1358,7 +1362,8 @@ msgid ""
 msgstr ""
 "UNIX muhitlarida odatda fayl yoki jildni alohida nom va/yoki manzilga boğlaş "
 "mumkin. KDE çeksiz siklga olib keladigan havola yoki havolalar ketma-"
-"ketligini aniqladi — yani fayl (ehtimol bilvosita yöl bilan) öziga boğlangan."
+"ketligini aniqladi — yaʼni fayl (ehtimol bilvosita yöl bilan) öziga "
+"boğlangan."
 
 #: core/job_error.cpp:673 core/job_error.cpp:699
 #, kde-format
@@ -1382,7 +1387,7 @@ msgstr "Sörov bekor qilinganligi sababli yakunlanmadi."
 #: core/job_error.cpp:687 core/job_error.cpp:942 core/job_error.cpp:1076
 #, kde-format
 msgid "Retry the request."
-msgstr "Sörovni qayta urinib köring."
+msgstr "Sörovni qayta yuboring."
 
 #: core/job_error.cpp:691
 #, kde-format
@@ -1399,7 +1404,7 @@ msgid ""
 msgstr ""
 "UNIX muhitlarida odatda fayl yoki jildni alohida nom va/yoki manzilga boğlaş "
 "mumkin. Söralgan nusxalaş amali davomida KDE çeksiz siklga olib keladigan "
-"havola yoki havolalar ketma-ketligini aniqladi — yani fayl (ehtimol "
+"havola yoki havolalar ketma-ketligini aniqladi — yaʼni fayl (ehtimol "
 "bilvosita yöl bilan) öziga boğlangan."
 
 #: core/job_error.cpp:705
@@ -1477,7 +1482,7 @@ msgstr ""
 #: core/job_error.cpp:737
 #, kde-format
 msgid "Connection to Server Closed Unexpectedly"
-msgstr "Serverga ulaniş kutilmaganda yopildi"
+msgstr "Server bilan aloqa kutilmaganda uzildi"
 
 #: core/job_error.cpp:739
 #, kde-format
@@ -1515,7 +1520,7 @@ msgid ""
 "accessing the specific resource, <strong>%1%2</strong>."
 msgstr ""
 "Siz kiritgan <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
-"strong>ocator (URL) malum bir <strong>%1%2</strong> resursiga kirişning "
+"strong>ocator (URL) muayyan bir <strong>%1%2</strong> resursiga kirişning "
 "töğri mexanizmiga işora qilmaydi."
 
 #: core/job_error.cpp:761
@@ -1558,7 +1563,7 @@ msgid ""
 "peripheral/portable device, the device may not be correctly connected."
 msgstr ""
 "Qurilma tayyor bölmasligi mumkin, masalan, olinadigan taşuvçi qurilmasida "
-"disk yöq (yani CD-diskovodda CD-ROM yöq) yoki periferik/koçma qurilma töğri "
+"disk yöq (yaʼni CD-diskovodda CD-ROM yöq) yoki periferik/köçma qurilma töğri "
 "ulanmagan bölişi mumkin."
 
 #: core/job_error.cpp:781
@@ -1569,8 +1574,8 @@ msgid ""
 "device."
 msgstr ""
 "Qurilmani işga tayyorlaş (\"ulaş\") uçun ruxsatlaringiz bölmasligi mumkin. "
-"UNIX tizimlarida qurilmani işga tayyorlaş uçun köpinça tizim mamuri "
-"imtiyozlari talab qilinadi."
+"UNIX tizimlarida qurilmani işga tayyorlaş uçun köpinça tizim maʼmuri "
+"huquqlari talab qilinadi."
 
 #: core/job_error.cpp:786
 #, kde-format
@@ -1578,7 +1583,7 @@ msgid ""
 "Check that the device is ready; removable drives must contain media, and "
 "portable devices must be connected and powered on.; and try again."
 msgstr ""
-"Qurilma tayyorligini tekşiring; olinadigan disklarda taşuvçi bölişi, koçma "
+"Qurilma tayyorligini tekşiring; olinadigan disklarda taşuvçi bölişi, köçma "
 "qurilmalar esa ulangan va yoqilgan bölişi kerak; söng qayta urinib köring."
 
 #: core/job_error.cpp:793
@@ -1607,9 +1612,9 @@ msgid ""
 "user. Even such things as having an open browser window on a location on "
 "this device may cause the device to remain in use."
 msgstr ""
-"Qurilma band bölişi mumkin, yani u hali ham boşqa ilova yoki foydalanuvçi "
-"tomonidan işlatilmoqda. Hatto uşbu qurilmadagi manzilda oçiq brauzer "
-"oynasining bölişi ham qurilmaning band qolişiga sabab bölişi mumkin."
+"Qurilma band bölişi mumkin, yaʼni u hali ham boşqa ilova yoki foydalanuvçi "
+"tomonidan işlatilmoqda. Hatto brauzer oynasida qurilmadagi biror manzilning "
+"oçiq bölişi ham qurilmaning band qolişiga sabab bölişi mumkin."
 
 #: core/job_error.cpp:805
 #, kde-format
@@ -1619,8 +1624,8 @@ msgid ""
 "uninitialize a device."
 msgstr ""
 "Qurilmani işdan çiqariş (\"uziş\") uçun ruxsatlaringiz bölmasligi mumkin. "
-"UNIX tizimlarida qurilmani işdan çiqariş uçun köpinça tizim mamuri "
-"imtiyozlari talab qilinadi."
+"UNIX tizimlarida qurilmani işdan çiqariş uçun köpinça tizim maʼmuri "
+"huquqlari talab qilinadi."
 
 #: core/job_error.cpp:810
 #, kde-format
@@ -1731,7 +1736,7 @@ msgstr "Resurs holatini aniqlab bölmadi"
 #: core/job_error.cpp:910
 #, kde-format
 msgid "Could Not Stat Resource"
-msgstr "Resurs holatini olib bölmadi"
+msgstr "Resurs holati haqida maʼlumot olib bölmadi"
 
 #: core/job_error.cpp:912
 #, kde-format
@@ -1740,7 +1745,7 @@ msgid ""
 "%1</strong>, such as the resource name, type, size, etc., was unsuccessful."
 msgstr ""
 "<strong>%1</strong> resursining holati, masalan, resurs nomi, turi, ölçami "
-"va hokazolar haqida malumot oliş urinişi muvaffaqiyatsiz tugadi."
+"va hokazolar haqida maʼlumot oliş urinişi muvaffaqiyatsiz tugadi."
 
 #: core/job_error.cpp:917
 #, kde-format
@@ -1806,7 +1811,7 @@ msgstr ""
 #: core/job_error.cpp:962
 #, kde-format
 msgid "Could Not Resume File Transfer"
-msgstr "Fayl uzatişni davom ettirib bölmadi"
+msgstr "Faylni uzatişni davom ettirib bölmadi"
 
 #: core/job_error.cpp:964
 #, kde-format
@@ -1814,14 +1819,15 @@ msgid ""
 "The specified request asked that the transfer of file <strong>%1</strong> be "
 "resumed at a certain point of the transfer. This was not possible."
 msgstr ""
-"Körsatilgan sörovda <strong>%1</strong> faylini uzatişni malum bir nuqtadan "
+"Körsatilgan sörovda <strong>%1</strong> faylini uzatişni muayyan nuqtadan "
 "davom ettiriş söralgan edi. Buning imkoni bölmadi."
 
 #: core/job_error.cpp:969
 #, kde-format
 msgid "The protocol, or the server, may not support file resuming."
 msgstr ""
-"Protokol yoki server faylni davom ettirişni qöllab-quvvatlamasligi mumkin."
+"Protokol yoki server fayl uzatişni davom ettirişni qöllab-quvvatlamasligi "
+"mumkin."
 
 #: core/job_error.cpp:972
 #, kde-format
@@ -1857,7 +1863,7 @@ msgstr ""
 #: core/job_error.cpp:1000
 #, kde-format
 msgid "Could Not Change Ownership of Resource"
-msgstr "Resurs egaligini özgartirib bölmadi"
+msgstr "Resurs egasini özgartirib bölmadi"
 
 #: core/job_error.cpp:1002
 #, kde-format
@@ -1865,7 +1871,7 @@ msgid ""
 "An attempt to change the ownership of the specified resource <strong>%1</"
 "strong> failed."
 msgstr ""
-"Körsatilgan <strong>%1</strong> resursining egaligini özgartiriş urinişi "
+"Körsatilgan <strong>%1</strong> resursining egasini özgartiriş urinişi "
 "muvaffaqiyatsiz tugadi."
 
 #: core/job_error.cpp:1010
@@ -1891,8 +1897,8 @@ msgid ""
 "The program on your computer which provides access to the <strong>%1</"
 "strong> protocol has unexpectedly terminated."
 msgstr ""
-"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taminlovçi dastur "
-"kutilmaganda töxtadi."
+"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi "
+"dastur kutilmaganda töxtadi."
 
 #: core/job_error.cpp:1030
 #, kde-format
@@ -1905,13 +1911,13 @@ msgid ""
 "The program on your computer which provides access to the <strong>%1</"
 "strong> protocol could not obtain the memory required to continue."
 msgstr ""
-"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taminlovçi dastur "
-"davom etiş uçun zarur bölgan xotirani ola olmadi."
+"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi "
+"dastur davom etiş uçun zarur bölgan xotirani ola olmadi."
 
 #: core/job_error.cpp:1041
 #, kde-format
 msgid "Unknown Proxy Host"
-msgstr "Nomalum proksi xost"
+msgstr "Nomaʼlum proksi xost"
 
 #: core/job_error.cpp:1043
 #, kde-format
@@ -1920,8 +1926,8 @@ msgid ""
 "strong>, an Unknown Host error was encountered. An unknown host error "
 "indicates that the requested name could not be located on the Internet."
 msgstr ""
-"Körsatilgan <strong>%1</strong> proksi xosti haqida malumot oliş vaqtida "
-"«Nomalum xost» xatosi yuz berdi. Nomalum xost xatosi söralgan nomni "
+"Körsatilgan <strong>%1</strong> proksi xosti haqida maʼlumot oliş vaqtida "
+"«Nomaʼlum xost» xatosi yuz berdi. Nomaʼlum xost xatosi söralgan nomni "
 "Internetda topib bölmaganligini bildiradi."
 
 #: core/job_error.cpp:1049
@@ -1952,7 +1958,7 @@ msgid ""
 "authentication failed because the method that the server is using is not "
 "supported by the KDE program implementing the protocol %1."
 msgstr ""
-"Töğri autentifikatsiya malumotlarini taqdim etgan bölsangiz-da, "
+"Töğri autentifikatsiya maʼlumotlarini taqdim etgan bölsangiz-da, "
 "autentifikatsiya amalga oşmadi, çunki server foydalanayotgan usul %1 "
 "protokolini amalga oşiruvçi KDE dasturi tomonidan qöllab-quvvatlanmaydi."
 
@@ -1982,7 +1988,7 @@ msgid ""
 "The program on the server which provides access to the <strong>%1</strong> "
 "protocol has reported an internal error: %2."
 msgstr ""
-"Serverdagi <strong>%1</strong> protokoliga kirişni taminlovçi dastur içki "
+"Serverdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi dastur içki "
 "xato haqida xabar berdi: %2."
 
 #: core/job_error.cpp:1088
@@ -1998,7 +2004,7 @@ msgstr ""
 #: core/job_error.cpp:1092
 #, kde-format
 msgid "Contact the administrator of the server to advise them of the problem."
-msgstr "Muammo haqida xabar beriş uçun server mamuriga murojaat qiling."
+msgstr "Muammo haqida xabar beriş uçun server maʼmuriga murojaat qiling."
 
 #: core/job_error.cpp:1095
 #, kde-format
@@ -2006,13 +2012,13 @@ msgid ""
 "If you know who the authors of the server software are, submit the bug "
 "report directly to them."
 msgstr ""
-"Agar server dasturiy taminoti mualliflari kimligini bilsangiz, xato "
+"Agar server dasturiy taʼminoti mualliflari kimligini bilsangiz, xato "
 "hisobotini bevosita ularga yuboring."
 
 #: core/job_error.cpp:1100
 #, kde-format
 msgid "Timeout Error"
-msgstr "Kutiş vaqti xatosi"
+msgstr "Kutiş vaqti tugadi"
 
 #: core/job_error.cpp:1102
 #, kde-format
@@ -2033,7 +2039,7 @@ msgstr ""
 #: core/job_error.cpp:1113
 #, kde-format
 msgid "Unknown Error"
-msgstr "Nomalum xato"
+msgstr "Nomaʼlum xato"
 
 #: core/job_error.cpp:1115
 #, kde-format
@@ -2041,13 +2047,13 @@ msgid ""
 "The program on your computer which provides access to the <strong>%1</"
 "strong> protocol has reported an unknown error: %2."
 msgstr ""
-"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taminlovçi dastur "
-"nomalum xato haqida xabar berdi: %2."
+"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi "
+"dastur nomaʼlum xato haqida xabar berdi: %2."
 
 #: core/job_error.cpp:1125
 #, kde-format
 msgid "Unknown Interruption"
-msgstr "Nomalum uziliş"
+msgstr "Nomaʼlum uziliş"
 
 #: core/job_error.cpp:1127
 #, kde-format
@@ -2055,8 +2061,8 @@ msgid ""
 "The program on your computer which provides access to the <strong>%1</"
 "strong> protocol has reported an interruption of an unknown type: %2."
 msgstr ""
-"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taminlovçi dastur "
-"nomalum turdagi uziliş haqida xabar berdi: %2."
+"Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi "
+"dastur nomaʼlum turdagi uziliş haqida xabar berdi: %2."
 
 #: core/job_error.cpp:1137
 #, kde-format
@@ -2178,7 +2184,7 @@ msgstr ""
 #: core/job_error.cpp:1212
 #, kde-format
 msgid "Choose a different filename for the destination file."
-msgstr "Manzil fayli uçun boşqa fayl nomini tanlang."
+msgstr "Manzildagi fayl uçun boşqa nom tanlang."
 
 #: core/job_error.cpp:1216
 #, kde-format
@@ -2252,7 +2258,7 @@ msgid ""
 "The KIO worker which provides access to the <strong>%1</strong> protocol "
 "could not be started. This is usually due to technical reasons."
 msgstr ""
-"<strong>%1</strong> protokoliga kirişni taminlovçi KIO işçisi işga "
+"<strong>%1</strong> protokoliga kirişni taʼminlovçi KIO işçisi işga "
 "tuşirilmadi. Bu odatda texnik sabablarga köra yuz beradi."
 
 #: core/job_error.cpp:1254
@@ -2340,14 +2346,14 @@ msgstr "%1 jildini yaratib bölmadi."
 #, kde-format
 msgctxt "@info %1 is a file path, %2 the error"
 msgid "Could not write the file type definition %1: %2"
-msgstr "%1 fayl turi tarifini yozib bölmadi: %2"
+msgstr "%1 fayl turi taʼrifini yozib bölmadi: %2"
 
 #: core/openwith.cpp:120
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "Could not update the file type database with the extension \"%1\"."
 msgstr ""
-"Fayl turlari malumotlar bazasini \"%1\" kengaytmasi bilan yangilab bölmadi."
+"Fayl turlari maʼlumotlar bazasini \"%1\" kengaytmasi bilan yangilab bölmadi."
 
 #: core/openwith.cpp:149
 #, kde-format
@@ -2407,12 +2413,12 @@ msgstr "%1 protokoli uçun jildlar röyxatini oliş qöllab-quvvatlanmaydi."
 #: core/slavebase.cpp:808
 #, kde-format
 msgid "Retrieving data from %1 is not supported."
-msgstr "%1 dan malumot oliş qöllab-quvvatlanmaydi."
+msgstr "%1 dan maʼlumot oliş qöllab-quvvatlanmaydi."
 
 #: core/slavebase.cpp:810
 #, kde-format
 msgid "Retrieving mime type information from %1 is not supported."
-msgstr "%1 dan MIME turi malumotini oliş qöllab-quvvatlanmaydi."
+msgstr "%1 dan MIME turi maʼlumotini oliş qöllab-quvvatlanmaydi."
 
 #: core/slavebase.cpp:812
 #, kde-format
@@ -2448,7 +2454,7 @@ msgstr ""
 #: core/slavebase.cpp:824
 #, kde-format
 msgid "Changing the ownership of files is not supported with protocol %1."
-msgstr "%1 protokoli bilan fayl egaligini özgartiriş qöllab-quvvatlanmaydi."
+msgstr "%1 protokoli bilan fayl egasini özgartiriş qöllab-quvvatlanmaydi."
 
 #: core/slavebase.cpp:826
 #, kde-format
@@ -2480,7 +2486,7 @@ msgstr ""
 #: core/worker.cpp:440
 #, kde-format
 msgid "Unknown protocol '%1'."
-msgstr "Nomalum protokol: «%1»."
+msgstr "Nomaʼlum protokol: «%1»."
 
 #: core/worker.cpp:451
 #, kde-format
@@ -2502,7 +2508,8 @@ msgstr ""
 #: core/worker.cpp:498
 #, kde-format
 msgid "Can not create a socket for launching a KIO worker for protocol '%1'."
-msgstr "«%1» protokoli uçun KIO işçisini işga tuşirişga soket yaratib bölmadi."
+msgstr ""
+"«%1» protokoli uçun KIO işçisini işga tuşiriş uçun soket yaratib bölmadi."
 
 #: core/worker.cpp:518
 #, kde-format
@@ -2519,7 +2526,7 @@ msgstr "&Tafsilotlar"
 #: widgets/sslui.cpp:97
 #, kde-format
 msgid "&Forever"
-msgstr "&Doim"
+msgstr "&Doimiy"
 
 #: core/workerinterface.cpp:339 widgets/sslui.cpp:62
 #, kde-format
@@ -2638,7 +2645,7 @@ msgstr "Nom böyiça saralaş"
 #: filewidgets/kdiroperator.cpp:2106
 #, kde-format
 msgid "Sort by Size"
-msgstr "Ölçam böyiça saralaş"
+msgstr "Hajm böyiça saralaş"
 
 #: filewidgets/kdiroperator.cpp:2112
 #, kde-format
@@ -2673,7 +2680,7 @@ msgstr "Yaşirin fayllar oxirida"
 #: filewidgets/kdiroperator.cpp:2154
 #, kde-format
 msgid "Icons View"
-msgstr "Belgilar körinişi"
+msgstr "Nişonçalar körinişi"
 
 #: filewidgets/kdiroperator.cpp:2161
 #, kde-format
@@ -2688,7 +2695,7 @@ msgstr "Tafsilotlar körinişi"
 #: filewidgets/kdiroperator.cpp:2187
 #, kde-format
 msgid "Icon Position"
-msgstr "Belgi joylaşuvi"
+msgstr "Nişonça joylaşuvi"
 
 #: filewidgets/kdiroperator.cpp:2190
 #, kde-format
@@ -2743,7 +2750,7 @@ msgstr "Oldindan körişni körsatiş"
 #: filewidgets/kdiroperator.cpp:2271
 #, kde-format
 msgid "Open Containing Folder"
-msgstr "Saqlovçi jildni oçiş"
+msgstr "Fayl joylaşgan jildni oçiş"
 
 #: filewidgets/kdiroperator.cpp:2278 filewidgets/kfileplacesview.cpp:1272
 #, kde-format
@@ -2838,7 +2845,7 @@ msgstr "Ildiz jild"
 #, kde-format
 msgctxt "@action:inmenu in Copy To or Move To submenu"
 msgid "Browse…"
-msgstr "Köriş…"
+msgstr "Tanlaş…"
 
 #: filewidgets/kfilecopytomenu.cpp:244
 #, kde-format
@@ -2895,7 +2902,7 @@ msgid ""
 msgstr ""
 "<qt>Bu «Joylar» panelida körinadigan matndir.<br /><br />Yorliq uşbu band "
 "nimani anglatişini eslab qolişga yordam beradigan bir yoki ikki sözdan "
-"iborat bölişi kerak. Agar yorliq kiritmasangiz, u manzilning URL manzilidan "
+"iborat bölişi kerak. Agar yorliq kiritmasangiz, u manzilning URL qiymatidan "
 "olinadi.</qt>"
 
 #: filewidgets/kfileplaceeditdialog.cpp:83
@@ -3059,12 +3066,12 @@ msgstr "Videolar"
 #: filewidgets/kfileplacesmodel.cpp:395
 msgctxt "KFile System Bookmarks"
 msgid "Recent Files"
-msgstr "Yaqindagi fayllar"
+msgstr "Yaqinda işlatilgan fayllar"
 
 #: filewidgets/kfileplacesmodel.cpp:400
 msgctxt "KFile System Bookmarks"
 msgid "Recent Locations"
-msgstr "Yaqindagi manzillar"
+msgstr "Yaqinda oçilgan manzillar"
 
 #: filewidgets/kfileplacesmodel.cpp:423
 msgctxt "KFile System Bookmarks"
@@ -3091,7 +3098,7 @@ msgstr "«Joylar» paneliga faqat jildlarni qöşiş mumkin."
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure…"
-msgstr "Moslaş…"
+msgstr "Sozlaş…"
 
 #: filewidgets/kfileplacesmodel.cpp:1420
 #, kde-format
@@ -3427,7 +3434,7 @@ msgid ""
 "bookmark.<br /><br />These bookmarks are specific to the file dialog, but "
 "otherwise operate like bookmarks elsewhere in KDE.</qt>"
 msgstr ""
-"<qt>Uşbu tugma malum manzillarni xatçöplarga qöşiş imkonini beradi. Xatçöp "
+"<qt>Uşbu tugma muayyan manzillarni xatçöplarga qöşiş imkonini beradi. Xatçöp "
 "qöşiş, tahrirlaş yoki tanlaş uçun xatçöplar menyusini oçiş uçun bu tugmani "
 "bosing.<br /><br />Uşbu xatçöplar fayl muloqot oynasiga xos bölib, boşqa "
 "jihatdan KDE ning boşqa joylaridagi xatçöplar kabi işlaydi.</qt>"
@@ -3448,7 +3455,7 @@ msgstr "Fayl nomi özgarişini bekor qiliş"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Filter When Changing Folders"
-msgstr "Jildlarni özgartirganda filtrni saqlab qoliş"
+msgstr "Boşqa jildga ötganda filtrni saqlab qoliş"
 
 #: filewidgets/kfilewidget.cpp:1393
 #, kde-format
@@ -3471,7 +3478,7 @@ msgid ""
 msgstr ""
 "<qt>Matn maydoniga yozayotganingizda sizga ehtimoliy mosliklar taklif "
 "qilinişi mumkin. Uşbu imkoniyatni siçqonçaning öng tugmasini bosib, "
-"<b>Matnni töldiriş</b> menyusidan maqul rejimni tanlaş orqali boşqariş "
+"<b>Matnni töldiriş</b> menyusidan maʼqul rejimni tanlaş orqali boşqariş "
 "mumkin.</qt>"
 
 #: filewidgets/kfilewidget.cpp:1457
@@ -3502,7 +3509,7 @@ msgstr "Joylar"
 #: filewidgets/kfilewidget.cpp:1759
 #, kde-format
 msgid "The file \"%1\" already exists. Do you wish to overwrite it?"
-msgstr "\"%1\" fayli allaqaçon mavjud. Uni ustiga yozişni istaysizmi?"
+msgstr "\"%1\" fayli allaqaçon mavjud. Uning ustiga yozişni istaysizmi?"
 
 #: filewidgets/kfilewidget.cpp:1760
 #, kde-format
@@ -3737,8 +3744,8 @@ msgid ""
 "Starting a file or folder name with a tilde is not recommended because it "
 "may be confusing or dangerous when using the terminal to delete things."
 msgstr ""
-"Fayl yoki jild nomini tilda (~) bilan boşlaş tavsiya etilmaydi, çunki "
-"terminal orqali biror narsani öçirişda bu çalkaşlikka yoki xavfga olib "
+"Fayl yoki jild nomini tilda belgisi (~) bilan boşlaş tavsiya etilmaydi, "
+"çunki terminal orqali biror narsani öçirişda bu çalkaşlikka yoki xavfga olib "
 "kelişi mumkin."
 
 #: filewidgets/knewfilemenu.cpp:1339
@@ -3804,20 +3811,20 @@ msgstr "Fayl nomini kiriting"
 #: filewidgets/knewfilemenu_newfiledialog.ui:79
 #, kde-format
 msgid "Choose custom icon or color"
-msgstr "Maxsus belgi yoki rangni tanlaş"
+msgstr "Maxsus nişonça yoki rangni tanlaş"
 
 #. i18n: ectx: property (text), widget (QPushButton, chooseIconButton)
 #: filewidgets/knewfilemenu_newfiledialog.ui:129
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose Other Icon…"
-msgstr "Boşqa belgi tanlaş…"
+msgstr "Boşqa nişonçani tanlaş…"
 
 #. i18n: ectx: property (text), widget (QLabel, iconHintLabel)
 #: filewidgets/knewfilemenu_newfiledialog.ui:145
 #, kde-format
 msgid "You can change the icon later in folder properties."
-msgstr "Keyinroq belgini jild xususiyatlarida özgartirişingiz mumkin."
+msgstr "Nişonçani keyinroq jild xususiyatlarida özgartirişingiz mumkin."
 
 #: filewidgets/kurlnavigator.cpp:635
 #, kde-format
@@ -3918,7 +3925,7 @@ msgstr "Manzilni tahrirlaş uçun bosing"
 #: gui/applicationlauncherjob.cpp:125 gui/kprocessrunner.cpp:256
 #, kde-format
 msgid "You are not authorized to execute this file."
-msgstr "Uşbu faylni işga tuşiriş uçun vakolatingiz yöq."
+msgstr "Uşbu faylni işga tuşiriş uçun ruxsatingiz yöq."
 
 #: gui/applicationlauncherjob.cpp:141 gui/commandlauncherjob.cpp:116
 #, kde-format
@@ -3932,13 +3939,14 @@ msgid ""
 "Unable to make the service %1 executable, aborting execution.\n"
 "%2."
 msgstr ""
-"%1 xizmatini bajariluvçi qilib bölmadi, bajariliş bekor qilinmoqda.\n"
+"%1 xizmatiga işga tuşiriş ruxsatini berib bölmadi. Işga tuşiriş bekor "
+"qilinmoqda.\n"
 "%2."
 
 #: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
-msgstr "Uşbu faylni oçiş uçun ilova tanlaşga vakolatingiz yöq."
+msgstr "Uşbu faylni oçiş uçun ilova tanlaşga ruxsatingiz yöq."
 
 #: gui/applicationlauncherjob.cpp:310
 #, kde-format
@@ -4052,7 +4060,8 @@ msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr ""
-"\"%1\" dasturini işga tuşirişdan oldin unda bajariliş ruxsati bölişi kerak."
+"\"%1\" dasturini işga tuşirişdan oldin unga işga tuşiriş ruxsati berilgan "
+"bölişi kerak."
 
 #: gui/openurljob.cpp:569
 #, kde-format
@@ -4060,7 +4069,7 @@ msgid ""
 "Unable to make file \"%1\" executable.\n"
 "%2."
 msgstr ""
-"\"%1\" faylini bajariluvçi qilib bölmadi.\n"
+"\"%1\" fayliga işga tuşiriş ruxsatini berib bölmadi.\n"
 "%2."
 
 #: gui/openurljob.cpp:655
@@ -4145,7 +4154,7 @@ msgid ""
 "not allowed with --tempfiles switch"
 msgstr ""
 "Masofaviy URL %1\n"
-"--tempfiles kaliti bilan ruxsat etilmagan"
+"--tempfiles parametri bilan işlatilmaydi"
 
 #: kioexec/main.cpp:239
 #, kde-format
@@ -4245,7 +4254,7 @@ msgctxt "@info"
 msgid ""
 "Could not change owner and group for\n"
 "%1"
-msgstr "%1 uçun ega va guruhni özgartirib bölmadi"
+msgstr "%1 ning egasi va guruhini özgartirib bölmadi"
 
 #: kioworkers/file/file.cpp:820
 #, kde-format
@@ -4277,27 +4286,27 @@ msgstr "%1 uçun qurilmada taşuvçi yöq"
 #: kioworkers/file/file_unix.cpp:882
 #, kde-format
 msgid "Could not get user id for given user name %1"
-msgstr "Berilgan %1 foydalanuvçi nomi uçun foydalanuvçi ID sini olib bölmadi"
+msgstr "%1 nomli foydalanuvçinin ID raqamini olib bölmadi"
 
 #: kioworkers/file/file_unix.cpp:893
 #, kde-format
 msgid "Could not get group id for given group name %1"
-msgstr "Berilgan %1 guruh nomi uçun guruh ID sini olib bölmadi"
+msgstr "%1 nomli guruhning ID raqamini olib bölmadi"
 
 #: kioworkers/file/file_unix_copy.cpp:1156
 #, kde-format
 msgid "Writing the copied data to the device..."
-msgstr "Nusxalangan malumotlar qurilmaga yozilmoqda..."
+msgstr "Nusxalangan maʼlumotlar qurilmaga yozilmoqda..."
 
 #: kioworkers/file/file_unix_copy.cpp:1481
 #, kde-format
 msgid "Malformed batch copy request"
-msgstr ""
+msgstr "Ommaviy nusxalaş sörövi notöğri şakllantirilgan"
 
 #: kioworkers/ftp/ftp.cpp:374
 #, kde-format
 msgid "Opening connection to host %1"
-msgstr "%1 xostiga ulaniş oçilmoqda"
+msgstr "%1 xostiga ulanilmoqda"
 
 #: kioworkers/ftp/ftp.cpp:389
 #, kde-format
@@ -4312,7 +4321,7 @@ msgstr "%1 (Xato %2)"
 #: kioworkers/ftp/ftp.cpp:527
 #, kde-format
 msgid "Sending login information"
-msgstr "Kiriş malumotlari yuborilmoqda"
+msgstr "Kiriş maʼlumotlari yuborilmoqda"
 
 #: kioworkers/ftp/ftp.cpp:577
 #, kde-format
@@ -4523,7 +4532,7 @@ msgstr "körsatilgan jildda hisobotni işga tuşiriş"
 #, kde-format
 msgctxt "%1: code, %2: request type"
 msgid "An unexpected error (%1) occurred while attempting to %2."
-msgstr "%2 ga urinayotganda kutilmagan xato (%1) yuz berdi."
+msgstr "%2 amalini bajarişda kutilmagan xato (%1) yuz berdi."
 
 #: kioworkers/http/http.cpp:1515
 #, kde-format
@@ -4532,14 +4541,14 @@ msgid ""
 "An error occurred while attempting to %1, %2. A summary of the reasons is "
 "below."
 msgstr ""
-"%1, %2 ga urinayotganda xato yuz berdi. Sabablarining qisqaça mazmuni quyida "
-"keltirilgan."
+"%2 manzilida %1 amalini bajarişda xato yuz berdi. Sabablarining qisqaça "
+"mazmuni quyida keltirilgan."
 
 #: kioworkers/http/http.cpp:1533 kioworkers/http/http.cpp:1677
 #, kde-format
 msgctxt "%1: request type"
 msgid "Access was denied while attempting to %1."
-msgstr "%1 ga urinayotganda kiriş rad etildi."
+msgstr "%1 amalini bajarişga ruxsat berilmadi."
 
 #: kioworkers/http/http.cpp:1547 kioworkers/http/http.cpp:1684
 #, kde-format
@@ -4573,7 +4582,7 @@ msgstr "Söralgan qulfni berib bölmadi. %1"
 #: kioworkers/http/http.cpp:1570
 #, kde-format
 msgid "The server does not support the request type of the body."
-msgstr "Server tana sörov turini qöllab-quvvatlamaydi."
+msgstr "Server sörov tanasining turini qöllab-quvvatlamaydi."
 
 #: kioworkers/http/http.cpp:1575 kioworkers/http/http.cpp:1692
 #, kde-format
@@ -4620,7 +4629,7 @@ msgstr "%1 ni yuklaş"
 #, kde-format
 msgctxt "%1: response code, %2: request type"
 msgid "An unexpected error (%1) occurred while attempting to %2."
-msgstr "%2 ga urinayotganda kutilmagan xato (%1) yuz berdi."
+msgstr "%2 amalini bajarişda kutilmagan xato (%1) yuz berdi."
 
 #: kioworkers/remote/remoteimpl.cpp:98
 #, kde-format
@@ -4662,7 +4671,7 @@ msgstr "Uşbu fayl allaqaçon çiqindi qutisida."
 #: kioworkers/trash/kio_trash_win.cpp:231
 #, kde-format
 msgid "The trash item %1 cannot be restored."
-msgstr "%1 çiqindi elementini tiklab bölmaydi."
+msgstr "Çiqindi qutisidagi %1 elementini tiklab bölmaydi."
 
 #: kioworkers/trash/kio_trash_win.cpp:255
 #, kde-format
@@ -4719,7 +4728,7 @@ msgstr "Qayta urinib körişni istaysizmi?"
 #: kpasswdserver/kpasswdserver.cpp:618
 #, kde-format
 msgid "Retry Authentication"
-msgstr "Autentifikatsiyani qayta uriniş"
+msgstr "Autentifikatsiyadan qayta ötiş"
 
 #: kpasswdserver/kpasswdserver.cpp:621
 #, kde-format
@@ -4745,12 +4754,12 @@ msgstr "Sizda %1 protokoliga kiriş ruxsati yöq."
 #: urifilters/ikws/kuriikwsfilter.cpp:80
 #, kde-format
 msgid "No preferred search providers were found."
-msgstr "Afzal körilgan qidiruv taminotçilari topilmadi."
+msgstr "Afzal körilgan qidiruv taʼminotçilari topilmadi."
 
 #: urifilters/ikws/kuriikwsfilter.cpp:95
 #, kde-format
 msgid "No search providers were found."
-msgstr "Qidiruv taminotçilari topilmadi."
+msgstr "Qidiruv taʼminotçilari topilmadi."
 
 #: urifilters/shorturi/kshorturifilter.cpp:247
 #, kde-format
@@ -5041,7 +5050,7 @@ msgstr "Bek&or qiliş: Qayta nomlaş"
 #: widgets/fileundomanager.cpp:353
 #, kde-format
 msgid "Und&o: Trash"
-msgstr "Bek&or qiliş: Çiqindi qutisi"
+msgstr "Bek&or qiliş: Çiqindi qutisiga köçiriş"
 
 #: widgets/fileundomanager.cpp:355
 #, kde-format
@@ -5091,7 +5100,7 @@ msgstr "&Qaytariş: Qayta nomlaş"
 #: widgets/fileundomanager.cpp:384
 #, kde-format
 msgid "&Redo: Trash"
-msgstr "&Qaytariş: Çiqindi qutisi"
+msgstr "&Qaytariş: Çiqindi qutisiga köçiriş"
 
 #: widgets/fileundomanager.cpp:386
 #, kde-format
@@ -5129,7 +5138,7 @@ msgstr ""
 #: widgets/fileundomanager.cpp:932
 #, kde-format
 msgid "Undo File Copy Confirmation"
-msgstr "Fayl nusxasini bekor qilişni tasdiqlaş"
+msgstr "Faylni nusxalaşni bekor qilişni tasdiqlaş"
 
 #: widgets/jobuidelegate.cpp:230
 #, kde-kuit-format
@@ -5254,7 +5263,7 @@ msgstr "Niqob"
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Named User"
-msgstr "Nomlangan foydalanuvçi"
+msgstr "Nomi körsatilgan foydalanuvçi"
 
 #: widgets/kacleditwidget.cpp:253
 #, kde-format
@@ -5299,12 +5308,12 @@ msgstr "Niqob"
 #: widgets/kacleditwidget.cpp:420
 #, kde-format
 msgid "Named user"
-msgstr "Nomlangan foydalanuvçi"
+msgstr "Nomi körsatilgan foydalanuvçi"
 
 #: widgets/kacleditwidget.cpp:425
 #, kde-format
 msgid "Named group"
-msgstr "Nomlangan guruh"
+msgstr "Nomi körsatilgan guruh"
 
 #: widgets/kacleditwidget.cpp:443
 #, kde-format
@@ -5423,8 +5432,8 @@ msgstr "%1"
 msgctxt "@action:inmenu"
 msgid "&Open Folder With…"
 msgid_plural "&Open Folders With…"
-msgstr[0] "Jildni &bilan oçiş…"
-msgstr[1] "Jildlarni &bilan oçiş…"
+msgstr[0] "Jildni boşqa ilovada &oçiş…"
+msgstr[1] "Jildlarni boşqa ilovada &oçiş…"
 
 #: widgets/kfileitemactions.cpp:777
 #, kde-format
@@ -5456,8 +5465,8 @@ msgstr "%1 bilan &oçiş"
 msgctxt "@title:menu"
 msgid "&Open Folder With"
 msgid_plural "&Open Folders With"
-msgstr[0] "&Jildni bilan oçiş"
-msgstr[1] "&Jildlarni bilan oçiş"
+msgstr[0] "&Jildni ilova bilan oçiş"
+msgstr[1] "&Jildlarni ilova bilan oçiş"
 
 #: widgets/kfileitemactions.cpp:891
 #, kde-format
@@ -5483,7 +5492,7 @@ msgstr[1] "%1 ta element"
 #, kde-format
 msgctxt "@info mimetype"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #. i18n: ectx: property (text), widget (QLabel, typeLabel)
 #: widgets/kfilepropspluginwidget.ui:88
@@ -5525,13 +5534,13 @@ msgstr "Ölçami:"
 #: widgets/kfilepropspluginwidget.ui:259
 #, kde-format
 msgid "Size on disk:"
-msgstr "Diskdagi ölçami:"
+msgstr "Diskda egallagan joyi:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, calculateSizeBtn)
 #: widgets/kfilepropspluginwidget.ui:308
 #, kde-format
 msgid "Determine the folder size"
-msgstr "Jild ölçamini aniqlaş"
+msgstr "Jild hajmini aniqlaş"
 
 #. i18n: ectx: property (text), widget (QPushButton, stopCalculateSizeBtn)
 #: widgets/kfilepropspluginwidget.ui:315
@@ -5543,7 +5552,7 @@ msgstr "Töxtatiş"
 #: widgets/kfilepropspluginwidget.ui:321
 #, kde-format
 msgid "Stop determining the folder size"
-msgstr "Jild ölçamini aniqlaşni töxtatiş"
+msgstr "Jild hajmini aniqlaşni töxtatiş"
 
 #. i18n: ectx: property (text), widget (QPushButton, sizeDetailsBtn)
 #: widgets/kfilepropspluginwidget.ui:328
@@ -5609,12 +5618,12 @@ msgstr "Böş joy:"
 #: widgets/kfilepropspluginwidget.ui:572
 #, kde-format
 msgid "Unknown size"
-msgstr "Nomalum ölçam"
+msgstr "Nomaʼlum ölçam"
 
 #: widgets/kopenwithdialog.cpp:301
 #, kde-format
 msgid "Known Applications"
-msgstr "Malum ilovalar"
+msgstr "Maʼlum ilovalar"
 
 #: widgets/kopenwithdialog.cpp:565
 #, kde-format
@@ -5628,7 +5637,8 @@ msgid ""
 "is not listed, enter the name or click the browse button.</qt>"
 msgstr ""
 "<qt><b>%1</b> ni oçiş uçun işlatilişi kerak bölgan dasturni tanlang. Agar "
-"dastur röyxatda bölmasa, nomini kiriting yoki köriş tugmasini bosing.</qt>"
+"dastur röyxatda bölmasa, nomini kiriting yoki «Tanlaş…» tugmasini bosing.</"
+"qt>"
 
 #: widgets/kopenwithdialog.cpp:577
 #, kde-format
@@ -5666,7 +5676,7 @@ msgid ""
 "listed, enter the name or click the browse button.</qt>"
 msgstr ""
 "<qt>Fayl turi uçun dasturni tanlang: <b>%1</b>. Agar dastur röyxatda "
-"bölmasa, nomini kiriting yoki köriş tugmasini bosing.</qt>"
+"bölmasa, nomini kiriting yoki «Tanlaş…» tugmasini bosing.</qt>"
 
 #: widgets/kopenwithdialog.cpp:640
 #, kde-format
@@ -5675,7 +5685,7 @@ msgid ""
 "the browse button.</qt>"
 msgstr ""
 "<qt>Dasturni tanlang. Agar dastur röyxatda bölmasa, nomini kiriting yoki "
-"köriş tugmasini bosing.</qt>"
+"«Tanlaş…» tugmasini bosing.</qt>"
 
 #: widgets/kopenwithdialog.cpp:698
 #, kde-format
@@ -5703,7 +5713,7 @@ msgid ""
 "%c - the comment"
 msgstr ""
 "Buyruqdan söng haqiqiy dastur işga tuşirilganda haqiqiy qiymatlar bilan "
-"almaştiriladigan bir neçta örinbosarlardan foydalanişingiz mumkin:\n"
+"almaştiriladigan bir neçta örinbosardan foydalanişingiz mumkin:\n"
 "%f - bitta fayl nomi\n"
 "%F - fayllar röyxati; bir vaqtning özida bir neçta mahalliy fayllarni oça "
 "oladigan ilovalar uçun işlating\n"
@@ -5777,7 +5787,7 @@ msgid ""
 "emulator window."
 msgstr ""
 "Agar işga tuşirmoqçi bölgan ilovangiz matn rejimida işlaydigan ilova bölsa "
-"yoki terminal emulyatori oynasi taqdim etadigan malumotlarni olişni "
+"yoki terminal emulyatori oynasi taqdim etadigan maʼlumotlarni olişni "
 "istasangiz, uşbu parametrni belgilang."
 
 #. i18n: ectx: property (text), widget (QCheckBox, terminalCheck)
@@ -5800,8 +5810,8 @@ msgid ""
 "on exit. Keeping the terminal emulator open allows you to retrieve this "
 "information."
 msgstr ""
-"Agar matn rejimidagi ilova çiqişda muhim malumot taqdim etsa, uşbu "
-"parametrni belgilang. Terminal emulyatorini oçiq qoldiriş uşbu malumotni "
+"Agar matn rejimidagi ilova çiqişda muhim maʼlumot taqdim etsa, uşbu "
+"parametrni belgilang. Terminal emulyatorini oçiq qoldiriş uşbu maʼlumotni "
 "oliş imkonini beradi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, terminalCloseCheck)
@@ -5886,14 +5896,13 @@ msgid ""
 "started. This visual feedback may appear as a busy cursor or in the taskbar."
 msgstr ""
 "Ilovangiz işga tuşganligini aniq körsatişni istasangiz, uşbu parametrni "
-"belgilang. Bu vizual aks sado band kursor yoki vazifalar panelida körinişi "
-"mumkin."
+"belgilang. Bu belgi kursor yonida yoki vazifalar panelida körinişi mumkin."
 
 #. i18n: ectx: property (text), widget (QCheckBox, startupInfoCheck)
 #: widgets/kpropertiesdesktopadvbase.ui:155
 #, kde-format
 msgid "Enable launch feedback"
-msgstr "Işga tuşiriş aks sadosini yoqiş"
+msgstr "Ilova işga tuşayotganini körsatiş"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, nameLabel)
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, nameEdit)
@@ -5973,7 +5982,7 @@ msgstr ""
 #: widgets/kpropertiesdesktopbase.ui:117
 #, kde-format
 msgid "&Browse..."
-msgstr "&Köriş..."
+msgstr "&Tanlaş..."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, argumentsLabel)
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, argumentsEdit)
@@ -5996,7 +6005,7 @@ msgstr ""
 "Bu yerga uşbu ilovani işga tuşirişda işlatiladigan argumentlarni kiriting.\n"
 "\n"
 "Haqiqiy dastur işga tuşirilganda haqiqiy qiymatlar bilan almaştiriladigan "
-"bir neçta örinbosarlardan foydalanişingiz mumkin:\n"
+"bir neçta örinbosardan foydalanişingiz mumkin:\n"
 "\n"
 "%f - bitta fayl nomi\n"
 "%F - fayllar röyxati (bir vaqtning özida bir neçta faylni oça oladigan "
@@ -6018,13 +6027,13 @@ msgstr "&Argumentlar:"
 #: widgets/kpropertiesdesktopbase.ui:166 widgets/kpropertiesdesktopbase.ui:179
 #, kde-format
 msgid "Sets the working directory for your application."
-msgstr "Ilovangiz uçun işçi katalogni belgilaydi."
+msgstr "ilovangiz uçun iş katalogini belgilaydi."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel5)
 #: widgets/kpropertiesdesktopbase.ui:169
 #, kde-format
 msgid "&Work path:"
-msgstr "&Işçi yöl:"
+msgstr "&Iş katalogi:"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, textLabel7)
 #. i18n: ectx: property (whatsThis), widget (QTreeWidget, filetypeList)
@@ -6049,10 +6058,10 @@ msgstr ""
 "<qt><p>Uşbu röyxatda ilovangiz qayta işlay oladigan fayl turlari körsatilişi "
 "kerak. Röyxat <u>MIME turlari</u> böyiça tartiblangan.</p>\n"
 "<p>MIME (Multipurpose Internet Mail Extension) — fayl nomi kengaytmalari va "
-"tegişli <u>MIME turlari</u> asosida malumotlar turini aniqlaşning standart "
+"tegişli <u>MIME turlari</u> asosida maʼlumotlar turini aniqlaşning standart "
 "protokolidir. Masalan: flower.bmp faylidagi nuqtadan keyingi \"bmp\" qismi "
-"uning malum bir tasvir turi — <u>image/x-bmp</u> ekanligini bildiradi. Tizim "
-"qaysi ilova qaysi turdagi faylni oçişi kerakligini bilişi uçun har bir "
+"uning maʼlum bir tasvir turi — <u>image/x-bmp</u> ekanligini bildiradi. "
+"Tizim qaysi ilova qaysi turdagi faylni oçişi kerakligini bilişi uçun har bir "
 "ilovaning uşbu kengaytmalar va MIME turlari bilan işlaş qobiliyati haqida "
 "xabardor qilinişi kerak.</p>\n"
 "<p>Agar uşbu ilovani röyxatda bölmagan bir yoki bir neçta MIME turlari bilan "
@@ -6119,9 +6128,9 @@ msgid ""
 "Click here to modify the way this application will run, launch feedback, D-"
 "Bus options or to run it as a different user."
 msgstr ""
-"Ilovaning işga tuşiş usulini, işga tuşiriş aks sadosini, D-Bus "
-"parametrlarini özgartiriş yoki uni boşqa foydalanuvçi sifatida işga tuşiriş "
-"uçun şu yerni bosing."
+"Ilovaning işga tuşiş usulini, işga tuşiş körsatkiçini, D-Bus parametrlarini "
+"özgartiriş yoki uni boşqa foydalanuvçi sifatida işga tuşiriş uçun şu yerni "
+"bosing."
 
 #. i18n: ectx: property (text), widget (QPushButton, advancedButton)
 #: widgets/kpropertiesdesktopbase.ui:281
@@ -6220,7 +6229,7 @@ msgstr "%1:"
 #, kde-format
 msgctxt "@info:status"
 msgid "Unknown size"
-msgstr "Nomalum ölçam"
+msgstr "Nomaʼlum ölçam"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:747
 #, kde-format
@@ -6361,7 +6370,7 @@ msgstr "&Guruh:"
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1269
 #, kde-format
 msgid "Specifies the actions that the members of the group are allowed to do."
-msgstr "Guruh azolariga ruxsat berilgan amallarni belgilaydi."
+msgstr "Guruh aʼzolariga ruxsat berilgan amallarni belgilaydi."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1272
 #, kde-format
@@ -6374,7 +6383,7 @@ msgid ""
 "Specifies the actions that all users, who are neither owner nor in the "
 "group, are allowed to do."
 msgstr ""
-"Egasi ham, guruh azosi ham bölmagan barça foydalanuvçilarga ruxsat berilgan "
+"Egasi ham, guruh aʼzosi ham bölmagan barça foydalanuvçilarga ruxsat berilgan "
 "amallarni belgilaydi."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1279
@@ -6415,8 +6424,8 @@ msgid ""
 "programs and scripts. It is required when you want to execute them."
 msgstr ""
 "Faylni bajariluvçi sifatida belgilaş uçun uşbu parametrni yoqing. Bu faqat "
-"dasturlar va skriptlar uçun manoga ega. Ularni işga tuşirişni istaganingizda "
-"bu talab qilinadi."
+"dasturlar va skriptlarga tegişli. Ularni işga tuşirişni istaganingizda bu "
+"talab qilinadi."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1290
 #, kde-format
@@ -6514,7 +6523,7 @@ msgstr "Kiriş"
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1471
 #, kde-format
 msgid "Enable this flag to allow entering the folder."
-msgstr "Jildga kirişga ruxsat beriş uçun uşbu bayroqni yoqing."
+msgstr "Jildga kirişga ruxsat beriş uçun uşbu bayroqni belgilang."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1473
 #, kde-format
@@ -6525,7 +6534,7 @@ msgstr "Bajariş"
 #, kde-format
 msgid "Enable this flag to allow executing the file as a program."
 msgstr ""
-"Faylni dastur sifatida bajarişga ruxsat beriş uçun uşbu bayroqni yoqing."
+"Faylni dastur sifatida bajarişga ruxsat beriş uçun uşbu bayroqni belgilang."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1482
 #, kde-format
@@ -6538,7 +6547,7 @@ msgid ""
 "Special flag. Valid for the whole folder, the exact meaning of the flag can "
 "be seen in the right hand column."
 msgstr ""
-"Maxsus bayroq. Butun jild uçun amal qiladi, bayroqning aniq manosini öng "
+"Maxsus bayroq. Butun jild uçun amal qiladi, bayroqning aniq maʼnosini öng "
 "ustunda köriş mumkin."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1491
@@ -6546,7 +6555,7 @@ msgstr ""
 msgid ""
 "Special flag. The exact meaning of the flag can be seen in the right hand "
 "column."
-msgstr "Maxsus bayroq. Bayroqning aniq manosini öng ustunda köriş mumkin."
+msgstr "Maxsus bayroq. bayroqning aniq maʼnosini öng ustunda köriş mumkin."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1496
 #, kde-format
@@ -6609,8 +6618,8 @@ msgid ""
 "The Sticky flag on a file is ignored on Linux, but may be used on some "
 "systems"
 msgstr ""
-"Fayldagi Sticky bayroği Linux da etiborsiz qoldiriladi, ammo bazi tizimlarda "
-"işlatilişi mumkin"
+"Fayldagi Sticky bayroği Linuxʼda eʼtiborsiz qoldiriladi, ammo baʼzi "
+"tizimlarda işlatilişi mumkin"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1599
 #, kde-format
@@ -6714,8 +6723,8 @@ msgid ""
 "source of the file."
 msgstr ""
 "<p>Nazorat summalari mos kelmaydi.</p>Bu notöğri yuklab oliş tufayli bölişi "
-"mumkin. Faylni qayta yuklab körişga urining.<br/>Agar tekşiruv baribir "
-"muvaffaqiyatsiz tugasa, fayl manbasiga murojaat qiling."
+"mumkin. Faylni qayta yuklab oling.<br/>Agar tekşiruv baribir muvaffaqiyatsiz "
+"tugasa, fayl manbasiga murojaat qiling."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2544
 #, kde-format
@@ -6794,7 +6803,7 @@ msgstr "%1 uçun kengaytirilgan parametrlar"
 #: widgets/ksslinfodialog.cpp:38
 #, kde-format
 msgid "KDE SSL Information"
-msgstr "KDE SSL malumotlari"
+msgstr "KDE SSL maʼlumotlari"
 
 #: widgets/ksslinfodialog.cpp:49
 #, kde-format
@@ -6806,7 +6815,7 @@ msgstr "Subyekt"
 #, kde-format
 msgctxt "The authority that issued the SSL certificate"
 msgid "Issuer"
-msgstr "Emissiya qiluvçi"
+msgstr "Sertifikat bergan taşkilot"
 
 #: widgets/ksslinfodialog.cpp:82
 #, kde-format
@@ -6818,14 +6827,14 @@ msgstr "Joriy ulaniş SSL bilan himoyalangan."
 msgid ""
 "The main part of this document is secured with SSL, but some parts are not."
 msgstr ""
-"Uşbu hujjatning asosiy qismi SSL bilan himoyalangan, ammo bazi qismlari "
+"Uşbu hujjatning asosiy qismi SSL bilan himoyalangan, ammo baʼzi qismlari "
 "himoyalanmagan."
 
 #: widgets/ksslinfodialog.cpp:93
 #, kde-format
 msgid "Some of this document is secured with SSL, but the main part is not."
 msgstr ""
-"Uşbu hujjatning bazi qismlari SSL bilan himoyalangan, ammo asosiy qismi "
+"Uşbu hujjatning baʼzi qismlari SSL bilan himoyalangan, ammo asosiy qismi "
 "himoyalanmagan."
 
 #: widgets/ksslinfodialog.cpp:97
@@ -6888,7 +6897,7 @@ msgstr "%1"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure Web Shortcuts…"
-msgstr "Veb-tezlatkiçlarni moslaş…"
+msgstr "Veb-qidiruv qisqartmalarini sozlaş…"
 
 #: widgets/kurlrequester.cpp:367
 #, kde-format
@@ -6913,7 +6922,7 @@ msgid ""
 "The clipboard has changed since you used 'paste': the chosen data format is "
 "no longer applicable. Please copy again what you wanted to paste."
 msgstr ""
-"«Qöyiş»ni işlatganingizdan beri almaşuv buferi özgardi: tanlangan malumot "
+"«Qöyiş»ni işlatganingizdan beri almaşuv buferi özgardi: tanlangan maʼlumot "
 "formati endi qöllanilmaydi. Iltimos, qöymoqçi bölgan narsangizni qayta "
 "nusxalang."
 
@@ -6953,7 +6962,7 @@ msgstr "Qöyiş"
 #, kde-format
 msgctxt "@label"
 msgid "Data format:"
-msgstr "Malumot formati:"
+msgstr "Maʼlumot formati:"
 
 #: widgets/pastedialog.cpp:76
 #, kde-format
@@ -6964,7 +6973,7 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "@info Error when copy paste from Ark failed"
 msgid "Cannot paste, Ark does not appear to be running."
-msgstr ""
+msgstr "Qöyib bölmaydi, Ark işlamayotganga öxşaydi."
 
 #: widgets/pastejob.cpp:169
 #, kde-format
@@ -6984,7 +6993,7 @@ msgstr "Sana: %1"
 #: widgets/renamedialog.cpp:86
 #, kde-format
 msgid "Size: %1"
-msgstr "Ölçami: %1"
+msgstr "Hajmi: %1"
 
 #: widgets/renamedialog.cpp:279
 #, kde-format
@@ -7097,7 +7106,7 @@ msgstr "Da&vom etiş"
 #: widgets/renamedialog.cpp:418
 #, kde-format
 msgid "Would you like to overwrite the destination?"
-msgstr "Manzil ustiga yozişni istaysizmi?"
+msgstr "Manzildagi fayl ustiga yozilsinmi?"
 
 #: widgets/renamedialog.cpp:420
 #, kde-format
@@ -7132,7 +7141,7 @@ msgstr "Fayllar <b>bir xil</b>."
 #: widgets/renamedialog.cpp:494
 #, kde-format
 msgid "The files <b>seem identical</b>."
-msgstr "Fayllar <b>bir xilga öxşaydi</b>."
+msgstr "Fayllar <b>bir xil körinadi</b>."
 
 #: widgets/renamedialog.cpp:498
 #, kde-format
@@ -7477,7 +7486,7 @@ msgid ""
 "it.\n"
 "Do you still want to rename it?"
 msgstr ""
-"Bu fayl turini nomalum qilib qöyadi.\n"
+"Bu fayl turini nomaʼlum qilib qöyadi.\n"
 "Fayl tarkibi özgarmaydi, ammo ilovalar uni endi taniy olmasligi mumkin.\n"
 "Baribir uni qayta nomlaşni istaysizmi?"
 
@@ -7503,7 +7512,7 @@ msgstr "Fayl turini özgartiriş"
 #: widgets/skipdialog.cpp:28
 #, kde-format
 msgid "Information"
-msgstr "Malumot"
+msgstr "Maʼlumot"
 
 #: widgets/skipdialog.cpp:47
 #, kde-format
@@ -7595,13 +7604,13 @@ msgstr "Seriya raqami:"
 #: widgets/sslinfo.ui:223
 #, kde-format
 msgid "MD5 digest:"
-msgstr "MD5 dayjesti:"
+msgstr "MD5 xeşi:"
 
 #. i18n: ectx: property (text), widget (QLabel, sha1DigestTag)
 #: widgets/sslinfo.ui:243
 #, kde-format
 msgid "SHA1 digest:"
-msgstr "SHA1 dayjesti:"
+msgstr "SHA1 xeşi:"
 
 #: widgets/sslui.cpp:31
 #, kde-format
@@ -7657,7 +7666,7 @@ msgid ""
 "><nl/><filename>%1</filename><nl/><nl/><emphasis strong='true'>This action "
 "cannot be undone.</emphasis>"
 msgstr ""
-"Çiqindi qutisi uşbu faylni qabul qiliş uçun juda töla. Uning örniga butunlay "
+"Çiqindi qutisida bu fayl uçun joy yetarli emas. Uning örniga butunlay "
 "öçirilsinmi?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis "
 "strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>"
 
@@ -7672,11 +7681,11 @@ msgid_plural ""
 "instead?<nl/><nl/><emphasis strong='true'>This action cannot be undone.</"
 "emphasis>"
 msgstr[0] ""
-"Çiqindi qutisi uşbu %1 ta faylni qabul qiliş uçun juda töla. Uning örniga "
-"butunlay öçirilsinmi?<nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib "
-"bölmaydi.</emphasis>"
+"Çiqindi qutisida bu %1 ta fayl uçun joy yetarli emas. Uning örniga butunlay "
+"öçirilsinmi?<nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi."
+"</emphasis>"
 msgstr[1] ""
-"Çiqindi qutisi uşbu %1 ta faylni qabul qiliş uçun juda töla. Ularning örniga "
+"Çiqindi qutisida bu %1 ta fayl uçun joy yetarli emas. Ularning örniga "
 "butunlay öçirilsinmi?<nl/><nl/><emphasis strong='true'>Uşbu amalni ortga "
 "qaytarib bölmaydi.</emphasis>"
 
@@ -7737,7 +7746,7 @@ msgstr "Uşbu xabarni qayta körsatmaslik"
 #: widgets/widgetsaskuseractionhandler.cpp:585
 #, kde-format
 msgid "The peer SSL certificate chain appears to be corrupt."
-msgstr "Hamkorning SSL sertifikatlar zanjiri buzilganga öxşaydi."
+msgstr "Masofaviy tomonning SSL sertifikatlari zanjiri buzilganga öxşaydi."
 
 #: widgets/widgetsaskuseractionhandler.cpp:588
 #, kde-format
