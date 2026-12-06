@@ -154,6 +154,8 @@ public:
     QSet<QUrl> cachedThumbnailHits;
     QThreadPool *cachedThumbnailPool = nullptr;
     QPointer<QFutureWatcher<CachedThumbnailResult>> cachedThumbnailWatcher;
+    bool pathsDeviceIdsReady = false;
+    bool cachedThumbnailsResolved = false;
 
     void startNextFilePreviewJobBatch();
     void startPreview();
@@ -255,10 +257,15 @@ void PreviewJobPrivate::startPreview()
         deviceIdByPathTable = resultPathsFileDeviceIdsJob->takeDeviceIdByPathTable();
         // caching info about thumbroot device id separately, to avoid repeated lookup
         setupData.thumbRootDeviceId = deviceIdForLocalPath(setupData.thumbRoot);
+        pathsDeviceIdsReady = true;
 
-        resolveCachedThumbnails();
+        if (cachedThumbnailsResolved) {
+            startNextFilePreviewJobBatch();
+        }
     });
     pathsFileDeviceIdsJob->start();
+    // Look up cached thumbnails immediately in parallel instead of waiting on PathsFileDeviceIdsJob.
+    resolveCachedThumbnails();
 }
 
 void PreviewJobPrivate::scheduleNextFilePreviewJobBatch()
@@ -415,10 +422,9 @@ void PreviewJobPrivate::resolveCachedThumbnails()
 
         if (eligible) {
             // Only what a thumbnailer of its own is enabled for, and only where that thumbnailer
-            // caches what it makes, has a thumbnail of this item in the shared cache. The lookup
-            // is by the type itself: an item whose thumbnailer is registered for an ancestor type
-            // is left to the job, which walks the ancestry.
-            const auto plugin = setupData.pluginByMimeTable.constFind(item.currentMimeType().name());
+            // caches what it makes, has a thumbnail of this item in the shared cache. Walk
+            // MIME inheritance and group wildcards the same way FilePreviewJob does.
+            const auto plugin = FilePreviewJob::findPluginForMimeType(setupData.pluginByMimeTable, item.currentMimeType().name());
             if (plugin == setupData.pluginByMimeTable.constEnd() || !plugin->value(QStringLiteral("CacheThumbnail"), true)) {
                 eligible = false;
             } else if (!options.ignoreMaximumSize && static_cast<KIO::filesize_t>(item.size()) > maximumLocalSize
@@ -456,7 +462,17 @@ void PreviewJobPrivate::startNextCachedThumbnailBatch()
             });
             cachedThumbnailHits.clear();
         }
-        startNextFilePreviewJobBatch();
+        cachedThumbnailsResolved = true;
+        if (fileItems.isEmpty()) {
+            if (pathsFileDeviceIdsJob) {
+                pathsFileDeviceIdsJob->kill();
+            }
+            q->emitResult();
+            return;
+        }
+        if (pathsDeviceIdsReady) {
+            startNextFilePreviewJobBatch();
+        }
         return;
     }
 

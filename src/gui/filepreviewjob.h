@@ -116,6 +116,8 @@ public:
     static QString parentDirPath(const QString &path);
     static QList<KPluginMetaData> loadAvailablePlugins();
     static QList<KPluginMetaData> standardThumbnailers();
+    static QMap<QString, KPluginMetaData>::const_iterator findPluginForMimeType(const QMap<QString, KPluginMetaData> &pluginByMimeTable,
+                                                                                const QString &mimeType);
 
 private Q_SLOTS:
     void slotStatFile(KJob *job);

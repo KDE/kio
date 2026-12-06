@@ -194,6 +194,40 @@ void FilePreviewJob::start()
     m_timeoutTimer->start(5s);
 }
 
+QMap<QString, KPluginMetaData>::const_iterator FilePreviewJob::findPluginForMimeType(const QMap<QString, KPluginMetaData> &pluginByMimeTable,
+                                                                                     const QString &mimeType)
+{
+    auto pluginIt = pluginByMimeTable.constFind(mimeType);
+    if (pluginIt != pluginByMimeTable.constEnd()) {
+        return pluginIt;
+    }
+
+    // check MIME type inheritance, resolve aliases
+    QMimeDatabase db;
+    const QMimeType mimeInfo = db.mimeTypeForName(mimeType);
+    if (mimeInfo.isValid()) {
+        const QStringList parentMimeTypes = mimeInfo.allAncestors();
+        for (const QString &parentMimeType : parentMimeTypes) {
+            pluginIt = pluginByMimeTable.constFind(parentMimeType);
+            if (pluginIt != pluginByMimeTable.constEnd()) {
+                return pluginIt;
+            }
+        }
+    }
+
+    // Check the wildcards last, see BUG 453480
+    QString groupMimeType = mimeType;
+    const int slashIdx = groupMimeType.indexOf(QLatin1Char('/'));
+    if (slashIdx != -1) {
+        // Replace everything after '/' with '*'
+        groupMimeType.truncate(slashIdx + 1);
+        groupMimeType += QLatin1Char('*');
+        return pluginByMimeTable.constFind(groupMimeType);
+    }
+
+    return pluginByMimeTable.constEnd();
+}
+
 bool FilePreviewJob::preparePluginForMimetype(const QString &mimeType)
 {
     auto setUpCaching = [this]() {
@@ -222,33 +256,7 @@ bool FilePreviewJob::preparePluginForMimetype(const QString &mimeType)
         m_cacheSize = cacheSize;
     };
 
-    auto pluginIt = m_setupData.pluginByMimeTable.constFind(mimeType);
-    if (pluginIt == m_setupData.pluginByMimeTable.constEnd()) {
-        // check MIME type inheritance, resolve aliases
-        QMimeDatabase db;
-        const QMimeType mimeInfo = db.mimeTypeForName(mimeType);
-        if (mimeInfo.isValid()) {
-            const QStringList parentMimeTypes = mimeInfo.allAncestors();
-            for (const QString &parentMimeType : parentMimeTypes) {
-                pluginIt = m_setupData.pluginByMimeTable.constFind(parentMimeType);
-                if (pluginIt != m_setupData.pluginByMimeTable.constEnd()) {
-                    break;
-                }
-            }
-        }
-
-        if (pluginIt == m_setupData.pluginByMimeTable.constEnd()) {
-            // Check the wildcards last, see BUG 453480
-            QString groupMimeType = mimeType;
-            const int slashIdx = groupMimeType.indexOf(QLatin1Char('/'));
-            if (slashIdx != -1) {
-                // Replace everything after '/' with '*'
-                groupMimeType.truncate(slashIdx + 1);
-                groupMimeType += QLatin1Char('*');
-            }
-            pluginIt = m_setupData.pluginByMimeTable.constFind(groupMimeType);
-        }
-    }
+    const auto pluginIt = findPluginForMimeType(m_setupData.pluginByMimeTable, mimeType);
 
     if (pluginIt != m_setupData.pluginByMimeTable.constEnd()) {
         const KPluginMetaData plugin = *pluginIt;
