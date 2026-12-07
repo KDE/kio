@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 00:57+0000\n"
-"PO-Revision-Date: 2026-10-06 12:50+0300\n"
+"PO-Revision-Date: 2026-11-06 18:57+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -122,7 +122,7 @@ msgstr "Roskakori"
 #: core/copyjob.cpp:2939
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
-msgstr ""
+msgstr "%1 on muuttunut kopioimisen jälkeen, joten sitä ei poistettu."
 
 #: core/desktopexecparser.cpp:335
 #, kde-format
@@ -2318,27 +2318,25 @@ msgstr "Tiedoston tyyppiä ei voitu tunnistaa: %1"
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "No file type can be defined for the extension \"%1\"."
-msgstr ""
+msgstr "Päätteelle ”%1” ei ole määritetty tiedostotyyppiä."
 
 #: core/openwith.cpp:96
-#, fuzzy, kde-format
-#| msgid "Could not enter folder %1."
+#, kde-format
 msgctxt "@info %1 is a folder path"
 msgid "Could not create the folder %1."
-msgstr "Kansioon %1 siirtyminen epäonnistui."
+msgstr "Kansiota %1 ei voitu luoda."
 
 #: core/openwith.cpp:100 core/openwith.cpp:113
-#, fuzzy, kde-format
-#| msgid "Could not write to file %1."
+#, kde-format
 msgctxt "@info %1 is a file path, %2 the error"
 msgid "Could not write the file type definition %1: %2"
-msgstr "Tiedostoon %1 kirjoittaminen epäonnistui."
+msgstr "Tiedostotyyppimääritelmää %1 ei voitu kirjoittaa: %2"
 
 #: core/openwith.cpp:120
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "Could not update the file type database with the extension \"%1\"."
-msgstr ""
+msgstr "Tiedostotyyppitietokantaa ei voitu päivittää päätteelle ”%1”."
 
 #: core/openwith.cpp:149
 #, kde-format
@@ -3766,12 +3764,10 @@ msgid "Create New Folder"
 msgstr "Luo uusi kansio"
 
 #: filewidgets/knewfilemenu.cpp:1525
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "Cannot transfer <filename>%1</filename>"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "Create new folder in <filename>%1</filename>:"
-msgstr "Tiedostoa <filename>%1</filename> ei voi siirtää"
+msgstr "Luodaan uusi alikansio kansioon <filename>%1</filename>:"
 
 #: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:405
 #, kde-format
@@ -3975,11 +3971,10 @@ msgstr ""
 "%1"
 
 #: gui/kemailclientlauncherjob.cpp:119
-#, fuzzy, kde-format
-#| msgid "Failed to open the file."
+#, kde-format
 msgctxt "@info"
 msgid "Failed to open email client"
-msgstr "Tiedoston avaaminen epäonnistui."
+msgstr "Sähköpostiohjelmaa ei voitu avata"
 
 #: gui/kemailclientlauncherjob.cpp:127
 #, kde-format
@@ -4293,7 +4288,7 @@ msgstr "Ryhmän %1 ryhmätunuksen selvittäminen epäonnistui."
 #: kioworkers/file/file_unix_copy.cpp:1156
 #, kde-format
 msgid "Writing the copied data to the device..."
-msgstr ""
+msgstr "Kirjoitetaan kopioitua tietoa laitteeseen…"
 
 #: kioworkers/file/file_unix_copy.cpp:1481
 #, kde-format
@@ -4664,16 +4659,14 @@ msgstr "Tiedosto on jo roskakorissa."
 
 #: kioworkers/trash/kio_trash_win.cpp:216
 #: kioworkers/trash/kio_trash_win.cpp:231
-#, fuzzy, kde-format
-#| msgid "The resource cannot be deleted."
+#, kde-format
 msgid "The trash item %1 cannot be restored."
-msgstr "Resurssia ei voida poistaa."
+msgstr "Roskakoritietuetta %1 ei voi palauttaa."
 
 #: kioworkers/trash/kio_trash_win.cpp:255
-#, fuzzy, kde-format
-#| msgid "Internal error in copyOrMove, should never happen"
+#, kde-format
 msgid "Internal error in rename, should never happen"
-msgstr "Sisäinen virhe (copyOrMove): tätä ei pitäisi tapahtua"
+msgstr "Sisäinen virhe nimeä muutettaessa: näin ei tulisi koskaan tapahtua"
 
 #: kioworkers/trash/kio_trash_win.cpp:268
 #, kde-format
@@ -4681,15 +4674,14 @@ msgid "not supported"
 msgstr "ei tuettu"
 
 #: kioworkers/trash/kio_trash_win.cpp:276
-#, fuzzy, kde-format
-#| msgid "Internal error in copyOrMove, should never happen"
+#, kde-format
 msgid "Internal error in copy, should never happen"
-msgstr "Sisäinen virhe (copyOrMove): tätä ei pitäisi tapahtua"
+msgstr "Sisäinen virhe kopioitaessa: näin ei tulisi koskaan tapahtua"
 
 #: kioworkers/trash/kio_trash_win.cpp:512
 #, kde-format
 msgid "Trash operation failed with error code 0x%1."
-msgstr ""
+msgstr "Roskakoriin siirtäminen epäonnistui virhekoodilla 0x%1."
 
 #: kioworkers/trash/ktrash.cpp:28
 #, kde-format
@@ -5424,14 +5416,12 @@ msgid "%1"
 msgstr "%1"
 
 #: widgets/kfileitemactions.cpp:777
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "&Open Folder With…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open Folder With…"
 msgid_plural "&Open Folders With…"
 msgstr[0] "Avaa &kansio ohjelmalla…"
-msgstr[1] "Avaa &kansio ohjelmalla…"
+msgstr[1] "Avaa &kansiot ohjelmalla…"
 
 #: widgets/kfileitemactions.cpp:777
 #, kde-format
@@ -5446,13 +5436,12 @@ msgid "&Run Executable"
 msgstr "&Suorita ohjelma"
 
 #: widgets/kfileitemactions.cpp:857
-#, fuzzy, kde-format
-#| msgid "&Open folder with %1"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open folder with %2"
 msgid_plural "&Open folders with %2"
-msgstr[0] "Avaa &kansio ohjelmalla %1"
-msgstr[1] "Avaa &kansio ohjelmalla %1"
+msgstr[0] "Avaa &kansio ohjelmalla %2"
+msgstr[1] "Avaa &kansiot ohjelmalla %2"
 
 #: widgets/kfileitemactions.cpp:858
 #, kde-format
@@ -5460,14 +5449,12 @@ msgid "&Open with %1"
 msgstr "A&vaa ohjelmalla %1"
 
 #: widgets/kfileitemactions.cpp:891
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "&Open Folder With"
+#, kde-format
 msgctxt "@title:menu"
 msgid "&Open Folder With"
 msgid_plural "&Open Folders With"
 msgstr[0] "Avaa &kansio ohjelmalla"
-msgstr[1] "Avaa &kansio ohjelmalla"
+msgstr[1] "Avaa &kansiot ohjelmalla"
 
 #: widgets/kfileitemactions.cpp:891
 #, kde-format
@@ -5744,15 +5731,10 @@ msgstr ""
 "”%1”"
 
 #: widgets/kopenwithdialog.cpp:773
-#, fuzzy, kde-format
-#| msgid ""
-#| "&Remember application association for all files of type\n"
-#| "\"%1\""
+#, kde-format
 msgctxt "@option:check %1 is a file name extension"
 msgid "&Remember application association for all \"*.%1\" files"
-msgstr ""
-"Muista sovelluskytkös tiedostoille, jotka ovat tyyppiä\n"
-"”%1”"
+msgstr "&Muista sovelluskytkös kaikille ”*.%1”-tiedostoille"
 
 #: widgets/kopenwithdialog.cpp:781
 #, kde-format
@@ -6671,30 +6653,24 @@ msgid "C&hecksums"
 msgstr "Tarkistus&summat"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2314
-#, fuzzy, kde-format
-#| msgctxt "@info:progress computation in the background"
-#| msgid "Verifying checksum…"
+#, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum… (%1%)"
-msgstr "Tarkistetaan tarkistussummaa…"
+msgstr "Tarkistetaan tarkistussummaa… (%1 %)"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2422
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2644
-#, fuzzy, kde-format
-#| msgctxt "@info:progress"
-#| msgid "Calculating…"
+#, kde-format
 msgctxt "@info:progress Calculating hash for multiple files"
 msgid "Calculating… (%1/%2)"
-msgstr "Lasketaan…"
+msgstr "Lasketaan… (%1/%2)"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2439
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2646
-#, fuzzy, kde-format
-#| msgctxt "@info:progress"
-#| msgid "Calculating…"
+#, kde-format
 msgctxt "@info:progress Calculating hash"
 msgid "Calculating… (%1%)"
-msgstr "Lasketaan…"
+msgstr "Lasketaan… (%1 %)"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2509
 #, kde-format
@@ -7198,7 +7174,7 @@ msgstr "<filename>%1</filename> ei ole kelvollinen tiedostonimi."
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this folder's name will hide it from view."
-msgstr ""
+msgstr "Pisteen lisääminen kansion nimen alkuun poistaa kansion näkyvistä."
 
 #: widgets/renamefiledialog.cpp:236
 #, kde-format
@@ -7206,6 +7182,7 @@ msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this file's name will hide it from view."
 msgstr ""
+"Pisteen lisääminen tiedoston nimen alkuun piilottaa tiedoston näkyvistä."
 
 #: widgets/renamefiledialog.cpp:244
 #, kde-format
@@ -7213,6 +7190,7 @@ msgctxt "@info"
 msgid ""
 "The file's type may change, which could prevent it from opening correctly."
 msgstr ""
+"Tiedoston tyyppi voisi muuttua, mikä voisi estää sitä avautumasta oikein."
 
 #: widgets/renamefiledialog.cpp:265
 #, kde-format
