@@ -17,12 +17,14 @@
 
 #include <KIO/WorkerBase>
 
+#include <QHash>
 #include <QNetworkReply>
 #include <QSslError>
 
 #include "httpmethod_p.h"
 
 class QDomNodeList;
+class SessionCookies;
 
 class HTTPProtocol : public QObject, public KIO::WorkerBase
 {
@@ -133,6 +135,8 @@ private:
     QNetworkAccessManager m_nam;
     /** The URL of the request being served, for the answers that depend on it. */
     QUrl m_requestUrl;
+    /*! The session cookies of each WebDAV server, separated by user. */
+    QHash<QString, SessionCookies *> m_davSessionCookieJars;
     QString m_hostName;
     QString m_defaultUserAgent;
 };

@@ -18,7 +18,37 @@ private Q_SLOTS:
     void testReceiveCookies_data();
     void testSendCookies();
     void testSendCookies_data();
+    void testDavSessionCookies();
 };
+
+namespace
+{
+QByteArray getData(const QString &url, const QString &cookieMode = QString(), const QString &customHeader = QString())
+{
+    auto *job = KIO::get(QUrl(url), KIO::NoReload, KIO::HideProgressInfo);
+    job->addMetaData(QStringLiteral("no-auth-prompt"), QStringLiteral("true"));
+    if (!cookieMode.isEmpty()) {
+        job->addMetaData(QStringLiteral("cookies"), cookieMode);
+    }
+    if (!customHeader.isEmpty()) {
+        job->addMetaData(QStringLiteral("customHTTPHeader"), customHeader);
+    }
+    QByteArray data;
+    QObject::connect(job, &KIO::TransferJob::data, job, [&data](KIO::Job *, const QByteArray &chunk) {
+        data += chunk;
+    });
+    QSignalSpy spy(job, &KJob::finished);
+    spy.wait();
+    if (spy.isEmpty()) {
+        job->kill(KJob::Quietly);
+        return QByteArrayLiteral("<timed out>");
+    }
+    if (job->error() != KJob::NoError) {
+        return QByteArrayLiteral("<failed>");
+    }
+    return data;
+}
+}
 
 void CookiesTest::testReceiveCookies_data()
 {
@@ -173,6 +203,34 @@ void CookiesTest::testSendCookies()
     QVERIFY(dataSpy.count());
     const QByteArray actualData = dataSpy.first().at(1).toByteArray();
     QCOMPARE(actualData, expectedData);
+}
+
+void CookiesTest::testDavSessionCookies()
+{
+    // A WebDAV server's cookies come back on later requests by the same user...
+    QCOMPARE(getData(QStringLiteral("webdav://alice@localhost:5000/cookies/session?value=alice")), QByteArray("Hello\n"));
+    QCOMPARE(getData(QStringLiteral("webdav://alice@localhost:5000/cookies/showsent")), QByteArray("session:alice\n"));
+
+    // ...but not on those by another user, nor when the caller turned cookies off.
+    QCOMPARE(getData(QStringLiteral("webdav://bob@localhost:5000/cookies/showsent")), QByteArray());
+    QCOMPARE(getData(QStringLiteral("webdav://alice@localhost:5000/cookies/showsent"), QStringLiteral("none")), QByteArray());
+    // Nor in place of cookies the caller sends itself.
+    QCOMPARE(getData(QStringLiteral("webdav://alice@localhost:5000/cookies/showsent"), QString(), QStringLiteral("Cookie: own=1")), QByteArray("own:1\n"));
+    // Still there, which also shows the requests above went to the same worker.
+    QCOMPARE(getData(QStringLiteral("webdav://alice@localhost:5000/cookies/showsent")), QByteArray("session:alice\n"));
+
+    // Nothing is kept without a user name, with a password in the URL, nor for plain HTTP.
+    QCOMPARE(getData(QStringLiteral("webdav://localhost:5000/cookies/session?value=anyone")), QByteArray("Hello\n"));
+    QCOMPARE(getData(QStringLiteral("webdav://localhost:5000/cookies/showsent")), QByteArray());
+    QCOMPARE(getData(QStringLiteral("webdav://carol:pw@localhost:5000/cookies/session?value=carol")), QByteArray("Hello\n"));
+    QCOMPARE(getData(QStringLiteral("webdav://carol:pw@localhost:5000/cookies/showsent")), QByteArray());
+    QCOMPARE(getData(QStringLiteral("http://dave@localhost:5000/cookies/session?value=dave")), QByteArray("Hello\n"));
+    QCOMPARE(getData(QStringLiteral("http://dave@localhost:5000/cookies/showsent")), QByteArray());
+    QCOMPARE(getData(QStringLiteral("webdav://alice@localhost:5000/cookies/showsent")), QByteArray("session:alice\n"));
+
+    // The session is dropped when the server asks to log in again.
+    QCOMPARE(getData(QStringLiteral("webdav://alice@localhost:5000/auth/test")), QByteArray("<failed>"));
+    QCOMPARE(getData(QStringLiteral("webdav://alice@localhost:5000/cookies/showsent")), QByteArray());
 }
 
 QTEST_GUILESS_MAIN(CookiesTest)

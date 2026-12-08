@@ -98,6 +98,17 @@ public:
     }
 };
 
+class SessionCookies : public QNetworkCookieJar
+{
+public:
+    using QNetworkCookieJar::QNetworkCookieJar;
+
+    void clear()
+    {
+        setAllCookies({});
+    }
+};
+
 namespace
 {
 
@@ -117,6 +128,20 @@ QUrl protocolChangedToHttp(const QUrl &url)
         newUrl.setScheme(protocol);
     }
     return newUrl;
+}
+
+// A server must log in requests that don't contain a session cookie. This slows down each
+// request, and large volumes of requests (i.e. a bunch of small files). Keep session cookies
+// per-user.
+QString davSessionKey(const QUrl &url)
+{
+    if (!isDav(url.scheme()) || url.userName().isEmpty() || !url.password().isEmpty()) {
+        return {};
+    }
+    const QUrl server = protocolChangedToHttp(url);
+    const int defaultPort = server.scheme() == QLatin1String("https") ? 443 : 80;
+    return url.userName(QUrl::FullyEncoded) + QLatin1Char('@') + server.scheme() + QLatin1String("://") + server.host(QUrl::FullyEncoded) + QLatin1Char(':')
+        + QString::number(server.port(defaultPort));
 }
 };
 
@@ -188,6 +213,11 @@ void HTTPProtocol::supplyCredentials(KIO::AuthInfo &authinfo, QAuthenticator *au
 
 void HTTPProtocol::handleAuthenticationRequired(QNetworkReply * /*reply*/, QAuthenticator *authenticator)
 {
+    // The server did not take the session the request may have come with.
+    if (SessionCookies *jar = m_davSessionCookieJars.value(davSessionKey(m_requestUrl))) {
+        jar->clear();
+    }
+
     if (configValue(QStringLiteral("no-www-auth"), false)) {
         return;
     }
@@ -385,17 +415,32 @@ HTTPProtocol::Response HTTPProtocol::makeRequest(const QUrl &url,
                                                  HTTPProtocol::DataMode dataMode,
                                                  const QMap<QByteArray, QByteArray> &extraHeaders)
 {
-    auto cookies = new Cookies;
+    const QString cookieMode = metaData(QStringLiteral("cookies"));
+    // Keep a session only if the caller leaves cookies to the worker ("auto", the default).
+    const QString sessionKey = cookieMode.isEmpty() || cookieMode == QStringLiteral("auto") ? davSessionKey(url) : QString();
+    if (!sessionKey.isEmpty()) {
+        SessionCookies *&jar = m_davSessionCookieJars[sessionKey];
+        if (!jar) {
+            jar = new SessionCookies;
+        }
+        m_nam.setCookieJar(jar);
+        // The manager reparents the jar to itself and deletes it as soon as a later request hands
+        // it another one, which would leave a dangling pointer in the hash. Give it back to the
+        // worker, which owns the hash and outlives every request.
+        jar->setParent(this);
+    } else {
+        auto cookies = new Cookies;
 
-    if (metaData(QStringLiteral("cookies")) == QStringLiteral("manual")) {
-        cookies->setCookies(metaData(QStringLiteral("setcookies")));
+        if (cookieMode == QStringLiteral("manual")) {
+            cookies->setCookies(metaData(QStringLiteral("setcookies")));
 
-        connect(cookies, &Cookies::cookiesAdded, this, [this](const QString &cookiesString) {
-            setMetaData(QStringLiteral("setcookies"), cookiesString);
-        });
+            connect(cookies, &Cookies::cookiesAdded, this, [this](const QString &cookiesString) {
+                setMetaData(QStringLiteral("setcookies"), cookiesString);
+            });
+        }
+
+        m_nam.setCookieJar(cookies);
     }
-
-    m_nam.setCookieJar(cookies);
 
     QUrl properUrl = protocolChangedToHttp(url);
 
@@ -444,6 +489,12 @@ HTTPProtocol::Response HTTPProtocol::makeRequest(const QUrl &url,
 
             request.setRawHeader(split[0].toUtf8(), split[1].toUtf8());
         }
+    }
+
+    // The caller sent its own Cookie header. Qt's automatic cookie handling would
+    // replace it with the session cookies, so this request needs to be Manual.
+    if (!sessionKey.isEmpty() && request.hasRawHeader("Cookie")) {
+        request.setAttribute(QNetworkRequest::CookieLoadControlAttribute, QNetworkRequest::Manual);
     }
 
     if (inputData) {

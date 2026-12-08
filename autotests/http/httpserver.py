@@ -187,6 +187,12 @@ def cookies_twocookies():
 
     return resp
 
+@app.route("/cookies/session", methods = ['GET'])
+def cookies_session():
+    resp = Response("Hello\n", mimetype='text/plain')
+    resp.set_cookie('session', value=request.args.get('value', 'abc'), path="/")
+    return resp
+
 @app.route("/cookies/showsent", methods = ['GET'])
 def cookies_showsent():
     data = ""
