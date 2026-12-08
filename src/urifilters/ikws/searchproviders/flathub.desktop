@@ -6,6 +6,7 @@ Name[am]=Flathub
 Name[ar]=Flathub
 Name[az]=Flathub
 Name[bg]=Flathub
+Name[bs]=Flathub
 Name[ca]=Flathub
 Name[ca@valencia]=Flathub
 Name[cs]=Flathub
@@ -53,6 +54,7 @@ Query[am]=https://flathub.org/apps/search?q=\\{@}
 Query[ar]=https://flathub.org/apps/search?q=\\{@}
 Query[az]=https://flathub.org/apps/search?q=\\{@}
 Query[bg]=https://flathub.org/apps/search?q=\\{@}
+Query[bs]=https://flathub.org/apps/search?q=\\{@}
 Query[ca]=https://flathub.org/apps/search?q=\\{@}
 Query[ca@valencia]=https://flathub.org/apps/search?q=\\{@}
 Query[cs]=https://flathub.org/apps/search?q=\\{@}

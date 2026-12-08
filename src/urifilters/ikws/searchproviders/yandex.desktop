@@ -9,6 +9,7 @@ Name[az]=Yandex
 Name[be]=Yandex
 Name[be@latin]=Yandex
 Name[bg]=Yandex
+Name[bs]=Yandex
 Name[ca]=Yandex
 Name[ca@valencia]=Yandex
 Name[cs]=Yandex
@@ -79,6 +80,7 @@ Query[az]=https://yandex.ru/search/?text=\\{@}
 Query[be]=https://yandex.ru/search/?text=\\{@}
 Query[be@latin]=https://yandex.ru/search/?text=\\{@}
 Query[bg]=https://yandex.ru/search/?text=\\{@}
+Query[bs]=https://yandex.ru/search/?text=\\{@}
 Query[ca]=https://yandex.ru/search/?text=\\{@}
 Query[ca@valencia]=https://yandex.ru/search/?text=\\{@}
 Query[cs]=https://yandex.ru/search/?text=\\{@}

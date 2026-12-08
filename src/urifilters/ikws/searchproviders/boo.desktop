@@ -9,6 +9,7 @@ Name[ar]=أوبن سوي بَغ‌زِلّا
 Name[az]=openSUSE Bugzilla
 Name[be]=openSUSE Bugzilla
 Name[bg]=openSUSE Bugzilla
+Name[bs]=openSUSE Bugzilla
 Name[ca]=openSUSE Bugzilla
 Name[ca@valencia]=Bugzilla d'openSUSE
 Name[cs]=Bugzilla openSUSE
@@ -72,6 +73,7 @@ Query[ast]=https://bugzilla.opensuse.org/show_bug.cgi?id=\\{@}
 Query[az]=https://bugzilla.opensuse.org/show_bug.cgi?id=\\{@}
 Query[be]=https://bugzilla.opensuse.org/show_bug.cgi?id=\\{@}
 Query[bg]=https://bugzilla.opensuse.org/show_bug.cgi?id=\\{@}
+Query[bs]=https://bugzilla.opensuse.org/show_bug.cgi?id=\\{@}
 Query[ca]=https://bugzilla.opensuse.org/show_bug.cgi?id=\\{@}
 Query[ca@valencia]=https://bugzilla.opensuse.org/show_bug.cgi?id=\\{@}
 Query[cs]=https://bugzilla.opensuse.org/show_bug.cgi?id=\\{@}

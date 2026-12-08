@@ -6,6 +6,7 @@ Name[am]=npm
 Name[ar]=npm
 Name[az]=npm
 Name[bg]=npm
+Name[bs]=npm
 Name[ca]=npm
 Name[ca@valencia]=npm
 Name[cs]=npm
@@ -63,6 +64,7 @@ Query[am]=https://www.npmjs.com/search?q=\\{@}
 Query[ar]=https://www.npmjs.com/search?q=\\{@}
 Query[az]=https://www.npmjs.com/search?q=\\{@}
 Query[bg]=https://www.npmjs.com/search?q=\\{@}
+Query[bs]=https://www.npmjs.com/search?q=\\{@}
 Query[ca]=https://www.npmjs.com/search?q=\\{@}
 Query[ca@valencia]=https://www.npmjs.com/search?q=\\{@}
 Query[cs]=https://www.npmjs.com/search?q=\\{@}

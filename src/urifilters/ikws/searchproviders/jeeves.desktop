@@ -12,7 +12,7 @@ Name[bg]=Ask Jeeves
 Name[bn]=Ask Jeeves
 Name[bn_IN]=Ask Jeeves
 Name[br]=Klask digant Jeeves
-Name[bs]=Pitajte Dživsa
+Name[bs]=Ask Jeeves
 Name[ca]=Ask Jeeves
 Name[ca@valencia]=Ask Jeeves
 Name[cs]=Ask Jeeves
@@ -108,6 +108,7 @@ Query[ast]=https://www.ask.com/web?q=\\{@}
 Query[az]=https://www.ask.com/web?q=\\{@}
 Query[be]=https://www.ask.com/web?q=\\{@}
 Query[bg]=https://www.ask.com/web?q=\\{@}
+Query[bs]=https://www.ask.com/web?q=\\{@}
 Query[ca]=https://www.ask.com/web?q=\\{@}
 Query[ca@valencia]=https://www.ask.com/web?q=\\{@}
 Query[cs]=https://www.ask.com/web?q=\\{@}

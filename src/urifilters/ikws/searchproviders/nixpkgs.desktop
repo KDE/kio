@@ -6,6 +6,7 @@ Name[am]=Nix Packages
 Name[ar]=حزم Nix
 Name[az]=Nix paketləri
 Name[bg]=Nix Packages
+Name[bs]=Nix paketi
 Name[ca]=Paquets Nix
 Name[ca@valencia]=Paquets Nix
 Name[cs]=Balíčky NIX
@@ -63,6 +64,7 @@ Query[am]=https://search.nixos.org/packages?sort=relevance&type=packages&query=\
 Query[ar]=https://search.nixos.org/packages?sort=relevance&type=packages&query=\\{@}
 Query[az]=https://search.nixos.org/packages?sort=relevance&type=packages&query=\\{@}
 Query[bg]=https://search.nixos.org/packages?sort=relevance&type=packages&query=\\{@}
+Query[bs]=https://search.nixos.org/packages?sort=relevance&type=packages&query=\\{@}
 Query[ca]=https://search.nixos.org/packages?sort=relevance&type=packages&query=\\{@}
 Query[ca@valencia]=https://search.nixos.org/packages?sort=relevance&type=packages&query=\\{@}
 Query[cs]=https://search.nixos.org/packages?sort=relevance&type=packages&query=\\{@}

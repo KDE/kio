@@ -9,6 +9,7 @@ Name[ar]=PyPI
 Name[az]=PyPI
 Name[be]=PyPI
 Name[bg]=PyPI
+Name[bs]=PyPI
 Name[ca]=PyPI
 Name[ca@valencia]=PyPI
 Name[cs]=PyPI
@@ -72,6 +73,7 @@ Query[ast]=https://pypi.org/search/?q=\\{@}
 Query[az]=https://pypi.org/search/?q=\\{@}
 Query[be]=https://pypi.org/search/?q=\\{@}
 Query[bg]=https://pypi.org/search/?q=\\{@}
+Query[bs]=https://pypi.org/search/?q=\\{@}
 Query[ca]=https://pypi.org/search/?q=\\{@}
 Query[ca@valencia]=https://pypi.org/search/?q=\\{@}
 Query[cs]=https://pypi.org/search/?q=\\{@}

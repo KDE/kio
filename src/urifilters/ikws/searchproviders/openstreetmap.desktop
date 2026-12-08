@@ -7,6 +7,7 @@ Name[am]=OpenStreetMap
 Name[ar]=OpenStreetMap
 Name[az]=OpenStreetMap
 Name[bg]=OpenStreetMap
+Name[bs]=OpenStreetMap
 Name[ca]=OpenStreetMap
 Name[ca@valencia]=OpenStreetMap
 Name[cs]=OpenStreetMap
@@ -52,6 +53,7 @@ Query[am]=https://www.openstreetmap.org/search?query=\\{@}
 Query[ar]=https://www.openstreetmap.org/search?query=\\{@}
 Query[az]=https://www.openstreetmap.org/search?query=\\{@}
 Query[bg]=https://www.openstreetmap.org/search?query=\\{@}
+Query[bs]=https://www.openstreetmap.org/search?query=\\{@}
 Query[ca]=https://www.openstreetmap.org/search?query=\\{@}
 Query[ca@valencia]=https://www.openstreetmap.org/search?query=\\{@}
 Query[cs]=https://www.openstreetmap.org/search?query=\\{@}

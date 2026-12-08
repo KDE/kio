@@ -8,6 +8,7 @@ Name[am]=ZDF Mediathek
 Name[ar]=ZDF Mediathek
 Name[az]=ZDF Mediathek
 Name[bg]=ZDF Mediathek
+Name[bs]=ZDF Mediathek
 Name[ca]=ZDF Mediathek
 Name[ca@valencia]=ZDF Mediathek
 Name[cs]=ZDF Mediathek
@@ -52,6 +53,7 @@ Query[am]=https://www.zdf.de/suche?q=\\{@}
 Query[ar]=https://www.zdf.de/suche?q=\\{@}
 Query[az]=https://www.zdf.de/suche?q=\\{@}
 Query[bg]=https://www.zdf.de/suche?q=\\{@}
+Query[bs]=https://www.zdf.de/suche?q=\\{@}
 Query[ca]=https://www.zdf.de/suche?q=\\{@}
 Query[ca@valencia]=https://www.zdf.de/suche?q=\\{@}
 Query[cs]=https://www.zdf.de/suche?q=\\{@}

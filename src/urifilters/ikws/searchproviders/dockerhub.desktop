@@ -6,6 +6,7 @@ Name[am]=Docker Hub
 Name[ar]=مجمع دوكر
 Name[az]=Docker Hub repozitoriyası
 Name[bg]=Docker Hub
+Name[bs]=Docker Hub
 Name[ca]=Docker Hub
 Name[ca@valencia]=Docker Hub
 Name[cs]=Docker Hub
@@ -63,6 +64,7 @@ Query[am]=https://hub.docker.com/search?q=\\{@}
 Query[ar]=https://hub.docker.com/search?q=\\{@}
 Query[az]=https://hub.docker.com/search?q=\\{@}
 Query[bg]=https://hub.docker.com/search?q=\\{@}
+Query[bs]=https://hub.docker.com/search?q=\\{@}
 Query[ca]=https://hub.docker.com/search?q=\\{@}
 Query[ca@valencia]=https://hub.docker.com/search?q=\\{@}
 Query[cs]=https://hub.docker.com/search?q=\\{@}

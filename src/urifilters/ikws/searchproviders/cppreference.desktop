@@ -7,7 +7,7 @@ Name[az]=CPP keçidi
 Name[be]=CPP Reference
 Name[be@latin]=CPP Reference
 Name[bg]=CPP Reference
-Name[bs]=CPP Referenca
+Name[bs]=C++ referenca
 Name[ca]=Referència del CPP
 Name[ca@valencia]=Referència de CPP
 Name[cs]=CPP Reference
@@ -77,6 +77,7 @@ Query[am]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[ar]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[az]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[bg]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
+Query[bs]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[ca]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[ca@valencia]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}
 Query[cs]=https://duckduckgo.com/?sites=cppreference.com&q=\\{@}

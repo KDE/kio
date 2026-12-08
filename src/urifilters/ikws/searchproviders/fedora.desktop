@@ -5,6 +5,7 @@ Name[am]=Fedora Packages
 Name[ar]=حزم فيدورا
 Name[az]=Fedora paketləri
 Name[bg]=Пакети на Fedora
+Name[bs]=Fedora paketi
 Name[ca]=Paquets Fedora
 Name[ca@valencia]=Paquets Fedora
 Name[cs]=Metabalíčky Fedora
@@ -63,6 +64,7 @@ Query[am]=https://packages.fedoraproject.org/search?query=\\{@}
 Query[ar]=https://packages.fedoraproject.org/search?query=\\{@}
 Query[az]=https://packages.fedoraproject.org/search?query=\\{@}
 Query[bg]=https://packages.fedoraproject.org/search?query=\\{@}
+Query[bs]=https://packages.fedoraproject.org/search?query=\\{@}
 Query[ca]=https://packages.fedoraproject.org/search?query=\\{@}
 Query[ca@valencia]=https://packages.fedoraproject.org/search?query=\\{@}
 Query[cs]=https://packages.fedoraproject.org/search?query=\\{@}
