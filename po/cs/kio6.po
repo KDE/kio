@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 00:57+0000\n"
-"PO-Revision-Date: 2026-11-27 02:15+0100\n"
+"PO-Revision-Date: 2026-12-08 23:50+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -3758,7 +3758,7 @@ msgstr "Vytvořit novou složku"
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Create new folder in <filename>%1</filename>:"
-msgstr "Vytvořit novou složku v <filename>%1</filename>"
+msgstr "Vytvořit novou složku v <filename>%1</filename>:"
 
 #: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:405
 #, kde-format
@@ -6622,8 +6622,8 @@ msgstr "Různé (beze změny)"
 msgid "This file uses advanced permissions"
 msgid_plural "These files use advanced permissions."
 msgstr[0] "Tento soubor používá pokročilá oprávnění"
-msgstr[1] "Tyto soubory používají pokročilá oprávnění"
-msgstr[2] "Tyto soubory používají pokročilá oprávnění"
+msgstr[1] "Tyto soubory používají pokročilá oprávnění."
+msgstr[2] "Tyto soubory používají pokročilá oprávnění."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1886
 #, kde-format
