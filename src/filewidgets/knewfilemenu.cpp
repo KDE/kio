@@ -1413,7 +1413,7 @@ void KNewFileMenuPrivate::slotUrlDesktopFile()
         group.writeEntry("Icon", KProtocolInfo::icon(linkUrl.scheme()));
     }
 
-    group.writePathEntry("URL", linkUrl.toDisplayString());
+    group.writeEntry("URL", linkUrl.toDisplayString());
     group.writeEntry("Name", dlg->name()); // Used as user-visible name by kio_desktop
     df.sync();
 
