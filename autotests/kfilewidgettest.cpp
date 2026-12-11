@@ -7,6 +7,8 @@
 
 #include "kfilewidget.h"
 
+#include <algorithm>
+
 #include <QLabel>
 #include <QLoggingCategory>
 #include <QSignalSpy>
@@ -27,14 +29,19 @@
 
 #include <QAbstractItemView>
 #include <QDialog>
+#include <QDir>
 #include <QDropEvent>
+#include <QFile>
 #include <QLineEdit>
 #include <QList>
 #include <QMimeData>
 #include <QPushButton>
+#include <QScopeGuard>
 #include <QStringList>
 #include <QStringLiteral>
 #include <QUrl>
+
+#include <krecentdocument.h>
 
 Q_DECLARE_LOGGING_CATEGORY(KIO_KFILEWIDGETS_FW)
 Q_LOGGING_CATEGORY(KIO_KFILEWIDGETS_FW, "kf.kio.kfilewidgets.kfilewidget", QtInfoMsg)
@@ -49,6 +56,30 @@ static QWidget *findLocationLabel(QWidget *parent)
     }
     Q_ASSERT(false);
     return nullptr;
+}
+
+namespace
+{
+bool recentContains(const QUrl &url)
+{
+    const auto expected = url.adjusted(QUrl::StripTrailingSlash);
+    const auto recent = KRecentDocument::recentUrls();
+    return std::any_of(recent.cbegin(), recent.cend(), [&expected](const auto &candidate) {
+        return candidate.adjusted(QUrl::StripTrailingSlash) == expected;
+    });
+}
+
+void removeRecentProbe(const QString &dir, const QUrl &fileUrl)
+{
+    const auto expected = QUrl::fromLocalFile(dir);
+    const auto recent = KRecentDocument::recentUrls();
+    for (const auto &url : recent) {
+        if (url.adjusted(QUrl::StripTrailingSlash) == expected) {
+            KRecentDocument::removeFile(url);
+        }
+    }
+    KRecentDocument::removeFile(fileUrl);
+}
 }
 
 /*!
@@ -92,6 +123,10 @@ private Q_SLOTS:
     void testSaveDirectoryCurrentDirSelectable();
     void testSaveDirectoryCurrentDirSelectableSubDir();
     void testSelectFileAfterRedirectWithoutTrailingSlash();
+
+    void testAcceptRecordsCurrentDir();
+    void testAcceptRecordsTypedPath();
+    void testAcceptDoesNotRecordDirOnOpen();
 };
 
 void KFileWidgetTest::initTestCase()
@@ -1108,6 +1143,88 @@ void KFileWidgetTest::testSelectFileAfterRedirectWithoutTrailingSlash()
 
     QCOMPARE(acceptedSpy.count(), 1);
     QCOMPARE(fw.selectedUrls(), QList<QUrl>{expectedFileUrl});
+}
+
+// Saving a file must record its target directory in Recent Locations.
+void KFileWidgetTest::testAcceptRecordsCurrentDir()
+{
+    QTemporaryDir fixture(QDir::homePath() + QStringLiteral("/kfilewidget-recent-XXXXXX"));
+    QVERIFY(fixture.isValid());
+
+    const auto fixtureRoot = fixture.path();
+    const auto filePath = fixture.filePath(QStringLiteral("probe.txt"));
+    createTestFile(filePath);
+    const auto fileUrl = QUrl::fromLocalFile(filePath);
+    auto cleanup = qScopeGuard([fixtureRoot, fileUrl] {
+        removeRecentProbe(fixtureRoot, fileUrl);
+    });
+
+    KFileWidget fw(QUrl::fromLocalFile(fixtureRoot));
+    fw.setOperationMode(KFileWidget::Saving);
+    fw.setMode(KFile::File);
+    fw.setSelectedUrl(fileUrl);
+
+    // As done by KFileDialog.
+    connect(&fw, &KFileWidget::accepted, &fw, &KFileWidget::accept);
+    QTest::keyClick(fw.locationEdit(), Qt::Key_Return);
+
+    const auto expectedDir = QUrl::fromLocalFile(fixtureRoot);
+    QVERIFY(recentContains(expectedDir));
+}
+
+// A typed absolute path records its parent directory.
+void KFileWidgetTest::testAcceptRecordsTypedPath()
+{
+    QTemporaryDir startDir(QDir::homePath() + QStringLiteral("/kfilewidget-recent-start-XXXXXX"));
+    QTemporaryDir targetDir(QDir::homePath() + QStringLiteral("/kfilewidget-recent-target-XXXXXX"));
+    QVERIFY(startDir.isValid());
+    QVERIFY(targetDir.isValid());
+
+    const auto targetRoot = targetDir.path();
+    const auto filePath = targetDir.filePath(QStringLiteral("probe.txt"));
+    createTestFile(filePath);
+    const auto fileUrl = QUrl::fromLocalFile(filePath);
+    auto cleanup = qScopeGuard([targetRoot, fileUrl] {
+        removeRecentProbe(targetRoot, fileUrl);
+    });
+
+    KFileWidget fw(QUrl::fromLocalFile(startDir.path()));
+    fw.setOperationMode(KFileWidget::Saving);
+    fw.setMode(KFile::File);
+    fw.locationEdit()->setEditText(filePath);
+
+    connect(&fw, &KFileWidget::accepted, &fw, &KFileWidget::accept);
+    QTest::keyClick(fw.locationEdit(), Qt::Key_Return);
+
+    const auto expectedDir = QUrl::fromLocalFile(targetRoot);
+    QVERIFY(recentContains(expectedDir));
+}
+
+// Opening an existing file must record the file, not its containing directory.
+void KFileWidgetTest::testAcceptDoesNotRecordDirOnOpen()
+{
+    QTemporaryDir fixture(QDir::homePath() + QStringLiteral("/kfilewidget-recent-open-XXXXXX"));
+    QVERIFY(fixture.isValid());
+
+    const auto fixtureRoot = fixture.path();
+    const auto filePath = fixture.filePath(QStringLiteral("probe.txt"));
+    createTestFile(filePath);
+    const auto fileUrl = QUrl::fromLocalFile(filePath);
+    auto cleanup = qScopeGuard([fixtureRoot, fileUrl] {
+        removeRecentProbe(fixtureRoot, fileUrl);
+    });
+
+    KFileWidget fw(QUrl::fromLocalFile(fixtureRoot));
+    fw.setOperationMode(KFileWidget::Opening);
+    fw.setMode(KFile::File);
+    fw.setSelectedUrl(fileUrl);
+
+    connect(&fw, &KFileWidget::accepted, &fw, &KFileWidget::accept);
+    QTest::keyClick(fw.locationEdit(), Qt::Key_Return);
+
+    const auto expectedDir = QUrl::fromLocalFile(fixtureRoot);
+    QVERIFY(recentContains(fileUrl));
+    QVERIFY(!recentContains(expectedDir));
 }
 
 QTEST_MAIN(KFileWidgetTest)

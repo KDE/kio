@@ -2767,6 +2767,15 @@ void KFileWidgetPrivate::addToRecentDocuments()
             }
         }
     }
+
+    // In Saving mode, also record the target directory itself, so that
+    // "Recent Locations" reflects the folders files were saved into.
+    if (atmost > 0 && m_operationMode == KFileWidget::Saving) {
+        const auto currentDir = m_ops->url();
+        if (currentDir.isValid()) {
+            KRecentDocument::add(currentDir);
+        }
+    }
 }
 
 KUrlComboBox *KFileWidget::locationEdit() const
