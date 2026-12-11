@@ -138,6 +138,9 @@ void UserNotificationHandler::sslError(WorkerInterface *iface, const QVariantMap
         connect(askUserIface, &AskUserActionInterface::askIgnoreSslErrorsResult, this, [iface](int result) {
             iface->sendSslErrorAnswer(result);
         });
+    } else {
+        // Without a UI handler, reject the certificate error rather than leaving the worker waiting.
+        iface->sendSslErrorAnswer(0);
     }
 }
 #include "moc_usernotificationhandler_p.cpp"

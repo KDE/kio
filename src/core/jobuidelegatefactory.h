@@ -29,6 +29,8 @@ namespace KIO
  * \brief A factory for creating job ui delegates.
  *
  * Every KIO job will get a delegate from this factory.
+ * A factory may return nullptr when it cannot provide a delegate in the
+ * current application; jobs then run without a UI delegate.
  *
  * \since 5.0
  */
@@ -61,6 +63,10 @@ private:
 /*!
  * \relates KIO::JobUiDelegateFactory
  * Convenience method: use default factory, if there's one, to create a delegate and return it.
+ *
+ * Returns nullptr if there is no default factory, or if the factory cannot create a delegate
+ * for this application. For example, KIOWidgets only registers its default factory for
+ * QApplication instances.
  */
 KIOCORE_EXPORT KJobUiDelegate *createDefaultJobUiDelegate();
 
@@ -68,6 +74,10 @@ KIOCORE_EXPORT KJobUiDelegate *createDefaultJobUiDelegate();
  * \relates KIO::JobUiDelegateFactory
  *
  * Convenience method: use default factory, if there's one, to create a delegate and return it.
+ *
+ * Returns nullptr if there is no default factory, or if the factory cannot create a delegate
+ * for this application. For example, KIOWidgets only registers its default factory for
+ * QApplication instances.
  *
  * \since 5.98
  */
@@ -77,7 +87,7 @@ KIOCORE_EXPORT KJobUiDelegate *createDefaultJobUiDelegate(KJobUiDelegate::Flags 
  * \relates KIO::JobUiDelegateFactory
  *
  * Returns the default job UI delegate factory to be used by all KIO jobs (in which HideProgressInfo is not set)
- * Can return nullptr, if no kio GUI library is loaded.
+ * Returns nullptr if no factory is registered.
  * \since 6.0
  */
 KIOCORE_EXPORT JobUiDelegateFactory *defaultJobUiDelegateFactory();

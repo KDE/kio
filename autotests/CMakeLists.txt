@@ -196,6 +196,15 @@ ecm_add_tests(
 )
 target_link_libraries(openwithtest KF6::Service KF6::ConfigCore)
 
+foreach(application IN ITEMS QCoreApplication QGuiApplication QApplication)
+  ecm_add_test(jobuidelegatefactorytest.cpp
+    TEST_NAME jobuidelegatefactorytest_${application}
+    ENVIRONMENT QT_QPA_PLATFORM=offscreen
+    LINK_LIBRARIES KF6::KIOCore KF6::KIOWidgets Qt6::Test
+  )
+  target_compile_definitions(jobuidelegatefactorytest_${application} PRIVATE TEST_APPLICATION=${application})
+endforeach()
+
 # disable some tests that fail on Windows ATM
 if (NOT WIN32)
   ecm_add_tests(

@@ -30,6 +30,7 @@
 #ifdef WITH_QTDBUS
 #include <QDBusInterface>
 #endif
+#include <QApplication>
 #include <QGuiApplication>
 #include <QIcon>
 #include <QPointer>
@@ -346,22 +347,40 @@ public:
 
     static void registerJobUiDelegate()
     {
+        if (!qobject_cast<QApplication *>(QCoreApplication::instance())) {
+            return;
+        }
+
+        // Keep defaults that the application installed before creating its QApplication.
         static KIOWidgetJobUiDelegateFactory factory;
-        KIO::setDefaultJobUiDelegateFactory(&factory);
+        if (!KIO::defaultJobUiDelegateFactory()) {
+            KIO::setDefaultJobUiDelegateFactory(&factory);
+        }
 
         static KIO::JobUiDelegate delegate;
-        KIO::setDefaultJobUiDelegateExtension(&delegate);
+        if (!KIO::defaultJobUiDelegateExtension()) {
+            KIO::setDefaultJobUiDelegateExtension(&delegate);
+        }
+
+        // A later QCoreApplication in the same process should not inherit the widget defaults.
+        qAddPostRoutine([] {
+            if (KIO::defaultJobUiDelegateFactory() == &factory) {
+                KIO::setDefaultJobUiDelegateFactory(nullptr);
+            }
+            if (KIO::defaultJobUiDelegateExtension() == &delegate) {
+                KIO::setDefaultJobUiDelegateExtension(nullptr);
+            }
+        });
     }
 };
 
-// Simply linking to this library, creates a GUI job delegate and delegate extension for all KIO jobs
 static void registerJobUiDelegate()
 {
     // Inside the factory class so it is a friend of the delegate and can construct it.
     KIOWidgetJobUiDelegateFactory::registerJobUiDelegate();
 }
 
-Q_CONSTRUCTOR_FUNCTION(registerJobUiDelegate)
+Q_COREAPP_STARTUP_FUNCTION(registerJobUiDelegate)
 
 #include "jobuidelegate.moc"
 #include "moc_jobuidelegate.cpp"
