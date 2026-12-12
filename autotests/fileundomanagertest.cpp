@@ -8,6 +8,7 @@
 #include "fileundomanagertest.h"
 
 #include "../src/utils_p.h"
+#include "copyjob_p.h" // KIO::TestPrivate
 
 #include "mockcoredelegateextensions.h"
 #include <kio/batchrenamejob.h>
@@ -799,11 +800,13 @@ void FileUndoManagerTest::testTrashFiles()
     // Trash it all at once: the file, the symlink, the subdir.
     QList<QUrl> lst = sourceList();
     lst.append(QUrl::fromLocalFile(srcSubDir()));
+    const int batchesBefore = KIO::TestPrivate::batchTrashCommandsSent();
     KIO::Job *job = KIO::trash(lst, KIO::HideProgressInfo);
     job->setUiDelegate(nullptr);
     FileUndoManager::self()->recordJob(FileUndoManager::Trash, lst, QUrl(QStringLiteral("trash:/")), job);
 
     QVERIFY2(job->exec(), qPrintable(job->errorString()));
+    QCOMPARE(KIO::TestPrivate::batchTrashCommandsSent() - batchesBefore, 1);
 
     // Check that things got removed
     QVERIFY(!QFile::exists(srcFile()));

@@ -11,6 +11,7 @@
 #include "copyjob.h"
 #include "../utils_p.h"
 #include "batchcopypackets_p.h"
+#include "batchtrashpackets_p.h"
 #include "copyjob_p.h"
 #include "deletejob.h"
 #include "filecopyjob.h"
@@ -105,6 +106,7 @@ enum DestinationState {
  *     STATE_INITIAL the constructor was called
  *     STATE_STATING for the dest
  *     statCurrentSrc then does, for each src url:
+ *      STATE_TRASHING_BATCH for a run of local files moved to the trash
  *      STATE_RENAMING if direct rename looks possible
  *         (on already exists, and user chooses rename, TODO: go to STATE_RENAMING again)
  *      STATE_STATING
@@ -123,6 +125,7 @@ enum CopyJobState {
     STATE_INITIAL,
     STATE_STATING,
     STATE_RENAMING,
+    STATE_TRASHING_BATCH,
     STATE_LISTING,
     STATE_CREATING_DIRS,
     STATE_CONFLICT_CREATING_DIRS,
@@ -222,6 +225,8 @@ static QString invalidCharsSupportMsg(const QString &path, const QString &fsName
 static int s_batchCopyCommandsSent = 0;
 // The number of files that every CopyJob of the process copied with a file_copy job of their own.
 static int s_fileCopyJobsStarted = 0;
+// The number of batch trash commands sent by every CopyJob of the process.
+static int s_batchTrashCommandsSent = 0;
 // The filesystem type of every local destination, in place of the real one.
 static std::optional<KFileSystemType::Type> s_destinationFileSystemType;
 
@@ -233,6 +238,11 @@ void KIO::TestPrivate::setReportTimeout(std::chrono::milliseconds timeout)
 int KIO::TestPrivate::batchCopyCommandsSent()
 {
     return s_batchCopyCommandsSent;
+}
+
+int KIO::TestPrivate::batchTrashCommandsSent()
+{
+    return s_batchTrashCommandsSent;
 }
 
 int KIO::TestPrivate::fileCopyJobsStarted()
@@ -407,6 +417,13 @@ public:
     bool m_batchDestDisallowsMsdosChars = false; // FAT, exFAT or NTFS
     bool m_batchDestIsFat32 = false;
 
+    // Runs of local files moved to the trash are trashed by the batch command of the trash worker.
+    // False once the worker did not know that command.
+    bool m_useBatchTrash = true;
+    int m_batchTrashCount = 0; // files in the batch in flight
+    int m_batchTrashDone = 0; // of those, the ones the worker reported trashed
+    bool m_trashNextOneByOne = false; // the file a batch stopped at
+
     enum SkipType {
         // No skip dialog is involved
         NoSkipType = 0,
@@ -480,6 +497,9 @@ public:
     void batchAnswerReceived(const QList<qint32> &deferred);
     void batchProgressReceived(qint32 current, const QList<qint32> &done);
     void slotResultCopyingBatch(KJob *job);
+    bool tryBatchTrash(); // true when a batch was sent
+    void batchTrashedFileReceived(const QByteArray &data);
+    void slotResultTrashingBatch(KJob *job);
 
     // False only when both sizes are known and bytes exceed the free space.
     bool mayFit(KIO::filesize_t bytes) const
@@ -531,6 +551,7 @@ public:
     void slotResultDeletingSources(KJob *job);
 
     void startRenameJob(const QUrl &workerUrl);
+    void stopDirScanOfParent(const QUrl &url);
     bool shouldOverwriteDir(const QString &path) const;
     bool shouldOverwriteFile(const QString &path) const;
     bool shouldSkip(const QString &path) const;
@@ -905,7 +926,8 @@ void CopyJobPrivate::slotReport()
 
     // If showProgressInfo was set, progressId() is > 0.
     switch (state) {
-    case STATE_RENAMING: {
+    case STATE_RENAMING:
+    case STATE_TRASHING_BATCH: {
         if (m_bURLDirty) {
             m_bURLDirty = false;
             Q_ASSERT(m_mode == CopyJob::Move);
@@ -1194,6 +1216,9 @@ void CopyJobPrivate::statCurrentSrc()
 {
     Q_Q(CopyJob);
     if (m_currentStatSrc != m_srcList.constEnd()) {
+        if (tryBatchTrash()) {
+            return;
+        }
         m_currentSrcURL = (*m_currentStatSrc);
         m_bURLDirty = true;
         m_ignoreSourcePermissions = !KProtocolManager::supportsListing(m_currentSrcURL) || m_currentSrcURL.scheme() == QLatin1String("trash");
@@ -1314,18 +1339,104 @@ void CopyJobPrivate::statCurrentSrc()
     }
 }
 
-void CopyJobPrivate::startRenameJob(const QUrl &workerUrl)
+void CopyJobPrivate::stopDirScanOfParent(const QUrl &url)
 {
-    Q_Q(CopyJob);
-
     // Silence KDirWatch notifications, otherwise performance is horrible
-    if (m_currentSrcURL.isLocalFile()) {
-        const QString parentDir = m_currentSrcURL.adjusted(QUrl::RemoveFilename).path();
+    if (url.isLocalFile()) {
+        const QString parentDir = url.adjusted(QUrl::RemoveFilename).path();
         const auto [it, isInserted] = m_parentDirs.insert(parentDir);
         if (isInserted) {
             KDirWatch::self()->stopDirScan(parentDir);
         }
     }
+}
+
+bool CopyJobPrivate::tryBatchTrash()
+{
+    Q_Q(CopyJob);
+    if (std::exchange(m_trashNextOneByOne, false)) {
+        return false;
+    }
+    if (!m_useBatchTrash || m_mode != CopyJob::Move || m_globalDest.scheme() != QLatin1String("trash") || destinationState != DEST_IS_DIR || m_asMethod) {
+        return false;
+    }
+    QStringList paths;
+    for (auto it = m_currentStatSrc; it != m_srcList.constEnd() && it->isLocalFile() && paths.size() < KIO::BatchTrashMaxFiles; ++it) {
+        paths.append(it->toLocalFile());
+    }
+    if (paths.size() < 2) {
+        return false;
+    }
+    for (auto it = m_currentStatSrc; it != m_currentStatSrc + paths.size(); ++it) {
+        stopDirScanOfParent(*it);
+    }
+
+    auto *job = new KIO::SpecialJob(m_globalDest, KIO::writeBatchTrashRequest(paths));
+    job->setParentJob(q);
+    m_batchTrashCount = paths.size();
+    m_batchTrashDone = 0;
+    m_bOnlyRenames = false;
+    if (state != STATE_RENAMING && state != STATE_TRASHING_BATCH) { // as in startRenameJob
+        q->setTotalAmount(KJob::Files, m_srcList.count());
+    }
+    state = STATE_TRASHING_BATCH;
+#ifdef BUILD_TESTING
+    ++s_batchTrashCommandsSent;
+#endif
+
+    q->addSubjob(job);
+    q->connect(job, &KIO::TransferJob::data, q, [this](KJob *, const QByteArray &data) {
+        batchTrashedFileReceived(data);
+    });
+    return true;
+}
+
+void CopyJobPrivate::batchTrashedFileReceived(const QByteArray &data)
+{
+    Q_Q(CopyJob);
+    const auto file = KIO::readBatchTrashedFile(data);
+    // The worker trashes the files in order, from the current source on. Anything else is dropped.
+    if (!file || file->index != m_batchTrashDone || m_batchTrashDone >= m_batchTrashCount) {
+        return;
+    }
+    ++m_batchTrashDone;
+    ++m_processedFiles;
+    m_currentSrcURL = *m_currentStatSrc;
+    m_currentDestURL = file->trashUrl;
+    m_bURLDirty = true;
+    // As after a rename, so FileUndoManager can undo it
+    Q_EMIT q->copyingDone(q, m_currentSrcURL, m_currentDestURL, QDateTime(), false /*srcIsDir, unknown*/, true);
+    m_successSrcList.append(m_currentSrcURL);
+    ++m_currentStatSrc;
+}
+
+void CopyJobPrivate::slotResultTrashingBatch(KJob *job)
+{
+    Q_Q(CopyJob);
+    if (job->error() == ERR_USER_CANCELED) {
+        q->Job::slotResult(job); // ends the whole job
+        return;
+    }
+    if (auto *kiojob = qobject_cast<KIO::Job *>(job)) {
+        m_incomingMetaData += kiojob->metaData();
+    }
+    // A worker without the batch command fails it, having trashed nothing.
+    if (job->error() == ERR_UNSUPPORTED_ACTION) {
+        m_useBatchTrash = false;
+    }
+    // The file the worker stopped at goes one by one, to fail or ask as it would without the batch.
+    m_trashNextOneByOne = m_batchTrashDone < m_batchTrashCount;
+    m_batchTrashCount = 0;
+    q->removeSubjob(job);
+    Q_ASSERT(!q->hasSubjobs());
+    statCurrentSrc();
+}
+
+void CopyJobPrivate::startRenameJob(const QUrl &workerUrl)
+{
+    Q_Q(CopyJob);
+
+    stopDirScanOfParent(m_currentSrcURL);
 
     QUrl dest = m_dest;
     // Append filename or dirname to destination URL, if allowed
@@ -3363,6 +3474,9 @@ void CopyJob::slotResult(KJob *job)
         d->slotResultRenaming(job);
         break;
     }
+    case STATE_TRASHING_BATCH:
+        d->slotResultTrashingBatch(job);
+        break;
     case STATE_LISTING: // recursive listing finished
         qCDebug(KIO_COPYJOB_DEBUG) << "totalSize:" << (unsigned int)d->m_totalSize << "filesToCopy:" << d->filesToCopy.count()
                                    << "dirsToCopy:" << d->dirsToCopy.count();

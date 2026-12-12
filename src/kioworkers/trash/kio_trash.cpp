@@ -8,6 +8,7 @@
 #include "kio_trash.h"
 #include "../../utils_p.h"
 #include "../kioworkers/file/stat_unix.h"
+#include "batchtrashpackets_p.h"
 #include "kiotrashdebug.h"
 #include "transferjob.h"
 
@@ -288,6 +289,30 @@ KIO::WorkerResult TrashProtocol::copyOrMoveToTrash(const QUrl &src, const QUrl &
     return KIO::WorkerResult::fail(KIO::ERR_ACCESS_DENIED, dest.toString());
 }
 
+// Stops at the first file that cannot be trashed. The job trashes that one and the rest one by one,
+// so the user gets the same errors and questions as without the batch.
+KIO::WorkerResult TrashProtocol::trashBatch(const QStringList &paths)
+{
+    impl.checkSizeForBatch(paths);
+    for (qint32 i = 0; i < paths.size(); ++i) {
+        const QString &path = paths.at(i);
+        quint64 trashId;
+        QString fileId;
+        if (!impl.createInfo(path, trashId, fileId)) {
+            break;
+        }
+        if (!impl.moveToTrash(path, trashId, fileId)) {
+            (void)impl.deleteInfo(trashId, fileId);
+            break;
+        }
+        const QUrl url = impl.makeURL(trashId, fileId, QString());
+        setMetaData(QLatin1String("trashURL-") + path, url.url());
+        data(KIO::writeBatchTrashedFile({i, url}));
+    }
+    impl.endBatch();
+    return KIO::WorkerResult::pass();
+}
+
 void TrashProtocol::createTopLevelDirEntry(KIO::UDSEntry &entry)
 {
     entry.insert({{KIO::UDSEntry::UDS_NAME, QStringLiteral(".")},
@@ -565,6 +590,13 @@ KIO::WorkerResult TrashProtocol::special(const QByteArray &data)
         setMetaData(QStringLiteral("TRASH_DIRECTORIES"), QString::fromLocal8Bit(QJsonDocument(json).toJson()));
         sendMetaData();
         break;
+    }
+    case KIO::BatchTrashCommand: {
+        const auto paths = KIO::readBatchTrashRequest(stream);
+        if (!paths) {
+            return KIO::WorkerResult::fail(KIO::ERR_UNSUPPORTED_ACTION, QString::number(cmd));
+        }
+        return trashBatch(*paths);
     }
     default:
         qCWarning(KIO_TRASH) << "Unknown command in special(): " << cmd;

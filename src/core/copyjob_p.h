@@ -35,6 +35,11 @@ public:
     KIOCORE_EXPORT static int batchCopyCommandsSent();
 
     /*!
+     * The number of batch trash commands that every CopyJob of the process has sent to a worker.
+     */
+    KIOCORE_EXPORT static int batchTrashCommandsSent();
+
+    /*!
      * The number of files that every CopyJob of the process has copied with a file_copy job of
      * their own.
      */

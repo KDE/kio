@@ -1278,6 +1278,30 @@ bool TrashImpl::parseURL(const QUrl &url, quint64 &trashId, QString &fileId, QSt
     return true;
 }
 
+void TrashImpl::checkSizeForBatch(const QStringList &paths)
+{
+    QHash<quint64, qint64> sizes;
+    for (const QString &path : paths) {
+        if (const auto id = findTrashDirectory(path)) {
+            sizes[*id] += DiscSpaceUtil::sizeOfPath(path);
+        }
+    }
+    KConfig config(QStringLiteral("ktrashrc"));
+    for (auto it = sizes.cbegin(); it != sizes.cend(); ++it) {
+        const QString trashPath = trashDirectoryPath(it.key());
+        const double percent = config.group(trashPath).readEntry("Percent", 10.0);
+        DiscSpaceUtil util(trashPath + QLatin1String("/files/"));
+        if (util.usage(TrashSizeCache(trashPath).calculateSize() + it.value()) < percent) {
+            m_batchCheckedTrashes.insert(it.key());
+        }
+    }
+}
+
+void TrashImpl::endBatch()
+{
+    m_batchCheckedTrashes.clear();
+}
+
 bool TrashImpl::adaptTrashSize(const QString &origPath, quint64 trashId)
 {
     KConfig config(QStringLiteral("ktrashrc"));
@@ -1306,7 +1330,7 @@ bool TrashImpl::adaptTrashSize(const QString &origPath, quint64 trashId)
         }
     }
 
-    if (!useSizeLimit) { // check if size limit exceeded
+    if (!useSizeLimit || m_batchCheckedTrashes.contains(trashId)) { // check if size limit exceeded
         return true;
     }
 

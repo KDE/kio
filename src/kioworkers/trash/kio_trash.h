@@ -58,6 +58,7 @@ private:
     } CopyOrMove;
     KIO::WorkerResult copyOrMoveFromTrash(const QUrl &src, const QUrl &dest, bool overwrite, CopyOrMove action);
     KIO::WorkerResult copyOrMoveToTrash(const QUrl &src, const QUrl &dest, CopyOrMove action);
+    KIO::WorkerResult trashBatch(const QStringList &paths);
     void createTopLevelDirEntry(KIO::UDSEntry &entry);
     bool createUDSEntry(const QString &physicalPath,
                         const QString &displayFileName,

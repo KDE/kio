@@ -16,6 +16,7 @@
 
 #include <QDateTime>
 #include <QMap>
+#include <QSet>
 
 /*!
  * Implementation of all low-level operations done by kio_trash.
@@ -100,6 +101,10 @@ public:
     /// Return the physicalPath for a given trashed file - helper method which
     /// encapsulates the call to infoForFile. Don't use if you need more info from TrashedFileInfo.
     QString physicalPath(quint64 trashId, const QString &fileId, const QString &relativePath);
+
+    /// Check the size limit once for all of these files, and skip the check for each of them
+    void checkSizeForBatch(const QStringList &paths);
+    void endBatch();
 
     /// Move data from the old trash system to the new one
     void migrateOldTrash();
@@ -213,6 +218,7 @@ private:
     mutable TrashDirMap m_topDirectories; // id -> $topdir of partition
     dev_t m_homeDevice;
     mutable bool m_trashDirectoriesScanned;
+    QSet<quint64> m_batchCheckedTrashes;
 
     mutable KConfig m_config;
 
