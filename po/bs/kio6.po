@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:57+0000\n"
+"POT-Creation-Date: 2026-12-12 00:59+0000\n"
 "PO-Revision-Date: 2026-12-02 22:11+0100\n"
 "Last-Translator: Bolja škola <boljaskola@proton.me>\n"
 "Language-Team: Bosnian <kde-i18n-doc@kde.org>\n"
@@ -3554,19 +3554,19 @@ msgstr ""
 "dodajte tačku (.). Tačka će se automatski ukloniti.</li></ol>Ako niste "
 "sigurni, ostavite opciju uključenu radi lakšeg upravljanja datotekama."
 
-#: filewidgets/kfilewidget.cpp:2963
+#: filewidgets/kfilewidget.cpp:2972
 #, kde-format
 msgid "&File type:"
 msgstr "&Tip datoteke:"
 
-#: filewidgets/kfilewidget.cpp:2967
+#: filewidgets/kfilewidget.cpp:2976
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format that the "
 "file will be saved as.</qt>"
 msgstr "<qt>Ovdje odabirete format u kojem će datoteka biti sačuvana.</qt>"
 
-#: filewidgets/kfilewidget.cpp:2969
+#: filewidgets/kfilewidget.cpp:2978
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format of the "

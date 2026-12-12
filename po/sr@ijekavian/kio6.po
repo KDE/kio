@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:57+0000\n"
-"PO-Revision-Date: 2026-11-19 17:02+0100\n"
+"POT-Creation-Date: 2026-12-12 00:59+0000\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -145,7 +145,7 @@ msgstr "Синтаксна грешка у наредби %1 која долаз
 #: core/desktopexecparser.cpp:450
 #, kde-format
 msgid "Mounting the network location was interrupted."
-msgstr ""
+msgstr "Монтирање мрежне локације је прекинуто."
 
 #: core/desktopexecparser.cpp:524
 #, kde-format
@@ -160,13 +160,14 @@ msgstr "Синтаксна грешка у наредби %1 при покуша
 #: core/fusemountjob.cpp:131
 #, kde-format
 msgid "Accessing %1 through a local path is not supported on this system."
-msgstr ""
+msgstr "Приступ до %1 преко локалне путање није подржан на овом систему."
 
 #: core/fusemountjob.cpp:153
 #, kde-format
 msgid ""
 "Accessing %1 through a local path requires kio-fuse, which is not available."
 msgstr ""
+"Приступ до %1 преко локалне путање захтијева kio-fuse, који није доступан."
 
 #: core/global.cpp:79
 #, kde-format
@@ -3615,12 +3616,12 @@ msgstr ""
 "имена фајла (тачка ће бити аутоматски уклоњена).</li></ol>Ако нисте сигурни, "
 "оставите ову опцију укљученом јер је тако лакше руковати фајловима.</qt>"
 
-#: filewidgets/kfilewidget.cpp:2963
+#: filewidgets/kfilewidget.cpp:2972
 #, kde-format
 msgid "&File type:"
 msgstr "&Тип фајла:"
 
-#: filewidgets/kfilewidget.cpp:2967
+#: filewidgets/kfilewidget.cpp:2976
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format that the "
@@ -3629,7 +3630,7 @@ msgstr ""
 "<qt>Ово је бирач типа фајла. Њиме се бира формат у којем ће фајл бити "
 "сачуван.</qt>"
 
-#: filewidgets/kfilewidget.cpp:2969
+#: filewidgets/kfilewidget.cpp:2978
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format of the "
@@ -4325,7 +4326,7 @@ msgstr "Уписујем копиране податке на уређај..."
 #: kioworkers/file/file_unix_copy.cpp:1481
 #, kde-format
 msgid "Malformed batch copy request"
-msgstr ""
+msgstr "Лоше формиран захтјев за пакетно копирање"
 
 #: kioworkers/ftp/ftp.cpp:374
 #, kde-format
