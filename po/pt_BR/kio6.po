@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 00:59+0000\n"
-"PO-Revision-Date: 2026-11-26 05:17-0300\n"
+"PO-Revision-Date: 2026-12-12 11:56-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -28,7 +28,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -3782,7 +3782,7 @@ msgstr "Um arquivo com o nome <filename>%1</filename> já existe."
 #: filewidgets/knewfilemenu.cpp:1427
 #, kde-format
 msgid "Create New"
-msgstr "Criar novo"
+msgstr "Criar novo(a)"
 
 #: filewidgets/knewfilemenu.cpp:1499
 #, kde-format
