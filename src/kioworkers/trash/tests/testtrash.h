@@ -98,6 +98,11 @@ private Q_SLOTS:
     void emptyTrash();
     void testEmptyTrashSize();
     void sizeLimitDeletesOldestDirectory();
+    void trashIsMeasuredOnce();
+    void trashChangeIsNoticed();
+    void sizeLimitHoldsWithMissedFile();
+    void sizeLimitChangeIsNoticed();
+    void sizeLimitHoldsAfterOffAndOn();
 
 protected Q_SLOTS:
     void slotEntries(KIO::Job *, const KIO::UDSEntryList &);

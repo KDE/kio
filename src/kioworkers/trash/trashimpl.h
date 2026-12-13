@@ -15,6 +15,7 @@
 #include <KConfig>
 
 #include <QDateTime>
+#include <QHash>
 #include <QMap>
 
 /*!
@@ -216,7 +217,25 @@ private:
 
     mutable KConfig m_config;
 
-    // We don't cache any data related to the trashed files.
+    struct FilesDirStat {
+        quint64 device = 0;
+        quint64 inode = 0;
+        qint64 modified = 0;
+        qint64 modifiedNs = 0;
+        bool operator==(const FilesDirStat &other) const = default;
+    };
+    std::optional<FilesDirStat> filesDirStat(quint64 trashId) const;
+
+    // How much can be added to a trash directory before adaptTrashSize() has to measure it again.
+    struct SizeAllowance {
+        double bytes;
+        double percent;
+        std::optional<FilesDirStat> filesDirStat; // right after our last change
+    };
+    QHash<quint64, SizeAllowance> m_sizeAllowances;
+    void rememberFilesDirStat(quint64 trashId);
+
+    // Apart from that, we don't cache any data related to the trashed files.
     // Another KIO worker could change that behind our feet.
     // If we want to start caching data - and avoiding some race conditions -,
     // we should turn this class into a kded module and use DCOP to talk to it

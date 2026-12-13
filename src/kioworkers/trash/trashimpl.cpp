@@ -10,6 +10,7 @@
 #include "kiotrashdebug.h"
 #include "trashsizecache.h"
 
+#include "../kioworkers/file/stat_unix.h"
 #include "../utils_p.h"
 #include <kdirnotify.h>
 #include <kfileitem.h>
@@ -383,6 +384,27 @@ QString TrashImpl::filesPath(quint64 trashId, const QString &fileId) const
     return trashPath;
 }
 
+std::optional<TrashImpl::FilesDirStat> TrashImpl::filesDirStat(quint64 trashId) const
+{
+    QT_STATBUF buff;
+    if (QT_STAT(QFile::encodeName(trashDirectoryPath(trashId) + QLatin1String("/files")).constData(), &buff) == -1) {
+        return {};
+    }
+    return FilesDirStat{
+        .device = quint64(buff.st_dev),
+        .inode = buff.st_ino,
+        .modified = stat_mtime(buff),
+        .modifiedNs = stat_mtime_ns(buff),
+    };
+}
+
+void TrashImpl::rememberFilesDirStat(quint64 trashId)
+{
+    if (const auto it = m_sizeAllowances.find(trashId); it != m_sizeAllowances.end()) {
+        it->filesDirStat = filesDirStat(trashId);
+    }
+}
+
 bool TrashImpl::deleteInfo(quint64 trashId, const QString &fileId)
 {
 #ifdef Q_OS_OSX
@@ -425,6 +447,7 @@ bool TrashImpl::moveToTrash(const QString &origPath, quint64 trashId, const QStr
         }
         return false;
     }
+    rememberFilesDirStat(trashId);
 
     if (QFileInfo(dest).isDir()) {
         TrashSizeCache trashSize(trashDirectoryPath(trashId));
@@ -496,6 +519,7 @@ bool TrashImpl::copyToTrash(const QString &origPath, quint64 trashId, const QStr
     if (!copy(origPath, dest)) {
         return false;
     }
+    rememberFilesDirStat(trashId);
 
     if (QFileInfo(dest).isDir()) {
         TrashSizeCache trashSize(trashDirectoryPath(trashId));
@@ -1307,20 +1331,41 @@ bool TrashImpl::adaptTrashSize(const QString &origPath, quint64 trashId)
     }
 
     if (!useSizeLimit) { // check if size limit exceeded
+        m_sizeAllowances.remove(trashId); // it would not count what is added now
         return true;
     }
 
     // calculate size of the files to be put into the trash
     const qint64 additionalSize = DiscSpaceUtil::sizeOfPath(origPath);
 
+    // Measuring the whole trash for every file is slow, so skip it when we can.
+    SizeAllowance allowance = m_sizeAllowances.take(trashId);
+    const bool fileFits = additionalSize <= allowance.bytes;
+    const bool sizeLimitUnchanged = allowance.percent == percent;
+    const bool trashUnchanged = allowance.filesDirStat && allowance.filesDirStat == filesDirStat(trashId);
+    if (fileFits && sizeLimitUnchanged && trashUnchanged) {
+        allowance.bytes -= additionalSize;
+        m_sizeAllowances.insert(trashId, allowance);
+        return true;
+    }
+
 #ifdef Q_OS_OSX
     createTrashInfrastructure(trashId);
 #endif
     DiscSpaceUtil util(trashPath + QLatin1String("/files/"));
     auto cache = TrashSizeCache(trashPath);
+    const auto filesDirStatBefore = filesDirStat(trashId);
     auto trashSize = cache.calculateSize();
 
     if (util.usage(trashSize + additionalSize) < percent) {
+        // Other apps may trash files at the same time, and missing those could push the trash over its size limit.
+        // So remember only half of what is left. The other half absorbs the files we miss.
+        // Any number above 1 works instead of 2.
+        const double spaceLeft = util.size() * percent / 100.0 - trashSize - additionalSize;
+        const bool trashUnchangedWhileMeasuring = filesDirStatBefore && filesDirStatBefore == filesDirStat(trashId);
+        if (trashUnchangedWhileMeasuring) {
+            m_sizeAllowances.insert(trashId, {spaceLeft / 2, percent, {}});
+        }
         return true;
     }
 

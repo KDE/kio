@@ -41,6 +41,7 @@
 #include <QTemporaryFile>
 #include <QUrl>
 
+#include <filesystem>
 #include <unistd.h>
 
 // There are two ways to test encoding things:
@@ -1659,6 +1660,156 @@ void TestTrash::sizeLimitDeletesOldestDirectory()
     QVERIFY(!QFile::exists(m_trashDir + QLatin1String("/files/") + dirFileId));
     QVERIFY(!QFile::exists(m_trashDir + QLatin1String("/info/") + dirFileId + QLatin1String(".trashinfo")));
     QVERIFY(QFileInfo(m_trashDir + QLatin1String("/files/") + fileId).isFile());
+}
+
+static bool trashNewFile(TrashImpl &impl, const QString &path, qint64 size)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::WriteOnly) || file.write(QByteArray(size, 'x')) != size) {
+        return false;
+    }
+    file.close();
+
+    quint64 trashId = 0;
+    QString fileId;
+    if (!impl.createInfo(path, trashId, fileId)) {
+        return false;
+    }
+    if (!impl.moveToTrash(path, trashId, fileId)) {
+        impl.deleteInfo(trashId, fileId);
+        return false;
+    }
+    return true;
+}
+
+static void setTrashSizeLimit(const QString &trashDir, qint64 bytes, bool on = true)
+{
+    const DiscSpaceUtil util(trashDir + QLatin1String("/files/"));
+    KConfig config(QStringLiteral("ktrashrc"));
+    KConfigGroup group = config.group(trashDir);
+    group.writeEntry("UseSizeLimit", on);
+    group.writeEntry("Percent", bytes * 100.0 / util.size());
+    group.writeEntry("LimitReachedAction", 0); // refuse
+    config.sync();
+}
+
+static void removeTrashSizeLimit(const QString &trashDir)
+{
+    KConfig config(QStringLiteral("ktrashrc"));
+    config.group(trashDir).deleteGroup();
+    config.sync();
+}
+
+void TestTrash::trashIsMeasuredOnce()
+{
+    removeDirRecursive(m_trashDir);
+    TrashImpl impl;
+    QVERIFY(impl.init());
+    QVERIFY(DiscSpaceUtil(m_trashDir + QLatin1String("/files/")).size() > 0); // for the size limit, on by default
+
+    // Measuring the trash writes down the size of each directory in there, if that is missing.
+    // So remove that file, to see from its return that the trash was measured.
+    QVERIFY(QDir().mkpath(m_trashDir + QLatin1String("/files/dir")));
+    const QString directorySizes = m_trashDir + QLatin1String("/directorysizes");
+    QFile dirInfo(m_trashDir + QLatin1String("/info/dir.trashinfo"));
+    QVERIFY(dirInfo.open(QIODevice::WriteOnly));
+    dirInfo.close();
+
+    QVERIFY2(trashNewFile(impl, homeTmpDir() + QLatin1String("measured1"), 10), qPrintable(impl.lastErrorMessage()));
+    QVERIFY(QFile::remove(directorySizes));
+
+    QVERIFY(trashNewFile(impl, homeTmpDir() + QLatin1String("measured2"), 10));
+    QVERIFY(trashNewFile(impl, homeTmpDir() + QLatin1String("measured3"), 10));
+    QVERIFY(!QFile::exists(directorySizes));
+}
+
+void TestTrash::trashChangeIsNoticed()
+{
+    removeDirRecursive(m_trashDir);
+    TrashImpl impl1;
+    QVERIFY(impl1.init());
+    TrashImpl impl2;
+    QVERIFY(impl2.init());
+    QVERIFY(DiscSpaceUtil(m_trashDir + QLatin1String("/files/")).size() > 0);
+    setTrashSizeLimit(m_trashDir, 1024 * 1024);
+    const auto resetLimit = qScopeGuard([this] {
+        removeTrashSizeLimit(m_trashDir);
+    });
+
+    QVERIFY2(trashNewFile(impl1, homeTmpDir() + QLatin1String("worker1a"), 10 * 1024), qPrintable(impl1.lastErrorMessage()));
+    QTest::qWait(1000); // for a later timestamp
+    QVERIFY2(trashNewFile(impl2, homeTmpDir() + QLatin1String("worker2a"), 400 * 1024), qPrintable(impl2.lastErrorMessage()));
+    QVERIFY2(trashNewFile(impl2, homeTmpDir() + QLatin1String("worker2b"), 300 * 1024), qPrintable(impl2.lastErrorMessage()));
+
+    // This one would fit if the first worker went by what it had measured before
+    QVERIFY(!trashNewFile(impl1, homeTmpDir() + QLatin1String("worker1b"), 350 * 1024));
+    QCOMPARE(impl1.lastErrorCode(), int(KIO::ERR_WORKER_DEFINED));
+}
+
+void TestTrash::sizeLimitHoldsWithMissedFile()
+{
+    removeDirRecursive(m_trashDir);
+    TrashImpl impl1;
+    QVERIFY(impl1.init());
+    TrashImpl impl2;
+    QVERIFY(impl2.init());
+    QVERIFY(DiscSpaceUtil(m_trashDir + QLatin1String("/files/")).size() > 0);
+    setTrashSizeLimit(m_trashDir, 1024 * 1024);
+    const auto resetLimit = qScopeGuard([this] {
+        removeTrashSizeLimit(m_trashDir);
+    });
+
+    QVERIFY2(trashNewFile(impl1, homeTmpDir() + QLatin1String("missed1"), 10 * 1024), qPrintable(impl1.lastErrorMessage()));
+
+    // When the second worker trashes a file while the first one is trashing its own, the first one can miss it,
+    // because the folder time it reads after its move already includes that file. Setting the time back has the same effect.
+    const std::filesystem::path filesDir(QFile::encodeName(m_trashDir + QLatin1String("/files")).constData());
+    std::error_code error;
+    const auto filesDirTime = std::filesystem::last_write_time(filesDir, error);
+    QVERIFY(!error);
+    QVERIFY2(trashNewFile(impl2, homeTmpDir() + QLatin1String("missed2"), 100 * 1024), qPrintable(impl2.lastErrorMessage()));
+    std::filesystem::last_write_time(filesDir, filesDirTime, error);
+    QVERIFY(!error);
+
+    // This one would fit if the first worker had remembered all the space left under the limit, not half
+    QVERIFY(!trashNewFile(impl1, homeTmpDir() + QLatin1String("missed3"), 1000 * 1024));
+    QCOMPARE(impl1.lastErrorCode(), int(KIO::ERR_WORKER_DEFINED));
+}
+
+void TestTrash::sizeLimitChangeIsNoticed()
+{
+    removeDirRecursive(m_trashDir);
+    TrashImpl impl;
+    QVERIFY(impl.init());
+    QVERIFY(DiscSpaceUtil(m_trashDir + QLatin1String("/files/")).size() > 0);
+    setTrashSizeLimit(m_trashDir, 1024 * 1024);
+    const auto resetLimit = qScopeGuard([this] {
+        removeTrashSizeLimit(m_trashDir);
+    });
+
+    QVERIFY2(trashNewFile(impl, homeTmpDir() + QLatin1String("newlimit1"), 200 * 1024), qPrintable(impl.lastErrorMessage()));
+    setTrashSizeLimit(m_trashDir, 300 * 1024);
+    QVERIFY(!trashNewFile(impl, homeTmpDir() + QLatin1String("newlimit2"), 200 * 1024));
+    QCOMPARE(impl.lastErrorCode(), int(KIO::ERR_WORKER_DEFINED));
+}
+
+void TestTrash::sizeLimitHoldsAfterOffAndOn()
+{
+    removeDirRecursive(m_trashDir);
+    TrashImpl impl;
+    QVERIFY(impl.init());
+    QVERIFY(DiscSpaceUtil(m_trashDir + QLatin1String("/files/")).size() > 0);
+    setTrashSizeLimit(m_trashDir, 1024 * 1024);
+    const auto resetLimit = qScopeGuard([this] {
+        removeTrashSizeLimit(m_trashDir);
+    });
+
+    QVERIFY2(trashNewFile(impl, homeTmpDir() + QLatin1String("offon1"), 10 * 1024), qPrintable(impl.lastErrorMessage()));
+    setTrashSizeLimit(m_trashDir, 1024 * 1024, false);
+    QVERIFY2(trashNewFile(impl, homeTmpDir() + QLatin1String("offon2"), 1100 * 1024), qPrintable(impl.lastErrorMessage()));
+    setTrashSizeLimit(m_trashDir, 1024 * 1024);
+    QVERIFY(!trashNewFile(impl, homeTmpDir() + QLatin1String("offon3"), 10 * 1024));
+    QCOMPARE(impl.lastErrorCode(), int(KIO::ERR_WORKER_DEFINED));
 }
 
 #include "moc_testtrash.cpp"
