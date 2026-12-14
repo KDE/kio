@@ -1,4 +1,6 @@
-add_library(trashdirnotify MODULE
+kcoreaddons_add_plugin(trashdirnotify INSTALL_NAMESPACE "kf6/kded")
+
+target_sources(trashdirnotify PRIVATE
     trashdirnotify.cpp
     trashdirnotifymodule.cpp
 )
@@ -20,8 +22,6 @@ target_link_libraries(trashdirnotify
     KF6::Solid
     ${DBUS_LIB}
 )
-
-install(TARGETS trashdirnotify DESTINATION ${KDE_INSTALL_PLUGINDIR}/kf6/kded)
 
 if(BUILD_TESTING)
     add_subdirectory(tests)
