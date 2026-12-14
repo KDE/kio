@@ -26,6 +26,7 @@
 #include <QFileInfo>
 #include <QGridLayout>
 #include <QLabel>
+#include <QProcess>
 #include <QPushButton>
 #include <QSignalSpy>
 #include <QStandardPaths>
@@ -326,6 +327,10 @@ private Q_SLOTS:
                 if (actionText.startsWith(QLatin1String("HTML"))) {
                     QCOMPARE(QString::fromLatin1(contents.left(6)), QStringLiteral("<!DOCT"));
                 }
+            }
+            static QString desktopFileValidate = QStandardPaths::findExecutable(QStringLiteral("desktop-file-validate"));
+            if (!desktopFileValidate.isEmpty() && path.endsWith(QLatin1String(".desktop"))) {
+                QCOMPARE(QProcess::execute(desktopFileValidate, {path}), 0);
             }
         }
         QCOMPARE(emittedUrl.toLocalFile(), path);
