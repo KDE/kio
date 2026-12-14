@@ -62,6 +62,9 @@ private Q_SLOTS:
         // must use a fake XDG_CONFIG_HOME to change QStandardPaths::TemplatesLocation
         qputenv("XDG_CONFIG_HOME", m_xdgConfigDir.toUtf8());
 
+        // This test compares action strings
+        qputenv("LANGUAGE", "en");
+
         const QString templatesLoc = m_xdgConfigDir + "/test-templates";
 
         QDir dir;
