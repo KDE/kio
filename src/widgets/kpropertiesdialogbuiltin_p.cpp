@@ -3315,6 +3315,10 @@ bool KDesktopPropsPlugin::supports(const KFileItemList &_items)
 
 QString KDesktopPropsPlugin::KDesktopPropsPluginPrivate::command() const
 {
+    if (w->programEdit->text().isEmpty()) {
+        return QString();
+    }
+
     QStringList execSplit = KShell::splitArgs(w->envarsEdit->text()) + QStringList(w->programEdit->text()) + KShell::splitArgs(w->argumentsEdit->text());
 
     if (KShell::splitArgs(w->envarsEdit->text()).length()) {
