@@ -53,4 +53,5 @@ if (HAVE_X11)
 endif()
 
 install(TARGETS kioexec DESTINATION ${KDE_INSTALL_LIBEXECDIR_KF} )
+install(FILES org.kde.kioexec.desktop DESTINATION ${KDE_INSTALL_APPDIR})
 
