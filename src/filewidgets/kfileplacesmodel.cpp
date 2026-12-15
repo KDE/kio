@@ -685,10 +685,17 @@ int KFilePlacesModel::columnCount(const QModelIndex &parent) const
     return 1;
 }
 
-QModelIndex KFilePlacesModel::closestItem(const QUrl &url) const
+QModelIndex KFilePlacesModel::closestItem(const QUrl &_url) const
 {
     int foundRow = -1;
     int maxLength = 0;
+
+    auto url = _url;
+
+    // Archives are based on the local file system, so we want them to show up under the respective place
+    if (!url.scheme().isEmpty() && !KProtocolInfo::archiveMimetypes(url.scheme()).isEmpty()) {
+        url = QUrl::fromLocalFile(url.path());
+    }
 
     // Search the item which is equal to the URL or at least is a parent URL.
     // If there are more than one possible item URL candidates, choose the item
