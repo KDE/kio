@@ -8,25 +8,31 @@
 
 #include "kdynamicjobtracker_p.h"
 #include "kio_widgets_debug.h"
-#include "kuiserver_interface.h"
 
 #include <KInhibitionJobTracker>
-#include <KJobTrackerInterface>
-#include <KUiServerV2JobTracker>
 #include <KWidgetJobTracker>
 #include <kio/jobtracker.h>
 
 #include <QApplication>
+#include <QMap>
+
+#ifdef WITH_QTDBUS
+#include "kuiserver_interface.h"
+
+#include <KUiServerV2JobTracker>
+
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
 #include <QDBusServiceWatcher>
-#include <QMap>
 #include <QXmlStreamReader>
+#endif
 
 struct AllTrackers {
-    KUiServerV2JobTracker *kuiserverV2Tracker;
     KWidgetJobTracker *widgetTracker;
     KInhibitionJobTracker *inhibitionTracker;
+#ifdef WITH_QTDBUS
+    KUiServerV2JobTracker *kuiserverV2Tracker;
+#endif
 };
 
 class KDynamicJobTrackerPrivate
@@ -38,11 +44,14 @@ public:
 
     ~KDynamicJobTrackerPrivate()
     {
-        delete kuiserverV2Tracker;
         delete widgetTracker;
         delete inhibitionTracker;
+#ifdef WITH_QTDBUS
+        delete kuiserverV2Tracker;
+#endif
     }
 
+#ifdef WITH_QTDBUS
     static bool hasDBusInterface(const QString &introspectionData, const QString &interface)
     {
         QXmlStreamReader xml(introspectionData);
@@ -57,11 +66,14 @@ public:
         }
         return false;
     }
+#endif
 
-    KUiServerV2JobTracker *kuiserverV2Tracker = nullptr;
     KWidgetJobTracker *widgetTracker = nullptr;
     KInhibitionJobTracker *inhibitionTracker = nullptr;
     QMap<KJob *, AllTrackers> trackers;
+
+#ifdef WITH_QTDBUS
+    KUiServerV2JobTracker *kuiserverV2Tracker = nullptr;
 
     enum JobViewServerSupport {
         NeedsChecking,
@@ -71,6 +83,7 @@ public:
     };
     JobViewServerSupport jobViewServerSupport = NeedsChecking;
     QDBusServiceWatcher *jobViewServerWatcher = nullptr;
+#endif
 };
 
 KDynamicJobTracker::KDynamicJobTracker(QObject *parent)
@@ -96,9 +109,20 @@ void KDynamicJobTracker::registerJob(KJob *job)
     // always add an entry, even with no trackers used at all,
     // so unregisterJob() will work as normal
     AllTrackers &trackers = d->trackers[job];
-    trackers.kuiserverV2Tracker = nullptr;
     trackers.widgetTracker = nullptr;
     trackers.inhibitionTracker = nullptr;
+#ifdef WITH_QTDBUS
+    trackers.kuiserverV2Tracker = nullptr;
+#endif
+
+    if (!job->property("kio_no_inhibit_suspend").toBool()) {
+        if (!d->inhibitionTracker) {
+            d->inhibitionTracker = new KInhibitionJobTracker();
+        }
+
+        trackers.inhibitionTracker = d->inhibitionTracker;
+        trackers.inhibitionTracker->registerJob(job);
+    }
 
     auto useWidgetsFallback = [this, canHaveWidgets, &trackers, job] {
         if (canHaveWidgets) {
@@ -112,25 +136,11 @@ void KDynamicJobTracker::registerJob(KJob *job)
         }
     };
 
-    // do not try to use kuiserver on Windows/macOS
-#if defined(Q_OS_WIN) || defined(Q_OS_MAC)
-    useWidgetsFallback();
-    return;
-#endif
-
+#ifdef WITH_QTDBUS
     // do not try to query kuiserver if dbus is not available
     if (!QDBusConnection::sessionBus().interface()) {
         useWidgetsFallback();
         return;
-    }
-
-    if (!job->property("kio_no_inhibit_suspend").toBool()) {
-        if (!d->inhibitionTracker) {
-            d->inhibitionTracker = new KInhibitionJobTracker();
-        }
-
-        trackers.inhibitionTracker = d->inhibitionTracker;
-        trackers.inhibitionTracker->registerJob(job);
     }
 
     const QString kuiserverService = QStringLiteral("org.kde.kuiserver");
@@ -195,6 +205,9 @@ void KDynamicJobTracker::registerJob(KJob *job)
     if (d->jobViewServerSupport == KDynamicJobTrackerPrivate::Error || d->jobViewServerSupport == KDynamicJobTrackerPrivate::V2NotSupported) {
         useWidgetsFallback();
     }
+#else
+    useWidgetsFallback();
+#endif
 }
 
 void KDynamicJobTracker::unregisterJob(KJob *job)
@@ -209,13 +222,17 @@ void KDynamicJobTracker::unregisterJob(KJob *job)
     }
 
     const AllTrackers &trackers = it.value();
-    KUiServerV2JobTracker *kuiserverV2Tracker = trackers.kuiserverV2Tracker;
     KWidgetJobTracker *widgetTracker = trackers.widgetTracker;
     KInhibitionJobTracker *inhibitionTracker = trackers.inhibitionTracker;
+#ifdef WITH_QTDBUS
+    KUiServerV2JobTracker *kuiserverV2Tracker = trackers.kuiserverV2Tracker;
+#endif
 
+#ifdef WITH_QTDBUS
     if (kuiserverV2Tracker) {
         kuiserverV2Tracker->unregisterJob(job);
     }
+#endif
 
     if (widgetTracker) {
         widgetTracker->unregisterJob(job);
@@ -230,11 +247,15 @@ void KDynamicJobTracker::unregisterJob(KJob *job)
 
 void KDynamicJobTracker::handleRequiresJobTrackerChanged(bool req)
 {
+#ifdef WITH_QTDBUS
     if (req) {
         d->jobViewServerSupport = KDynamicJobTrackerPrivate::Error;
     } else {
         d->jobViewServerSupport = KDynamicJobTrackerPrivate::V2Supported;
     }
+#else
+    Q_UNUSED(req)
+#endif
 }
 
 Q_GLOBAL_STATIC(KDynamicJobTracker, globalJobTracker)

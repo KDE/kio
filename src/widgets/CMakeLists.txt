@@ -61,11 +61,11 @@ target_sources(KF6KIOWidgets PRIVATE
   kpropertiesdialogbuiltin_p.cpp
   sslui.cpp
   renamefilewarningdialog.cpp
+  kdynamicjobtracker.cpp
 )
 
 if (HAVE_QTDBUS)
     target_sources(KF6KIOWidgets PRIVATE
-        kdynamicjobtracker.cpp
         ${kiowidgets_dbus_SRCS}
     )
 endif()
