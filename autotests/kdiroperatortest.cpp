@@ -7,12 +7,31 @@
 
 #include <KConfigGroup>
 #include <KDirLister>
+#include <KFileItemDelegate>
 #include <KSharedConfig>
+#include <QApplication>
 #include <QDir>
+#include <QProxyStyle>
+#include <QScopeGuard>
+#include <QScrollBar>
 #include <QSignalSpy>
+#include <QTemporaryDir>
 #include <QTest>
 #include <QTreeView>
 #include <kdiroperator.h>
+
+// The selection emblem is shown only in single-click mode
+class SingleClickStyle : public QProxyStyle
+{
+public:
+    int styleHint(StyleHint hint, const QStyleOption *option, const QWidget *widget, QStyleHintReturn *returnData) const override
+    {
+        if (hint == QStyle::SH_ItemView_ActivateItemOnSingleClick) {
+            return 1;
+        }
+        return QProxyStyle::styleHint(hint, option, widget, returnData);
+    }
+};
 
 /*!
  * Unit test for KDirOperator
@@ -252,6 +271,90 @@ private Q_SLOTS:
 
         QVERIFY(finishedSpy.wait(1000));
         QVERIFY(dirOp.selectedItems().isEmpty());
+    }
+
+    void testShiftClickAfterSelectionEmblem_data()
+    {
+        QTest::addColumn<KFile::FileView>("viewMode");
+        QTest::newRow("detailtree") << KFile::DetailTree;
+        QTest::newRow("simple") << KFile::Simple;
+    }
+
+    /*!
+     * Clicking the selection emblem of an item must make that item the anchor
+     * of the next Shift+click range, also after the view was scrolled.
+     */
+    void testShiftClickAfterSelectionEmblem()
+    {
+        QFETCH(KFile::FileView, viewMode);
+
+        QTemporaryDir tempDir;
+        QVERIFY(tempDir.isValid());
+        const int fileCount = 100;
+        for (int i = 0; i < fileCount; ++i) {
+            QFile file(tempDir.filePath(QStringLiteral("file%1.txt").arg(i, 3, 10, QLatin1Char('0'))));
+            QVERIFY(file.open(QIODevice::WriteOnly));
+        }
+
+        const QString oldStyleName = QApplication::style()->name();
+        QApplication::setStyle(new SingleClickStyle);
+        auto restoreStyle = qScopeGuard([oldStyleName]() {
+            QApplication::setStyle(oldStyleName);
+        });
+
+        KDirOperator dirOp(QUrl::fromLocalFile(tempDir.path()));
+        dirOp.setMode(KFile::Files);
+        dirOp.setViewMode(viewMode);
+        dirOp.resize(600, 400);
+        QSignalSpy finishedSpy(&dirOp, &KDirOperator::finishedLoading);
+        dirOp.show();
+        QVERIFY(QTest::qWaitForWindowExposed(&dirOp));
+        QVERIFY(finishedSpy.wait(5000));
+
+        QAbstractItemView *view = dirOp.view();
+        QVERIFY(view);
+        QAbstractItemModel *model = view->model();
+        QTRY_COMPARE(model->rowCount(), fileCount);
+        auto *delegate = qobject_cast<KFileItemDelegate *>(view->itemDelegate());
+        QVERIFY(delegate);
+
+        auto hover = [view](QPoint pos) {
+            QCursor::setPos(view->viewport()->mapToGlobal(pos));
+            QTest::mouseMove(view->viewport(), pos);
+        };
+
+        // Hover the first item to show its selection emblem, then click the emblem
+        const QModelIndex first = model->index(0, 0);
+        hover(view->visualRect(first).center());
+        QTRY_VERIFY(delegate->selectionEmblemRect().isValid());
+        QTest::mouseClick(view->viewport(), Qt::LeftButton, Qt::NoModifier, delegate->selectionEmblemRect().center());
+        QCOMPARE(dirOp.selectedItems().count(), 1);
+
+        // Scroll so that the first item is no longer visible
+        view->verticalScrollBar()->setValue(view->verticalScrollBar()->maximum());
+        QVERIFY(!view->viewport()->rect().intersects(view->visualRect(first)));
+
+        // Shift+click on the last item, away from its emblem
+        const QModelIndex last = model->index(fileCount - 1, 0);
+        const QPoint pos = view->visualRect(last).center();
+        hover(pos);
+        QVERIFY(!delegate->selectionEmblemRect().contains(pos));
+        QTest::mouseClick(view->viewport(), Qt::LeftButton, Qt::ShiftModifier, pos);
+
+        // All items from the first to the last item are selected
+        QCOMPARE(dirOp.selectedItems().count(), fileCount);
+        QCOMPARE(view->currentIndex().row(), last.row());
+
+        // The last item is the current item, but the anchor is the first item.
+        // Clicking the emblem of the current item must move the anchor too.
+        view->clearSelection();
+        hover(view->visualRect(last).center());
+        QTest::mouseClick(view->viewport(), Qt::LeftButton, Qt::NoModifier, delegate->selectionEmblemRect().center());
+        QCOMPARE(dirOp.selectedItems().count(), 1);
+        const QModelIndex nearLast = model->index(fileCount - 5, 0);
+        hover(view->visualRect(nearLast).center());
+        QTest::mouseClick(view->viewport(), Qt::LeftButton, Qt::ShiftModifier, view->visualRect(nearLast).center());
+        QCOMPARE(dirOp.selectedItems().count(), 5);
     }
 
     /*!

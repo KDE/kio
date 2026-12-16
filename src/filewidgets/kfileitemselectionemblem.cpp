@@ -65,7 +65,21 @@ bool KFileItemSelectionEmblem::handleMousePressEvent(const QPoint mousePos)
         // In SingleSelection mode we just want to toggle one item at a time, not multiple
         const auto toggleMode =
             m_itemView->selectionMode() == QAbstractItemView::SingleSelection ? QItemSelectionModel::ToggleCurrent : QItemSelectionModel::Toggle;
-        m_itemView->selectionModel()->select(m_index, toggleMode | QItemSelectionModel::Rows);
+        QItemSelectionModel *selectionModel = m_itemView->selectionModel();
+        selectionModel->select(m_index, toggleMode | QItemSelectionModel::Rows);
+
+        // Make the toggled item the current item, so it becomes the anchor for Shift+click
+        if (m_index.isValid()) {
+            // The view only moves the anchor when the current item changes
+            if (selectionModel->currentIndex() == m_index) {
+                selectionModel->setCurrentIndex(QModelIndex(), QItemSelectionModel::NoUpdate);
+            }
+            // Don't scroll the item away from under the mouse
+            const bool autoScroll = m_itemView->hasAutoScroll();
+            m_itemView->setAutoScroll(false);
+            selectionModel->setCurrentIndex(m_index, QItemSelectionModel::NoUpdate);
+            m_itemView->setAutoScroll(autoScroll);
+        }
         return true;
     }
     return false;
