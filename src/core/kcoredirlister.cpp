@@ -41,6 +41,12 @@ Q_LOGGING_CATEGORY(KIO_CORE_DIRLISTER, "kf.kio.core.dirlister", QtWarningMsg)
 #endif
 
 QThreadStorage<KCoreDirListerCache> s_kDirListerCache;
+QThreadStorage<KCoreDirListerNotifier> s_kDirListerNotifier;
+
+KCoreDirListerNotifier *KCoreDirListerNotifier::self()
+{
+    return &s_kDirListerNotifier.localData();
+}
 
 // A directory that no lister holds any more is kept for a while, so that going back to it is listed
 // from memory. Three of them cover the way back, and one that has not been wanted for this long is
@@ -2258,6 +2264,8 @@ KCoreDirLister::KCoreDirLister(QObject *parent)
     setAutoUpdate(true);
     setDirOnlyMode(false);
     setShowHiddenFiles(false);
+
+    connect(this, &KCoreDirLister::listingDirCompleted, KCoreDirListerNotifier::self(), &KCoreDirListerNotifier::listingDirCompleted);
 }
 
 KCoreDirLister::~KCoreDirLister()

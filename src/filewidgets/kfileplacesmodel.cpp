@@ -8,6 +8,7 @@
 */
 
 #include "kfileplacesmodel.h"
+#include "kcoredirlister_p.h"
 #include "kfileplacesitem_p.h"
 #include "kfileplacesmodel_p.h"
 
@@ -42,6 +43,7 @@
 #include <QFile>
 #include <QMimeData>
 #include <QMimeDatabase>
+#include <QSet>
 #include <QStandardPaths>
 #include <QTimer>
 
@@ -460,6 +462,10 @@ KFilePlacesModel::KFilePlacesModel(QObject *parent)
 
     connect(d->bookmarkManager, &KBookmarkManager::changed, this, [this]() {
         d->reloadBookmarks();
+    });
+
+    connect(KCoreDirListerNotifier::self(), &KCoreDirListerNotifier::listingDirCompleted, this, [this](const QUrl &dirUrl) {
+        d->rememberRemoteServer(dirUrl);
     });
 
     d->reloadBookmarks();
@@ -1202,6 +1208,55 @@ void KFilePlacesModel::addPlace(const QString &text, const QUrl &url, const QStr
     }
 
     refresh();
+}
+
+// Not afc: its URL host is the ID of an iPhone, not a server
+static bool isFileServerScheme(const QString &scheme)
+{
+    static const QSet<QString> schemes{
+        QStringLiteral("cifs"),
+        QStringLiteral("dav"),
+        QStringLiteral("davs"),
+        QStringLiteral("fish"),
+        QStringLiteral("ftp"),
+        QStringLiteral("nfs"),
+        QStringLiteral("sftp"),
+        QStringLiteral("smb"),
+        QStringLiteral("webdav"),
+        QStringLiteral("webdavs"),
+    };
+    return schemes.contains(scheme);
+}
+
+void KFilePlacesModelPrivate::rememberRemoteServer(const QUrl &url)
+{
+    if (url.host().isEmpty() || !isFileServerScheme(url.scheme())) {
+        return;
+    }
+
+    QUrl serverUrl;
+    serverUrl.setScheme(url.scheme());
+    serverUrl.setUserName(url.userName());
+    serverUrl.setHost(url.host());
+    serverUrl.setPort(url.port());
+
+    // Once per process, so that a place the user removed doesn't come back while they browse its server
+    static QSet<QUrl> rememberedServers;
+    const QUrl server = serverUrl.adjusted(QUrl::RemoveUserInfo);
+    if (rememberedServers.contains(server)) {
+        return;
+    }
+    rememberedServers.insert(server);
+
+    KBookmarkGroup root = bookmarkManager->root();
+    for (KBookmark bookmark = root.first(); !bookmark.isNull(); bookmark = root.next(bookmark)) {
+        if (bookmark.url().adjusted(QUrl::RemoveUserInfo | QUrl::RemovePath) == server) {
+            return;
+        }
+    }
+
+    const QString label = url.userName().isEmpty() ? url.host() : QStringLiteral("%1@%2").arg(url.userName(), url.host());
+    q->addPlace(label, serverUrl, KProtocolInfo::icon(url.scheme()));
 }
 
 void KFilePlacesModel::editPlace(const QModelIndex &index, const QString &text, const QUrl &url, const QString &iconName, const QString &appName)

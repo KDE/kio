@@ -20,6 +20,7 @@
 #include <QHash>
 #include <QList>
 #include <QMap>
+#include <QRegularExpression>
 #include <QTimer>
 #include <QUrl>
 
@@ -30,7 +31,6 @@
 
 #include <set>
 
-class QRegularExpression;
 class KCoreDirLister;
 namespace KIO
 {
@@ -178,6 +178,17 @@ public:
     FilterSettings oldSettings;
 
     friend class KCoreDirListerCache;
+};
+
+// Repeats listingDirCompleted() of every KCoreDirLister of the thread, for KFilePlacesModel
+class KIOCORE_EXPORT KCoreDirListerNotifier : public QObject
+{
+    Q_OBJECT
+public:
+    static KCoreDirListerNotifier *self();
+
+Q_SIGNALS:
+    void listingDirCompleted(const QUrl &dirUrl);
 };
 
 /*!

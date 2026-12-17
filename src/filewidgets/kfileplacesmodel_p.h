@@ -65,6 +65,7 @@ public:
     void deviceRemoved(const QString &udi);
     void itemChanged(const QString &udi, const QList<int> &roles);
     void reloadBookmarks();
+    void rememberRemoteServer(const QUrl &url);
     void storageSetupDone(Solid::ErrorType error, const QVariant &errorData, Solid::StorageAccess *sender);
     void storageTeardownDone(const QString &filePath, Solid::ErrorType error, const QVariant &errorData, QObject *sender);
 
