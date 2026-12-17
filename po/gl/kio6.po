@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 00:58+0000\n"
+"POT-Creation-Date: 2026-12-17 00:56+0000\n"
 "PO-Revision-Date: 2025-06-22 15:42+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -2530,7 +2530,7 @@ msgstr "Non é posíbel atopar o executábel «kioworker» en «%1»."
 msgid "&Details"
 msgstr "&Detalles"
 
-#: core/workerinterface.cpp:335 kioworkers/http/http.cpp:320
+#: core/workerinterface.cpp:335 kioworkers/http/http.cpp:350
 #: widgets/sslui.cpp:97
 #, kde-format
 msgid "&Forever"
@@ -2541,7 +2541,7 @@ msgstr "Para &sempre"
 msgid "Co&ntinue"
 msgstr "&Continuar"
 
-#: core/workerinterface.cpp:341 kioworkers/http/http.cpp:321
+#: core/workerinterface.cpp:341 kioworkers/http/http.cpp:351
 #: widgets/sslui.cpp:98
 #, kde-format
 msgid "&Current Session only"
@@ -3091,18 +3091,18 @@ msgctxt "KFile System Bookmarks"
 msgid "Modified Yesterday"
 msgstr "Modificado onte"
 
-#: filewidgets/kfileplacesmodel.cpp:1134
+#: filewidgets/kfileplacesmodel.cpp:1141
 #, kde-format
 msgctxt "Placeholder is error message"
 msgid "Could not add to the Places panel: %1"
 msgstr "Non foi posíbel engadir ao panel de Lugares: %1"
 
-#: filewidgets/kfileplacesmodel.cpp:1141
+#: filewidgets/kfileplacesmodel.cpp:1148
 #, kde-format
 msgid "Only folders can be added to the Places panel."
 msgstr "Ao panel de lugares só se poden engadir cartafoles."
 
-#: filewidgets/kfileplacesmodel.cpp:1384
+#: filewidgets/kfileplacesmodel.cpp:1391
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Configure Web Shortcuts…"
@@ -3110,70 +3110,70 @@ msgctxt "@action:inmenu"
 msgid "Configure…"
 msgstr "Configurar os atallos da web…"
 
-#: filewidgets/kfileplacesmodel.cpp:1420
+#: filewidgets/kfileplacesmodel.cpp:1427
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Releasing…"
 msgstr "Liberando…"
 
-#: filewidgets/kfileplacesmodel.cpp:1422
+#: filewidgets/kfileplacesmodel.cpp:1429
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Release"
 msgstr "&Liberar"
 
-#: filewidgets/kfileplacesmodel.cpp:1426
+#: filewidgets/kfileplacesmodel.cpp:1433
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Safely Removing…"
 msgstr "Retirando con seguridade…"
 
-#: filewidgets/kfileplacesmodel.cpp:1428
+#: filewidgets/kfileplacesmodel.cpp:1435
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Safely Remove"
 msgstr "Retirar con &seguridade"
 
-#: filewidgets/kfileplacesmodel.cpp:1433
+#: filewidgets/kfileplacesmodel.cpp:1440
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmounting…"
 msgstr "Desmontando…"
 
-#: filewidgets/kfileplacesmodel.cpp:1435
+#: filewidgets/kfileplacesmodel.cpp:1442
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Unmount"
 msgstr "&Desmontar"
 
-#: filewidgets/kfileplacesmodel.cpp:1459
+#: filewidgets/kfileplacesmodel.cpp:1466
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Eject"
 msgstr "&Expulsar"
 
-#: filewidgets/kfileplacesmodel.cpp:1506
+#: filewidgets/kfileplacesmodel.cpp:1513
 #, kde-format
 msgid "The device '%1' is not a disk and cannot be ejected."
 msgstr "O dispositivo «%1» non é un disco, polo que non se pode expulsar."
 
-#: filewidgets/kfileplacesmodel.cpp:1542
+#: filewidgets/kfileplacesmodel.cpp:1549
 #, kde-format
 msgid "An error occurred while accessing '%1', the system responded: %2"
 msgstr "Produciuse un erro ao acceder a «%1»; o sistema respondeu: %2"
 
-#: filewidgets/kfileplacesmodel.cpp:1544
+#: filewidgets/kfileplacesmodel.cpp:1551
 #, kde-format
 msgid "An error occurred while accessing '%1'"
 msgstr "Produciuse un erro ao acceder a «%1»"
 
-#: filewidgets/kfileplacesmodel.cpp:1571
+#: filewidgets/kfileplacesmodel.cpp:1578
 #, kde-format
 msgid "One or more files on this device are open within an application."
 msgstr ""
 "Hai aberto polo menos un ficheiro deste dispositivo nalgunha aplicación."
 
-#: filewidgets/kfileplacesmodel.cpp:1574
+#: filewidgets/kfileplacesmodel.cpp:1581
 #, kde-kuit-format
 msgid ""
 "One or more files on this device are opened in application <application>"
@@ -3188,13 +3188,13 @@ msgstr[1] ""
 "Hai abertos un ou máis ficheiros deste dispositivo nas seguintes "
 "aplicacións: <application>%2</application>."
 
-#: filewidgets/kfileplacesmodel.cpp:1577
+#: filewidgets/kfileplacesmodel.cpp:1584
 #, kde-format
 msgctxt "separator in list of apps blocking device unmount"
 msgid ", "
 msgstr ", "
 
-#: filewidgets/kfileplacesmodel.cpp:1624
+#: filewidgets/kfileplacesmodel.cpp:1631
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reformat or Edit with Partition Manager"
@@ -3891,7 +3891,7 @@ msgctxt "@info:tooltip for button. 1 is path"
 msgid "Go to any location on the path <filename>%1</filename>"
 msgstr "Ir a calquera localización na ruta <filename>%1</filename>."
 
-#: filewidgets/kurlnavigatorbutton.cpp:741
+#: filewidgets/kurlnavigatorbutton.cpp:746
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "More"
@@ -4363,14 +4363,14 @@ msgstr ""
 "%2\n"
 "\n"
 
-#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:199
+#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:229
 #, kde-format
 msgid "You need to supply a username and a password to access this site."
 msgstr ""
 "Debe indicar un nome de persoa usuaria e contrasinal para acceder a este "
 "sitio."
 
-#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:201
+#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:231
 #, kde-format
 msgid "Site:"
 msgstr "Sitio:"
@@ -4399,7 +4399,7 @@ msgstr ""
 "\n"
 "O servidor dixo: «%1»"
 
-#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:223
+#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:253
 #, kde-format
 msgid ""
 "You need to supply a username and a password for the proxy server listed "
@@ -4408,7 +4408,7 @@ msgstr ""
 "Debe indicar un nome de persoa usuaria e contrasinal para o servidor "
 "mandatario listado en baixo antes que se lle permita acceder a ningún sitio."
 
-#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:227
+#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:257
 #, kde-format
 msgid "Proxy:"
 msgstr "Mandatario:"
@@ -4458,109 +4458,109 @@ msgstr "Buscando a sección"
 msgid "Could not find filename %1 in %2."
 msgstr "Non foi posíbel atopar o nome de ficheiro %1 en %2."
 
-#: kioworkers/http/http.cpp:176
+#: kioworkers/http/http.cpp:201
 #, kde-format
 msgid "<b>%1</b> at <b>%2</b>"
 msgstr "<b>%1</b> en <b>%2</b>"
 
-#: kioworkers/http/http.cpp:316 widgets/sslui.cpp:93
+#: kioworkers/http/http.cpp:346 widgets/sslui.cpp:93
 #, kde-format
 msgid ""
 "Would you like to accept this certificate forever without being prompted?"
 msgstr ""
 "Quere aceptar este certificado para sempre sen que se lle volva preguntar?"
 
-#: kioworkers/http/http.cpp:319 widgets/sslui.cpp:60 widgets/sslui.cpp:96
+#: kioworkers/http/http.cpp:349 widgets/sslui.cpp:60 widgets/sslui.cpp:96
 #: widgets/widgetsaskuseractionhandler.cpp:526
 #, kde-format
 msgid "Server Authentication"
 msgstr "Autenticación do servidor"
 
-#: kioworkers/http/http.cpp:1442
+#: kioworkers/http/http.cpp:1493
 #, kde-format
 msgid "Otherwise, the request would have succeeded."
 msgstr "Senón, a solicitude houbese funcionado."
 
-#: kioworkers/http/http.cpp:1445
+#: kioworkers/http/http.cpp:1496
 #, kde-format
 msgctxt "request type"
 msgid "retrieve property values"
 msgstr "descubrir os valores das propiedades"
 
-#: kioworkers/http/http.cpp:1447
+#: kioworkers/http/http.cpp:1498
 #, kde-format
 msgctxt "request type"
 msgid "set property values"
 msgstr "definir os valores das propiedades"
 
-#: kioworkers/http/http.cpp:1449
+#: kioworkers/http/http.cpp:1500
 #, kde-format
 msgctxt "request type"
 msgid "create the requested folder"
 msgstr "crear un cartafol pedido"
 
-#: kioworkers/http/http.cpp:1451
+#: kioworkers/http/http.cpp:1502
 #, kde-format
 msgctxt "request type"
 msgid "copy the specified file or folder"
 msgstr "copiar o ficheiro ou cartafol indicado"
 
-#: kioworkers/http/http.cpp:1453
+#: kioworkers/http/http.cpp:1504
 #, kde-format
 msgctxt "request type"
 msgid "move the specified file or folder"
 msgstr "mover o ficheiro ou cartafol indicado"
 
-#: kioworkers/http/http.cpp:1455
+#: kioworkers/http/http.cpp:1506
 #, kde-format
 msgctxt "request type"
 msgid "search in the specified folder"
 msgstr "buscar no cartafol indicado"
 
-#: kioworkers/http/http.cpp:1457
+#: kioworkers/http/http.cpp:1508
 #, kde-format
 msgctxt "request type"
 msgid "lock the specified file or folder"
 msgstr "trancar o ficheiro ou cartafol indicado"
 
-#: kioworkers/http/http.cpp:1459
+#: kioworkers/http/http.cpp:1510
 #, kde-format
 msgctxt "request type"
 msgid "unlock the specified file or folder"
 msgstr "desatrancar o ficheiro ou cartafol indicado"
 
-#: kioworkers/http/http.cpp:1461
+#: kioworkers/http/http.cpp:1512
 #, kde-format
 msgctxt "request type"
 msgid "delete the specified file or folder"
 msgstr "eliminar o ficheiro ou cartafol indicado"
 
-#: kioworkers/http/http.cpp:1463
+#: kioworkers/http/http.cpp:1514
 #, kde-format
 msgctxt "request type"
 msgid "query the server's capabilities"
 msgstr "preguntar as capacidades do servidor"
 
-#: kioworkers/http/http.cpp:1465
+#: kioworkers/http/http.cpp:1516
 #, kde-format
 msgctxt "request type"
 msgid "retrieve the contents of the specified file or folder"
 msgstr "obter os contidos do ficheiro ou cartafol indicados"
 
-#: kioworkers/http/http.cpp:1467
+#: kioworkers/http/http.cpp:1518
 #, kde-format
 msgctxt "request type"
 msgid "run a report in the specified folder"
 msgstr "executar un informe no cartafol indicado"
 
-#: kioworkers/http/http.cpp:1475
+#: kioworkers/http/http.cpp:1526
 #, kde-format
 msgctxt "%1: code, %2: request type"
 msgid "An unexpected error (%1) occurred while attempting to %2."
 msgstr "Produciuse un erro inesperado (%1) mentres se intentaba %2."
 
 # skip-rule: noPT-2010-dual_atopar
-#: kioworkers/http/http.cpp:1515
+#: kioworkers/http/http.cpp:1566
 #, kde-format
 msgctxt "%1: request type, %2: url"
 msgid ""
@@ -4570,13 +4570,13 @@ msgstr ""
 "Produciuse un erro ao intentar %1, %2. A continuación vai un resumo das "
 "razóns."
 
-#: kioworkers/http/http.cpp:1533 kioworkers/http/http.cpp:1677
+#: kioworkers/http/http.cpp:1584 kioworkers/http/http.cpp:1728
 #, kde-format
 msgctxt "%1: request type"
 msgid "Access was denied while attempting to %1."
 msgstr "Denegouse o acceso ao intentar %1."
 
-#: kioworkers/http/http.cpp:1547 kioworkers/http/http.cpp:1684
+#: kioworkers/http/http.cpp:1598 kioworkers/http/http.cpp:1735
 #, kde-format
 msgid ""
 "A resource cannot be created at the destination until one or more "
@@ -4585,7 +4585,7 @@ msgstr ""
 "Non é posíbel crear un recurso no destino ata que se creen unha ou máis "
 "coleccións (cartafoles) intermedias."
 
-#: kioworkers/http/http.cpp:1556
+#: kioworkers/http/http.cpp:1607
 #, kde-format
 msgid ""
 "The server was unable to maintain the liveness of the\n"
@@ -4600,28 +4600,28 @@ msgstr ""
 "sobrescritos.\n"
 "%1"
 
-#: kioworkers/http/http.cpp:1564
+#: kioworkers/http/http.cpp:1615
 #, kde-format
 msgid "The requested lock could not be granted. %1"
 msgstr "Non foi posíbel conceder o tranque pedido. %1"
 
-#: kioworkers/http/http.cpp:1570
+#: kioworkers/http/http.cpp:1621
 #, kde-format
 msgid "The server does not support the request type of the body."
 msgstr "O servidor non permite o tipo de solicitude do corpo."
 
-#: kioworkers/http/http.cpp:1575 kioworkers/http/http.cpp:1692
+#: kioworkers/http/http.cpp:1626 kioworkers/http/http.cpp:1743
 #, kde-format
 msgctxt "%1: request type"
 msgid "Unable to %1 because the resource is locked."
 msgstr "Non se pode %1 porque o recurso está trancado."
 
-#: kioworkers/http/http.cpp:1579
+#: kioworkers/http/http.cpp:1630
 #, kde-format
 msgid "This action was prevented by another error."
 msgstr "Outro erro impediu esta acción."
 
-#: kioworkers/http/http.cpp:1586 kioworkers/http/http.cpp:1699
+#: kioworkers/http/http.cpp:1637 kioworkers/http/http.cpp:1750
 #, kde-format
 msgctxt "%1: request type"
 msgid ""
@@ -4631,7 +4631,7 @@ msgstr ""
 "Non se pode %1 porque o servidor de destino négase a aceptar o ficheiro ou "
 "cartafol."
 
-#: kioworkers/http/http.cpp:1595 kioworkers/http/http.cpp:1708
+#: kioworkers/http/http.cpp:1646 kioworkers/http/http.cpp:1759
 #, kde-format
 msgid ""
 "The destination resource does not have sufficient space to record the state "
@@ -4640,18 +4640,18 @@ msgstr ""
 "O recurso de destino non ten espazo de abondo para rexistrar o estado do "
 "recurso tras a execución deste método."
 
-#: kioworkers/http/http.cpp:1648
+#: kioworkers/http/http.cpp:1699
 #, kde-format
 msgid "The resource cannot be deleted."
 msgstr "Non é posíbel eliminar o recurso."
 
-#: kioworkers/http/http.cpp:1668
+#: kioworkers/http/http.cpp:1719
 #, kde-format
 msgctxt "request type"
 msgid "upload %1"
 msgstr "subir %1"
 
-#: kioworkers/http/http.cpp:1719
+#: kioworkers/http/http.cpp:1770
 #, kde-format
 msgctxt "%1: response code, %2: request type"
 msgid "An unexpected error (%1) occurred while attempting to %2."

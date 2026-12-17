@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio-gu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 00:58+0000\n"
+"POT-Creation-Date: 2026-12-17 00:56+0000\n"
 "PO-Revision-Date: 2026-03-31 23:12+0530\n"
 "Last-Translator: CrazyCourt651 <CrazyCourt651@gmail.com>\n"
 "Language-Team: Gujarati\n"
@@ -2471,7 +2471,7 @@ msgstr "'%1' પર 'kioworker' એક્ઝિક્યુટેબલ શો�
 msgid "&Details"
 msgstr "વિગતો (&D)"
 
-#: core/workerinterface.cpp:335 kioworkers/http/http.cpp:320
+#: core/workerinterface.cpp:335 kioworkers/http/http.cpp:350
 #: widgets/sslui.cpp:97
 #, kde-format
 msgid "&Forever"
@@ -2482,7 +2482,7 @@ msgstr "હંંમેશા (&F)"
 msgid "Co&ntinue"
 msgstr "ચાલુ રાખો (&n)"
 
-#: core/workerinterface.cpp:341 kioworkers/http/http.cpp:321
+#: core/workerinterface.cpp:341 kioworkers/http/http.cpp:351
 #: widgets/sslui.cpp:98
 #, kde-format
 msgid "&Current Session only"
@@ -3030,86 +3030,86 @@ msgctxt "KFile System Bookmarks"
 msgid "Modified Yesterday"
 msgstr "ગઈકાલે ફેરફાર કરેલ"
 
-#: filewidgets/kfileplacesmodel.cpp:1134
+#: filewidgets/kfileplacesmodel.cpp:1141
 #, kde-format
 msgctxt "Placeholder is error message"
 msgid "Could not add to the Places panel: %1"
 msgstr "પ્લેસ પેનલમાં ઉમેરી શકાયું નથી: %1"
 
-#: filewidgets/kfileplacesmodel.cpp:1141
+#: filewidgets/kfileplacesmodel.cpp:1148
 #, kde-format
 msgid "Only folders can be added to the Places panel."
 msgstr "પ્લેસ પેનલમાં ફક્ત ફોલ્ડર્સ જ ઉમેરી શકાય છે."
 
-#: filewidgets/kfileplacesmodel.cpp:1384
+#: filewidgets/kfileplacesmodel.cpp:1391
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure…"
 msgstr "રૂપરેખાંકિત કરો…"
 
-#: filewidgets/kfileplacesmodel.cpp:1420
+#: filewidgets/kfileplacesmodel.cpp:1427
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Releasing…"
 msgstr "મુક્ત કરી રહ્યા છીએ..."
 
-#: filewidgets/kfileplacesmodel.cpp:1422
+#: filewidgets/kfileplacesmodel.cpp:1429
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Release"
 msgstr "પ્રકાશિત કરો (&R)"
 
-#: filewidgets/kfileplacesmodel.cpp:1426
+#: filewidgets/kfileplacesmodel.cpp:1433
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Safely Removing…"
 msgstr "સુરક્ષિત રીતે દૂર કરો"
 
-#: filewidgets/kfileplacesmodel.cpp:1428
+#: filewidgets/kfileplacesmodel.cpp:1435
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Safely Remove"
 msgstr "સુરક્ષિત રીતે દૂર કરો (&S)"
 
-#: filewidgets/kfileplacesmodel.cpp:1433
+#: filewidgets/kfileplacesmodel.cpp:1440
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmounting…"
 msgstr "અનમાઉન્ટ થઈ રહ્યું છે…"
 
-#: filewidgets/kfileplacesmodel.cpp:1435
+#: filewidgets/kfileplacesmodel.cpp:1442
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Unmount"
 msgstr "અનમાઉન્ટ (&U)"
 
-#: filewidgets/kfileplacesmodel.cpp:1459
+#: filewidgets/kfileplacesmodel.cpp:1466
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Eject"
 msgstr "બહાર કાઢો (&E)"
 
-#: filewidgets/kfileplacesmodel.cpp:1506
+#: filewidgets/kfileplacesmodel.cpp:1513
 #, kde-format
 msgid "The device '%1' is not a disk and cannot be ejected."
 msgstr "ઉપકરણ '%1' એ ડિસ્ક નથી અને બહાર નીકાળી શકાય તેમ નથી."
 
-#: filewidgets/kfileplacesmodel.cpp:1542
+#: filewidgets/kfileplacesmodel.cpp:1549
 #, kde-format
 msgid "An error occurred while accessing '%1', the system responded: %2"
 msgstr "'%1' ઉપયોગ કરતી વખતે ક્ષતિ ઉદ્ભવી, સિસ્ટમે કહ્યું: %2"
 
-#: filewidgets/kfileplacesmodel.cpp:1544
+#: filewidgets/kfileplacesmodel.cpp:1551
 #, kde-format
 msgid "An error occurred while accessing '%1'"
 msgstr "'%1' ઉપયોગ કરતી વખતે ક્ષતિ ઉદ્ભવી"
 
-#: filewidgets/kfileplacesmodel.cpp:1571
+#: filewidgets/kfileplacesmodel.cpp:1578
 #, kde-format
 msgid "One or more files on this device are open within an application."
 msgstr "આ ઉપકરણ પરની એક અથવા વધુ ફાઇલો એપ્લિકેશનમાં ખુલેલી છે."
 
-#: filewidgets/kfileplacesmodel.cpp:1574
+#: filewidgets/kfileplacesmodel.cpp:1581
 #, kde-kuit-format
 msgid ""
 "One or more files on this device are opened in application <application>"
@@ -3124,13 +3124,13 @@ msgstr[1] ""
 "આ ઉપકરણ પરની એક અથવા વધુ ફાઇલો નીચેની એપ્લિકેશનોમાં ખુલેલી છે:<application>\"%2\"</"
 "application>"
 
-#: filewidgets/kfileplacesmodel.cpp:1577
+#: filewidgets/kfileplacesmodel.cpp:1584
 #, kde-format
 msgctxt "separator in list of apps blocking device unmount"
 msgid ", "
 msgstr ","
 
-#: filewidgets/kfileplacesmodel.cpp:1624
+#: filewidgets/kfileplacesmodel.cpp:1631
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reformat or Edit with Partition Manager"
@@ -3816,7 +3816,7 @@ msgctxt "@info:tooltip for button. 1 is path"
 msgid "Go to any location on the path <filename>%1</filename>"
 msgstr "માર્ગ <filename>%1</filename> પરના કોઈપણ સ્થાન પર જાઓ"
 
-#: filewidgets/kurlnavigatorbutton.cpp:741
+#: filewidgets/kurlnavigatorbutton.cpp:746
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "More"
@@ -4284,12 +4284,12 @@ msgstr ""
 "%2\n"
 "\n"
 
-#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:199
+#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:229
 #, kde-format
 msgid "You need to supply a username and a password to access this site."
 msgstr "આ સાઇટ જોવા માટે તમારે વપરાશકર્તા નામ અને પાસવર્ડ આપવો પડશે."
 
-#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:201
+#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:231
 #, kde-format
 msgid "Site:"
 msgstr "સાઇટ:"
@@ -4318,7 +4318,7 @@ msgstr ""
 "\n"
 "સર્વરે કહ્યું: \"%1\""
 
-#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:223
+#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:253
 #, kde-format
 msgid ""
 "You need to supply a username and a password for the proxy server listed "
@@ -4327,7 +4327,7 @@ msgstr ""
 "કોઈપણ સાઇટની ઍક્સેસ મેળવતા પહેલા તમારે નીચે સૂચિબદ્ધ પ્રોક્સી સર્વર માટે વપરાશકર્તા નામ "
 "(username) અને પાસવર્ડ (password) આપવો આવશ્યક છે."
 
-#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:227
+#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:257
 #, kde-format
 msgid "Proxy:"
 msgstr "પ્રોક્સી:"
@@ -4377,107 +4377,107 @@ msgstr "વિભાગ જોઈ રહ્યા છીએ"
 msgid "Could not find filename %1 in %2."
 msgstr "%2 માં ફાઇલનામ %1 મળી શક્યું નથી."
 
-#: kioworkers/http/http.cpp:176
+#: kioworkers/http/http.cpp:201
 #, kde-format
 msgid "<b>%1</b> at <b>%2</b>"
 msgstr "<b>%2</b> પર <b>%1</b> "
 
-#: kioworkers/http/http.cpp:316 widgets/sslui.cpp:93
+#: kioworkers/http/http.cpp:346 widgets/sslui.cpp:93
 #, kde-format
 msgid ""
 "Would you like to accept this certificate forever without being prompted?"
 msgstr "શું તમે પૂછ્યા વગર આ પ્રમાણપત્રને કાયમ માટે સ્વીકારવા માંગો છો?"
 
-#: kioworkers/http/http.cpp:319 widgets/sslui.cpp:60 widgets/sslui.cpp:96
+#: kioworkers/http/http.cpp:349 widgets/sslui.cpp:60 widgets/sslui.cpp:96
 #: widgets/widgetsaskuseractionhandler.cpp:526
 #, kde-format
 msgid "Server Authentication"
 msgstr "સર્વર સત્તાધિકરણ"
 
-#: kioworkers/http/http.cpp:1442
+#: kioworkers/http/http.cpp:1493
 #, kde-format
 msgid "Otherwise, the request would have succeeded."
 msgstr "અથવા તો, વિનંતી સફળ થઇ હોત."
 
-#: kioworkers/http/http.cpp:1445
+#: kioworkers/http/http.cpp:1496
 #, kde-format
 msgctxt "request type"
 msgid "retrieve property values"
 msgstr "ગુણધર્મની કિંમતો મેળવો"
 
-#: kioworkers/http/http.cpp:1447
+#: kioworkers/http/http.cpp:1498
 #, kde-format
 msgctxt "request type"
 msgid "set property values"
 msgstr "ગુણધર્મ કિંમતો ગોઠવો"
 
-#: kioworkers/http/http.cpp:1449
+#: kioworkers/http/http.cpp:1500
 #, kde-format
 msgctxt "request type"
 msgid "create the requested folder"
 msgstr "વિનંતી કરેલ ફોલ્ડર બનાવો"
 
-#: kioworkers/http/http.cpp:1451
+#: kioworkers/http/http.cpp:1502
 #, kde-format
 msgctxt "request type"
 msgid "copy the specified file or folder"
 msgstr "સ્પષ્ટ કરેલ ફાઇલ અથવા ફોલ્ડર નકલ કરો"
 
-#: kioworkers/http/http.cpp:1453
+#: kioworkers/http/http.cpp:1504
 #, kde-format
 msgctxt "request type"
 msgid "move the specified file or folder"
 msgstr "સ્પષ્ટ કરેલ ફાઇલ અથવા ફોલ્ડર ખસેડો"
 
-#: kioworkers/http/http.cpp:1455
+#: kioworkers/http/http.cpp:1506
 #, kde-format
 msgctxt "request type"
 msgid "search in the specified folder"
 msgstr "સ્પષ્ટ કરેલ ફોલ્ડરમાં શોધો"
 
-#: kioworkers/http/http.cpp:1457
+#: kioworkers/http/http.cpp:1508
 #, kde-format
 msgctxt "request type"
 msgid "lock the specified file or folder"
 msgstr "સ્પષ્ટ કરેલ ફાઇલ અથવા ફોલ્ડરને તાળું મારો"
 
-#: kioworkers/http/http.cpp:1459
+#: kioworkers/http/http.cpp:1510
 #, kde-format
 msgctxt "request type"
 msgid "unlock the specified file or folder"
 msgstr "સ્પષ્ટ કરેલ ફાઇલ અથવા ફોલ્ડરનું તાળું ખોલો"
 
-#: kioworkers/http/http.cpp:1461
+#: kioworkers/http/http.cpp:1512
 #, kde-format
 msgctxt "request type"
 msgid "delete the specified file or folder"
 msgstr "સ્પષ્ટ કરેલ ફાઇલ અથવા ફોલ્ડરને દૂર કરો"
 
-#: kioworkers/http/http.cpp:1463
+#: kioworkers/http/http.cpp:1514
 #, kde-format
 msgctxt "request type"
 msgid "query the server's capabilities"
 msgstr "સર્વરની કાર્યક્ષમતાઓ પૂછો"
 
-#: kioworkers/http/http.cpp:1465
+#: kioworkers/http/http.cpp:1516
 #, kde-format
 msgctxt "request type"
 msgid "retrieve the contents of the specified file or folder"
 msgstr "સ્પષ્ટ કરેલ ફાઇલ અથવા ફોલ્ડરની વિગતો મેળવો"
 
-#: kioworkers/http/http.cpp:1467
+#: kioworkers/http/http.cpp:1518
 #, kde-format
 msgctxt "request type"
 msgid "run a report in the specified folder"
 msgstr "સ્પષ્ટ કરેલ ફોલ્ડરમાં અહેવાલ ચલાવો"
 
-#: kioworkers/http/http.cpp:1475
+#: kioworkers/http/http.cpp:1526
 #, kde-format
 msgctxt "%1: code, %2: request type"
 msgid "An unexpected error (%1) occurred while attempting to %2."
 msgstr "%2 નો પ્રયત્ન કરતી વખતે ન ધારેલ ક્ષતિ (%1) ઉદભવી."
 
-#: kioworkers/http/http.cpp:1515
+#: kioworkers/http/http.cpp:1566
 #, kde-format
 msgctxt "%1: request type, %2: url"
 msgid ""
@@ -4485,13 +4485,13 @@ msgid ""
 "below."
 msgstr "%1, %2 નો પ્રયાસ કરતી વખતે ભૂલ આવી. કારણોનો સારાંશ નીચે મુજબ છે."
 
-#: kioworkers/http/http.cpp:1533 kioworkers/http/http.cpp:1677
+#: kioworkers/http/http.cpp:1584 kioworkers/http/http.cpp:1728
 #, kde-format
 msgctxt "%1: request type"
 msgid "Access was denied while attempting to %1."
 msgstr "%1 કરતી વખતે પ્રવેશ નકારવામાં આવ્યો હતો."
 
-#: kioworkers/http/http.cpp:1547 kioworkers/http/http.cpp:1684
+#: kioworkers/http/http.cpp:1598 kioworkers/http/http.cpp:1735
 #, kde-format
 msgid ""
 "A resource cannot be created at the destination until one or more "
@@ -4500,7 +4500,7 @@ msgstr ""
 "એક અથવા વધુ મધ્યવર્તી સંગ્રહો (ફોલ્ડર્સ) ન બનાવાય ત્યાં સુધી લક્ષ્યસ્થાન પર સંસાધન બનાવી "
 "શકાતું નથી."
 
-#: kioworkers/http/http.cpp:1556
+#: kioworkers/http/http.cpp:1607
 #, kde-format
 msgid ""
 "The server was unable to maintain the liveness of the\n"
@@ -4515,28 +4515,28 @@ msgstr ""
 "ઓવરરાઇટ કરવાનો પ્રયાસ કર્યો હતો. \n"
 "%1"
 
-#: kioworkers/http/http.cpp:1564
+#: kioworkers/http/http.cpp:1615
 #, kde-format
 msgid "The requested lock could not be granted. %1"
 msgstr "વિનંતી થયેલ તાળું સોંપી શકાયું નહી. %1"
 
-#: kioworkers/http/http.cpp:1570
+#: kioworkers/http/http.cpp:1621
 #, kde-format
 msgid "The server does not support the request type of the body."
 msgstr "સર્વર બોડીના વિનંતી પ્રકારને સપોર્ટ કરતું નથી."
 
-#: kioworkers/http/http.cpp:1575 kioworkers/http/http.cpp:1692
+#: kioworkers/http/http.cpp:1626 kioworkers/http/http.cpp:1743
 #, kde-format
 msgctxt "%1: request type"
 msgid "Unable to %1 because the resource is locked."
 msgstr "%1 પર અસક્ષમ છે કારણકે સ્ત્રોતને તાળું મારેલ છે."
 
-#: kioworkers/http/http.cpp:1579
+#: kioworkers/http/http.cpp:1630
 #, kde-format
 msgid "This action was prevented by another error."
 msgstr "આ ક્રિયા બીજી ક્ષતિ વડે રોકવામાં આવી હતી."
 
-#: kioworkers/http/http.cpp:1586 kioworkers/http/http.cpp:1699
+#: kioworkers/http/http.cpp:1637 kioworkers/http/http.cpp:1750
 #, kde-format
 msgctxt "%1: request type"
 msgid ""
@@ -4546,7 +4546,7 @@ msgstr ""
 "%1: વિનંતીનો પ્રકાર ડેસ્ટિનેશન સર્વર ફાઇલ અથવા ફોલ્ડર સ્વીકારવાનો ઇનકાર કરતું હોવાથી "
 "%1 કરવામાં અસમર્થ."
 
-#: kioworkers/http/http.cpp:1595 kioworkers/http/http.cpp:1708
+#: kioworkers/http/http.cpp:1646 kioworkers/http/http.cpp:1759
 #, kde-format
 msgid ""
 "The destination resource does not have sufficient space to record the state "
@@ -4555,18 +4555,18 @@ msgstr ""
 "આ પદ્ધતિના અમલીકરણ પછી રિસોર્સની સ્થિતિ રેકોર્ડ કરવા માટે ગંતવ્ય રિસોર્સ પાસે પૂરતી "
 "જગ્યા નથી."
 
-#: kioworkers/http/http.cpp:1648
+#: kioworkers/http/http.cpp:1699
 #, kde-format
 msgid "The resource cannot be deleted."
 msgstr "સ્ત્રોત દૂર કરી શકાતો નથી."
 
-#: kioworkers/http/http.cpp:1668
+#: kioworkers/http/http.cpp:1719
 #, kde-format
 msgctxt "request type"
 msgid "upload %1"
 msgstr "અપલોડ %1"
 
-#: kioworkers/http/http.cpp:1719
+#: kioworkers/http/http.cpp:1770
 #, kde-format
 msgctxt "%1: response code, %2: request type"
 msgid "An unexpected error (%1) occurred while attempting to %2."
