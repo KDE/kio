@@ -1353,7 +1353,7 @@ void JobTest::moveToTargetUrlFlushesRemovableDestination()
                 {
                 }
 
-                Q_REQUIRED_RESULT KIO::WorkerResult stat(const QUrl &url) override
+                [[nodiscard]] KIO::WorkerResult stat(const QUrl &url) override
                 {
                     const QFileInfo info(localPath(url));
                     if (!info.exists()) {
@@ -1370,7 +1370,7 @@ void JobTest::moveToTargetUrlFlushesRemovableDestination()
                     return KIO::WorkerResult::pass();
                 }
 
-                Q_REQUIRED_RESULT KIO::WorkerResult put(const QUrl &url, int, KIO::JobFlags) override
+                [[nodiscard]] KIO::WorkerResult put(const QUrl &url, int, KIO::JobFlags) override
                 {
                     QFile file(localPath(url));
                     if (!file.open(QIODevice::WriteOnly)) {
@@ -1390,7 +1390,7 @@ void JobTest::moveToTargetUrlFlushesRemovableDestination()
 
                 // The default builds a translated error string, and the first one of the process must be
                 // built on the main thread
-                Q_REQUIRED_RESULT KIO::WorkerResult fileSystemFreeSpace(const QUrl &url) override
+                [[nodiscard]] KIO::WorkerResult fileSystemFreeSpace(const QUrl &url) override
                 {
                     return KIO::WorkerResult::fail(KIO::ERR_UNSUPPORTED_ACTION, url.toString());
                 }
@@ -4957,7 +4957,7 @@ void JobTest::renameFileWithNoUDSACCESS() // #510567
                 {
                 }
 
-                Q_REQUIRED_RESULT KIO::WorkerResult stat(const QUrl &url) override
+                [[nodiscard]] KIO::WorkerResult stat(const QUrl &url) override
                 {
                     // Create fake entries
                     auto fakeEntry = [](QString name, int size) {
@@ -4979,12 +4979,11 @@ void JobTest::renameFileWithNoUDSACCESS() // #510567
 
                     return KIO::WorkerResult::fail(KIO::ERR_UNSUPPORTED_ACTION, u"Unsupported URL: %1"_s.arg(url.toString()));
                 }
-                Q_REQUIRED_RESULT KIO::WorkerResult
-                copy(QUrl const & /*start*/, QUrl const & /*dest*/, int /* permissions */, KIO::JobFlags /* flags*/) override
+                [[nodiscard]] KIO::WorkerResult copy(QUrl const & /*start*/, QUrl const & /*dest*/, int /* permissions */, KIO::JobFlags /* flags*/) override
                 {
                     return KIO::WorkerResult::pass();
                 }
-                Q_REQUIRED_RESULT KIO::WorkerResult del(QUrl const & /*url */, bool /* b */) override
+                [[nodiscard]] KIO::WorkerResult del(QUrl const & /*url */, bool /* b */) override
                 {
                     return KIO::WorkerResult::pass();
                 }

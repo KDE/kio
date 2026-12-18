@@ -491,12 +491,12 @@ QString WorkerResult::errorString() const
     return d->errorString;
 }
 
-Q_REQUIRED_RESULT WorkerResult WorkerResult::fail(int _error, const QString &_errorString)
+[[nodiscard]] WorkerResult WorkerResult::fail(int _error, const QString &_errorString)
 {
     return WorkerResult(std::make_unique<WorkerResultPrivate>(WorkerResultPrivate{false, _error, _errorString}));
 }
 
-Q_REQUIRED_RESULT WorkerResult WorkerResult::pass()
+[[nodiscard]] WorkerResult WorkerResult::pass()
 {
     return WorkerResult(std::make_unique<WorkerResultPrivate>(WorkerResultPrivate{true, 0, QString()}));
 }

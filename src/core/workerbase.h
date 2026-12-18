@@ -35,7 +35,7 @@ class WorkerResultPrivate;
  *
  * \brief The result of a worker call.
  *
- * When using the Result type always mark the function Q_REQUIRED_RESULT to enforce handling of the Result.
+ * When using the Result type always mark the function [[nodiscard]] to enforce handling of the Result.
  */
 class KIOCORE_EXPORT WorkerResult
 {
@@ -64,11 +64,11 @@ public:
     /*!
      * Constructs a failure results.
      */
-    Q_REQUIRED_RESULT static WorkerResult fail(int _error = KIO::ERR_UNKNOWN, const QString &_errorString = QString());
+    [[nodiscard]] static WorkerResult fail(int _error = KIO::ERR_UNKNOWN, const QString &_errorString = QString());
     /*!
      * Constructs a success result.
      */
-    Q_REQUIRED_RESULT static WorkerResult pass();
+    [[nodiscard]] static WorkerResult pass();
 
 private:
     KIOCORE_NO_EXPORT explicit WorkerResult(std::unique_ptr<WorkerResultPrivate> &&dptr);
@@ -448,7 +448,7 @@ public:
      * ERR_CONNECTION_BROKEN instead of reconnecting. The user is
      * expected to disconnect the worker in the error handler.
      */
-    Q_REQUIRED_RESULT virtual WorkerResult openConnection();
+    [[nodiscard]] virtual WorkerResult openConnection();
 
     /*!
      * Closes the connection (forced).
@@ -480,7 +480,7 @@ public:
      * can now happen. All with a single call to get() in the worker.
      * This mechanism is also described in KIO::get().
      */
-    Q_REQUIRED_RESULT virtual WorkerResult get(const QUrl &url);
+    [[nodiscard]] virtual WorkerResult get(const QUrl &url);
 
     /*!
      * open.
@@ -490,7 +490,7 @@ public:
      *
      * \a mode see QIODevice::OpenMode
      */
-    Q_REQUIRED_RESULT virtual WorkerResult open(const QUrl &url, QIODevice::OpenMode mode);
+    [[nodiscard]] virtual WorkerResult open(const QUrl &url, QIODevice::OpenMode mode);
 
     /*!
      * read.
@@ -499,7 +499,7 @@ public:
      *
      * \sa KIO::FileJob::read()
      */
-    Q_REQUIRED_RESULT virtual WorkerResult read(KIO::filesize_t size);
+    [[nodiscard]] virtual WorkerResult read(KIO::filesize_t size);
     /*!
      * write.
      *
@@ -507,7 +507,7 @@ public:
      *
      * \sa KIO::FileJob::write()
      */
-    Q_REQUIRED_RESULT virtual WorkerResult write(const QByteArray &data);
+    [[nodiscard]] virtual WorkerResult write(const QByteArray &data);
     /*!
      * seek.
      *
@@ -515,7 +515,7 @@ public:
      *
      * \sa KIO::FileJob::read()
      */
-    Q_REQUIRED_RESULT virtual WorkerResult seek(KIO::filesize_t offset);
+    [[nodiscard]] virtual WorkerResult seek(KIO::filesize_t offset);
     /*!
      * truncate
      *
@@ -523,13 +523,13 @@ public:
      *
      * \sa KIO::FileJob::truncate()
      */
-    Q_REQUIRED_RESULT virtual WorkerResult truncate(KIO::filesize_t size);
+    [[nodiscard]] virtual WorkerResult truncate(KIO::filesize_t size);
     /*!
      * close.
      *
      * \sa KIO::FileJob::close()
      */
-    Q_REQUIRED_RESULT virtual WorkerResult close();
+    [[nodiscard]] virtual WorkerResult close();
 
     /*!
      * put, i.e.\ write data into a file.
@@ -548,7 +548,7 @@ public:
      *
      * \sa canResume()
      */
-    Q_REQUIRED_RESULT virtual WorkerResult put(const QUrl &url, int permissions, JobFlags flags);
+    [[nodiscard]] virtual WorkerResult put(const QUrl &url, int permissions, JobFlags flags);
 
     /*!
      * Finds all details for one file or directory.
@@ -565,7 +565,7 @@ public:
      * details==0 is used for very simple probing: we'll only get the answer
      * "it's a file or a directory (or a symlink), or it doesn't exist".
      */
-    Q_REQUIRED_RESULT virtual WorkerResult stat(const QUrl &url);
+    [[nodiscard]] virtual WorkerResult stat(const QUrl &url);
 
     /*!
      * Finds MIME type for one file or directory.
@@ -579,7 +579,7 @@ public:
      * determining the MIME type on it - this is obviously not a
      * good thing in most cases.
      */
-    Q_REQUIRED_RESULT virtual WorkerResult mimetype(const QUrl &url);
+    [[nodiscard]] virtual WorkerResult mimetype(const QUrl &url);
 
     /*!
      * Lists the contents of \a url.
@@ -588,7 +588,7 @@ public:
      * You should not list files if the path in \a url is empty, but redirect
      * to a non-empty path instead.
      */
-    Q_REQUIRED_RESULT virtual WorkerResult listDir(const QUrl &url);
+    [[nodiscard]] virtual WorkerResult listDir(const QUrl &url);
 
     /*!
      * Create a directory
@@ -600,7 +600,7 @@ public:
      *
      * The worker emits ERR_CANNOT_MKDIR if failure.
      */
-    Q_REQUIRED_RESULT virtual WorkerResult mkdir(const QUrl &url, int permissions);
+    [[nodiscard]] virtual WorkerResult mkdir(const QUrl &url, int permissions);
 
     /*!
      * Rename \a oldname into \a newname.
@@ -631,7 +631,7 @@ public:
      *
      * \a flags We support Overwrite here
      */
-    Q_REQUIRED_RESULT virtual WorkerResult rename(const QUrl &src, const QUrl &dest, JobFlags flags);
+    [[nodiscard]] virtual WorkerResult rename(const QUrl &src, const QUrl &dest, JobFlags flags);
 
     /*!
      * Creates a symbolic link named \a dest, pointing to \a target, which
@@ -643,19 +643,19 @@ public:
      *
      * \a flags We support Overwrite here
      */
-    Q_REQUIRED_RESULT virtual WorkerResult symlink(const QString &target, const QUrl &dest, JobFlags flags);
+    [[nodiscard]] virtual WorkerResult symlink(const QString &target, const QUrl &dest, JobFlags flags);
 
     /*!
      * Change permissions on \a url.
      * The worker emits ERR_DOES_NOT_EXIST or ERR_CANNOT_CHMOD
      */
-    Q_REQUIRED_RESULT virtual WorkerResult chmod(const QUrl &url, int permissions);
+    [[nodiscard]] virtual WorkerResult chmod(const QUrl &url, int permissions);
 
     /*!
      * Change ownership of \a url.
      * The worker emits ERR_DOES_NOT_EXIST or ERR_CANNOT_CHOWN
      */
-    Q_REQUIRED_RESULT virtual WorkerResult chown(const QUrl &url, const QString &owner, const QString &group);
+    [[nodiscard]] virtual WorkerResult chown(const QUrl &url, const QString &owner, const QString &group);
 
     /*!
      * Sets the modification time for url.
@@ -665,7 +665,7 @@ public:
      * The usual implementation on unix is to call utime(path, &myutimbuf).
      * The worker emits ERR_DOES_NOT_EXIST or ERR_CANNOT_SETTIME
      */
-    Q_REQUIRED_RESULT virtual WorkerResult setModificationTime(const QUrl &url, const QDateTime &mtime);
+    [[nodiscard]] virtual WorkerResult setModificationTime(const QUrl &url, const QDateTime &mtime);
 
     /*!
      * Copy \a src into \a dest.
@@ -699,7 +699,7 @@ public:
      *
      * Don't forget to set the modification time of \a dest to be the modification time of \a src.
      */
-    Q_REQUIRED_RESULT virtual WorkerResult copy(const QUrl &src, const QUrl &dest, int permissions, JobFlags flags);
+    [[nodiscard]] virtual WorkerResult copy(const QUrl &src, const QUrl &dest, int permissions, JobFlags flags);
 
     /*!
      * Delete a file or directory.
@@ -713,7 +713,7 @@ public:
      * However, if metadata("recurse") == "true", then the worker can do a recursive deletion.
      * This behavior is only invoked if the worker specifies deleteRecursive=true in its protocol file.
      */
-    Q_REQUIRED_RESULT virtual WorkerResult del(const QUrl &url, bool isfile);
+    [[nodiscard]] virtual WorkerResult del(const QUrl &url, bool isfile);
 
     /*!
      * Used for any command that is specific to this worker (protocol).
@@ -724,14 +724,14 @@ public:
      *
      * Document your worker's commands, at least in its header file.
      */
-    Q_REQUIRED_RESULT virtual WorkerResult special(const QByteArray &data);
+    [[nodiscard]] virtual WorkerResult special(const QByteArray &data);
 
     /*!
      * Get a filesystem's total and available space.
      *
      * \a url Url to the filesystem
      */
-    Q_REQUIRED_RESULT virtual WorkerResult fileSystemFreeSpace(const QUrl &url);
+    [[nodiscard]] virtual WorkerResult fileSystemFreeSpace(const QUrl &url);
 
 #if KIOCORE_BUILD_DEPRECATED_SINCE(6, 19)
     /*!

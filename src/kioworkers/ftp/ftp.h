@@ -127,29 +127,29 @@ public:
      * It is set to false if the connection becomes closed.
      *
      */
-    Q_REQUIRED_RESULT Result openConnection();
+    [[nodiscard]] Result openConnection();
 
     /*!
      * Closes the connection
      */
     void closeConnection();
 
-    Q_REQUIRED_RESULT Result stat(const QUrl &url);
+    [[nodiscard]] Result stat(const QUrl &url);
 
     Result listDir(const QUrl &url);
-    Q_REQUIRED_RESULT Result mkdir(const QUrl &url, int permissions);
-    Q_REQUIRED_RESULT Result rename(const QUrl &src, const QUrl &dst, KIO::JobFlags flags);
-    Q_REQUIRED_RESULT Result del(const QUrl &url, bool isfile);
-    Q_REQUIRED_RESULT Result chmod(const QUrl &url, int permissions);
+    [[nodiscard]] Result mkdir(const QUrl &url, int permissions);
+    [[nodiscard]] Result rename(const QUrl &src, const QUrl &dst, KIO::JobFlags flags);
+    [[nodiscard]] Result del(const QUrl &url, bool isfile);
+    [[nodiscard]] Result chmod(const QUrl &url, int permissions);
 
-    Q_REQUIRED_RESULT Result get(const QUrl &url);
-    Q_REQUIRED_RESULT Result put(const QUrl &url, int permissions, KIO::JobFlags flags);
+    [[nodiscard]] Result get(const QUrl &url);
+    [[nodiscard]] Result put(const QUrl &url, int permissions, KIO::JobFlags flags);
     // virtual void mimetype( const QUrl& url );
 
     /*!
      * Handles the case that one side of the job is a local file
      */
-    Q_REQUIRED_RESULT Result copy(const QUrl &src, const QUrl &dest, int permissions, KIO::JobFlags flags);
+    [[nodiscard]] Result copy(const QUrl &src, const QUrl &dest, int permissions, KIO::JobFlags flags);
 
     // ---------------------------------------- END API
 
@@ -166,7 +166,7 @@ public:
      *
      * Returns true on success (a login failure would return false).
      */
-    Q_REQUIRED_RESULT Result ftpOpenConnection(LoginMode loginMode);
+    [[nodiscard]] Result ftpOpenConnection(LoginMode loginMode);
 
     /*!
      * Called by openConnection. It logs us in.
@@ -177,7 +177,7 @@ public:
      *                    was changed during login.
      * Returns true on success.
      */
-    Q_REQUIRED_RESULT Result ftpLogin(bool *userChanged = nullptr);
+    [[nodiscard]] Result ftpLogin(bool *userChanged = nullptr);
 
     /*!
      * ftpSendCmd - send a command (@p cmd) and read response
@@ -188,7 +188,7 @@ public:
      *
      * return true if any response received, false on error
      */
-    Q_REQUIRED_RESULT bool ftpSendCmd(const QByteArray &cmd, int maxretries = 1);
+    [[nodiscard]] bool ftpSendCmd(const QByteArray &cmd, int maxretries = 1);
 
     /*!
      * Use the SIZE command to get the file size.
@@ -212,7 +212,7 @@ public:
     /*!
      * Set the current working directory, but only if not yet current
      */
-    Q_REQUIRED_RESULT bool ftpFolder(const QString &path);
+    [[nodiscard]] bool ftpFolder(const QString &path);
 
     /*!
      * Runs a command on the ftp server like "list" or "retr". In contrast to
@@ -225,7 +225,7 @@ public:
      *
      * Returns true if the command was accepted by the server.
      */
-    Q_REQUIRED_RESULT Result ftpOpenCommand(const char *command, const QString &path, char mode, int errorcode, KIO::fileoffset_t offset = 0);
+    [[nodiscard]] Result ftpOpenCommand(const char *command, const QString &path, char mode, int errorcode, KIO::fileoffset_t offset = 0);
 
     /*!
      * The counterpart to openCommand.
@@ -271,7 +271,7 @@ public:
     bool ftpChmod(const QString &path, int permissions);
 
     // used by listDir
-    Q_REQUIRED_RESULT Result ftpOpenDir(const QString &path);
+    [[nodiscard]] Result ftpOpenDir(const QString &path);
     enum class ReadDirResult {
         Entry, // ftpEnt holds the next entry
         End, // the server closed the data connection
@@ -289,22 +289,22 @@ public:
 
     void ftpShortStatAnswer(const QString &filename, bool isDir);
 
-    Q_REQUIRED_RESULT Result ftpStatAnswerNotFound(const QString &path, const QString &filename);
+    [[nodiscard]] Result ftpStatAnswerNotFound(const QString &path, const QString &filename);
 
     /*!
      * This is the internal implementation of rename() - set put().
      *
      * Returns true on success.
      */
-    Q_REQUIRED_RESULT Result ftpRename(const QString &src, const QString &dst, KIO::JobFlags flags);
+    [[nodiscard]] Result ftpRename(const QString &src, const QString &dst, KIO::JobFlags flags);
 
     /*!
      * Called by openConnection. It opens the control connection to the ftp server.
      *
      * Returns true on success.
      */
-    Q_REQUIRED_RESULT Result ftpOpenControlConnection();
-    Q_REQUIRED_RESULT Result ftpOpenControlConnection(const QString &host, int port);
+    [[nodiscard]] Result ftpOpenControlConnection();
+    [[nodiscard]] Result ftpOpenControlConnection(const QString &host, int port);
 
     /*!
      * closes the socket holding the control connection (see ftpOpenControlConnection)
@@ -332,7 +332,7 @@ public:
      * \a hCopyOffset local file only: non-zero for resume
      * Returns 0 for success, -1 for server error, -2 for client error
      */
-    Q_REQUIRED_RESULT Result ftpGet(int iCopyFile, const QString &sCopyFile, const QUrl &url, KIO::fileoffset_t hCopyOffset);
+    [[nodiscard]] Result ftpGet(int iCopyFile, const QString &sCopyFile, const QUrl &url, KIO::fileoffset_t hCopyOffset);
 
     /*!
      * This is the internal implementation of put() - see copy().
@@ -344,7 +344,7 @@ public:
      * \a iCopyFile   -1 -or- handle of a local source file
      * Returns 0 for success, -1 for server error, -2 for client error
      */
-    Q_REQUIRED_RESULT Result ftpPut(int iCopyFile, const QUrl &url, int permissions, KIO::JobFlags flags);
+    [[nodiscard]] Result ftpPut(int iCopyFile, const QUrl &url, int permissions, KIO::JobFlags flags);
 
     /*!
      * helper called from copy() to implement FILE -> FTP transfers
@@ -354,7 +354,7 @@ public:
      * \a sCopyFile   path of the local source file
      * Returns 0 for success, -1 for server error, -2 for client error
      */
-    Q_REQUIRED_RESULT Result ftpCopyPut(int &iCopyFile, const QString &sCopyFile, const QUrl &url, int permissions, KIO::JobFlags flags);
+    [[nodiscard]] Result ftpCopyPut(int &iCopyFile, const QString &sCopyFile, const QUrl &url, int permissions, KIO::JobFlags flags);
 
     /*!
      * helper called from copy() to implement FTP -> FILE transfers
@@ -364,7 +364,7 @@ public:
      * \a sCopyFile   path of the local destination file
      * Returns 0 for success, -1 for server error, -2 for client error
      */
-    Q_REQUIRED_RESULT Result ftpCopyGet(int &iCopyFile, const QString &sCopyFile, const QUrl &url, int permissions, KIO::JobFlags flags);
+    [[nodiscard]] Result ftpCopyGet(int &iCopyFile, const QString &sCopyFile, const QUrl &url, int permissions, KIO::JobFlags flags);
 
     /*!
      * Sends the MIME type of the content to retrieved.
@@ -372,7 +372,7 @@ public:
      * \a iError      set to an ERR_xxxx code on error
      * Returns 0 for success, -1 for server error, -2 for client error
      */
-    Q_REQUIRED_RESULT Result ftpSendMimeType(const QUrl &url);
+    [[nodiscard]] Result ftpSendMimeType(const QUrl &url);
 
     /*!
      * Fixes up an entry name so that extraneous whitespaces do not cause
@@ -388,7 +388,7 @@ public:
     /*!
      * Setup the connection to the server.
      */
-    Q_REQUIRED_RESULT ConnectionResult synchronousConnectToHost(const QString &host, quint16 port);
+    [[nodiscard]] ConnectionResult synchronousConnectToHost(const QString &host, quint16 port);
 
 private: // data members
     Ftp *const q;
