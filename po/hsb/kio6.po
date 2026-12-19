@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmsocks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:56+0000\n"
+"POT-Creation-Date: 2026-12-19 00:55+0000\n"
 "PO-Revision-Date: 2021-11-08 14:26+0100\n"
 "Last-Translator: Eduard Werner <edi.werner@gmx.de>\n"
 "Language-Team: en_US <kde-i18n-doc@lists.kde.org>\n"
@@ -2566,9 +2566,9 @@ msgctxt "@action"
 msgid "New Folder…"
 msgstr "Nowy zapisk..."
 
-#: filewidgets/kdiroperator.cpp:2082 widgets/jobuidelegate.cpp:271
-#: widgets/jobuidelegate.cpp:272 widgets/jobuidelegate.cpp:281
-#: widgets/jobuidelegate.cpp:282 widgets/widgetsaskuseractionhandler.cpp:314
+#: filewidgets/kdiroperator.cpp:2082 widgets/jobuidelegate.cpp:272
+#: widgets/jobuidelegate.cpp:273 widgets/jobuidelegate.cpp:282
+#: widgets/jobuidelegate.cpp:283 widgets/widgetsaskuseractionhandler.cpp:314
 #, kde-format
 msgid "Move to Trash"
 msgstr "do papjernika sunyć"
@@ -5223,7 +5223,7 @@ msgstr ""
 msgid "Undo File Copy Confirmation"
 msgstr "Wobkrućenje wróćenja kopěrowanja dataje"
 
-#: widgets/jobuidelegate.cpp:230
+#: widgets/jobuidelegate.cpp:231
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5232,14 +5232,14 @@ msgid ""
 "emphasis>"
 msgstr ""
 
-#: widgets/jobuidelegate.cpp:233 widgets/jobuidelegate.cpp:247
-#: widgets/jobuidelegate.cpp:259 widgets/widgetsaskuseractionhandler.cpp:205
+#: widgets/jobuidelegate.cpp:234 widgets/jobuidelegate.cpp:248
+#: widgets/jobuidelegate.cpp:260 widgets/widgetsaskuseractionhandler.cpp:205
 #, fuzzy, kde-format
 #| msgid "Delete Entry"
 msgid "Delete Permanently"
 msgstr "Zapis wumaznyć"
 
-#: widgets/jobuidelegate.cpp:234 widgets/jobuidelegate.cpp:248
+#: widgets/jobuidelegate.cpp:235 widgets/jobuidelegate.cpp:249
 #: widgets/widgetsaskuseractionhandler.cpp:248
 #: widgets/widgetsaskuseractionhandler.cpp:270
 #: widgets/widgetsaskuseractionhandler.cpp:292
@@ -5249,7 +5249,7 @@ msgctxt "@action:button"
 msgid "Delete Permanently"
 msgstr "Zapis wumaznyć"
 
-#: widgets/jobuidelegate.cpp:243
+#: widgets/jobuidelegate.cpp:244
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5263,7 +5263,7 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: widgets/jobuidelegate.cpp:258 widgets/widgetsaskuseractionhandler.cpp:299
+#: widgets/jobuidelegate.cpp:259 widgets/widgetsaskuseractionhandler.cpp:299
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5271,13 +5271,13 @@ msgid ""
 "><emphasis strong='true'>This action cannot be undone.</emphasis>"
 msgstr ""
 
-#: widgets/jobuidelegate.cpp:260 widgets/widgetsaskuseractionhandler.cpp:301
+#: widgets/jobuidelegate.cpp:261 widgets/widgetsaskuseractionhandler.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Trash"
 msgstr "Papjernik wuprózdnić"
 
-#: widgets/jobuidelegate.cpp:270 widgets/widgetsaskuseractionhandler.cpp:307
+#: widgets/jobuidelegate.cpp:271 widgets/widgetsaskuseractionhandler.cpp:307
 #, fuzzy, kde-kuit-format
 #| msgid "Do you really want to move this item to the trash?"
 #| msgid_plural "Do you really want to move these %1 items to the trash?"
@@ -5287,7 +5287,7 @@ msgid ""
 "filename>"
 msgstr "Chceće woprawdźe tutón %1 objekt do papjernika sunyć?"
 
-#: widgets/jobuidelegate.cpp:279
+#: widgets/jobuidelegate.cpp:280
 #, fuzzy, kde-format
 #| msgid "Do you really want to move this item to the trash?"
 #| msgid_plural "Do you really want to move these %1 items to the trash?"

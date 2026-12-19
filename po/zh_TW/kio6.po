@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:56+0000\n"
+"POT-Creation-Date: 2026-12-19 00:55+0000\n"
 "PO-Revision-Date: 2026-12-02 17:23+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -2483,9 +2483,9 @@ msgctxt "@action"
 msgid "New Folder…"
 msgstr "新資料夾…"
 
-#: filewidgets/kdiroperator.cpp:2082 widgets/jobuidelegate.cpp:271
-#: widgets/jobuidelegate.cpp:272 widgets/jobuidelegate.cpp:281
-#: widgets/jobuidelegate.cpp:282 widgets/widgetsaskuseractionhandler.cpp:314
+#: filewidgets/kdiroperator.cpp:2082 widgets/jobuidelegate.cpp:272
+#: widgets/jobuidelegate.cpp:273 widgets/jobuidelegate.cpp:282
+#: widgets/jobuidelegate.cpp:283 widgets/widgetsaskuseractionhandler.cpp:314
 #, kde-format
 msgid "Move to Trash"
 msgstr "移到垃圾桶"
@@ -4939,7 +4939,7 @@ msgstr ""
 msgid "Undo File Copy Confirmation"
 msgstr "確認復原檔案複製動作"
 
-#: widgets/jobuidelegate.cpp:230
+#: widgets/jobuidelegate.cpp:231
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4950,13 +4950,13 @@ msgstr ""
 "您真的要永久刪除這個項目嗎？<nl/><filename>%1</filename><nl/><nl/><emphasis "
 "strong='true'>此動作無法復原。</emphasis>"
 
-#: widgets/jobuidelegate.cpp:233 widgets/jobuidelegate.cpp:247
-#: widgets/jobuidelegate.cpp:259 widgets/widgetsaskuseractionhandler.cpp:205
+#: widgets/jobuidelegate.cpp:234 widgets/jobuidelegate.cpp:248
+#: widgets/jobuidelegate.cpp:260 widgets/widgetsaskuseractionhandler.cpp:205
 #, kde-format
 msgid "Delete Permanently"
 msgstr "永久刪除"
 
-#: widgets/jobuidelegate.cpp:234 widgets/jobuidelegate.cpp:248
+#: widgets/jobuidelegate.cpp:235 widgets/jobuidelegate.cpp:249
 #: widgets/widgetsaskuseractionhandler.cpp:248
 #: widgets/widgetsaskuseractionhandler.cpp:270
 #: widgets/widgetsaskuseractionhandler.cpp:292
@@ -4965,7 +4965,7 @@ msgctxt "@action:button"
 msgid "Delete Permanently"
 msgstr "永久刪除"
 
-#: widgets/jobuidelegate.cpp:243
+#: widgets/jobuidelegate.cpp:244
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4978,7 +4978,7 @@ msgstr[0] ""
 "您真的要永久刪除這 %1 個項目嗎？<nl/><nl/><emphasis strong='true'>此動作無法"
 "復原。</emphasis>"
 
-#: widgets/jobuidelegate.cpp:258 widgets/widgetsaskuseractionhandler.cpp:299
+#: widgets/jobuidelegate.cpp:259 widgets/widgetsaskuseractionhandler.cpp:299
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4988,13 +4988,13 @@ msgstr ""
 "您要從垃圾桶中永久刪除所有的項目嗎？<nl/><nl/><emphasis strong='true'>此動作"
 "無法復原。</emphasis>"
 
-#: widgets/jobuidelegate.cpp:260 widgets/widgetsaskuseractionhandler.cpp:301
+#: widgets/jobuidelegate.cpp:261 widgets/widgetsaskuseractionhandler.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Trash"
 msgstr "清空垃圾桶"
 
-#: widgets/jobuidelegate.cpp:270 widgets/widgetsaskuseractionhandler.cpp:307
+#: widgets/jobuidelegate.cpp:271 widgets/widgetsaskuseractionhandler.cpp:307
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5002,7 +5002,7 @@ msgid ""
 "filename>"
 msgstr "您真的要將這個項目移到垃圾桶嗎？<nl/><filename>%1</filename>"
 
-#: widgets/jobuidelegate.cpp:279
+#: widgets/jobuidelegate.cpp:280
 #, kde-format
 msgid "Do you really want to move this item to the Trash?"
 msgid_plural "Do you really want to move these %1 items to the Trash?"

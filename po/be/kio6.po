@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:56+0000\n"
+"POT-Creation-Date: 2026-12-19 00:55+0000\n"
 "PO-Revision-Date: 2024-11-24 09:40\n"
 "Last-Translator: Darafei Praliaskouski <komzpa@licei2.com>\n"
 "Language-Team: Belarusian\n"
@@ -2617,9 +2617,9 @@ msgctxt "@action"
 msgid "New Folder…"
 msgstr "Новы каталог…"
 
-#: filewidgets/kdiroperator.cpp:2082 widgets/jobuidelegate.cpp:271
-#: widgets/jobuidelegate.cpp:272 widgets/jobuidelegate.cpp:281
-#: widgets/jobuidelegate.cpp:282 widgets/widgetsaskuseractionhandler.cpp:314
+#: filewidgets/kdiroperator.cpp:2082 widgets/jobuidelegate.cpp:272
+#: widgets/jobuidelegate.cpp:273 widgets/jobuidelegate.cpp:282
+#: widgets/jobuidelegate.cpp:283 widgets/widgetsaskuseractionhandler.cpp:314
 #, kde-format
 msgid "Move to Trash"
 msgstr "Перамясціць у сметніцу"
@@ -5192,7 +5192,7 @@ msgstr ""
 msgid "Undo File Copy Confirmation"
 msgstr "Адрабіць пацвярджэнне капіявання файла"
 
-#: widgets/jobuidelegate.cpp:230
+#: widgets/jobuidelegate.cpp:231
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5203,13 +5203,13 @@ msgstr ""
 "Сапраўды хочаце назаўсёды выдаліць элемент?<nl/><filename>%1</filename><nl/"
 "><nl/><emphasis strong='true'>Гэтае дзеянне нельга скасаваць.</emphasis>"
 
-#: widgets/jobuidelegate.cpp:233 widgets/jobuidelegate.cpp:247
-#: widgets/jobuidelegate.cpp:259 widgets/widgetsaskuseractionhandler.cpp:205
+#: widgets/jobuidelegate.cpp:234 widgets/jobuidelegate.cpp:248
+#: widgets/jobuidelegate.cpp:260 widgets/widgetsaskuseractionhandler.cpp:205
 #, kde-format
 msgid "Delete Permanently"
 msgstr "Выдаліць назаўсёды"
 
-#: widgets/jobuidelegate.cpp:234 widgets/jobuidelegate.cpp:248
+#: widgets/jobuidelegate.cpp:235 widgets/jobuidelegate.cpp:249
 #: widgets/widgetsaskuseractionhandler.cpp:248
 #: widgets/widgetsaskuseractionhandler.cpp:270
 #: widgets/widgetsaskuseractionhandler.cpp:292
@@ -5218,7 +5218,7 @@ msgctxt "@action:button"
 msgid "Delete Permanently"
 msgstr "Выдаліць назаўсёды"
 
-#: widgets/jobuidelegate.cpp:243
+#: widgets/jobuidelegate.cpp:244
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -5247,7 +5247,7 @@ msgstr[3] ""
 "Сапраўды хочаце назаўсёды выдаліць %1 элементы?<nl/><nl/><emphasis "
 "strong='true'>Гэтае дзеянне нельга скасаваць.</emphasis>"
 
-#: widgets/jobuidelegate.cpp:258 widgets/widgetsaskuseractionhandler.cpp:299
+#: widgets/jobuidelegate.cpp:259 widgets/widgetsaskuseractionhandler.cpp:299
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5257,13 +5257,13 @@ msgstr ""
 "Хочаце назаўсёды выдаліць усе элементы са сметніцы?<nl/><nl/><emphasis "
 "strong='true'>Гэтае дзеянне немагчыма скасаваць.</emphasis>"
 
-#: widgets/jobuidelegate.cpp:260 widgets/widgetsaskuseractionhandler.cpp:301
+#: widgets/jobuidelegate.cpp:261 widgets/widgetsaskuseractionhandler.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Trash"
 msgstr "Ачысціць сметніцу"
 
-#: widgets/jobuidelegate.cpp:270 widgets/widgetsaskuseractionhandler.cpp:307
+#: widgets/jobuidelegate.cpp:271 widgets/widgetsaskuseractionhandler.cpp:307
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5273,7 +5273,7 @@ msgstr ""
 "Сапраўды хочаце перамясціць гэты элемент у сметніцу?<nl/><filename>%1</"
 "filename>"
 
-#: widgets/jobuidelegate.cpp:279
+#: widgets/jobuidelegate.cpp:280
 #, fuzzy, kde-format
 #| msgid "Do you really want to move this item to the Trash?"
 #| msgid_plural "Do you really want to move these %1 items to the Trash?"
