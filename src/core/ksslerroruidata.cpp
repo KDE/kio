@@ -35,16 +35,20 @@ KSslErrorUiData::KSslErrorUiData(const QSslSocket *socket)
 }
 
 KSslErrorUiData::KSslErrorUiData(const QNetworkReply *reply, const QList<QSslError> &sslErrors)
+    : KSslErrorUiData(reply->request().url().host(), reply->sslConfiguration(), sslErrors)
+{
+}
+
+KSslErrorUiData::KSslErrorUiData(const QString &hostName, const QSslConfiguration &configuration, const QList<QSslError> &sslErrors)
     : d(new Private())
 {
-    const auto sslConfig = reply->sslConfiguration();
-    d->certificateChain = sslConfig.peerCertificateChain();
+    d->certificateChain = configuration.peerCertificateChain();
     d->sslErrors = sslErrors;
-    d->host = reply->request().url().host();
-    d->sslProtocol = sslConfig.sessionCipher().protocolString();
-    d->cipher = sslConfig.sessionCipher().name();
-    d->usedBits = sslConfig.sessionCipher().usedBits();
-    d->bits = sslConfig.sessionCipher().supportedBits();
+    d->host = hostName;
+    d->sslProtocol = configuration.sessionCipher().protocolString();
+    d->cipher = configuration.sessionCipher().name();
+    d->usedBits = configuration.sessionCipher().usedBits();
+    d->bits = configuration.sessionCipher().supportedBits();
 }
 
 KSslErrorUiData::KSslErrorUiData(const KSslErrorUiData &other)
