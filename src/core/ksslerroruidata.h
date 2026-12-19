@@ -16,8 +16,10 @@
 template<typename T>
 class QList;
 class QNetworkReply;
+class QSslConfiguration;
 class QSslError;
 class QSslSocket;
+class QString;
 
 /*!
  * \class KSslErrorUiData
@@ -45,6 +47,13 @@ public:
      * \since 5.62
      */
     KSslErrorUiData(const QNetworkReply *reply, const QList<QSslError> &sslErrors);
+    /*!
+     * Create an instance from the \a sslErrors of a connection to \a hostName.
+     *
+     * \a configuration provides the peer certificate chain and the session cipher.
+     * \since 6.34
+     */
+    KSslErrorUiData(const QString &hostName, const QSslConfiguration &configuration, const QList<QSslError> &sslErrors);
 
     KSslErrorUiData(const KSslErrorUiData &other);
     KSslErrorUiData &operator=(const KSslErrorUiData &);
