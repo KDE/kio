@@ -518,7 +518,8 @@ WorkerResult FileProtocol::listDir(const QUrl &url)
             if (details & KIO::StatMimeType) {
                 fullPath = Utils::slashAppended(path) + filename;
             }
-            const QByteArray entryPath = (details & KIO::StatAcl) ? encodedBasePath + ep->d_name : QByteArray();
+            // d_name can extend past its declared size, on CIFS for instance (see readdir(3)): read it up to its NUL.
+            const QByteArray entryPath = (details & KIO::StatAcl) ? encodedBasePath + QByteArrayView(static_cast<const char *>(ep->d_name)) : QByteArray();
             if (createUDSEntry(filename, dirfd(dp), ep->d_name, entryPath, entry, details, fullPath)) {
 #if HAVE_SYS_XATTR_H && HAVE_DIRENT_D_TYPE
                 if (isOnNtfsMount(entry) && isNtfsHidden(fullPath)) {
