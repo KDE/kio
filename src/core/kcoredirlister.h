@@ -558,6 +558,38 @@ public:
      */
     void setAutoErrorHandlingEnabled(bool enable);
 
+    /*!
+     * What changed in a file that itemsChangedInPlace() reports.
+     *
+     * \value ContentChanged The file was written
+     * \value AttributesChanged Its metadata changed without a write, for example its extended attributes
+     *
+     * When the change was not observed directly, both are set.
+     *
+     * \since 6.34
+     */
+    enum ItemChange {
+        ContentChanged = 0x01,
+        AttributesChanged = 0x02,
+    };
+    Q_DECLARE_FLAGS(ItemChanges, ItemChange)
+    Q_FLAG(ItemChanges)
+
+    /*!
+     * Enables or disables itemsChangedInPlace() for this lister. Disabled by default.
+     *
+     * \sa inPlaceChangeNotificationsEnabled(), itemsChangedInPlace()
+     * \since 6.34
+     */
+    void setInPlaceChangeNotificationsEnabled(bool enable);
+
+    /*!
+     * Returns \c true if itemsChangedInPlace() is enabled for this lister.
+     * \sa setInPlaceChangeNotificationsEnabled()
+     * \since 6.34
+     */
+    bool inPlaceChangeNotificationsEnabled() const;
+
 Q_SIGNALS:
     /*!
      * Tell the view that this KCoreDirLister has started to list \a dirUrl. Note that this
@@ -671,6 +703,23 @@ Q_SIGNALS:
     void refreshItems(const QList<std::pair<KFileItem, KFileItem>> &items);
 
     /*!
+     * Emitted for listed local files that changed on disk while their KFileItem stayed the
+     * same, so refreshItems() was not emitted. For example a file rewritten with the same size
+     * and modification time, or a file whose extended attributes changed, such as its tags.
+     *
+     * Only emitted after setInPlaceChangeNotificationsEnabled(true). Changes to a file within
+     * a short delay are merged into one emission.
+     *
+     * \a items the items that changed
+     *
+     * \a changes what changed in all of \a items; the items with other changes come in
+     * another emission
+     *
+     * \since 6.34
+     */
+    void itemsChangedInPlace(const KFileItemList &items, KCoreDirLister::ItemChanges changes);
+
+    /*!
      * Emitted to display information about running jobs.
      *
      * Examples of message are "Resolving host", "Connecting to host...", etc.
@@ -740,5 +789,6 @@ private:
 };
 
 Q_DECLARE_OPERATORS_FOR_FLAGS(KCoreDirLister::OpenUrlFlags)
+Q_DECLARE_OPERATORS_FOR_FLAGS(KCoreDirLister::ItemChanges)
 
 #endif

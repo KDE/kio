@@ -71,7 +71,11 @@ KCoreDirListerCache::KCoreDirListerCache()
     connect(&pendingUpdateTimer, &QTimer::timeout, this, &KCoreDirListerCache::processPendingUpdates);
     pendingUpdateTimer.setSingleShot(true);
 
-    connect(KDirWatch::self(), &KDirWatch::dirty, this, &KCoreDirListerCache::slotFileDirty);
+    connect(&inPlaceChangeTimer, &QTimer::timeout, this, &KCoreDirListerCache::processPendingInPlaceChanges);
+    inPlaceChangeTimer.setSingleShot(true);
+
+    // changed() follows each dirty() and also informs what changed
+    connect(KDirWatch::self(), &KDirWatch::changed, this, &KCoreDirListerCache::slotFileChanged);
     connect(KDirWatch::self(), &KDirWatch::created, this, &KCoreDirListerCache::slotFileCreated);
     connect(KDirWatch::self(), &KDirWatch::deleted, this, &KCoreDirListerCache::slotFileDeleted);
 
@@ -1139,9 +1143,11 @@ QList<QUrl> KCoreDirListerCache::directoriesForCanonicalPath(const QUrl &dir) co
 
 // Called by KDirWatch - usually when a dir we're watching has been modified,
 // but it can also be called for a file.
-void KCoreDirListerCache::slotFileDirty(const QString &path)
+void KCoreDirListerCache::slotFileChanged(const QString &path, KDirWatch::Changes dirWatchChanges)
 {
-    qCDebug(KIO_CORE_DIRLISTER) << path;
+    KCoreDirLister::ItemChanges changes;
+    changes.setFlag(KCoreDirLister::ContentChanged, dirWatchChanges.testFlag(KDirWatch::Change::Content));
+    changes.setFlag(KCoreDirLister::AttributesChanged, dirWatchChanges.testFlag(KDirWatch::Change::Attributes));
     QUrl url = cleanUpTrailingSlash(QUrl::fromLocalFile(path));
     // File or dir?
     bool isDir;
@@ -1168,11 +1174,11 @@ void KCoreDirListerCache::slotFileDirty(const QString &path)
     for (const QUrl &dir : urls) {
         QUrl aliasUrl(dir);
         aliasUrl.setPath(Utils::concatPaths(aliasUrl.path(), url.fileName()));
-        handleFileDirty(aliasUrl);
+        handleFileDirty(aliasUrl, changes);
     }
 }
 
-// Called by slotFileDirty
+// Called by slotFileChanged
 void KCoreDirListerCache::handleDirDirty(const QUrl &url)
 {
     // A dir: launch an update job if anyone cares about it
@@ -1200,8 +1206,8 @@ void KCoreDirListerCache::handleDirDirty(const QUrl &url)
     }
 }
 
-// Called by slotFileDirty, for every alias of <url>
-void KCoreDirListerCache::handleFileDirty(const QUrl &url)
+// Called by slotFileChanged, for every alias of <url>
+void KCoreDirListerCache::handleFileDirty(const QUrl &url, KCoreDirLister::ItemChanges changes)
 {
     // A file: do we know about it already?
     const KFileItem &existingItem = findByUrl(nullptr, url);
@@ -1214,6 +1220,9 @@ void KCoreDirListerCache::handleFileDirty(const QUrl &url)
     // Delay updating the file, FAM is flooding us with events
     if (checkUpdate(dir)) {
         const QString filePath = url.toLocalFile();
+        if (m_inPlaceChangeListenerCount > 0) {
+            pendingUpdateChanges[filePath] |= changes;
+        }
         const auto [it, isInserted] = pendingUpdates.insert(filePath);
         if (isInserted && !pendingUpdateTimer.isActive()) {
             pendingUpdateTimer.start(200);
@@ -2166,10 +2175,17 @@ void KCoreDirListerCache::processPendingUpdates()
                     reinsert(item, oldItem.url());
                 }
                 listers.merge(emitRefreshItem(oldItem, item));
+            } else if (m_inPlaceChangeListenerCount > 0) {
+                // The file changed on disk, but not in a way that KFileItem compares
+                const KCoreDirLister::ItemChanges changes =
+                    pendingUpdateChanges.value(file, KCoreDirLister::ItemChanges(KCoreDirLister::ContentChanged | KCoreDirLister::AttributesChanged));
+                pendingInPlaceChanges[file] |= changes;
+                inPlaceChangeTimer.start(100);
             }
         }
     }
     pendingUpdates.clear();
+    pendingUpdateChanges.clear();
     for (KCoreDirLister *lister : listers) {
         lister->d->emitItems();
     }
@@ -2184,6 +2200,36 @@ void KCoreDirListerCache::processPendingUpdates()
         updateDirectory(QUrl::fromLocalFile(dir));
     }
     pendingDirectoryUpdates.clear();
+}
+
+void KCoreDirListerCache::processPendingInPlaceChanges()
+{
+    std::set<KCoreDirLister *> listers;
+    for (const auto &[file, changes] : std::exchange(pendingInPlaceChanges, {})) {
+        const KFileItem item = findByUrl(nullptr, QUrl::fromLocalFile(file));
+        if (!item.isNull()) {
+            listers.merge(emitChangedInPlaceItem(item, changes));
+        }
+    }
+    for (KCoreDirLister *lister : listers) {
+        lister->d->emitItems();
+    }
+}
+
+std::set<KCoreDirLister *> KCoreDirListerCache::emitChangedInPlaceItem(const KFileItem &item, KCoreDirLister::ItemChanges changes)
+{
+    const QUrl parentDir = cleanUpTrailingSlash(item.url().adjusted(QUrl::RemoveFilename));
+    std::set<KCoreDirLister *> listers;
+    const auto dit = directoryData.find(parentDir);
+    if (dit != directoryData.end()) {
+        for (KCoreDirLister *lister : (*dit).allListers()) {
+            if (lister->d->m_inPlaceChangeNotificationsEnabled) {
+                lister->d->addChangedInPlaceItem(item, changes);
+                listers.insert(lister);
+            }
+        }
+    }
+    return listers;
 }
 
 #ifndef NDEBUG
@@ -2270,8 +2316,25 @@ KCoreDirLister::~KCoreDirLister()
     // Stop all running jobs, remove lister from lists
     if (!qApp->closingDown()) {
         stop();
+        if (d->m_inPlaceChangeNotificationsEnabled) {
+            s_kDirListerCache.localData().changeInPlaceChangeListenerCount(-1);
+        }
         s_kDirListerCache.localData().forgetDirs(this);
     }
+}
+
+void KCoreDirLister::setInPlaceChangeNotificationsEnabled(bool enable)
+{
+    if (d->m_inPlaceChangeNotificationsEnabled == enable) {
+        return;
+    }
+    d->m_inPlaceChangeNotificationsEnabled = enable;
+    s_kDirListerCache.localData().changeInPlaceChangeListenerCount(enable ? 1 : -1);
+}
+
+bool KCoreDirLister::inPlaceChangeNotificationsEnabled() const
+{
+    return d->m_inPlaceChangeNotificationsEnabled;
 }
 
 // TODO KF6: remove bool ret val, it's always true
@@ -2735,9 +2798,20 @@ void KCoreDirListerPrivate::emitItems()
         lstRefreshItems.clear();
     }
 
+    for (const auto &[changes, items] : std::exchange(lstChangedInPlaceItems, {})) {
+        Q_EMIT q->itemsChangedInPlace(items, KCoreDirLister::ItemChanges::fromInt(changes));
+    }
+
     if (!lstRemoveItems.empty()) {
         Q_EMIT q->itemsDeleted(lstRemoveItems);
         lstRemoveItems.clear();
+    }
+}
+
+void KCoreDirListerPrivate::addChangedInPlaceItem(const KFileItem &item, KCoreDirLister::ItemChanges changes)
+{
+    if (isItemVisible(item) && matchesMimeFilter(item)) {
+        lstChangedInPlaceItems[changes.toInt()].append(item);
     }
 }
 

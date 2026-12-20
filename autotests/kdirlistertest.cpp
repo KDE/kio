@@ -28,6 +28,11 @@
 
 #include <KDirWatch>
 
+#ifdef Q_OS_LINUX
+#include <sys/xattr.h>
+#endif
+#include <utime.h>
+
 #include <QDebug>
 #include <QTest>
 
@@ -1366,7 +1371,7 @@ void KDirListerTest::testWatchingAfterCopyJob() // #331582
     m_items.clear();
     createTestFile(path + QLatin1Char('b'));
 
-    // This should end up in "KCoreDirListerCache::slotFileDirty"
+    // This should end up in "KCoreDirListerCache::slotFileChanged"
     QTRY_COMPARE(m_items.count(), 1);
 
     newDir.remove();
@@ -1691,6 +1696,92 @@ void KDirListerTest::testMimeFilter()
     for (const auto &item : items) {
         QVERIFY(filteredFiles.indexOf(item.name()) != -1);
     }
+}
+
+void KDirListerTest::testChangedInPlaceFromKDirNotify()
+{
+    // A file rewritten with the same size and modification time compares equal, so
+    // refreshItems() stays silent. A lister that opted in still learns about it.
+    QTemporaryDir tempDir;
+    QVERIFY(tempDir.isValid());
+    const QString dir = tempDir.path() + QLatin1Char('/');
+    const QString path = dir + QLatin1String("rewritten");
+    {
+        QFile file(path);
+        QVERIFY(file.open(QIODevice::WriteOnly));
+        QCOMPARE(file.write("AAAA"), 4);
+    }
+    const utimbuf times{time_t(1000000), time_t(1000000)};
+    QCOMPARE(::utime(QFile::encodeName(path).constData(), &times), 0);
+
+    KDirLister lister;
+    lister.setInPlaceChangeNotificationsEnabled(true);
+    QSignalSpy changedSpy(&lister, &KCoreDirLister::itemsChangedInPlace);
+    QSignalSpy refreshSpy(&lister, &KCoreDirLister::refreshItems);
+    lister.openUrl(QUrl::fromLocalFile(dir), KDirLister::NoFlags);
+    QTRY_VERIFY(lister.isFinished());
+
+    {
+        QFile file(path);
+        QVERIFY(file.open(QIODevice::WriteOnly | QIODevice::Truncate));
+        QCOMPARE(file.write("BBBB"), 4);
+    }
+    QCOMPARE(::utime(QFile::encodeName(path).constData(), &times), 0);
+    // Report the change as another application would, without KDirWatch.
+    org::kde::KDirNotify::emitFilesChanged(QList<QUrl>{QUrl::fromLocalFile(path)});
+
+    QVERIFY(changedSpy.wait(5000));
+    QCOMPARE(refreshSpy.count(), 0);
+    const KFileItemList items = changedSpy.first().at(0).value<KFileItemList>();
+    QCOMPARE(items.count(), 1);
+    QCOMPARE(items.first().url().toLocalFile(), path);
+    // KDirNotify does not inform what changed
+    QCOMPARE(changedSpy.first().at(1).value<KCoreDirLister::ItemChanges>(),
+             KCoreDirLister::ItemChanges(KCoreDirLister::ContentChanged | KCoreDirLister::AttributesChanged));
+}
+
+void KDirListerTest::testAttributesChangedInPlace()
+{
+#ifndef Q_OS_LINUX
+    QSKIP("setxattr() is used to change the attributes");
+#else
+    if (KDirWatch::self()->internalMethod() != KDirWatch::INotify) {
+        QSKIP("Only inotify reports the files that change in a watched directory");
+    }
+    QTemporaryDir tempDir;
+    QVERIFY(tempDir.isValid());
+    const QString dir = tempDir.path() + QLatin1Char('/');
+    const QString path = dir + QLatin1String("tagged");
+    {
+        QFile file(path);
+        QVERIFY(file.open(QIODevice::WriteOnly));
+        QCOMPARE(file.write("content"), 7);
+    }
+
+    KDirLister lister;
+    lister.setInPlaceChangeNotificationsEnabled(true);
+    QSignalSpy changedSpy(&lister, &KCoreDirLister::itemsChangedInPlace);
+    QSignalSpy refreshSpy(&lister, &KCoreDirLister::refreshItems);
+    // A lister that did not opt in gets nothing
+    KDirLister otherLister;
+    QSignalSpy otherChangedSpy(&otherLister, &KCoreDirLister::itemsChangedInPlace);
+    lister.openUrl(QUrl::fromLocalFile(dir), KDirLister::NoFlags);
+    otherLister.openUrl(QUrl::fromLocalFile(dir), KDirLister::NoFlags);
+    QTRY_VERIFY(lister.isFinished());
+    QTRY_VERIFY(otherLister.isFinished());
+
+    const QByteArray tags = "work";
+    if (::setxattr(QFile::encodeName(path).constData(), "user.xdg.tags", tags.constData(), tags.size(), 0) != 0) {
+        QSKIP("The temporary folder has no extended attributes");
+    }
+
+    QVERIFY(changedSpy.wait(5000));
+    QCOMPARE(refreshSpy.count(), 0);
+    QCOMPARE(changedSpy.count(), 1);
+    QCOMPARE(changedSpy.first().at(0).value<KFileItemList>().first().url().toLocalFile(), path);
+    QCOMPARE(changedSpy.first().at(1).value<KCoreDirLister::ItemChanges>(), KCoreDirLister::ItemChanges(KCoreDirLister::AttributesChanged));
+    QCOMPARE(otherChangedSpy.count(), 0);
+#endif
 }
 
 void KDirListerTest::testDeleteCurrentDir()
