@@ -3,6 +3,7 @@
 [Desktop Entry]
 Type=Application
 Name=KIO Exec
+Name[ar]=تنفيذ KIO
 Name[bg]=KIO Exec
 Name[ca]=KIO Exec
 Name[cs]=KIO Exec
@@ -17,6 +18,7 @@ Name[tr]=KIO Exec
 Name[uk]=Виконання KIO
 Name[zh_CN]=KIO Exec
 Comment=Opens remote files, watches modifications, asks for upload
+Comment[ar]=يفتح الملفات البعيدة ويراقب التعديلات ويطلب الرفع
 Comment[bg]=Отваря отдалечени файлове, преглежда модификации, запитва за качване
 Comment[ca]=Obre fitxers remots, vigila les modificacions, demana si cal pujar-les
 Comment[cs]=Otevře soubory na vzdáleném serveru, sleduje změny a vyžádá si jejich nahrání
