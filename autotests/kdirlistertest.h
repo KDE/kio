@@ -125,6 +125,8 @@ private Q_SLOTS:
     void testUpdateSearchResultOnDeleteAndRename();
     void testRemoveItemsListedUnderOtherUrls();
     void testRemoveItemSharingNameWithItemFromElsewhere();
+    void testChangedInPlaceFromKDirNotify();
+    void testAttributesChangedInPlace();
     void testDeleteCurrentDir(); // must be just before last!
     void testForgetDir(); // must be last!
 

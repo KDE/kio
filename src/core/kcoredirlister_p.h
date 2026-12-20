@@ -66,6 +66,7 @@ public:
     void addNewItem(const QUrl &directoryUrl, const KFileItem &item);
     void addNewItems(const QUrl &directoryUrl, const QList<KFileItem> &items);
     void addRefreshItem(const QUrl &directoryUrl, const KFileItem &oldItem, const KFileItem &item);
+    void addChangedInPlaceItem(const KFileItem &item, KCoreDirLister::ItemChanges changes);
     void emitItems();
     void emitItemsDeleted(const KFileItemList &items);
 
@@ -154,6 +155,9 @@ public:
     typedef QHash<QUrl, KFileItemList> NewItemsHash;
     NewItemsHash lstNewItems;
     QList<std::pair<KFileItem, KFileItem>> lstRefreshItems;
+    // The items for itemsChangedInPlace(), by what changed in them
+    std::map<int, KFileItemList> lstChangedInPlaceItems;
+    bool m_inPlaceChangeNotificationsEnabled = false;
     KFileItemList lstMimeFilteredItems, lstRemoveItems;
 
     QList<CachedItemsJob *> m_cachedItemsJobs;
@@ -265,7 +269,7 @@ public Q_SLOTS:
 private Q_SLOTS:
     // drops the cached directories that no lister has wanted for a while
     void pruneCachedDirectories();
-    void slotFileDirty(const QString &_file);
+    void slotFileChanged(const QString &path, KDirWatch::Changes changes);
     void slotFileCreated(const QString &_file);
     void slotFileDeleted(const QString &_file);
 
@@ -276,8 +280,18 @@ private Q_SLOTS:
     void slotUpdateEntries(KIO::Job *job, const KIO::UDSEntryList &entries);
     void slotUpdateResult(KJob *job);
     void processPendingUpdates();
+    void processPendingInPlaceChanges();
+
+public:
+    // Adjusts the number of listers that enabled itemsChangedInPlace().
+    void changeInPlaceChangeListenerCount(int delta)
+    {
+        m_inPlaceChangeListenerCount += delta;
+    }
 
 private:
+    std::set<KCoreDirLister *> emitChangedInPlaceItem(const KFileItem &item, KCoreDirLister::ItemChanges changes);
+
     void itemsAddedInDirectory(const QUrl &url);
 
     class DirItem;
@@ -299,8 +313,8 @@ private:
     // otherwise mark the cached item as not-up-to-date for later and return false
     bool checkUpdate(const QUrl &url);
 
-    // Helper method for slotFileDirty
-    void handleFileDirty(const QUrl &url);
+    // Helper method for slotFileChanged
+    void handleFileDirty(const QUrl &url, KCoreDirLister::ItemChanges changes);
     void handleDirDirty(const QUrl &url);
 
     // when there were items deleted from the filesystem all the listers holding
@@ -582,9 +596,17 @@ private:
     // Set of local files that we have changed recently (according to KDirWatch)
     // We temporize the notifications by keeping them 500ms in this list.
     std::set<QString /*path*/> pendingUpdates;
+    // What changed in the files of pendingUpdates, when KDirWatch reported it
+    QHash<QString /*path*/, KCoreDirLister::ItemChanges> pendingUpdateChanges;
     std::set<QString /*path*/> pendingDirectoryUpdates;
     // The timer for doing the delayed updates
     QTimer pendingUpdateTimer;
+    // Files that changed while their KFileItem stayed the same, for itemsChangedInPlace()
+    std::map<QString /*path*/, KCoreDirLister::ItemChanges> pendingInPlaceChanges;
+    // Merges the changes to a file that come in quick succession
+    QTimer inPlaceChangeTimer;
+    // Number of listers that enabled itemsChangedInPlace(), so that no work is done without one
+    int m_inPlaceChangeListenerCount = 0;
     QTimer cachePruneTimer;
     // how long a cached directory is kept, which a test shortens
     std::chrono::milliseconds cachedDirectoryLifetime;
