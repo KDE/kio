@@ -117,8 +117,10 @@ KIOCORE_EXPORT QString KIO::encodeFileName(const QString &_str)
 
 KIOCORE_EXPORT QString KIO::decodeFileName(const QString &_str)
 {
-    // Nothing to decode. "Fraction slash" is fine in filenames.
-    return _str;
+    // The fraction slash overlaps the characters next to it in many fonts, which a slash does not.
+    QString str(_str);
+    str.replace(QChar(0x2044), QLatin1Char('/'));
+    return str;
 }
 
 // Utility functions

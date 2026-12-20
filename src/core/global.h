@@ -113,8 +113,8 @@ KIOCORE_EXPORT QString itemsSummaryString(uint items, uint files, uint dirs, KIO
 KIOCORE_EXPORT QString encodeFileName(const QString &str);
 /*!
  * Decodes (from the filename to the text displayed)
- * This doesn't do anything anymore, it used to do the opposite of encodeFileName
- * when encodeFileName was using %2F for '/'.
+ * This translates a "unicode fraction slash", QChar(0x2044), into '/',
+ * the opposite of encodeFileName.
  *
  * \a str the file name to decode
  *

@@ -64,6 +64,7 @@ private Q_SLOTS:
 
     void testDecodeFileName_data();
     void testDecodeFileName();
+    void testTextOfANameWithASlash();
     void testEncodeFileName_data();
     void testEncodeFileName();
 

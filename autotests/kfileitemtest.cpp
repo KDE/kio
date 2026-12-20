@@ -847,8 +847,10 @@ void KFileItemTest::testDecodeFileName_data()
 
     QTest::newRow("simple") << "filename"
                             << "filename";
-    QTest::newRow("/ at end") << QString(QStringLiteral("foo") + QChar(0x2044)) << QString(QStringLiteral("foo") + QChar(0x2044));
-    QTest::newRow("/ at begin") << QString(QChar(0x2044)) << QString(QChar(0x2044));
+    QTest::newRow("/ at end") << QString(QStringLiteral("foo") + QChar(0x2044)) << QStringLiteral("foo/");
+    QTest::newRow("/ at begin") << QString(QChar(0x2044)) << QStringLiteral("/");
+    QTest::newRow("/ in the middle") << QString(QStringLiteral("https:") + QChar(0x2044) + QChar(0x2044) + QStringLiteral("kde.org"))
+                                     << QStringLiteral("https://kde.org");
 }
 
 void KFileItemTest::testDecodeFileName()
@@ -856,6 +858,17 @@ void KFileItemTest::testDecodeFileName()
     QFETCH(QString, filename);
     QFETCH(QString, expectedText);
     QCOMPARE(KIO::decodeFileName(filename), expectedText);
+}
+
+void KFileItemTest::testTextOfANameWithASlash()
+{
+    // A slash typed in a name is stored as a fraction slash, and shown as a slash again.
+    const QString name = QStringLiteral("https:") + QChar(0x2044) + QChar(0x2044) + QStringLiteral("kde.org");
+    const KFileItem item(QUrl::fromLocalFile(QStringLiteral("/tmp/") + name), QString(), KFileItem::Unknown);
+    QCOMPARE(item.name(), name);
+    QCOMPARE(item.text(), QStringLiteral("https://kde.org"));
+    // Renaming to the shown text keeps the name.
+    QCOMPARE(KIO::encodeFileName(item.text()), name);
 }
 
 void KFileItemTest::testEncodeFileName_data()
