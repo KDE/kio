@@ -424,7 +424,7 @@ static bool addToXbel(const QUrl &url,
     if (outputFile.commit()) {
         lockFile.unlock();
         // tolerate 10 more entries than threshold to limit overhead of cleaning old data
-        return nbEntries - maxEntries > 10 || removeOldestEntries(maxEntries);
+        return nbEntries - maxEntries <= 10 || removeOldestEntries(maxEntries);
     }
     return false;
 }
@@ -487,6 +487,12 @@ QList<QUrl> KRecentDocument::recentUrls()
     std::sort(ret.begin(), ret.end(), [&](const QUrl &doc1, const QUrl &doc2) {
         return documents.value(doc1) < documents.value(doc2);
     });
+
+    // The file can hold a few more entries than the limit until the next cleaning.
+    const int maxEntries = maximumItems();
+    if (ret.size() > maxEntries) {
+        ret.remove(0, ret.size() - maxEntries);
+    }
 
     return ret;
 }

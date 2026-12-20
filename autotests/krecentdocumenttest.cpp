@@ -155,6 +155,45 @@ void KRecentDocumentTest::testXbelBookmarkMaxEntries()
     }
 }
 
+void KRecentDocumentTest::testXbelBookmarkOversizedHistory()
+{
+    KConfigGroup config = KSharedConfig::openConfig()->group(QStringLiteral("RecentDocuments"));
+    config.writeEntry(QStringLiteral("UseRecent"), true);
+    config.writeEntry(QStringLiteral("MaxEntries"), 50);
+
+    auto currentPath = QDir::currentPath();
+    QStringList tempFiles;
+    for (int i = 0; i < 51; ++i) {
+        QString fileName(QStringLiteral("%1/temp File %2").arg(currentPath, QString::number(i)));
+        QFile tempFile(fileName);
+        QVERIFY(tempFile.open(QIODevice::WriteOnly));
+        tempFile.close();
+        tempFiles.push_back(fileName);
+    }
+    for (int i = 0; i < 50; ++i) {
+        KRecentDocument::add(QUrl::fromLocalFile(tempFiles.at(i)), QStringLiteral("my-application"));
+    }
+    QCOMPARE(KRecentDocument::recentUrls().length(), 50);
+
+    // A history far above a lowered limit must shrink on the next addition
+    config.writeEntry(QStringLiteral("MaxEntries"), 3);
+    KRecentDocument::add(QUrl::fromLocalFile(tempFiles.last()), QStringLiteral("my-application"));
+
+    auto xbelFile = QFile(m_xbelPath);
+    QVERIFY(xbelFile.open(QIODevice::ReadOnly));
+    QDomDocument reader;
+    QVERIFY(reader.setContent(&xbelFile));
+    QCOMPARE(reader.elementsByTagName(QStringLiteral("bookmark")).length(), 3);
+
+    const auto recentUrls = KRecentDocument::recentUrls();
+    QCOMPARE(recentUrls.length(), 3);
+    QCOMPARE(recentUrls.last(), QUrl::fromLocalFile(tempFiles.last()));
+
+    for (const auto &fileName : tempFiles) {
+        QFile::remove(fileName);
+    }
+}
+
 void KRecentDocumentTest::testRemoveUrl()
 {
     const auto url = QUrl::fromLocalFile(m_testFile);

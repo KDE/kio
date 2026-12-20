@@ -19,6 +19,7 @@ private Q_SLOTS:
     void cleanup();
     void testXbelBookmark();
     void testXbelBookmarkMaxEntries();
+    void testXbelBookmarkOversizedHistory();
     void testRemoveUrl();
     void testRemoveApplication();
     void testRemoveBookmarksModifiedSince();
