@@ -7,6 +7,8 @@
 
 // This file can only be included once in a given binary
 
+#pragma once
+
 #include "../src/utils_p.h"
 
 #include <QDateTime>
