@@ -91,7 +91,7 @@ class CommandRecorder : public QObject
 {
     Q_OBJECT
 public:
-    CommandRecorder(FileUndoManager::CommandType op, const QList<QUrl> &src, const QUrl &dst, std::function<void(UndoCommand)> onFinished, KIO::Job *job);
+    CommandRecorder(FileUndoManager::CommandType op, const QList<QUrl> &src, const QUrl &dst, std::function<void(UndoCommand)> onFinished, KJob *job);
 
 private Q_SLOTS:
     void slotResult(KJob *job);

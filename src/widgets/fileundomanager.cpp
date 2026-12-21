@@ -182,7 +182,7 @@ CommandRecorder::CommandRecorder(FileUndoManager::CommandType op,
                                  const QList<QUrl> &src,
                                  const QUrl &dst,
                                  std::function<void(UndoCommand)> onFinished,
-                                 KIO::Job *job)
+                                 KJob *job)
     : QObject(job)
     , m_cmd(op, src, dst, FileUndoManager::self()->newCommandSerialNumber())
     , m_onFinished(onFinished)
@@ -288,6 +288,11 @@ FileUndoManager::FileUndoManager()
 FileUndoManager::~FileUndoManager() = default;
 
 void FileUndoManager::recordJob(CommandType op, const QList<QUrl> &src, const QUrl &dst, KIO::Job *job)
+{
+    recordJob(op, src, dst, static_cast<KJob *>(job));
+}
+
+void FileUndoManager::recordJob(CommandType op, const QList<QUrl> &src, const QUrl &dst, KJob *job)
 {
     // This records what the job does and calls addUndoCommand when done
     auto onFinished = [this](UndoCommand cmd) {

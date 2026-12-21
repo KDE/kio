@@ -17,6 +17,7 @@
 #include <memory>
 
 class QDateTime;
+class KJob;
 
 namespace KIO
 {
@@ -164,6 +165,21 @@ public:
      * \a job the job to record
      */
     void recordJob(CommandType op, const QList<QUrl> &src, const QUrl &dst, KIO::Job *job);
+
+    /*!
+     * Record a non-KIO job while it is happening and add an undo command when
+     * it finishes. This overload is intended for jobs that don't provide
+     * KIO-specific operation signals, such as a Put operation.
+     *
+     * \a op the type of job - which is also the type of command that will be created for it
+     * \a src list of source URLs. This is empty for Mkdir, Mkpath, and single-item Put operations.
+     * For a multi-item Put operation, this contains the URLs created by the job.
+     * \a dst destination url
+     * \a job the job to record
+     *
+     * \since 6.34
+     */
+    void recordJob(CommandType op, const QList<QUrl> &src, const QUrl &dst, KJob *job);
 
     /*!
      * Record this CopyJob while it's happening and add a command for it so that the user can undo it.
