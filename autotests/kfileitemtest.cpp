@@ -187,6 +187,7 @@ void KFileItemTest::testNull()
 {
     KFileItem null;
     QVERIFY(null.isNull());
+    QVERIFY(null.suffix().isEmpty());
     KFileItem fileItem(QUrl::fromLocalFile(QStringLiteral("/")), QString(), KFileItem::Unknown);
     QVERIFY(!fileItem.isNull());
     null = fileItem; // ok, now 'null' isn't so null anymore
@@ -361,6 +362,146 @@ void KFileItemTest::testHiddenFile()
     QCOMPARE(fileItem.text(), QStringLiteral(".hiddenfile"));
     QVERIFY(fileItem.isLocalFile());
     QVERIFY(fileItem.isHidden());
+}
+
+void KFileItemTest::testSuffix_data()
+{
+    QTest::addColumn<QString>("name");
+    QTest::addColumn<QString>("displayName");
+    QTest::addColumn<QString>("expectedSuffix");
+
+    QTest::newRow("simple") << "report.txt" << QString() << "txt";
+    QTest::newRow("multiple-suffixes") << "archive.tar.gz" << QString() << "gz";
+    QTest::newRow("no-suffix") << "README" << QString() << "";
+    QTest::newRow("empty-name") << "" << QString() << "";
+    QTest::newRow("dotfile") << ".bashrc" << QString() << "";
+    QTest::newRow("dotfile-with-suffix") << ".config.json" << QString() << "json";
+    QTest::newRow("trailing-dot") << "report." << QString() << "";
+    QTest::newRow("consecutive-dots") << "report..txt" << QString() << "txt";
+    QTest::newRow("two-leading-dots") << "..foo" << QString() << "foo";
+    QTest::newRow("case-preserved") << "picture.JPG" << QString() << "JPG";
+    QTest::newRow("unicode") << QStringLiteral("報告.文書") << QString() << QStringLiteral("文書");
+    QTest::newRow("literal-percent-encoding") << "report%2Etxt" << QString() << "";
+    QTest::newRow("display-name") << "internal.bin" << "Report.pdf" << "pdf";
+    QTest::newRow("display-name-without-suffix") << "internal.bin" << "Report" << "";
+    QTest::newRow("display-name-adds-suffix") << "internal" << "Report.pdf" << "pdf";
+    QTest::newRow("empty-display-name") << "internal.bin" << QStringLiteral("") << "bin";
+    QTest::newRow("display-name-is-dotfile") << "internal.bin" << ".bashrc" << "";
+    QTest::newRow("display-name-with-trailing-dot") << "internal.bin" << "Report." << "";
+}
+
+void KFileItemTest::testSuffix()
+{
+    QFETCH(QString, name);
+    QFETCH(QString, displayName);
+    QFETCH(QString, expectedSuffix);
+
+    KIO::UDSEntry entry;
+    entry.fastInsert(KIO::UDSEntry::UDS_NAME, name);
+    entry.fastInsert(KIO::UDSEntry::UDS_FILE_TYPE, S_IFREG);
+    if (!displayName.isNull()) {
+        entry.fastInsert(KIO::UDSEntry::UDS_DISPLAY_NAME, displayName);
+    }
+
+    for (const QUrl &url : {QUrl(QStringLiteral("file:///kfileitemtest/")), QUrl(QStringLiteral("sftp://example.invalid/items/"))}) {
+        const KFileItem item(entry, url, true, true);
+        QCOMPARE(item.suffix(), expectedSuffix);
+    }
+}
+
+void KFileItemTest::testSuffixForDirectoriesAndLinks_data()
+{
+    QTest::addColumn<int>("fileType");
+    QTest::addColumn<bool>("isLink");
+    QTest::addColumn<QString>("expectedSuffix");
+
+    QTest::newRow("file") << int(S_IFREG) << false << "pdf";
+    QTest::newRow("directory") << int(S_IFDIR) << false << "";
+    QTest::newRow("link-to-file") << int(S_IFREG) << true << "pdf";
+    QTest::newRow("link-to-directory") << int(S_IFDIR) << true << "";
+}
+
+void KFileItemTest::testSuffixForDirectoriesAndLinks()
+{
+    QFETCH(int, fileType);
+    QFETCH(bool, isLink);
+    QFETCH(QString, expectedSuffix);
+
+    KIO::UDSEntry entry;
+    entry.fastInsert(KIO::UDSEntry::UDS_NAME, QStringLiteral("item.txt"));
+    entry.fastInsert(KIO::UDSEntry::UDS_DISPLAY_NAME, QStringLiteral("Item.pdf"));
+    entry.fastInsert(KIO::UDSEntry::UDS_FILE_TYPE, fileType);
+    if (isLink) {
+        entry.fastInsert(KIO::UDSEntry::UDS_LINK_DEST, QStringLiteral("target.zip"));
+    }
+
+    for (const QUrl &url : {QUrl(QStringLiteral("file:///kfileitemtest/")), QUrl(QStringLiteral("sftp://example.invalid/items/"))}) {
+        const KFileItem item(entry, url, true, true);
+        QCOMPARE(item.suffix(), expectedSuffix);
+    }
+}
+
+void KFileItemTest::testSuffixWithUnknownFileType()
+{
+    QTemporaryDir tempDir;
+    QVERIFY(tempDir.isValid());
+    QVERIFY(QDir(tempDir.path()).mkdir(QStringLiteral("folder.ext")));
+    QFile file(tempDir.filePath(QStringLiteral("report.txt")));
+    QVERIFY(file.open(QIODevice::WriteOnly));
+    file.close();
+
+    // The file type is unknown here, suffix() has to determine it.
+    const KFileItem directory(QUrl::fromLocalFile(tempDir.filePath(QStringLiteral("folder.ext"))));
+    QVERIFY(directory.suffix().isEmpty());
+    const KFileItem regularFile(QUrl::fromLocalFile(file.fileName()));
+    QCOMPARE(regularFile.suffix(), QStringLiteral("txt"));
+
+    const QString fileLink = tempDir.filePath(QStringLiteral("file-link.bin"));
+    QVERIFY(QFile::link(file.fileName(), fileLink));
+    const KFileItem linkToFile(QUrl::fromLocalFile(fileLink));
+    QCOMPARE(linkToFile.suffix(), QStringLiteral("bin"));
+
+    const QString directoryLink = tempDir.filePath(QStringLiteral("directory-link.ext"));
+    QVERIFY(QFile::link(tempDir.filePath(QStringLiteral("folder.ext")), directoryLink));
+    const KFileItem linkToDirectory(QUrl::fromLocalFile(directoryLink));
+    QVERIFY(linkToDirectory.suffix().isEmpty());
+}
+
+void KFileItemTest::testSuffixDoesNotDetermineMimeType()
+{
+    KIO::UDSEntry entry;
+    entry.fastInsert(KIO::UDSEntry::UDS_NAME, QStringLiteral("archive.tar.gz"));
+    entry.fastInsert(KIO::UDSEntry::UDS_FILE_TYPE, S_IFREG);
+    const QUrl url(QStringLiteral("sftp://example.invalid/archive.tar.gz"));
+    const KFileItem item(entry, url, true);
+    QVERIFY(!item.isMimeTypeKnown());
+    QCOMPARE(item.suffix(), QStringLiteral("gz"));
+    QVERIFY(!item.isMimeTypeKnown());
+
+    // A known MIME type does not affect the suffix.
+    entry.fastInsert(KIO::UDSEntry::UDS_MIME_TYPE, QStringLiteral("text/plain"));
+    const KFileItem itemWithMimeType(entry, url, true);
+    QVERIFY(itemWithMimeType.isMimeTypeKnown());
+    QCOMPARE(itemWithMimeType.suffix(), QStringLiteral("gz"));
+}
+
+void KFileItemTest::testSuffixAfterRename()
+{
+    KIO::UDSEntry entry;
+    entry.fastInsert(KIO::UDSEntry::UDS_NAME, QStringLiteral("internal.bin"));
+    entry.fastInsert(KIO::UDSEntry::UDS_DISPLAY_NAME, QStringLiteral("Report.pdf"));
+    entry.fastInsert(KIO::UDSEntry::UDS_FILE_TYPE, S_IFREG);
+    KFileItem item(entry, QUrl(QStringLiteral("sftp://example.invalid/internal.bin")), true);
+    QCOMPARE(item.suffix(), QStringLiteral("pdf"));
+
+    const KFileItem original(item);
+    item.setName(QStringLiteral("report.md"));
+    QCOMPARE(item.suffix(), QStringLiteral("md"));
+    QCOMPARE(original.suffix(), QStringLiteral("pdf"));
+    item.setName(QStringLiteral("README"));
+    QVERIFY(item.suffix().isEmpty());
+    item.setUrl(QUrl(QStringLiteral("sftp://example.invalid/report.txt")));
+    QCOMPARE(item.suffix(), QStringLiteral("txt"));
 }
 
 void KFileItemTest::testMimeTypeOnDemand()

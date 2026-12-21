@@ -26,6 +26,13 @@ private Q_SLOTS:
     void testBasicDirectory();
     void testRootDirectory();
     void testHiddenFile();
+    void testSuffix_data();
+    void testSuffix();
+    void testSuffixForDirectoriesAndLinks_data();
+    void testSuffixForDirectoriesAndLinks();
+    void testSuffixWithUnknownFileType();
+    void testSuffixDoesNotDetermineMimeType();
+    void testSuffixAfterRename();
     void testMimeTypeOnDemand();
     void testSetDeterminedMimeType();
     void testCmp();

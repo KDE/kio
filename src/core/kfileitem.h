@@ -641,9 +641,13 @@ public:
     bool isRegularFile() const;
 
     /*!
-     * Returns the file extension
+     * Returns the file extension without the leading dot, e.g.\ "gz" for "archive.tar.gz".
+     * It is taken from text(), so UDS_DISPLAY_NAME is preferred over the file name.
      *
-     * Similar to QFileInfo::suffix except it takes into account UDS_DISPLAY_NAME and saves a stat call
+     * Returns an empty string for directories and for names without an extension.
+     * Unlike with QFileInfo::suffix(), this includes names whose only dot is the
+     * first character, like ".bashrc".
+     *
      * \since 6.0
      */
     QString suffix() const;
