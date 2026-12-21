@@ -302,6 +302,14 @@ void FileUndoManager::recordJob(CommandType op, const QList<QUrl> &src, const QU
     Q_EMIT jobRecordingStarted(op);
 }
 
+void FileUndoManager::recordPutJob(const QList<QUrl> &urls, KJob *job)
+{
+    if (urls.isEmpty()) {
+        return;
+    }
+    recordJob(Put, urls, {}, job);
+}
+
 void FileUndoManager::recordCopyJob(KIO::CopyJob *copyJob)
 {
     CommandType commandType;
@@ -361,7 +369,7 @@ QString FileUndoManager::undoText() const
     case FileUndoManager::Mkpath:
         return i18n("Und&o: Create Folder(s)");
     case FileUndoManager::Put:
-        return i18n("Und&o: Create File");
+        return i18np("Und&o: Create %1 File", "Und&o: Create %1 Files", qMax(1, d->m_undoCommands.top().m_src.size()));
     case FileUndoManager::BatchRename:
         return i18n("Und&o: Batch Rename");
     }
@@ -488,8 +496,18 @@ void FileUndoManagerPrivate::startUndoOrRedo(bool redo)
     if (commandType == FileUndoManager::Put) {
         if (redo) {
             m_cmdToBePushed.m_opQueue.clear();
+            if (m_currentCmd.m_dst.isEmpty()) {
+                // Grouped Put commands keep their output URLs in m_src.
+                m_cmdToBePushed.m_src = m_currentCmd.m_src;
+                m_cmdToBePushed.m_dst = {};
+            }
         } else {
-            m_fileTrashStack.append(m_currentCmd.m_dst);
+            if (m_currentCmd.m_dst.isEmpty()) {
+                // Grouped Put commands keep their output URLs in m_src.
+                m_fileTrashStack.append(m_currentCmd.m_src);
+            } else {
+                m_fileTrashStack.append(m_currentCmd.m_dst);
+            }
         }
     } else if (commandType == FileUndoManager::Mkdir) {
         if (redo) {
@@ -567,8 +585,15 @@ void FileUndoManagerPrivate::slotUndoResult(KJob *job)
             }
         }
     } else if (m_undoState == TRASHINGFILES) {
-        Q_ASSERT(m_currentCmd.m_type == FileUndoManager::Put && m_cmdToBePushed.m_src.size() == 1);
-        std::swap(m_cmdToBePushed.m_src.front(), m_cmdToBePushed.m_dst);
+        Q_ASSERT(m_currentCmd.m_type == FileUndoManager::Put);
+        if (m_currentCmd.m_dst.isEmpty()) {
+            // Preserve the grouped output URLs for the redo command.
+            m_cmdToBePushed.m_src = m_currentCmd.m_src;
+            m_cmdToBePushed.m_dst = {};
+        } else {
+            Q_ASSERT(m_cmdToBePushed.m_src.size() == 1);
+            std::swap(m_cmdToBePushed.m_src.front(), m_cmdToBePushed.m_dst);
+        }
         for (BasicOperation &op : m_cmdToBePushed.m_opQueue) {
             std::swap(op.m_src, op.m_dst);
         }

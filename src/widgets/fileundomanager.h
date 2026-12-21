@@ -182,6 +182,16 @@ public:
     void recordJob(CommandType op, const QList<QUrl> &src, const QUrl &dst, KJob *job);
 
     /*!
+     * Record a Put operation that creates multiple items as a single undo command.
+     *
+     * \a urls the URLs of the items created by the job
+     * \a job the job to record
+     *
+     * \since 6.34
+     */
+    void recordPutJob(const QList<QUrl> &urls, KJob *job);
+
+    /*!
      * Record this CopyJob while it's happening and add a command for it so that the user can undo it.
      * The signal jobRecordingStarted() is emitted.
      */

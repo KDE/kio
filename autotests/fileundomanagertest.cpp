@@ -51,6 +51,21 @@ QTEST_MAIN(FileUndoManagerTest)
 
 using namespace KIO;
 
+class GenericTestJob : public KJob
+{
+public:
+    void start() override
+    {
+        emitResult();
+    }
+
+protected:
+    bool doKill() override
+    {
+        return true;
+    }
+};
+
 static QString homeTmpDir()
 {
     return QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QDir::separator();
@@ -1140,6 +1155,41 @@ void FileUndoManagerTest::testNoUndoForSkipAll()
     // No new undo command was added since the job didn't actually copy anything
     QCOMPARE(spyUndoAvailable.count(), 1);
     QCOMPARE(spyTextChanged.count(), 1);
+}
+
+void FileUndoManagerTest::testRecordPutJobWithGenericKJob()
+{
+    const QList<QUrl> urls{QUrl::fromLocalFile(homeTmpDir() + QStringLiteral("generic-put-1")),
+                           QUrl::fromLocalFile(homeTmpDir() + QStringLiteral("generic-put-2"))};
+    for (const QUrl &url : urls) {
+        QFile file(url.toLocalFile());
+        QVERIFY(file.open(QIODevice::WriteOnly));
+        QCOMPARE(file.write("test"), 4);
+        file.close();
+    }
+
+    auto *job = new GenericTestJob;
+    FileUndoManager::self()->recordPutJob(urls, job);
+    job->start();
+
+    QVERIFY(FileUndoManager::self()->isUndoAvailable());
+    QVERIFY(FileUndoManager::self()->undoText().contains(QString::number(urls.size())));
+    doUndo();
+    for (const QUrl &url : urls) {
+        QVERIFY(!QFile::exists(url.toLocalFile()));
+    }
+
+    doRedo();
+    for (const QUrl &url : urls) {
+        QFile file(url.toLocalFile());
+        QVERIFY(file.open(QIODevice::ReadOnly));
+        QCOMPARE(file.readAll(), QByteArray("test"));
+    }
+
+    doUndo();
+    for (const QUrl &url : urls) {
+        QVERIFY(!QFile::exists(url.toLocalFile()));
+    }
 }
 
 // TODO: add test (and fix bug) for  DND of remote urls / "Link here" (creates .desktop files) // Undo (doesn't do anything)

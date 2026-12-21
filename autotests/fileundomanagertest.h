@@ -37,6 +37,7 @@ private Q_SLOTS:
     void testUndoCopyOfDeletedFile();
     void testErrorDuringMoveUndo();
     void testNoUndoForSkipAll();
+    void testRecordPutJobWithGenericKJob();
 
     // TODO test renaming during a CopyJob.
     // Doesn't seem possible though, requires user interaction...
