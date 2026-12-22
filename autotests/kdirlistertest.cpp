@@ -2253,6 +2253,9 @@ void KDirListerTest::testEntriesOfOneNameFromSeveralFolders()
 
 void KDirListerTest::testUpdateSearchResultOnDeleteAndRename()
 {
+#ifndef WITH_QTDBUS
+    QSKIP("Test requires D-Bus");
+#else
     // A search result view follows a file that is deleted or renamed elsewhere.
     const QString fileA = tempPath() + QStringLiteral("search_hit_a");
     const QString fileB = tempPath() + QStringLiteral("search_hit_b");
@@ -2299,6 +2302,7 @@ void KDirListerTest::testUpdateSearchResultOnDeleteAndRename()
     QCOMPARE(dirLister.items().count(), 1);
     QVERIFY(!listsUrl(urlB));
     QVERIFY(listsUrl(urlBRenamed));
+#endif
 }
 
 void KDirListerTest::testRemoveItemsListedUnderOtherUrls()
