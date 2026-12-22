@@ -230,10 +230,7 @@ bool KCoreDirListerCache::listDir(KCoreDirLister *lister, const QUrl &dirUrl, bo
                 itemU->incAutoUpdate();
             }
 
-            KIO::ListJob *job = KIO::listDir(_url, KIO::HideProgressInfo);
-            job->setDetails(detailsRequestedBy(lister));
-            setJobUrl(job, _url);
-            runningListJobs.insert(job, KIO::UDSEntryList());
+            KIO::ListJob *job = createListJob(_url, detailsRequestedBy(lister));
 
             lister->jobStarted(job);
             lister->d->connectJob(job);
@@ -449,6 +446,17 @@ void KCoreDirListerCache::stopListingUrl(KCoreDirLister *lister, const QUrl &_u,
     }
 }
 
+KIO::ListJob *KCoreDirListerCache::createListJob(const QUrl &url, KIO::StatDetails details)
+{
+    auto *job = KIO::listDir(url, KIO::HideProgressInfo);
+    job->setDetails(details);
+    // A job canceled after the event loop stops will never receive its deferred delete.
+    job->setParent(this);
+    setJobUrl(job, url);
+    runningListJobs.insert(job, KIO::UDSEntryList());
+    return job;
+}
+
 // Helper for stop() and stopListingUrl()
 void KCoreDirListerCache::stopListJob(const QUrl &url, bool silent)
 {
@@ -645,11 +653,6 @@ void KCoreDirListerCache::updateDirectory(const QUrl &_dir)
     }
     Q_ASSERT(listers.isEmpty() || killed);
 
-    job = KIO::listDir(dir, KIO::HideProgressInfo);
-    // An update job does not follow a redirection, so its listing still updates dir.
-    setJobUrl(job, dir);
-    runningListJobs.insert(job, KIO::UDSEntryList());
-
     // The update carries every detail that one of the listers or holders asked for.
     KIO::StatDetails details = s_defaultListingDetails;
     for (const KCoreDirLister *lister : listers) {
@@ -658,7 +661,7 @@ void KCoreDirListerCache::updateDirectory(const QUrl &_dir)
     for (const KCoreDirLister *lister : holders) {
         details |= detailsRequestedBy(lister);
     }
-    job->setDetails(details);
+    job = createListJob(dir, details);
 
     connect(job, &KIO::ListJob::entries, this, &KCoreDirListerCache::slotUpdateEntries);
     connect(job, &KJob::result, this, &KCoreDirListerCache::slotUpdateResult);

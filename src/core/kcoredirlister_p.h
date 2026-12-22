@@ -283,6 +283,7 @@ private:
     class DirItem;
     DirItem *dirItemForUrl(const QUrl &dir) const;
 
+    KIO::ListJob *createListJob(const QUrl &url, KIO::StatDetails details);
     void stopListJob(const QUrl &url, bool silent);
 
     KIO::ListJob *jobForUrl(const QUrl &url, KIO::ListJob *not_job = nullptr);

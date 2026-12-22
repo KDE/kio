@@ -25,6 +25,7 @@ endif()
 
 ecm_add_tests(
  ${kacltest_SRC}
+ kcoredirlistershutdowntest.cpp
  listdirtest.cpp
  kmountpointtest.cpp
  upurltest.cpp
