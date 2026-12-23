@@ -7,14 +7,14 @@
 # Giovanni Venturi <jumpyj@tiscali.it>, 2006.
 # Nicola Ruggero <nicola@nxnt.org>, 2006, 2007.
 # SPDX-FileCopyrightText: 2008-2012, 2014-2026 Luigi Toscano <luigi.toscano@tiscali.it>
-# Vincenzo Reale <smart2128vr@gmail.com>, 2022, 2023.
+# SPDX-FileCopyrightText: 2022-2023, 2026 Vincenzo Reale <smart2128vr@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 00:57+0000\n"
-"PO-Revision-Date: 2026-11-27 00:17+0100\n"
-"Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
+"PO-Revision-Date: 2026-12-10 11:46+0100\n"
+"Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
@@ -344,7 +344,7 @@ msgstr ""
 #: core/job_error.cpp:49
 #, kde-format
 msgid "Malformed URL %1."
-msgstr "URL maldefinito %1."
+msgstr "URL non valido %1."
 
 #: core/job_error.cpp:52
 #, kde-format
@@ -3559,7 +3559,7 @@ msgstr "Il file «%1» esiste già. Vuoi sovrascriverlo?"
 #: filewidgets/kfilewidget.cpp:1760
 #, kde-format
 msgid "Overwrite File?"
-msgstr "Sovrascrivere il file?"
+msgstr "Vuoi sovrascrivere il file?"
 
 #: filewidgets/kfilewidget.cpp:1957
 #, kde-format

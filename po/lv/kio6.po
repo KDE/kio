@@ -8,13 +8,14 @@
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 00:57+0000\n"
-"PO-Revision-Date: 2025-08-19 17:33+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -59,7 +60,7 @@ msgid ""
 "The destination filesystem (%2) doesn't support symlinks."
 msgstr ""
 "Nevar izveidot simbolisko saiti „%1“.\n"
-"Mērķa datņu sistēma (%2) neatbalsta simboliskās saites."
+"Galamērķa datņu sistēma (%2) neatbalsta simboliskās saites."
 
 #: core/copyjob.cpp:201
 #, kde-format
@@ -71,10 +72,9 @@ msgid ""
 "folder name) with an underscore \"_\"."
 msgstr ""
 "Nevarēja izveidot „%1“.\n"
-"Galamērķa datņu sistēma (%2) neļauj mapju nosaukumiem saturēt šādas "
-"rakstzīmes: %3\n"
-"Atlasot „Aizvietot“ programma aizvietos visas neatļautās rakstzīmes "
-"(galamērķa mapju nosaukumā) ar zemsvītru „_“."
+"Galamērķa datņu sistēma (%2) neļauj mapju nosaukumos šādas rakstzīmes: %3\n"
+"Atlasot „Aizstāt“, visas nederīgās rakstzīmes (galamērķa mapes nosaukumā) "
+"tiks aizstātas ar pasvītru „_“."
 
 #: core/copyjob.cpp:209
 #, kde-format
@@ -86,10 +86,9 @@ msgid ""
 "file name) with an underscore \"_\"."
 msgstr ""
 "Nevarēja izveidot „%1“.\n"
-"Galamērķa datņu sistēma (%2) neļauj datņu nosaukumiem saturēt šādas "
-"rakstzīmes: %3\n"
-"Atlasot „Aizvietot“ programma aizvietos visas neatļautās rakstzīmes "
-"(galamērķa datņu nosaukumā) ar zemsvītru „_“."
+"Galamērķa datņu sistēma (%2) neļauj datņu nosaukumos šādas rakstzīmes: %3\n"
+"Atlasot „Aizstāt“, visas nederīgās rakstzīmes (galamērķa datnes nosaukumā) "
+"tiks aizstātas ar pasvītru „_“."
 
 #: core/copyjob.cpp:1649 core/job_error.cpp:588
 #, kde-format
@@ -115,7 +114,7 @@ msgstr "Atkritne"
 #: core/copyjob.cpp:2939
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
-msgstr ""
+msgstr "%1 pēc nokopēšanas tika mainīts, tāpēc tas netika izdzēsts."
 
 #: core/desktopexecparser.cpp:335
 #, kde-format
@@ -146,7 +145,7 @@ msgstr "Sintakses kļūda komandā „%1“ no „%2“"
 #: core/desktopexecparser.cpp:450
 #, kde-format
 msgid "Mounting the network location was interrupted."
-msgstr ""
+msgstr "Tīkla vietas piemontēšana tika pārtraukta."
 
 #: core/desktopexecparser.cpp:524
 #, kde-format
@@ -161,13 +160,15 @@ msgstr "Sintakses kļūda komandā „%1“, mēģinot palaist „%2“"
 #: core/fusemountjob.cpp:131
 #, kde-format
 msgid "Accessing %1 through a local path is not supported on this system."
-msgstr ""
+msgstr "Piekļuve %1, izmantojot lokālu ceļu, šajā sistēmā nav atbalstīta."
 
 #: core/fusemountjob.cpp:153
 #, kde-format
 msgid ""
 "Accessing %1 through a local path requires kio-fuse, which is not available."
 msgstr ""
+"Lai piekļūtu %1, izmantojot lokālu ceļu, nepieciešams kio-fuse, kas nav "
+"pieejams."
 
 #: core/global.cpp:79
 #, kde-format
@@ -285,13 +286,13 @@ msgstr "Datne"
 #, kde-format
 msgctxt "@title job"
 msgid "Examining"
-msgstr "Analizē"
+msgstr "Analizēšana"
 
 #: core/job.cpp:147
 #, kde-format
 msgctxt "@title job"
 msgid "Transferring"
-msgstr "Pārsūta"
+msgstr "Pārsūtīšana"
 
 #: core/job.cpp:154
 #, kde-format
@@ -338,7 +339,7 @@ msgid ""
 "%1"
 msgstr ""
 "Iekšēja kļūda\n"
-"Lūdzu, iesniedziet kļūdas ziņojumu „https://bugs.kde.org“\n"
+"Lūdzu, iesniedziet pilnu kļūdas ziņojumu vietnē https://bugs.kde.org\n"
 "%1"
 
 #: core/job_error.cpp:49
@@ -413,7 +414,7 @@ msgstr "Nevar ieiet mapē „%1“."
 #: core/job_error.cpp:89
 #, kde-format
 msgid "The protocol %1 does not implement a folder service."
-msgstr "„%1“ protokols nesatur mapju servisu."
+msgstr "„%1“ protokols neīsteno mapju pakalpojumu."
 
 #: core/job_error.cpp:92
 #, kde-format
@@ -571,7 +572,7 @@ msgid ""
 "User canceled action\n"
 "%1"
 msgstr ""
-"Lietotājs atsaucis darbību\n"
+"Lietotājs atcēla darbību\n"
 "%1"
 
 #: core/job_error.cpp:179
@@ -661,8 +662,8 @@ msgid ""
 "Cannot create symlinks at %1.\n"
 "The destination filesystem doesn't support symlinks."
 msgstr ""
-"Nevar izveidot simbolisko saiti „%1“.\n"
-"Pārbaudiet atļaujas."
+"Vietā „%1“ nevar izveidot simboliskās saites.\n"
+"Galamērķa datņu sistēma neatbalsta simboliskās saites."
 
 #: core/job_error.cpp:220
 #, kde-format
@@ -681,7 +682,7 @@ msgstr ""
 #: core/job_error.cpp:231
 #, kde-format
 msgid "%1 is required by the server, but is not available."
-msgstr "Serverim pieprasa „%1“, bet tas nav pieejams."
+msgstr "Serveris pieprasa „%1“, bet tas nav pieejams."
 
 #: core/job_error.cpp:234
 #, kde-format
@@ -743,7 +744,7 @@ msgstr "Datne ir pārāk liela, lai to izmestu atkritnē."
 #: core/job_error.cpp:264
 #, kde-format
 msgid "A trash folder could not be found or created for this location."
-msgstr ""
+msgstr "Šai vietai neizdevās atrast vai izveidot atkritnes mapi."
 
 #: core/job_error.cpp:267
 #, kde-format
@@ -754,7 +755,7 @@ msgid ""
 msgstr ""
 "Nezināms kļūdas kods %1\n"
 "%2\n"
-"Lūdzu, nosūtiet pilnu kļūdas ziņojumu uz „http://bugs.kde.org“."
+"Lūdzu, iesniedziet pilnu kļūdas ziņojumu vietnē https://bugs.kde.org."
 
 #: core/job_error.cpp:298
 #, kde-format
@@ -831,7 +832,7 @@ msgstr "Papildu palīdzībai sazinieties ar servera administratoru."
 #: core/job_error.cpp:384
 #, kde-format
 msgid "Check your access permissions on this resource."
-msgstr "Pārbaudiet jūsu pieejas atļaujas šim resursam."
+msgstr "Pārbaudiet savas piekļuves atļaujas šim resursam."
 
 #: core/job_error.cpp:386
 #, kde-format
@@ -866,7 +867,7 @@ msgstr "Lai gan maz ticams, bet tā var būt aparatūras kļūda."
 #: core/job_error.cpp:397
 #, kde-format
 msgid "You may have encountered a bug in the program."
-msgstr "Jūs, iespējams, esat atradis kļūdu programmā."
+msgstr "Iespējams, programmā ir kļūda."
 
 #: core/job_error.cpp:399
 #, kde-format
@@ -897,13 +898,14 @@ msgid ""
 "website</a>. If not, take note of the details given above, and include them "
 "in your bug report, along with as many other details as you think might help."
 msgstr ""
-"Kad viss pārējais atkrīt, lūdzu, izvēlieties palīdzēt KDE komandai vai trešo "
-"pušu programmu uzturētājam, nosūtot kvalitatīvu kļūdas ziņojumu. Ja "
-"programmatūru ir sniegusi trešā puse, lūdzu, sazinieties ar to. Pretējā "
-"gadījumā vispirms apskatiet, vai kāds jau nav ziņojis par šo kļūdu, meklējot "
-"„<a href=\"http://bugs.kde.org/\">KDE kļūdu ziņošanas tīmekļa vietnē</a>“. "
-"Ja nav, nokopējiet augstāk norādīto informāciju un to iekļaujiet jūsu kļūdas "
-"ziņojumā kopā ar citu informāciju, kas, jūsuprāt, var palīdzēt."
+"Ja nekas cits nelīdz, lūdzu, apsveriet iespēju palīdzēt KDE komandai vai šīs "
+"programmatūras trešās puses uzturētājam, iesniedzot kvalitatīvu kļūdas "
+"ziņojumu. Ja programmatūru nodrošina trešā puse, lūdzu, sazinieties tieši ar "
+"to. Pretējā gadījumā vispirms pārbaudiet, vai kāds cits jau nav ziņojis par "
+"to pašu kļūdu, meklējot <a href=\"https://bugs.kde.org/\">KDE kļūdu "
+"ziņošanas tīmekļa vietnē</a>. Ja nav, pierakstiet iepriekš norādīto "
+"informāciju un iekļaujiet to savā kļūdas ziņojumā kopā ar citu informāciju, "
+"kas, jūsuprāt, varētu palīdzēt."
 
 #: core/job_error.cpp:414
 #, kde-format
@@ -974,7 +976,7 @@ msgstr ""
 #: core/job_error.cpp:442
 #, kde-format
 msgid "You may not have permissions to read the file or open the folder."
-msgstr "Jums nav atļauju lasīt datni vai atvērt mapi."
+msgstr "Iespējams, jums nav atļauju lasīt datni vai atvērt mapi."
 
 #: core/job_error.cpp:449
 #, kde-format
@@ -1053,8 +1055,7 @@ msgstr ""
 "Jūsu ievadītais „<strong>U</strong>niform <strong>R</strong>esource "
 "<strong>L</strong>ocator“ (URL) nav korekti formatēts. URL formāts parasti "
 "ir šāds:<blockquote><strong>protokols://lietotājs:parole@www.example.org:"
-"ports/mape/failavārds.paplašinājums?pieprasījums=vērtība</strong></"
-"blockquote>"
+"ports/mape/datne.paplašinājums?vaicājums=vērtība</strong></blockquote>"
 
 #: core/job_error.cpp:498
 #, kde-format
@@ -1091,9 +1092,9 @@ msgid ""
 "\"KIO worker\") which supports this protocol. Places to search include <a "
 "href=\"https://store.kde.org/\">https://store.kde.org</a>."
 msgstr ""
-"Varat internetā meklēt programmatūras spraudni (tas saucas „KIO strādnieks“ "
-"vai angliski „KIO worker“), kas atbalsta šo protokolu. Pirmā vieta, kur to "
-"meklēt ir „<a href=\"https://store.kde.org/\">https://store.kde.org</a>“."
+"Varat internetā meklēt programmatūras spraudni (tā saukto „KIO strādnieku“, "
+"angliski „KIO worker“), kas atbalsta šo protokolu. Viena no vietām, kur "
+"meklēt, ir <a href=\"https://store.kde.org/\">https://store.kde.org</a>."
 
 #: core/job_error.cpp:517
 #, kde-format
@@ -1123,8 +1124,8 @@ msgid ""
 "programming error."
 msgstr ""
 "KDE var sazināties caur protokolu protokolā. Norādītais protokols ir "
-"izmantojams tikai tādā situācijā, bet šī nav tā tāda. Tas ir rets notikums "
-"un, visticamāk, norāda uz programmēšanas kļūdu."
+"izmantojams tikai tādās situācijās, bet šī nav tāda situācija. Tas ir rets "
+"notikums un, visticamāk, norāda uz programmēšanas kļūdu."
 
 #: core/job_error.cpp:532
 #, kde-format
@@ -1147,9 +1148,8 @@ msgid ""
 "information should give you more information than is available to the KDE "
 "input/output architecture."
 msgstr ""
-"Šī kļūda ir tieši atkarīga no KDE programmas. Tās papildu informācijai "
-"vajadzētu sniegt vairāk informācijas nekā atradīsiet KDE ievades/izvades "
-"arhitektūrā."
+"Šī kļūda ir ļoti atkarīga no KDE programmas. Papildu informācijai vajadzētu "
+"sniegt vairāk ziņu, nekā pieejams KDE ievades/izvades arhitektūrai."
 
 #: core/job_error.cpp:542
 #, kde-format
@@ -1341,8 +1341,8 @@ msgid ""
 "of the folder, and the KDE program supporting this protocol is unable to do "
 "so."
 msgstr ""
-"Tas nozīmē, ka ir pieprasījuma izpildei nepieciešams redzēt mapes saturu, "
-"bet KDE programma, kas nodrošina šo protokolu, to nevar parādīt."
+"Tas nozīmē, ka tika veikts pieprasījums, kam jānosaka mapes saturs, bet KDE "
+"programma, kas atbalsta šo protokolu, to nespēj izdarīt."
 
 #: core/job_error.cpp:666
 #, kde-format
@@ -1383,7 +1383,7 @@ msgstr "Pieprasījums nav izpildīts, jo to pārtrauca."
 #: core/job_error.cpp:687 core/job_error.cpp:942 core/job_error.cpp:1076
 #, kde-format
 msgid "Retry the request."
-msgstr "Atkārtot pieprasījumu."
+msgstr "Atkārtojiet pieprasījumu."
 
 #: core/job_error.cpp:691
 #, kde-format
@@ -1429,8 +1429,8 @@ msgid ""
 "The network connection may be incorrectly configured, or the network "
 "interface may not be enabled."
 msgstr ""
-"Tīkla savienojums varētu būt nepareizi konfigurēts, vai arī tīkla ierīce "
-"sistēmā nav ieslēgta."
+"Tīkla savienojums varētu būt nepareizi konfigurēts, vai arī tīkla saskarne "
+"var nebūt ieslēgta."
 
 #: core/job_error.cpp:717
 #, kde-format
@@ -1556,7 +1556,7 @@ msgid ""
 "peripheral/portable device, the device may not be correctly connected."
 msgstr ""
 "Ierīce varētu nebūt sagatavota. Piemēram, ierīcē ar izņemamu datu nesēju var "
-"nebūt ievietots datu nesējs (t.i, CD-ROM diskdzinī nav ievietots "
+"nebūt ievietots datu nesējs (t. i., CD-ROM diskdzinī nav ievietots "
 "kompaktdisks) vai ārējas/pārnēsājamas ierīces gadījumā ierīce var būt "
 "nekorekti pievienota."
 
@@ -1577,9 +1577,9 @@ msgid ""
 "Check that the device is ready; removable drives must contain media, and "
 "portable devices must be connected and powered on.; and try again."
 msgstr ""
-"Pārliecinieties, ka ierīce ir gatava. Noņemajiem diskiem jāsatur datu "
-"nesējs, bet pārvietojamām ierīcēm jābūt pieslēgtām un ieslēgtām. Pēc tam "
-"mēģiniet vēlreiz."
+"Pārliecinieties, ka ierīce ir gatava. Noņemamajos diskos jābūt datu nesējam, "
+"bet pārnēsājamām ierīcēm jābūt pieslēgtām un ieslēgtām. Pēc tam mēģiniet "
+"vēlreiz."
 
 #: core/job_error.cpp:793
 #, kde-format
@@ -1626,7 +1626,7 @@ msgstr ""
 #, kde-format
 msgid "Check that no applications are accessing the device, and try again."
 msgstr ""
-"Pārliecinieties, ka neviena programma neizmanto šo ierīci un mēģiniet "
+"Pārliecinieties, ka neviena programma neizmanto šo ierīci, un mēģiniet "
 "vēlreiz."
 
 #: core/job_error.cpp:816
@@ -1670,7 +1670,7 @@ msgstr "Iespējams, jums nav atļauju rakstīt resursā."
 #: core/job_error.cpp:853 core/job_error.cpp:866
 #, kde-format
 msgid "Could Not Listen for Network Connections"
-msgstr "Nevar klausīties savienojumu pieprasījumus"
+msgstr "Nevar klausīties tīkla savienojumus"
 
 #: core/job_error.cpp:854
 #, kde-format
@@ -1715,14 +1715,14 @@ msgstr "Iespējams, jums nav atļauju pieņemt šo savienojumu."
 #: core/job_error.cpp:891
 #, kde-format
 msgid "Could Not Login: %1"
-msgstr "Nevar ierakstīties: %1"
+msgstr "Nevar pieteikties: %1"
 
 #: core/job_error.cpp:893
 #, kde-format
 msgid ""
 "An attempt to login to perform the requested operation was unsuccessful."
 msgstr ""
-"Mēģinājums ierakstīties, lai veiktu pieprasīto operāciju, bija neveiksmīgs."
+"Mēģinājums pieteikties, lai veiktu pieprasīto operāciju, bija neveiksmīgs."
 
 #: core/job_error.cpp:909
 #, kde-format
@@ -1740,8 +1740,8 @@ msgid ""
 "An attempt to determine information about the status of the resource <strong>"
 "%1</strong>, such as the resource name, type, size, etc., was unsuccessful."
 msgstr ""
-"Mēģinājums iegūt informāciju par resursa <strong>%1</strong> statusu, tādu "
-"kā resursa nosaukums, tips, izmērs, utt., bija neveiksmīgs."
+"Mēģinājums iegūt informāciju par resursa <strong>%1</strong> statusu, "
+"piemēram, resursa nosaukumu, tipu, izmēru u. c., bija neveiksmīgs."
 
 #: core/job_error.cpp:917
 #, kde-format
@@ -1757,7 +1757,7 @@ msgstr "Nevar pārtraukt uzskaitījumu"
 #: core/job_error.cpp:929
 #, kde-format
 msgid "FIXME: Document this"
-msgstr "LABOMANI: dokumentē šo"
+msgstr "FIXME: dokumentēt šo"
 
 #: core/job_error.cpp:933
 #, kde-format
@@ -1932,7 +1932,7 @@ msgstr "Pārbaudiet starpniekservera iestatījumus un mēģiniet vēlreiz."
 #: core/job_error.cpp:1057
 #, kde-format
 msgid "Authentication Failed: Method %1 Not Supported"
-msgstr "Autentificēšanas kļūda: Metode „%1“ nav atbalstīta"
+msgstr "Autentificēšanas kļūda: metode „%1“ nav atbalstīta"
 
 #: core/job_error.cpp:1059
 #, kde-format
@@ -1941,9 +1941,9 @@ msgid ""
 "authentication failed because the method that the server is using is not "
 "supported by the KDE program implementing the protocol %1."
 msgstr ""
-"Lai gan jūs, iespējams sniedzāt pareizus autentificēšanās datus, "
+"Lai gan jūs, iespējams, sniedzāt pareizus autentificēšanās datus, "
 "autentificēšanās bija nesekmīga, jo KDE programmā, kas realizē „%1“ "
-"protokolu nav atbalstīta servera izmantotā autentificēšanās metode."
+"protokolu, nav atbalstīta servera izmantotā autentificēšanās metode."
 
 #: core/job_error.cpp:1065
 #, kde-format
@@ -1951,9 +1951,9 @@ msgid ""
 "Please file a bug at <a href=\"https://bugs.kde.org/\">https://bugs.kde.org/"
 "</a> to inform the KDE team of the unsupported authentication method."
 msgstr ""
-"Lūdzu, iesniedziet kļūdas ziņojumu „<a href=\"https://bugs.kde.org/"
-"\">https://bugs.kde.org/</a>“, lai KDE izstrādātāji uzzinātu par "
-"neatbalstītu autentificēšanās metodi."
+"Lūdzu, iesniedziet kļūdas ziņojumu vietnē <a href=\"https://bugs.kde.org/"
+"\">https://bugs.kde.org/</a>, lai KDE komanda uzzinātu par neatbalstīto "
+"autentificēšanās metodi."
 
 #: core/job_error.cpp:1072
 #, kde-format
@@ -2058,7 +2058,7 @@ msgid ""
 "likely at the end of a file move operation. The original file <strong>%1</"
 "strong> could not be deleted."
 msgstr ""
-"Pieprasītā operācija prasa oriģinālās datnes dzēšanu visticamāk datnes "
+"Pieprasītā operācija prasa oriģinālās datnes dzēšanu, visticamāk, datnes "
 "pārvietošanas beigās. Neizdevās izdzēst oriģinālo datni <strong>%1</strong>."
 
 #: core/job_error.cpp:1148
@@ -2145,9 +2145,9 @@ msgid ""
 "archiving files to removable media storage such as CD-Recordable discs; or "
 "3) obtain more storage capacity."
 msgstr ""
-"Atbrīvojiet nepieciešamo vietu diskā: 1) dzēšot nevajadzīgās un pagaidu "
-"datnes; 2) arhivējot datnes uz citiem datu nesējiem, piemēram, rakstāmajiem "
-"CD; vai 3) iegādājieties lielāku ierīces krātuves disku."
+"Atbrīvojiet pietiekami daudz vietas diskā: 1) dzēšot nevajadzīgās un pagaidu "
+"datnes; 2) arhivējot datnes uz noņemamiem datu nesējiem, piemēram, "
+"ierakstāmiem CD; vai 3) iegūstot vairāk krātuves vietas."
 
 #: core/job_error.cpp:1208
 #, kde-format
@@ -2159,12 +2159,13 @@ msgstr "Avota un galamērķa datnes ir vienādas"
 msgid ""
 "The operation could not be completed because the source and destination "
 "files are the same file."
-msgstr "Darbību nevar pabeigt, jo avota un mērķa datnes ir tās pašas."
+msgstr ""
+"Darbību nevar pabeigt, jo avota un galamērķa datne ir viena un tā pati."
 
 #: core/job_error.cpp:1212
 #, kde-format
 msgid "Choose a different filename for the destination file."
-msgstr "Izvēlieties citu nosaukumu mērķa datnei."
+msgstr "Izvēlieties citu nosaukumu galamērķa datnei."
 
 #: core/job_error.cpp:1216
 #, kde-format
@@ -2182,7 +2183,7 @@ msgstr ""
 #: core/job_error.cpp:1220
 #, kde-format
 msgid "Drop the item into a different file or folder."
-msgstr "Metiet vienumu citā datnē vai mapē."
+msgstr "Nometiet vienumu citā datnē vai mapē."
 
 #: core/job_error.cpp:1230
 #, kde-format
@@ -2313,27 +2314,25 @@ msgstr "Neizdodas noteikt „%1“ datnes tipu"
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "No file type can be defined for the extension \"%1\"."
-msgstr ""
+msgstr "Paplašinājumam „%1“ nevar definēt datnes tipu."
 
 #: core/openwith.cpp:96
-#, fuzzy, kde-format
-#| msgid "Could not enter folder %1."
+#, kde-format
 msgctxt "@info %1 is a folder path"
 msgid "Could not create the folder %1."
-msgstr "Nevar ieiet mapē „%1“."
+msgstr "Neizdevās izveidot mapi %1."
 
 #: core/openwith.cpp:100 core/openwith.cpp:113
-#, fuzzy, kde-format
-#| msgid "Could not write to file %1."
+#, kde-format
 msgctxt "@info %1 is a file path, %2 the error"
 msgid "Could not write the file type definition %1: %2"
-msgstr "Nevar ierakstīt datnē „%1“."
+msgstr "Neizdevās ierakstīt datnes tipa definīciju %1: %2"
 
 #: core/openwith.cpp:120
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "Could not update the file type database with the extension \"%1\"."
-msgstr ""
+msgstr "Neizdevās atjaunināt datņu tipu datubāzi ar paplašinājumu „%1“."
 
 #: core/openwith.cpp:149
 #, kde-format
@@ -2492,13 +2491,13 @@ msgstr "Nevarēja izveidot ligzdu, lai palaistu KIO strādnieku „%1“ protoko
 #: core/worker.cpp:518
 #, kde-format
 msgid "Can not find 'kioworker' executable at '%1'"
-msgstr "Nevar atrast KIO strādnieku „%1“ protokolam"
+msgstr "Nevar atrast izpildāmo datni „kioworker“ vietā „%1“"
 
 #: core/workerinterface.cpp:333 widgets/sslui.cpp:61
 #: widgets/widgetsaskuseractionhandler.cpp:528
 #, kde-format
 msgid "&Details"
-msgstr "&Informācija"
+msgstr "&Sīkāka informācija"
 
 #: core/workerinterface.cpp:335 kioworkers/http/http.cpp:350
 #: widgets/sslui.cpp:97
@@ -2553,7 +2552,7 @@ msgstr "Jūs nenorādījāt datni, ko izmest atkritnē."
 #: filewidgets/kdiroperator.cpp:774 filewidgets/kdiroperator.cpp:862
 #, kde-format
 msgid "Nothing to Trash"
-msgstr "Nav nekā, ko izmest"
+msgstr "Nav nekā, ko izmest atkritnē"
 
 #: filewidgets/kdiroperator.cpp:934 filewidgets/kdiroperator.cpp:1057
 #, kde-format
@@ -2653,7 +2652,7 @@ msgstr "Mapes vispirms"
 #: filewidgets/kdiroperator.cpp:2147
 #, kde-format
 msgid "Hidden Files Last"
-msgstr "Rādīt slēptās datnes"
+msgstr "Slēptās datnes beigās"
 
 #: filewidgets/kdiroperator.cpp:2154
 #, kde-format
@@ -2688,7 +2687,7 @@ msgstr "Virs datnes nosaukuma"
 #: filewidgets/kdiroperator.cpp:2210
 #, kde-format
 msgid "Short View"
-msgstr "Īss skatījums"
+msgstr "Īsais skats"
 
 #: filewidgets/kdiroperator.cpp:2217
 #, kde-format
@@ -2703,12 +2702,12 @@ msgstr "Koka skats"
 #: filewidgets/kdiroperator.cpp:2231
 #, kde-format
 msgid "Detailed Tree View"
-msgstr "Izvērsts koka skatījums"
+msgstr "Izvērstais koka skats"
 
 #: filewidgets/kdiroperator.cpp:2244
 #, kde-format
 msgid "Allow Expansion in Details View"
-msgstr "Atļaut izvērstajā skatā atļaut mapju izvēršanu"
+msgstr "Atļaut izvēršanu izvērstajā skatā"
 
 #: filewidgets/kdiroperator.cpp:2250
 #, kde-format
@@ -2744,13 +2743,13 @@ msgstr "&Skata režīms"
 #, kde-format
 msgctxt "Sort descending"
 msgid "Z-A"
-msgstr "Z—A"
+msgstr "Z–A"
 
 #: filewidgets/kdiroperator.cpp:2391 filewidgets/kdiroperator.cpp:2403
 #, kde-format
 msgctxt "Sort ascending"
 msgid "A-Z"
-msgstr "A—Z"
+msgstr "A–Z"
 
 #: filewidgets/kdiroperator.cpp:2394
 #, kde-format
@@ -2878,10 +2877,9 @@ msgid ""
 "this entry refers to. If you do not enter a label, it will be derived from "
 "the location's URL.</qt>"
 msgstr ""
-"<qt>Šis teksts būs redzams vietu panelī.<br /><br />Etiķetei vajadzētu "
-"saturēt vienu vai divus vārdus, kas palīdzētu atcerēties, uz ko šis ieraksts "
-"norāda. Ja nevēlaties pievienot etiķeti, sistēma to izveidos no vietas URL</"
-"qt>"
+"<qt>Šis teksts būs redzams vietu panelī.<br /><br />Etiķetē vajadzētu būt "
+"vienam vai diviem vārdiem, kas palīdzētu atcerēties, uz ko šis ieraksts "
+"norāda. Ja etiķeti neievadīsiet, tā tiks iegūta no vietas URL.</qt>"
 
 #: filewidgets/kfileplaceeditdialog.cpp:83
 #, kde-format
@@ -2975,7 +2973,7 @@ msgstr "Ierīces"
 #, kde-format
 msgctxt "@item"
 msgid "Removable Devices"
-msgstr "Noņemamās iekārtas"
+msgstr "Noņemamās ierīces"
 
 #: filewidgets/kfileplacesitem.cpp:240
 #, kde-format
@@ -3059,7 +3057,7 @@ msgstr "Mainīts šodien"
 #: filewidgets/kfileplacesmodel.cpp:427
 msgctxt "KFile System Bookmarks"
 msgid "Modified Yesterday"
-msgstr "Mainīts vakars"
+msgstr "Mainīts vakar"
 
 #: filewidgets/kfileplacesmodel.cpp:1141
 #, kde-format
@@ -3073,12 +3071,10 @@ msgid "Only folders can be added to the Places panel."
 msgstr "Vietu panelim var pievienot tikai mapes."
 
 #: filewidgets/kfileplacesmodel.cpp:1391
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Configure Web Shortcuts…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure…"
-msgstr "Konfigurēt tīmekļa saīsnes…"
+msgstr "Konfigurēt…"
 
 #: filewidgets/kfileplacesmodel.cpp:1427
 #, kde-format
@@ -3108,7 +3104,7 @@ msgstr "&Droši noņemt"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmounting…"
-msgstr "Atmontēšana…"
+msgstr "Atmontē…"
 
 #: filewidgets/kfileplacesmodel.cpp:1442
 #, kde-format
@@ -3154,11 +3150,11 @@ msgstr[0] ""
 "Vienu vai vairākas datnes šajā ierīcē ir atvērusi programma "
 "<application>„%2“</application>."
 msgstr[1] ""
-"Vienu vai vairākas datnes šajā ierīcē ir atvērušas programmas: "
-"<application>„%2“</application>."
+"Vienu vai vairākas datnes šajā ierīcē ir atvērušas šīs programmas: "
+"<application>%2</application>."
 msgstr[2] ""
-"Vienu vai vairākas datnes šajā ierīcē ir atvērušas programmas: "
-"<application>„%2“</application>."
+"Vienu vai vairākas datnes šajā ierīcē ir atvērušas šīs programmas: "
+"<application>%2</application>."
 
 #: filewidgets/kfileplacesmodel.cpp:1584
 #, kde-format
@@ -3259,7 +3255,7 @@ msgstr "&Parādīt visus ierakstus"
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Icon Size"
-msgstr "Ikonu skats"
+msgstr "Ikonu izmērs"
 
 #: filewidgets/kfileplacesview.cpp:1434
 #, kde-format
@@ -3353,8 +3349,8 @@ msgid ""
 "you to file:/home.</qt>"
 msgstr ""
 "<qt>Klikšķiniet uz šīs pogas, lai pārietu uz vecāka mapi.<br /><br /"
-">Piemēram, ja aktīvā pape ir „file:/home/konqui“, tad šīs pogas nospiešana "
-"jūs pārcels uz mapi „file:/home“.</qt>"
+">Piemēram, ja pašreizējā vieta ir file:/home/konqi, šīs pogas nospiešana jūs "
+"aizvedīs uz file:/home.</qt>"
 
 #: filewidgets/kfilewidget.cpp:1216
 #, kde-format
@@ -3402,11 +3398,11 @@ msgid ""
 "files</li><li>the Places panel</li><li>file previews</li><li>separating "
 "folders from files</li></ul></qt>"
 msgstr ""
-"<qt>Šī ir lodziņa iestatījumu izvēlne. No šīs izvēlnes varat piekļūt dažādām "
-"opcijām, tostarp: <ul><li>pēc kā kārtot datnes mapē</li><li>skata tipu, "
-"tostarp ikonu un saraksta</li><li>slēpto datņu parādīšana</li><li>vietu "
-"panelim</li><li>datņu priekšskatījumiem</li><li>mapju atdalīšanai no mapēm</"
-"li></ul></qt>"
+"<qt>Šī ir datņu dialoglodziņa iestatījumu izvēlne. No šīs izvēlnes var "
+"piekļūt dažādām opcijām, tostarp: <ul><li>kā datnes tiek kārtotas sarakstā</"
+"li><li>skatu tipi, tostarp ikonu un saraksta</li><li>slēpto datņu rādīšana</"
+"li><li>vietu panelis</li><li>datņu priekšskatījumi</li><li>mapju atdalīšana "
+"no datnēm</li></ul></qt>"
 
 #: filewidgets/kfilewidget.cpp:1260
 #, kde-format
@@ -3505,7 +3501,7 @@ msgstr "Vai pārrakstīt datni?"
 #: filewidgets/kfilewidget.cpp:1957
 #, kde-format
 msgid "You can only select local files."
-msgstr "Varat atlasīt tikai lokālas datnes"
+msgstr "Varat atlasīt tikai lokālas datnes."
 
 #: filewidgets/kfilewidget.cpp:1957
 #, kde-format
@@ -3518,10 +3514,9 @@ msgid "All Folders"
 msgstr "Visas mapes"
 
 #: filewidgets/kfilewidget.cpp:2075
-#, fuzzy, kde-format
-#| msgid "Create Directory"
+#, kde-format
 msgid "Current Directory: %1"
-msgstr "Izveidot mapi"
+msgstr "Pašreizējā mape: %1"
 
 #: filewidgets/kfilewidget.cpp:2204 widgets/kfileitemactions.cpp:869
 #, kde-format
@@ -3622,7 +3617,7 @@ msgstr "<qt>Veidnes datne <b>%1</b> nepastāv.</qt>"
 #: filewidgets/knewfilemenu.cpp:601 filewidgets/knewfilemenu.cpp:614
 #, kde-format
 msgid "Name for new link:"
-msgstr "Jaunās saites nosaukums"
+msgstr "Jaunās saites nosaukums:"
 
 #: filewidgets/knewfilemenu.cpp:604
 #, kde-format
@@ -3635,11 +3630,10 @@ msgid "Create link to URL"
 msgstr "Izveidot saiti uz URL"
 
 #: filewidgets/knewfilemenu.cpp:662
-#, fuzzy, kde-format
-#| msgid "Create New"
+#, kde-format
 msgctxt "@title:window New link to a program"
 msgid "Create New %1"
-msgstr "Izveidot jaunu"
+msgstr "Izveidot jaunu: %1"
 
 #: filewidgets/knewfilemenu.cpp:796 filewidgets/knewfilemenu.cpp:818
 #, kde-format
@@ -3658,11 +3652,7 @@ msgstr ""
 "rezervējusi operētājsistēma."
 
 #: filewidgets/knewfilemenu.cpp:1152
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "The name <filename>%1</filename> cannot be used because it is reserved "
-#| "for use by the operating system."
+#, kde-kuit-format
 msgctxt ""
 "@info %2 is a file system name such as FAT or NTFS, %3 is a list of "
 "characters"
@@ -3670,8 +3660,8 @@ msgid ""
 "The name <filename>%1</filename> cannot be used because the file system of "
 "this folder (%2) does not allow these characters in names: %3"
 msgstr ""
-"Nosaukumu „<filename>%1</filename>“ nav atļauts izmantot, jo to ir "
-"rezervējusi operētājsistēma."
+"Nosaukumu <filename>%1</filename> nevar izmantot, jo šīs mapes datņu sistēma "
+"(%2) neatļauj nosaukumos šādas rakstzīmes: %3"
 
 #: filewidgets/knewfilemenu.cpp:1164
 #, kde-kuit-format
@@ -3766,12 +3756,10 @@ msgid "Create New Folder"
 msgstr "Izveidot jaunu mapi"
 
 #: filewidgets/knewfilemenu.cpp:1525
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "Cannot transfer <filename>%1</filename>"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "Create new folder in <filename>%1</filename>:"
-msgstr "Nevar pārsūtīt „<filename>%1</filename>“"
+msgstr "Izveidot jaunu mapi <filename>%1</filename>:"
 
 #: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:405
 #, kde-format
@@ -3814,13 +3802,12 @@ msgstr "Izvēlēties citu ikonu…"
 #: filewidgets/knewfilemenu_newfiledialog.ui:145
 #, kde-format
 msgid "You can change the icon later in folder properties."
-msgstr "Ikonu varat nomainīt arī vēlāk mapes īpašību lodziņā"
+msgstr "Ikonu varat nomainīt arī vēlāk mapes īpašībās."
 
 #: filewidgets/kurlnavigator.cpp:635
-#, fuzzy, kde-format
-#| msgid "Location:"
+#, kde-format
 msgid "Copy Location"
-msgstr "Atrašanās vieta:"
+msgstr "Kopēt atrašanās vietu"
 
 #. i18n: ectx: property (text), widget (QPushButton, pasteButton)
 #: filewidgets/kurlnavigator.cpp:639 widgets/checksumswidget.ui:42
@@ -3874,9 +3861,7 @@ msgid "Go to Location on Path"
 msgstr "Iet uz vietu ceļā"
 
 #: filewidgets/kurlnavigatorplacesselector.cpp:49
-#, fuzzy, kde-format
-#| msgctxt "@item"
-#| msgid "Places"
+#, kde-format
 msgctxt ""
 "@action:button accessible name for the places selector in the URL navigator"
 msgid "Places"
@@ -3932,8 +3917,8 @@ msgid ""
 "Unable to make the service %1 executable, aborting execution.\n"
 "%2."
 msgstr ""
-"Neizdevās „%1“ padarīt izpildāmu, tāpēc izpilde tiek atcelta,\n"
-"%2"
+"Neizdevās pakalpojumu %1 padarīt izpildāmu, izpilde tiek pārtraukta.\n"
+"%2."
 
 #: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
@@ -3944,7 +3929,7 @@ msgstr "Jums nav atļauju atlasīt programmu šīs datnes atvēršanai."
 #, kde-format
 msgid ""
 "Internal error: could not prompt the user for which application to start"
-msgstr "Iekšēja kļūda: neizdevās lietotājam vaicāt, kuru programmu ieslēgt"
+msgstr "Iekšēja kļūda: neizdevās vaicāt lietotājam, kuru programmu palaist"
 
 #: gui/commandlauncherjob.cpp:106
 #, kde-format
@@ -3955,12 +3940,12 @@ msgstr "Sniegta tukša komanda"
 #: gui/faviconrequestjob.cpp:108
 #, kde-format
 msgid "No favicon found for %1"
-msgstr "„%1“ nav atrast vietnes ikona"
+msgstr "Vietnei „%1“ nav atrasta ikona"
 
 #: gui/faviconrequestjob.cpp:156
 #, kde-format
 msgid "Error saving image to %1"
-msgstr "Kļūda, saglabājot attēlus „%1“"
+msgstr "Kļūda, saglabājot attēlu „%1“"
 
 #: gui/faviconrequestjob.cpp:166
 #, kde-format
@@ -3972,13 +3957,13 @@ msgstr "Ikona ir pārāk liela, lejupielāde ir atcelta"
 msgctxt "%1 is a file url"
 msgid "FilePreviewJob: skipping an empty file, might be a broken symlink: %1"
 msgstr ""
+"FilePreviewJob: izlaiž tukšu datni, tā var būt bojāta simboliskā saite: %1"
 
 #: gui/kemailclientlauncherjob.cpp:119
-#, fuzzy, kde-format
-#| msgid "Failed to open the file."
+#, kde-format
 msgctxt "@info"
 msgid "Failed to open email client"
-msgstr "Neizdevās atvērt datni."
+msgstr "Neizdevās atvērt e-pasta klientu"
 
 #: gui/kemailclientlauncherjob.cpp:127
 #, kde-format
@@ -4040,7 +4025,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
-msgstr "Drošības dēļ izplddatņu palaišana šajā kontekstā nav atļauta."
+msgstr "Drošības dēļ izpilddatņu palaišana šajā kontekstā nav atļauta."
 
 #: gui/openurljob.cpp:558
 #, kde-format
@@ -4055,7 +4040,7 @@ msgid ""
 "Unable to make file \"%1\" executable.\n"
 "%2."
 msgstr ""
-"Neizdevās izveidot datni „%1“ izpildāmu.\n"
+"Neizdevās padarīt datni „%1“ izpildāmu.\n"
 "%2."
 
 #: gui/openurljob.cpp:655
@@ -4087,7 +4072,7 @@ msgstr "„%1“ programmu nevar palaist."
 #: gui/systemd/systemdprocessrunner.cpp:200
 #, kde-format
 msgid "Failed to launch process (status code: %1)"
-msgstr ""
+msgstr "Neizdevās palaist procesu (statusa kods: %1)"
 
 #: kioexec/kioexecd.cpp:86
 #, kde-kuit-format
@@ -4150,15 +4135,15 @@ msgid ""
 "has been modified.\n"
 "Do you still want to delete it?"
 msgstr ""
-"Datne „%1“,\n"
-"kas ir norādīta kā pagaidu datne\n"
-"ir izmainīta.\n"
-"Vai tik un tā vēlaties to dzēst?"
+"Šķietami pagaidu datne\n"
+"%1\n"
+"ir mainīta.\n"
+"Vai tomēr vēlaties to dzēst?"
 
 #: kioexec/main.cpp:242
 #, kde-format
 msgid "Do Not Delete"
-msgstr "Nesaglabāt"
+msgstr "Nedzēst"
 
 #: kioexec/main.cpp:249
 #, kde-format
@@ -4182,12 +4167,12 @@ msgstr "KIOExec"
 #, kde-format
 msgid "KIO Exec - Opens remote files, watches modifications, asks for upload"
 msgstr ""
-"„KIO Exec“ — atver attālās datnes, pārrauga modifikācijas, lūdz augšupielādēt"
+"„KIO Exec“ — atver attālas datnes, uzrauga izmaiņas, vaicā par augšupielādi"
 
 #: kioexec/main.cpp:306
 #, kde-format
 msgid "(c) 1998-2000,2003 The KFM/Konqueror Developers"
-msgstr "(c) 1998—2000,2003 KFM/„Konqueror“ izstrādātāji"
+msgstr "(c) 1998–2000, 2003 KFM/„Konqueror“ izstrādātāji"
 
 #: kioexec/main.cpp:307
 #, kde-format
@@ -4222,7 +4207,7 @@ msgstr "Uzskatīt URL par lokālām datnēm un pēc tam tās izdzēst"
 #: kioexec/main.cpp:318
 #, kde-format
 msgid "Suggested file name for the downloaded file"
-msgstr "Ieteikt lejupielādētās datnes nosaukumu"
+msgstr "Ieteiktais lejupielādētās datnes nosaukums"
 
 #: kioexec/main.cpp:319
 #, kde-format
@@ -4254,10 +4239,9 @@ msgstr ""
 "„%1“"
 
 #: kioworkers/file/file.cpp:924 kioworkers/file/file.cpp:1016
-#, fuzzy, kde-format
-#| msgid "Could Not Rename Temporary File"
+#, kde-format
 msgid "Could not open temporary file"
-msgstr "Neizdevās pārdēvēt pagaidu datni"
+msgstr "Neizdevās atvērt pagaidu datni"
 
 #: kioworkers/file/file.cpp:948
 #, kde-format
@@ -4272,7 +4256,7 @@ msgstr "Nevar atrast programmu „umount“"
 #: kioworkers/file/file_unix.cpp:425
 #, kde-format
 msgid "No media in device for %1"
-msgstr "Nav atrasts „%1“ datu nesējs"
+msgstr "Ierīcē nav „%1“ datu nesēja"
 
 #: kioworkers/file/file_unix.cpp:883
 #, kde-format
@@ -4287,12 +4271,12 @@ msgstr "Nevar atrast grupas ID grupas nosaukumam „%1“"
 #: kioworkers/file/file_unix_copy.cpp:1156
 #, kde-format
 msgid "Writing the copied data to the device..."
-msgstr ""
+msgstr "Raksta nokopētos datus ierīcē..."
 
 #: kioworkers/file/file_unix_copy.cpp:1481
 #, kde-format
 msgid "Malformed batch copy request"
-msgstr ""
+msgstr "Nepareizi formatēts pakešu kopēšanas pieprasījums"
 
 #: kioworkers/ftp/ftp.cpp:374
 #, kde-format
@@ -4307,12 +4291,12 @@ msgstr "Savienots ar resursdatoru „%1“"
 #: kioworkers/ftp/ftp.cpp:497
 #, kde-format
 msgid "%1 (Error %2)"
-msgstr "%1 (Kļūda %2)"
+msgstr "%1 (kļūda %2)"
 
 #: kioworkers/ftp/ftp.cpp:527
 #, kde-format
 msgid "Sending login information"
-msgstr "Sūta ierakstīšanās informāciju"
+msgstr "Sūta pieteikšanās informāciju"
 
 #: kioworkers/ftp/ftp.cpp:577
 #, kde-format
@@ -4325,7 +4309,7 @@ msgid ""
 "\n"
 msgstr ""
 "Ziņojums nosūtīts:\n"
-"Ierakstīšanās, izmantojot lietotājvārdu=„%1“ un paroli=[slēpta]\n"
+"Pieteikšanās, izmantojot lietotājvārdu=„%1“ un paroli=[slēpta]\n"
 "\n"
 "Serveris atbildēja:\n"
 "%2\n"
@@ -4349,12 +4333,12 @@ msgstr "<b>%1</b>"
 #: kioworkers/ftp/ftp.cpp:684
 #, kde-format
 msgid "Login OK"
-msgstr "Ierakstīšanās ir kārtībā"
+msgstr "Pieteikšanās veiksmīga"
 
 #: kioworkers/ftp/ftp.cpp:712
 #, kde-format
 msgid "Could not login to %1."
-msgstr "Nevar ierakstīties „%1“."
+msgstr "Nevar pieteikties „%1“."
 
 #: kioworkers/ftp/ftp.cpp:1097
 #, kde-format
@@ -4382,7 +4366,7 @@ msgstr "Starpniekserveris:"
 #: kioworkers/ftp/ftp.cpp:2750
 #, kde-format
 msgid "Proxy Authentication Failed."
-msgstr "Kļūdaina starpniekservera autentificēšana."
+msgstr "Starpniekservera autentificēšanās neizdevās."
 
 #: kioworkers/help/kio_help.cpp:112
 #, kde-format
@@ -4422,7 +4406,7 @@ msgstr "Uzmeklē sadaļu"
 #: kioworkers/help/kio_help.cpp:321
 #, kde-format
 msgid "Could not find filename %1 in %2."
-msgstr "„%2“ mapē neatrada datnei ar nosaukumu „%1“."
+msgstr "Mapē „%2“ neizdevās atrast datni ar nosaukumu „%1“."
 
 #: kioworkers/http/http.cpp:201
 #, kde-format
@@ -4530,15 +4514,13 @@ msgctxt "%1: request type, %2: url"
 msgid ""
 "An error occurred while attempting to %1, %2. A summary of the reasons is "
 "below."
-msgstr ""
-"Gadījusies kļūda, mēģinot „%1“ pieprasījumu adresē „%2“. Iemeslu "
-"kopsavilkums ir zemāk."
+msgstr "Gadījusies kļūda, mēģinot %1, %2. Iemeslu kopsavilkums ir zemāk."
 
 #: kioworkers/http/http.cpp:1584 kioworkers/http/http.cpp:1728
 #, kde-format
 msgctxt "%1: request type"
 msgid "Access was denied while attempting to %1."
-msgstr "Liegta pieeja, mēģinot „%1“ pieprasījumu."
+msgstr "Pieeja tika liegta, mēģinot %1."
 
 #: kioworkers/http/http.cpp:1598 kioworkers/http/http.cpp:1735
 #, kde-format
@@ -4546,7 +4528,7 @@ msgid ""
 "A resource cannot be created at the destination until one or more "
 "intermediate collections (folders) have been created."
 msgstr ""
-"Nevar izveidot resursu mērķī, vispirms jāizveido viena vai vairākas "
+"Galamērķī nevar izveidot resursu, kamēr nav izveidota viena vai vairākas "
 "starpkolekcijas (mapes)."
 
 #: kioworkers/http/http.cpp:1607
@@ -4558,10 +4540,9 @@ msgid ""
 "that files are not overwritten.\n"
 " %1"
 msgstr ""
-"Serveris nespēja uzturēt dzīves vērtības, kas ir\n"
-"norādītas „propertybehavior“ XML elementā, vai arī\n"
-"jūs mēģinājāt pārrakstīt datni, reizē pieprasot datnes\n"
-"nepārrakstīt.\n"
+"Serveris nespēja uzturēt to īpašību aktualitāti, kas norādītas\n"
+"XML elementā „propertybehavior“, vai arī jūs mēģinājāt\n"
+"pārrakstīt datni, vienlaikus pieprasot datnes nepārrakstīt.\n"
 " %1"
 
 #: kioworkers/http/http.cpp:1615
@@ -4572,13 +4553,13 @@ msgstr "Nevar piešķirt tiesības izpildīt pieprasīto slēgšanu. %1"
 #: kioworkers/http/http.cpp:1621
 #, kde-format
 msgid "The server does not support the request type of the body."
-msgstr "Serveris neatbalsta pamatteksta pieprasījuma tipa."
+msgstr "Serveris neatbalsta pieprasījuma pamatteksta tipu."
 
 #: kioworkers/http/http.cpp:1626 kioworkers/http/http.cpp:1743
 #, kde-format
 msgctxt "%1: request type"
 msgid "Unable to %1 because the resource is locked."
-msgstr "Nevar „%1“, jo resurss ir slēgts."
+msgstr "Nevar %1, jo resurss ir slēgts."
 
 #: kioworkers/http/http.cpp:1630
 #, kde-format
@@ -4591,7 +4572,7 @@ msgctxt "%1: request type"
 msgid ""
 "Unable to %1 because the destination server refuses to accept the file or "
 "folder."
-msgstr "Nevar „%1“, jo mērķa serveris atteicās pieņemt datni vai mapi."
+msgstr "Nevar %1, jo galamērķa serveris atsakās pieņemt datni vai mapi."
 
 #: kioworkers/http/http.cpp:1646 kioworkers/http/http.cpp:1759
 #, kde-format
@@ -4599,7 +4580,7 @@ msgid ""
 "The destination resource does not have sufficient space to record the state "
 "of the resource after the execution of this method."
 msgstr ""
-"Uz mērķa resursa nepietiek vietas, lai ierakstītu resursa stāvokli pēc šīs "
+"Galamērķa resursā nepietiek vietas, lai ierakstītu resursa stāvokli pēc šīs "
 "metodes izpildes."
 
 #: kioworkers/http/http.cpp:1699
@@ -4640,10 +4621,9 @@ msgid ""
 "and use the restore operation again, or drag the item anywhere else to "
 "restore it."
 msgstr ""
-"Mape ar nosaukumu „%1“ vairs nepastāv, tāpēc nav iespējams šo vienumu "
-"atjaunot uz tā oriģinālo vietu. Varat vai nu atkal izveidot attiecīgo mapi "
-"un izmantot atjaunošanas opciju vēlreiz, vai arī vienumu vilkt kaut kur "
-"citu, lai to atjaunotu attiecīgajā vietā."
+"Mape „%1“ vairs nepastāv, tāpēc šo vienumu nav iespējams atjaunot tā "
+"sākotnējā vietā. Varat vai nu atkal izveidot šo mapi un vēlreiz izmantot "
+"atjaunošanu, vai arī aizvilkt vienumu jebkur citur, lai to atjaunotu."
 
 #: kioworkers/trash/kio_trash.cpp:189 kioworkers/trash/kio_trash.cpp:210
 #, kde-format
@@ -4657,16 +4637,14 @@ msgstr "Šī datne jau ir atkritnē."
 
 #: kioworkers/trash/kio_trash_win.cpp:216
 #: kioworkers/trash/kio_trash_win.cpp:231
-#, fuzzy, kde-format
-#| msgid "The resource cannot be deleted."
+#, kde-format
 msgid "The trash item %1 cannot be restored."
-msgstr "Šo resursu nevar izdzēst."
+msgstr "Atkritnes vienumu %1 nevar atjaunot."
 
 #: kioworkers/trash/kio_trash_win.cpp:255
-#, fuzzy, kde-format
-#| msgid "Internal error in copyOrMove, should never happen"
+#, kde-format
 msgid "Internal error in rename, should never happen"
-msgstr "Iekšējā „copyOrMove“ servera kļūda, tādai nekad nevajadzētu rasties"
+msgstr "Iekšēja kļūda pārdēvēšanā, tai nekad nevajadzētu notikt"
 
 #: kioworkers/trash/kio_trash_win.cpp:268
 #, kde-format
@@ -4674,15 +4652,14 @@ msgid "not supported"
 msgstr "nav atbalstīts"
 
 #: kioworkers/trash/kio_trash_win.cpp:276
-#, fuzzy, kde-format
-#| msgid "Internal error in copyOrMove, should never happen"
+#, kde-format
 msgid "Internal error in copy, should never happen"
-msgstr "Iekšējā „copyOrMove“ servera kļūda, tādai nekad nevajadzētu rasties"
+msgstr "Iekšēja kļūda kopēšanā, tai nekad nevajadzētu notikt"
 
 #: kioworkers/trash/kio_trash_win.cpp:512
 #, kde-format
 msgid "Trash operation failed with error code 0x%1."
-msgstr ""
+msgstr "Atkritnes darbība neizdevās ar kļūdas kodu 0x%1."
 
 #: kioworkers/trash/ktrash.cpp:28
 #, kde-format
@@ -4718,7 +4695,7 @@ msgstr "Vai vēlaties mēģināt vēlreiz?"
 #: kpasswdserver/kpasswdserver.cpp:618
 #, kde-format
 msgid "Retry Authentication"
-msgstr "Atkārtot autorizāciju"
+msgstr "Atkārtot autentificēšanos"
 
 #: kpasswdserver/kpasswdserver.cpp:621
 #, kde-format
@@ -4729,7 +4706,7 @@ msgstr "Mēģināt vēlreiz"
 #: kpasswdserver/kpasswdserver.cpp:901
 #, kde-format
 msgid "Authentication Dialog"
-msgstr "Autorizācijas logs"
+msgstr "Autentificēšanās dialoglodziņš"
 
 #: schemehandlers/telnet/ktelnetservice.cpp:54
 #, kde-format
@@ -4744,7 +4721,7 @@ msgstr "Jums nav atļauju piekļūt „%1“ protokolam."
 #: urifilters/ikws/kuriikwsfilter.cpp:80
 #, kde-format
 msgid "No preferred search providers were found."
-msgstr "Nav atrasts primārais meklēšanas pakalpojumu sniedzējs."
+msgstr "Nav atrasti vēlamie meklēšanas pakalpojumu sniedzēji."
 
 #: urifilters/ikws/kuriikwsfilter.cpp:95
 #, kde-format
@@ -4840,9 +4817,8 @@ msgid ""
 "Copy and paste a checksum in the field below.<br/>A checksum is usually "
 "provided by the website you downloaded this file from."
 msgstr ""
-"Nokopējiet un ielīmējiet kontrolsummas datni zemāk esošajā lauciņā.<br/"
-">Kontrolsummu parasti varat iegūt no tīmekļa vietnes, no kuras datni "
-"lejupielādējāt."
+"Nokopējiet un ielīmējiet kontrolsummu zemāk esošajā laukā.<br/>Kontrolsummu "
+"parasti nodrošina tīmekļa vietne, no kuras lejupielādējāt šo datni."
 
 #. i18n: MD5, SHA1, SHA256 and SHA512 are hashing algorithms
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, lineEdit)
@@ -4905,7 +4881,7 @@ msgstr "Aprēķināt"
 #: widgets/checksumswidget.ui:236 widgets/checksumswidget.ui:283
 #, kde-format
 msgid "Click to copy the checksum to the clipboard."
-msgstr "Klikšķiniet, lai kontrolsummu kopētu no starpliktuves."
+msgstr "Klikšķiniet, lai kopētu kontrolsummu uz starpliktuvi."
 
 #. i18n: ectx: property (text), widget (QPushButton, md5CopyButton)
 #. i18n: ectx: property (text), widget (QPushButton, sha1CopyButton)
@@ -4941,7 +4917,7 @@ msgstr "&Kopēt šeit"
 #: widgets/dropjob.cpp:331
 #, kde-format
 msgid "&Link Here"
-msgstr "&Saitēt šeit"
+msgstr "&Izveidot saiti šeit"
 
 #: widgets/executablefileopendialog.cpp:72
 #, kde-format
@@ -4990,7 +4966,7 @@ msgstr "Avots"
 #: widgets/fileundomanager.cpp:134 widgets/renamedialog.cpp:431
 #, kde-format
 msgid "Destination"
-msgstr "Mērķis"
+msgstr "Galamērķis"
 
 #: widgets/fileundomanager.cpp:143
 #, kde-format
@@ -5035,7 +5011,7 @@ msgstr "&Atsaukt pārvietošanu"
 #: widgets/fileundomanager.cpp:351
 #, kde-format
 msgid "Und&o: Rename"
-msgstr "&Atsaukts pārdēvēšanu"
+msgstr "&Atsaukt pārdēvēšanu"
 
 #: widgets/fileundomanager.cpp:353
 #, kde-format
@@ -5055,7 +5031,7 @@ msgstr "&Atsaukt mapes(-u) izveidošanu"
 #: widgets/fileundomanager.cpp:359
 #, kde-format
 msgid "Und&o: Create File"
-msgstr "&Atcelt datnes izveidošanu"
+msgstr "&Atsaukt datnes izveidošanu"
 
 #: widgets/fileundomanager.cpp:361
 #, kde-format
@@ -5065,52 +5041,52 @@ msgstr "&Atsaukt sērijveida pārdēvēšanu"
 #: widgets/fileundomanager.cpp:370
 #, kde-format
 msgid "&Redo"
-msgstr "Atat&saukt"
+msgstr "&Atkārtot"
 
 #: widgets/fileundomanager.cpp:376
 #, kde-format
 msgid "&Redo: Copy"
-msgstr "&Atatsaukt kopēšanu"
+msgstr "&Atkārtot kopēšanu"
 
 #: widgets/fileundomanager.cpp:378
 #, kde-format
 msgid "&Redo: Link"
-msgstr "&Atatsaukt saitēšanu"
+msgstr "&Atkārtot saitēšanu"
 
 #: widgets/fileundomanager.cpp:380
 #, kde-format
 msgid "&Redo: Move"
-msgstr "&Atatsaukt pārvietošanu"
+msgstr "&Atkārtot pārvietošanu"
 
 #: widgets/fileundomanager.cpp:382
 #, kde-format
 msgid "&Redo: Rename"
-msgstr "&Atatsaukt pārdēvēšanu"
+msgstr "&Atkārtot pārdēvēšanu"
 
 #: widgets/fileundomanager.cpp:384
 #, kde-format
 msgid "&Redo: Trash"
-msgstr "&Atatsaukt izmešanu atkritnē"
+msgstr "&Atkārtot izmešanu atkritnē"
 
 #: widgets/fileundomanager.cpp:386
 #, kde-format
 msgid "&Redo: Create Folder"
-msgstr "&Atatsaukt mapes izveidošanu"
+msgstr "&Atkārtot mapes izveidošanu"
 
 #: widgets/fileundomanager.cpp:388
 #, kde-format
 msgid "&Redo: Create Folder(s)"
-msgstr "&Atatsaukt mapes(-u) izveidošanu"
+msgstr "&Atkārtot mapes(-u) izveidošanu"
 
 #: widgets/fileundomanager.cpp:390
 #, kde-format
 msgid "&Redo: Create File"
-msgstr "&Atatsaukt datnes izveidošanu"
+msgstr "&Atkārtot datnes izveidošanu"
 
 #: widgets/fileundomanager.cpp:392
 #, kde-format
 msgid "&Redo: Batch Rename"
-msgstr "&Atatsaukt sērijveida pārdēvēšanu"
+msgstr "&Atkārtot sērijveida pārdēvēšanu"
 
 #: widgets/fileundomanager.cpp:922
 #, kde-format
@@ -5120,14 +5096,14 @@ msgid ""
 "Undoing the copy will delete the file, and all modifications will be lost.\n"
 "Are you sure you want to delete %4?"
 msgstr ""
-"„%1“ datne ir nokopēta no „%2“, bet kopš kopēšanas tā ir mainīta „%3“.\n"
-"Kopēšanas atcelšana dzēsīs mainīto datni līdz ar visām izmaiņām.\n"
-"Vai tiešām vēlaties dzēst „%4“?"
+"Datne %1 tika nokopēta no %2, bet kopš tā laika, šķiet, tā ir mainīta %3.\n"
+"Kopēšanas atsaukšana izdzēsīs datni, un visas izmaiņas tiks zaudētas.\n"
+"Vai tiešām vēlaties dzēst %4?"
 
 #: widgets/fileundomanager.cpp:932
 #, kde-format
 msgid "Undo File Copy Confirmation"
-msgstr "Datnes kopēšanas atcelšanas apstiprināšana"
+msgstr "Datnes kopēšanas atsaukšanas apstiprinājums"
 
 #: widgets/jobuidelegate.cpp:231
 #, kde-kuit-format
@@ -5420,15 +5396,13 @@ msgid "%1"
 msgstr "%1"
 
 #: widgets/kfileitemactions.cpp:777
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "&Open Folder With…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open Folder With…"
 msgid_plural "&Open Folders With…"
 msgstr[0] "&Atvērt mapi ar…"
-msgstr[1] "&Atvērt mapi ar…"
-msgstr[2] "&Atvērt mapi ar…"
+msgstr[1] "&Atvērt mapes ar…"
+msgstr[2] "&Atvērt mapes ar…"
 
 #: widgets/kfileitemactions.cpp:777
 #, kde-format
@@ -5437,21 +5411,19 @@ msgid "&Open With…"
 msgstr "&Atvērt ar…"
 
 #: widgets/kfileitemactions.cpp:835
-#, fuzzy, kde-format
-#| msgid "&Execute"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Run Executable"
-msgstr "&Izpildīt"
+msgstr "&Palaist izpildāmo datni"
 
 #: widgets/kfileitemactions.cpp:857
-#, fuzzy, kde-format
-#| msgid "&Open folder with %1"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open folder with %2"
 msgid_plural "&Open folders with %2"
-msgstr[0] "&Atvērt mapi ar „%1“"
-msgstr[1] "&Atvērt mapi ar „%1“"
-msgstr[2] "&Atvērt mapi ar „%1“"
+msgstr[0] "&Atvērt mapi ar „%2“"
+msgstr[1] "&Atvērt mapes ar „%2“"
+msgstr[2] "&Atvērt mapes ar „%2“"
 
 #: widgets/kfileitemactions.cpp:858
 #, kde-format
@@ -5459,15 +5431,13 @@ msgid "&Open with %1"
 msgstr "&Atvērt ar „%1“"
 
 #: widgets/kfileitemactions.cpp:891
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "&Open Folder With"
+#, kde-format
 msgctxt "@title:menu"
 msgid "&Open Folder With"
 msgid_plural "&Open Folders With"
 msgstr[0] "&Atvērt mapi ar"
-msgstr[1] "&Atvērt mapi ar"
-msgstr[2] "&Atvērt mapi ar"
+msgstr[1] "&Atvērt mapes ar"
+msgstr[2] "&Atvērt mapes ar"
 
 #: widgets/kfileitemactions.cpp:891
 #, kde-format
@@ -5479,7 +5449,7 @@ msgstr "&Atvērt ar"
 #, kde-format
 msgctxt "@action:inmenu Open With"
 msgid "&Other Application…"
-msgstr "&Cita programma…"
+msgstr "&Cita lietotne…"
 
 #: widgets/kfileitemdelegate.cpp:211
 #, kde-format
@@ -5536,7 +5506,7 @@ msgstr "Izmērs:"
 #: widgets/kfilepropspluginwidget.ui:259
 #, kde-format
 msgid "Size on disk:"
-msgstr ""
+msgstr "Izmērs diskā:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, calculateSizeBtn)
 #: widgets/kfilepropspluginwidget.ui:308
@@ -5590,32 +5560,29 @@ msgstr "Mainīts:"
 #: widgets/kfilepropspluginwidget.ui:455
 #, kde-format
 msgid "Accessed:"
-msgstr "Piekļūts:"
+msgstr "Pēdējā piekļuve:"
 
 #. i18n: ectx: property (text), widget (QLabel, fsLabel_Left)
 #: widgets/kfilepropspluginwidget.ui:481
 #, kde-format
 msgid "File system:"
-msgstr "Failu sistēma:"
+msgstr "Datņu sistēma:"
 
 #. i18n: ectx: property (text), widget (QLabel, mountPointLabel_Left)
 #: widgets/kfilepropspluginwidget.ui:507
-#, fuzzy, kde-format
-#| msgid "Mounted On:"
+#, kde-format
 msgid "Mounted on:"
-msgstr "Piemontēts uz:"
+msgstr "Piemontēts vietā:"
 
 #. i18n: ectx: property (text), widget (QLabel, mountSrcLabel_Left)
 #: widgets/kfilepropspluginwidget.ui:533
-#, fuzzy, kde-format
-#| msgid "Mounted From:"
+#, kde-format
 msgid "Mounted from:"
 msgstr "Piemontēts no:"
 
 #. i18n: ectx: property (text), widget (QLabel, freespaceLabel)
 #: widgets/kfilepropspluginwidget.ui:559
-#, fuzzy, kde-format
-#| msgid "Free Space:"
+#, kde-format
 msgid "Free space:"
 msgstr "Brīvā vieta:"
 
@@ -5641,8 +5608,8 @@ msgid ""
 "<qt>Select the program that should be used to open <b>%1</b>. If the program "
 "is not listed, enter the name or click the browse button.</qt>"
 msgstr ""
-"<qt>Izvēlēties programmu, ko izmantot, lai atvērtu <b>%1</b>. Ja programma "
-"nav sarakstā, ievadiet tās komandu vai nospiediet pārlūkošanas pogu.</qt>"
+"<qt>Izvēlieties programmu, ko izmantot, lai atvērtu <b>%1</b>. Ja programma "
+"nav sarakstā, ievadiet tās nosaukumu vai nospiediet pārlūkošanas pogu.</qt>"
 
 #: widgets/kopenwithdialog.cpp:577
 #, kde-format
@@ -5752,15 +5719,10 @@ msgstr ""
 "„%1“"
 
 #: widgets/kopenwithdialog.cpp:773
-#, fuzzy, kde-format
-#| msgid ""
-#| "&Remember application association for all files of type\n"
-#| "\"%1\""
+#, kde-format
 msgctxt "@option:check %1 is a file name extension"
 msgid "&Remember application association for all \"*.%1\" files"
-msgstr ""
-"Atce&rēties programmas sasaisti ar visām datnēm ar tipu\n"
-"„%1“"
+msgstr "Atce&rēties programmas sasaisti visām „*.%1“ datnēm"
 
 #: widgets/kopenwithdialog.cpp:781
 #, kde-format
@@ -5770,7 +5732,7 @@ msgstr "Termināļa opcijas"
 #: widgets/kopenwithdialog.cpp:786
 #, kde-format
 msgid "Run in &terminal"
-msgstr "Darbināt &terminālī"
+msgstr "Palaist &terminālī"
 
 #: widgets/kopenwithdialog.cpp:804
 #, kde-format
@@ -5806,7 +5768,7 @@ msgstr ""
 #: widgets/kpropertiesdesktopadvbase.ui:42
 #, kde-format
 msgid "Run in terminal"
-msgstr "Darbināt terminālī"
+msgstr "Palaist terminālī"
 
 #. i18n: ectx: property (text), widget (QLabel, terminalEditLabel)
 #: widgets/kpropertiesdesktopadvbase.ui:49
@@ -5907,9 +5869,9 @@ msgid ""
 "Check this option if you want to make clear that your application has "
 "started. This visual feedback may appear as a busy cursor or in the taskbar."
 msgstr ""
-"Ieslēdziet šo opciju, ja vēlaties, lai skaidri redzēt, ka programma ir "
-"palaista. Šī vizuālā reakcija var parādīties kā aizņemts kursors vai kā "
-"ieraksts uzdevumu joslā."
+"Ieslēdziet šo opciju, ja vēlaties, lai būtu skaidri redzams, ka programma ir "
+"palaista. Šī vizuālā reakcija var parādīties kā aizņemts kursors vai "
+"uzdevumu joslā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, startupInfoCheck)
 #: widgets/kpropertiesdesktopadvbase.ui:155
@@ -5926,7 +5888,7 @@ msgid ""
 "will appear under this name in the applications menu and in the panel."
 msgstr ""
 "Te ierakstiet programmas nosaukumu. Programma ar šo nosaukumu parādīsies "
-"programmu paneļa izvēlnē."
+"programmu izvēlnē un panelī."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, textLabel2)
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, genNameEdit)
@@ -6018,12 +5980,12 @@ msgstr ""
 "\n"
 "Varat pievienot vairākus vietturus, ko programmas palaišanas brīdī sistēma "
 "aizstās ar vērtībām:\n"
+"\n"
 "%f — datnes nosaukums\n"
-"%F — datņu saraksts (programmām, kas varētu vienlaicīgi atvērt vairākas "
-"datnes)\n"
+"%F — datņu saraksts (programmām, kas var vienlaikus atvērt vairākas datnes)\n"
 "%u — viens URL\n"
 "%U — saraksts ar URL adresēm\n"
-"%i —  „.desktop“ datnes ikona\n"
+"%i — „.desktop“ datnes ikona\n"
 "%c — „.desktop“ datnes nosaukums\n"
 "%k — „.desktop“ datnes atrašanās vieta"
 
@@ -6031,7 +5993,7 @@ msgstr ""
 #: widgets/kpropertiesdesktopbase.ui:139
 #, kde-format
 msgid "&Arguments:"
-msgstr "&Parametri"
+msgstr "&Parametri:"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, textLabel5)
 #. i18n: ectx: property (whatsThis), widget (KUrlRequester, pathEdit)
@@ -6066,9 +6028,9 @@ msgid ""
 "remove them from the list clicking on the button <b>Remove</b> below.</p></"
 "qt>"
 msgstr ""
-"<qt><p>Šim sarastam vajadzētu parādīt datņu tipus, ko programma spēj "
+"<qt><p>Šim sarakstam vajadzētu parādīt datņu tipus, ko programma spēj "
 "apstrādāt. Šis saraksts ir sakārtots pēc <u>MIME tipiem</u>.</p>\n"
-"<p>MIME („Multipurpose Internet (e)Mail Extension“), ir standarta protokols "
+"<p>MIME („Multipurpose Internet (e)Mail Extension“) ir standarta protokols "
 "datu tipa identificēšanai, balstoties uz datņu nosaukuma paplašinājumiem un "
 "atbilstošajiem <u>MIME tipiem</u>. Piemēram: „bmp“ daļa, kas seko punktam "
 "nosaukumā „puķe.bmp“, norāda, ka šis ir attēla datnes paveids — <u>image/x-"
@@ -6077,7 +6039,7 @@ msgstr ""
 "paplašinājumu un MIME tipu datnes.</p>\n"
 "<p>Ja vēlaties piesaistīt šai programmai kādu MIME tipu, kas nav šajā "
 "sarakstā, nospiediet uz apakšā redzamās pogas <b>Pievienot</b>. Ja sarakstā "
-"ir kādi MIME tipi, ko šī programma nespēj apstrādāt, jūs varat izmantot pogu "
+"ir kādi MIME tipi, ko šī programma nespēj apstrādāt, varat izmantot pogu "
 "<b>Izņemt</b>, lai izņemtu tos no saraksta.</p></qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel7)
@@ -6090,7 +6052,7 @@ msgstr "&Atbalstītie datņu tipi:"
 #: widgets/kpropertiesdesktopbase.ui:227
 #, kde-format
 msgid "Mimetype"
-msgstr "MIME tipi"
+msgstr "MIME tips"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, filetypeList)
 #: widgets/kpropertiesdesktopbase.ui:232
@@ -6144,7 +6106,7 @@ msgstr ""
 #: widgets/kpropertiesdesktopbase.ui:281
 #, kde-format
 msgid "Ad&vanced Options"
-msgstr "&Paplašinātās opcijas"
+msgstr "&Papildu opcijas"
 
 #: widgets/kpropertiesdialog.cpp:145 widgets/kpropertiesdialog.cpp:160
 #: widgets/kpropertiesdialog.cpp:172 widgets/kpropertiesdialog.cpp:190
@@ -6157,15 +6119,15 @@ msgstr "„%1“ īpašības"
 #, kde-format
 msgid "Properties for 1 item"
 msgid_plural "Properties for %1 Selected Items"
-msgstr[0] "Īpašības %1 vienībai"
-msgstr[1] "Īpašības %1 vienībām"
-msgstr[2] "Īpašības %1 vienībām"
+msgstr[0] "Īpašības %1 vienumam"
+msgstr[1] "Īpašības %1 vienumiem"
+msgstr[2] "Īpašības %1 vienumiem"
 
 #: widgets/kpropertiesdialog.cpp:350
 #, kde-format
 msgctxt "@title:tab"
 msgid "Share"
-msgstr "Dalīties"
+msgstr "Koplietošana"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:114
 #, kde-kuit-format
@@ -6178,8 +6140,7 @@ msgstr ""
 "filename>."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:167
-#, fuzzy, kde-format
-#| msgid "%1 (%2)"
+#, kde-format
 msgctxt ""
 "@label the size of a file or folder, first rounded and then to the byte"
 msgid "%1 (%2)"
@@ -6190,15 +6151,15 @@ msgstr "%1 (%2)"
 msgctxt "@item the exact size of a file or folder"
 msgid "%1 byte"
 msgid_plural "%1 bytes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 baits"
+msgstr[1] "%1 baiti"
+msgstr[2] "%1 baitu"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:271
 #, kde-format
 msgctxt "@title:tab File properties"
 msgid "&General"
-msgstr "&Pamata"
+msgstr "&Vispārīgi"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:405
 #, kde-format
@@ -6216,7 +6177,7 @@ msgstr "Pārlūkot ar „%1“"
 #: widgets/kpropertiesdialogbuiltin_p.cpp:770
 #, kde-format
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:502
 #, kde-format
@@ -6243,16 +6204,13 @@ msgid "Unknown size"
 msgstr "Nezināms izmērs"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:747
-#, fuzzy, kde-format
-#| msgid ""
-#| "Calculating... %1 (%2)\n"
-#| "%3, %4"
+#, kde-format
 msgid ""
 "Calculating... %1\n"
 "%2, %3"
 msgstr ""
-"Aprēķina... %1 (%2)\n"
-"%3, %4"
+"Aprēķina... %1\n"
+"%2, %3"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:749
 #: widgets/kpropertiesdialogbuiltin_p.cpp:764
@@ -6313,7 +6271,7 @@ msgstr "Mainīt…"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the default application for opening files of type “%1”."
-msgstr "Mainīt noklusējuma programmu „%1“ datņu atvēšanai"
+msgstr "Mainīt noklusējuma programmu „%1“ datņu atvēršanai."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1130
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1131
@@ -6335,7 +6293,7 @@ msgstr "Drīkst tikai apskatīt saturu"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1131
 msgid "Can View & Modify Content"
-msgstr "Drīkst aplūkot un mainīt saturu"
+msgstr "Drīkst apskatīt un mainīt saturu"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1133
 msgid "Can Only View/Read Content"
@@ -6343,7 +6301,7 @@ msgstr "Drīkst tikai apskatīt/lasīt saturu"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1133
 msgid "Can View/Read & Modify/Write"
-msgstr "Drīkst aplūkot/lasīt un mainīt/rakstīt"
+msgstr "Drīkst apskatīt/lasīt un mainīt/rakstīt"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1232
 #, kde-format
@@ -6360,9 +6318,9 @@ msgstr "Piekļuves atļaujas"
 #, kde-format
 msgid "This file is a link and does not have permissions."
 msgid_plural "All files are links and do not have permissions."
-msgstr[0] "Datne(-es) ir saite un tai nav atļauju."
-msgstr[1] "Visas datnes ir saites un tām nav atļauju."
-msgstr[2] "Visas datnes ir saites un tām nav atļauju."
+msgstr[0] "Šī datne ir saite, un tai nav atļauju."
+msgstr[1] "Visas datnes ir saites, un tām nav atļauju."
+msgstr[2] "Visas datnes ir saites, un tām nav atļauju."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1255
 #, kde-format
@@ -6399,7 +6357,9 @@ msgstr "Ci&ti:"
 msgid ""
 "Specifies the actions that all users, who are neither owner nor in the "
 "group, are allowed to do."
-msgstr "Norāda darbības, ko var veikt tie, kas nav ne īpašnieks, ne grupā."
+msgstr ""
+"Norāda darbības, ko drīkst veikt visi lietotāji, kas nav ne īpašnieks, ne "
+"grupas dalībnieki."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1279
 #, kde-format
@@ -6444,12 +6404,12 @@ msgstr ""
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1290
 #, kde-format
 msgid "A&dvanced Permissions"
-msgstr "&Paplašinātas atļaujas"
+msgstr "&Papildu atļaujas"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1298
 #, kde-format
 msgid "Ownership"
-msgstr "Īpašnieks"
+msgstr "Īpašumtiesības"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1306
 #, kde-format
@@ -6464,12 +6424,12 @@ msgstr "Grupa:"
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1378
 #, kde-format
 msgid "Apply changes to all subfolders and their contents"
-msgstr "Pielieto izmaiņas visām apakšmapēm un to saturam"
+msgstr "Lietot izmaiņas visām apakšmapēm un to saturam"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1421
 #, kde-format
 msgid "Advanced Permissions"
-msgstr "Paplašinātas atļaujas"
+msgstr "Papildu atļaujas"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1441
 #, kde-format
@@ -6483,7 +6443,7 @@ msgid ""
 "Entries"
 msgstr ""
 "Rādīt\n"
-"saturu"
+"ierakstus"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1449
 #, kde-format
@@ -6506,8 +6466,8 @@ msgid ""
 "Write\n"
 "Entries"
 msgstr ""
-"Mainīt\n"
-"saturu"
+"Rakstīt\n"
+"ierakstus"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1460
 #, kde-format
@@ -6515,8 +6475,8 @@ msgid ""
 "This flag allows adding, renaming and deleting of files. Note that deleting "
 "and renaming can be limited using the Sticky flag."
 msgstr ""
-"Šī pazīme ļauj pievienot, pārdēvēt un dzēst datnes. Atcerieties, ka dzēšanu "
-"un pārdēvēšanu var ierobežot ar „Lipīgs“ karodziņu."
+"Šis parametrs ļauj pievienot, pārdēvēt un dzēst datnes. Ņemiet vērā, ka "
+"dzēšanu un pārdēvēšanu var ierobežot ar parametru „Lipīgs“."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1463
 #, kde-format
@@ -6537,7 +6497,7 @@ msgstr "Ieiet"
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1471
 #, kde-format
 msgid "Enable this flag to allow entering the folder."
-msgstr "Šis parametrs ļauj ieiet mapē."
+msgstr "Ieslēdziet šo parametru, lai atļautu ieiet mapē."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1473
 #, kde-format
@@ -6547,7 +6507,7 @@ msgstr "Izpildīt"
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1474
 #, kde-format
 msgid "Enable this flag to allow executing the file as a program."
-msgstr "Šis parametrs ļauj izpildīt (darbināt) datni kā programmu."
+msgstr "Ieslēdziet šo parametru, lai atļautu izpildīt datni kā programmu."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1482
 #, kde-format
@@ -6560,7 +6520,7 @@ msgid ""
 "Special flag. Valid for the whole folder, the exact meaning of the flag can "
 "be seen in the right hand column."
 msgstr ""
-"Speciālais parametrs. Pielietojams visai mapei, precīza nozīme ir aprakstīta "
+"Speciālais parametrs. Attiecas uz visu mapi, precīza nozīme ir aprakstīta "
 "kolonnā pa labi."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1491
@@ -6586,8 +6546,8 @@ msgid ""
 "If this flag is set, the owner of this folder will be the owner of all new "
 "files."
 msgstr ""
-"Ja ir uzstādīts šis parametrs, tad šīs mapes īpašnieks būs arī visu jauno "
-"datņu īpašnieks tajā."
+"Ja ir iestatīts šis parametrs, šīs mapes īpašnieks būs visu tajā izveidoto "
+"jauno datņu īpašnieks."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1515
 #, kde-format
@@ -6603,8 +6563,8 @@ msgstr ""
 msgid ""
 "If this flag is set, the group of this folder will be set for all new files."
 msgstr ""
-"Ja ir uzstādīts šis parametrs, tad šīs mapes īpašnieku grupa būs arī visu "
-"jauno datņu īpašnieku grupa tajā."
+"Ja ir iestatīts šis parametrs, šīs mapes grupa tiks iestatīta visām jaunajām "
+"datnēm."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1526
 #, kde-format
@@ -6663,22 +6623,22 @@ msgstr "Mainīgas (bez izmaiņām)"
 #, kde-format
 msgid "This file uses advanced permissions"
 msgid_plural "These files use advanced permissions."
-msgstr[0] "Šī datne(-es) izmanto paplašinātas atļaujas"
-msgstr[1] "Šīs datnes izmanto paplašinātas atļaujas"
-msgstr[2] "Šīs datnes izmanto paplašinātas atļaujas"
+msgstr[0] "Šī datne izmanto papildu atļaujas."
+msgstr[1] "Šīs datnes izmanto papildu atļaujas."
+msgstr[2] "Šīs datnes izmanto papildu atļaujas."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1886
 #, kde-format
 msgid "This folder uses advanced permissions."
 msgid_plural "These folders use advanced permissions."
-msgstr[0] "Šī mape(-es) izmanto paplašinātas tiesības."
-msgstr[1] "Šīs mapes izmanto paplašinātas tiesības."
-msgstr[2] "Šīs mapes izmanto paplašinātas tiesības."
+msgstr[0] "Šī mape izmanto papildu atļaujas."
+msgstr[1] "Šīs mapes izmanto papildu atļaujas."
+msgstr[2] "Šīs mapes izmanto papildu atļaujas."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1900
 #, kde-format
 msgid "These files use advanced permissions."
-msgstr "Šīm datnēm ir paplašinātas atļaujas."
+msgstr "Šīs datnes izmanto papildu atļaujas."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2149
 #, kde-format
@@ -6687,30 +6647,24 @@ msgid "C&hecksums"
 msgstr "&Kontrolsummas"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2314
-#, fuzzy, kde-format
-#| msgctxt "@info:progress computation in the background"
-#| msgid "Verifying checksum…"
+#, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum… (%1%)"
-msgstr "Pārbauda kontrolsummu…"
+msgstr "Pārbauda kontrolsummu… (%1 %)"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2422
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2644
-#, fuzzy, kde-format
-#| msgctxt "@info:progress"
-#| msgid "Calculating…"
+#, kde-format
 msgctxt "@info:progress Calculating hash for multiple files"
 msgid "Calculating… (%1/%2)"
-msgstr "Aprēķina…"
+msgstr "Aprēķina… (%1/%2)"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2439
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2646
-#, fuzzy, kde-format
-#| msgctxt "@info:progress"
-#| msgid "Calculating…"
+#, kde-format
 msgctxt "@info:progress Calculating hash"
 msgid "Calculating… (%1%)"
-msgstr "Aprēķina…"
+msgstr "Aprēķina… (%1 %)"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2509
 #, kde-format
@@ -6815,7 +6769,7 @@ msgstr "Atbalstītas ir tikai izpilddatnes lokālajā datņu sistēmā."
 #: widgets/kpropertiesdialogbuiltin_p.cpp:3202
 #, kde-format
 msgid "Advanced Options for %1"
-msgstr "Paplašinātas „%1“ opcijas"
+msgstr "„%1“ papildu opcijas"
 
 #: widgets/ksslinfodialog.cpp:38
 #, kde-format
@@ -6917,7 +6871,7 @@ msgstr "Konfigurēt tīmekļa saīsnes…"
 #: widgets/kurlrequester.cpp:367
 #, kde-format
 msgid "Open file dialog"
-msgstr "Datnes atvēršanas logs"
+msgstr "Datnes atvēršanas dialoglodziņš"
 
 #: widgets/paste.cpp:70
 #, kde-format
@@ -6926,12 +6880,10 @@ msgid "pasted file"
 msgstr "ielīmēta datne"
 
 #: widgets/paste.cpp:80 widgets/paste.cpp:114
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Paste Clipboard Contents…"
+#, kde-format
 msgctxt "@title:dialog"
 msgid "Paste Clipboard Content"
-msgstr "Ielīmēt starpliktuves saturu…"
+msgstr "Ielīmēt starpliktuves saturu"
 
 #: widgets/paste.cpp:134
 #, kde-format
@@ -6976,8 +6928,7 @@ msgid "Paste"
 msgstr "Ielīmēt"
 
 #: widgets/pastedialog.cpp:58
-#, fuzzy, kde-format
-#| msgid "Data format:"
+#, kde-format
 msgctxt "@label"
 msgid "Data format:"
 msgstr "Datu formāts:"
@@ -6991,7 +6942,7 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "@info Error when copy paste from Ark failed"
 msgid "Cannot paste, Ark does not appear to be running."
-msgstr ""
+msgstr "Nevar ielīmēt, šķiet, ka „Ark“ nedarbojas."
 
 #: widgets/pastejob.cpp:169
 #, kde-format
@@ -7016,36 +6967,28 @@ msgstr "Izmērs: %1"
 #: widgets/renamedialog.cpp:279
 #, kde-format
 msgid "Appl&y to All"
-msgstr "Pielietot &visam"
+msgstr "Lietot &visiem"
 
 #: widgets/renamedialog.cpp:280
-#, fuzzy, kde-format
-#| msgid ""
-#| "When this is checked the button pressed will be applied to all subsequent "
-#| "folder conflicts for the remainder of the current job.\n"
-#| "Unless you press Skip you will still be prompted in case of a conflict "
-#| "with an existing file in the directory."
+#, kde-format
 msgid ""
 "When this is checked, the button pressed will be applied to all subsequent "
 "folder conflicts for the remainder of the current job.\n"
 "Unless you press Skip you will still be prompted in case of a conflict with "
 "an existing file in the directory."
 msgstr ""
-"Atzīmējot šo opciju, nospiesto pogu pielietos visiem turpmākajiem mapju "
+"Ja tas ir atzīmēts, nospiestā poga tiks lietota visiem turpmākajiem mapju "
 "konfliktiem līdz pašreizējā darba beigām.\n"
-"Ja vien nespiedīsit „Izlaist“, jums tik un tā lūgs apstiprinājumu, ja "
-"pastāvošā datnē vai mapē būs konflikts."
+"Ja vien nenospiedīsit „Izlaist“, jums tik un tā tiks vaicāts, ja būs "
+"konflikts ar mapē jau esošu datni."
 
 #: widgets/renamedialog.cpp:284
-#, fuzzy, kde-format
-#| msgid ""
-#| "When this is checked the button pressed will be applied to all subsequent "
-#| "conflicts for the remainder of the current job."
+#, kde-format
 msgid ""
 "When this is checked, the button pressed will be applied to all subsequent "
 "conflicts for the remainder of the current job."
 msgstr ""
-"Kad šis ir atzīmēts, nospiesto pogu pielietos visiem turpmākajiem "
+"Ja tas ir atzīmēts, nospiestā poga tiks lietota visiem turpmākajiem "
 "konfliktiem līdz pašreizējā darba beigām."
 
 #: widgets/renamedialog.cpp:290
@@ -7088,14 +7031,14 @@ msgid ""
 "You will be prompted again in case of a conflict with an existing file in "
 "the directory."
 msgstr ""
-"Datnes un mapes iekopēs šajā mapē.\n"
-"Jums vaicās, ja būs konflikts ar kādu mapē jau esošu datni."
+"Datnes un mapes tiks iekopētas esošajā mapē līdzās tās esošajam saturam.\n"
+"Jums tiks vaicāts vēlreiz, ja būs konflikts ar mapē jau esošu datni."
 
 #: widgets/renamedialog.cpp:319
 #, kde-format
 msgctxt "Overwrite files into an existing folder when files are older"
 msgid "&Overwrite older files"
-msgstr "&Vai pārrakstīt vecākas datnes?"
+msgstr "&Pārrakstīt vecākas datnes"
 
 #: widgets/renamedialog.cpp:323
 #, kde-format
@@ -7103,8 +7046,8 @@ msgid ""
 "Destination files which have older modification times will be overwritten by "
 "the source, skipped otherwise."
 msgstr ""
-"Mērķa datnes, kuru izmaiņu laiks ir vecāks, pārrakstīs ar jaunāku datni, bet "
-"citos gadījumos izlaidīs."
+"Galamērķa datnes ar vecāku izmaiņu laiku tiks pārrakstītas ar avota datnēm, "
+"pārējās tiks izlaistas."
 
 #: widgets/renamedialog.cpp:335
 #, kde-format
@@ -7128,7 +7071,7 @@ msgstr "T&urpināt"
 #: widgets/renamedialog.cpp:418
 #, kde-format
 msgid "Would you like to overwrite the destination?"
-msgstr "Vai vēlaties pārrakstīt mērķa mapi?"
+msgstr "Vai vēlaties pārrakstīt galamērķi?"
 
 #: widgets/renamedialog.cpp:420
 #, kde-format
@@ -7138,22 +7081,22 @@ msgstr "Vai vēlaties apvienot „%1“ saturu ar „%2“?"
 #: widgets/renamedialog.cpp:463
 #, kde-format
 msgid "The source is <b>more recent</b>."
-msgstr "Mērķis ir <b>jaunāks</b>."
+msgstr "Avots ir <b>jaunāks</b>."
 
 #: widgets/renamedialog.cpp:465
 #, kde-format
 msgid "The source is <b>older</b>."
-msgstr "Mērķis ir <b>vecāks</b>."
+msgstr "Avots ir <b>vecāks</b>."
 
 #: widgets/renamedialog.cpp:474
 #, kde-format
 msgid "The source is <b>smaller by %1</b>."
-msgstr "Mērķis ir <b>mazāks par %1</b>."
+msgstr "Avots ir <b>mazāks par %1</b>."
 
 #: widgets/renamedialog.cpp:477
 #, kde-format
 msgid "The source is <b>bigger by %1</b>."
-msgstr "Mērķis ir <b>lielāks par %1</b>."
+msgstr "Avots ir <b>lielāks par %1</b>."
 
 #: widgets/renamedialog.cpp:491
 #, kde-format
@@ -7180,11 +7123,10 @@ msgstr ""
 "vidus un beigu fragmenti ir vienādi."
 
 #: widgets/renamedialog.cpp:520
-#, fuzzy, kde-format
-#| msgid "Copy Files"
+#, kde-format
 msgctxt "@action:button"
 msgid "Compare Files"
-msgstr "Kopēt datnes"
+msgstr "Salīdzināt datnes"
 
 #: widgets/renamedialog.cpp:533
 #, kde-format
@@ -7194,12 +7136,12 @@ msgstr "Jau pastāv vecāks vienums ar nosaukumu „%1“."
 #: widgets/renamedialog.cpp:535
 #, kde-format
 msgid "A similar file named '%1' already exists."
-msgstr "Jau pastāv līdzīga datne ar nosaukumus „%1“."
+msgstr "Jau pastāv līdzīga datne ar nosaukumu „%1“."
 
 #: widgets/renamedialog.cpp:537
 #, kde-format
 msgid "A more recent item named '%1' already exists."
-msgstr "Jau pastāv jaunāka datne ar nosaukumu „%1“."
+msgstr "Jau pastāv jaunāks vienums ar nosaukumu „%1“."
 
 #: widgets/renamedialog.cpp:550
 #, kde-format
@@ -7222,28 +7164,28 @@ msgstr "Datne ar nosaukumu <filename>%1</filename> jau pastāv."
 #, kde-kuit-format
 msgctxt "@info %1 is an invalid filename"
 msgid "<filename>%1</filename> is not a valid file name."
-msgstr "<filename>%1</filename> nav derīgs datnes nosaukums"
+msgstr "<filename>%1</filename> nav derīgs datnes nosaukums."
 
 #: widgets/renamefiledialog.cpp:235
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this folder's name will hide it from view."
-msgstr ""
+msgstr "Pievienojot punktu šīs mapes nosaukuma sākumā, tā tiks paslēpta."
 
 #: widgets/renamefiledialog.cpp:236
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this file's name will hide it from view."
-msgstr ""
+msgstr "Pievienojot punktu šīs datnes nosaukuma sākumā, tā tiks paslēpta."
 
 #: widgets/renamefiledialog.cpp:244
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The file's type may change, which could prevent it from opening correctly."
-msgstr ""
+msgstr "Datnes tips var mainīties, un tas var traucēt datni pareizi atvērt."
 
 #: widgets/renamefiledialog.cpp:265
 #, kde-format
@@ -7252,7 +7194,7 @@ msgid "Rename the %1 selected item to:"
 msgid_plural "Rename the %1 selected items to:"
 msgstr[0] "Pārdēvēt atlasīto %1 vienumu par:"
 msgstr[1] "Pārdēvēt atlasītos %1 vienumus par:"
-msgstr[2] "Pārdēvēt atlasīto %1 vienumu par:"
+msgstr[2] "Pārdēvēt atlasītos %1 vienumus par:"
 
 #: widgets/renamefiledialog.cpp:268
 #, kde-format
@@ -7261,25 +7203,19 @@ msgid "# will be replaced by ascending numbers starting with:"
 msgstr "# aizstās ar skaitli augošā secībā, sākot ar:"
 
 #: widgets/renamefiledialog.cpp:283
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox as in insert text before filename"
-#| msgid "Before filename"
+#, kde-format
 msgctxt "@item:inlistbox the new name is the whole file name"
 msgid "Replace filename"
-msgstr "Pirms datnes nosaukuma"
+msgstr "Aizstāt datnes nosaukumu"
 
 #: widgets/renamefiledialog.cpp:284
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox as in insert text before filename"
-#| msgid "Before filename"
+#, kde-format
 msgctxt "@item:inlistbox as in insert the new name before the filename"
 msgid "Before filename"
 msgstr "Pirms datnes nosaukuma"
 
 #: widgets/renamefiledialog.cpp:285
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox as in insert text after filename"
-#| msgid "After filename"
+#, kde-format
 msgctxt "@item:inlistbox as in insert the new name after the filename"
 msgid "After filename"
 msgstr "Pēc datnes nosaukuma"
@@ -7290,7 +7226,7 @@ msgctxt ""
 "Template putting the number before the old file name, # is replaced by a "
 "number later"
 msgid "#_"
-msgstr ""
+msgstr "#_"
 
 #: widgets/renamefiledialog.cpp:340
 #, kde-format
@@ -7298,7 +7234,7 @@ msgctxt ""
 "Template putting the number after the old file name, # is replaced by a "
 "number later"
 msgid "_#"
-msgstr ""
+msgstr "_#"
 
 #: widgets/renamefiledialog.cpp:342
 #, kde-format
@@ -7315,23 +7251,23 @@ msgid ""
 "Invalid filename: The new name should contain one sequence of #, unless all "
 "the files have different file extensions."
 msgstr ""
-"Nederīgs datnes nosaukums: jaunajam nosaukumam jāsatur viena # secības, "
-"izņemot gadījumu, ja katrai datnes ir savas paplašinājums."
+"Nederīgs datnes nosaukums: jaunajā nosaukumā jābūt vienai # virknei, ja vien "
+"visām datnēm nav atšķirīgi paplašinājumi."
 
 #: widgets/renamefiledialog.cpp:447
 #, kde-format
 msgctxt "@label:textbox by: [Replacing: xx] [With: yy]"
 msgid "Rename the %1 selected item by:"
 msgid_plural "Rename the %1 selected items by:"
-msgstr[0] "Pārdēvēt atlasīto %1 vienumu par:"
-msgstr[1] "Pārdēvēt atlasītos %1 vienumus par:"
-msgstr[2] "Pārdēvēt atlasītos %1 vienumus par:"
+msgstr[0] "Pārdēvēt atlasīto %1 vienumu, izmantojot:"
+msgstr[1] "Pārdēvēt atlasītos %1 vienumus, izmantojot:"
+msgstr[2] "Pārdēvēt atlasītos %1 vienumus, izmantojot:"
 
 #: widgets/renamefiledialog.cpp:451
 #, kde-format
 msgctxt "@info replace as in replacing [value] with [value]"
 msgid "Replacing:"
-msgstr "Aizvieto:"
+msgstr "Aizstāj:"
 
 #: widgets/renamefiledialog.cpp:453
 #, kde-format
@@ -7349,7 +7285,7 @@ msgstr "Ar:"
 #, kde-format
 msgctxt "@info placeholder text"
 msgid "Replacement"
-msgstr "Aizvietojums"
+msgstr "Aizstājums"
 
 #: widgets/renamefiledialog.cpp:506
 #, kde-format
@@ -7364,8 +7300,8 @@ msgid ""
 "Replacing “%1” with an empty replacement would cause <filename>%2</filename> "
 "to have an empty file name."
 msgstr ""
-"„%1“ aizvietošana ar tukšumu liktu <filename>%2</filename> saturēt tukšu "
-"datnes nosaukumu."
+"„%1“ aizstāšana ar tukšu aizstājumu radītu tukšu datnes nosaukumu <filename>"
+"%2</filename>."
 
 #: widgets/renamefiledialog.cpp:541
 #, kde-format
@@ -7434,7 +7370,7 @@ msgstr "Uzskaitīt"
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Replace text"
-msgstr "Aizvietot tekstu"
+msgstr "Aizstāt tekstu"
 
 #: widgets/renamefiledialog.cpp:688
 #, kde-format
@@ -7452,15 +7388,13 @@ msgstr "Priekšskatījums:"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename> cannot be renamed to an empty file name."
-msgstr "<filename>%1</filename> nevar pārdēvēt par neko."
+msgstr "<filename>%1</filename> nevar pārdēvēt par tukšu datnes nosaukumu."
 
 #: widgets/renamefilewarningdialog.cpp:58
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Rename Item"
+#, kde-format
 msgctxt "@action:button"
 msgid "Rename and Hide"
-msgstr "Pārdēvēt vienumu"
+msgstr "Pārdēvēt un paslēpt"
 
 #: widgets/renamefilewarningdialog.cpp:60
 #, kde-format
@@ -7469,6 +7403,8 @@ msgid ""
 "Adding a dot to the beginning of this folder's name will hide it from view.\n"
 "Do you still want to rename it?"
 msgstr ""
+"Pievienojot punktu šīs mapes nosaukuma sākumā, tā tiks paslēpta.\n"
+"Vai tomēr vēlaties to pārdēvēt?"
 
 #: widgets/renamefilewarningdialog.cpp:61
 #, kde-format
@@ -7477,19 +7413,20 @@ msgid ""
 "Adding a dot to the beginning of this file's name will hide it from view.\n"
 "Do you still want to rename it?"
 msgstr ""
+"Pievienojot punktu šīs datnes nosaukuma sākumā, tā tiks paslēpta.\n"
+"Vai tomēr vēlaties to pārdēvēt?"
 
 #: widgets/renamefilewarningdialog.cpp:62
-#, fuzzy, kde-format
-#| msgid "Home Folder"
+#, kde-format
 msgctxt "@title:window"
 msgid "Hide this Folder?"
-msgstr "Mājas mape"
+msgstr "Vai paslēpt šo mapi?"
 
 #: widgets/renamefilewarningdialog.cpp:62
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide this File?"
-msgstr ""
+msgstr "Vai paslēpt šo datni?"
 
 #: widgets/renamefilewarningdialog.cpp:68
 #: widgets/renamefilewarningdialog.cpp:118
@@ -7500,8 +7437,7 @@ msgid "Do not ask again"
 msgstr "Vairs nejautāt"
 
 #: widgets/renamefilewarningdialog.cpp:99
-#, fuzzy, kde-format
-#| msgid "Rename"
+#, kde-format
 msgctxt "@action:button"
 msgid "Rename"
 msgstr "Pārdēvēt"
@@ -7515,6 +7451,9 @@ msgid ""
 "it.\n"
 "Do you still want to rename it?"
 msgstr ""
+"Tādējādi datnes tips kļūs nezināms.\n"
+"Datnes saturs nemainīsies, bet lietotnes to vairs var neatpazīt.\n"
+"Vai tomēr vēlaties to pārdēvēt?"
 
 #: widgets/renamefilewarningdialog.cpp:108
 #, kde-format
@@ -7525,13 +7464,15 @@ msgid ""
 "it.\n"
 "Do you still want to rename it?"
 msgstr ""
+"Tādējādi datnes tips mainīsies no „%1“ uz „%2“.\n"
+"Datnes saturs nemainīsies, bet lietotnes to vairs var neatpazīt.\n"
+"Vai tomēr vēlaties to pārdēvēt?"
 
 #: widgets/renamefilewarningdialog.cpp:115
-#, fuzzy, kde-format
-#| msgid "Change File Owner"
+#, kde-format
 msgctxt "@title:window"
 msgid "Change File Type"
-msgstr "Mainīt datnes īpašnieku"
+msgstr "Mainīt datnes tipu"
 
 #: widgets/skipdialog.cpp:28
 #, kde-format
@@ -7541,7 +7482,7 @@ msgstr "Informācija"
 #: widgets/skipdialog.cpp:47
 #, kde-format
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #: widgets/skipdialog.cpp:53
 #, kde-format
@@ -7551,7 +7492,7 @@ msgstr "Mēģināt vēlreiz"
 #: widgets/skipdialog.cpp:60
 #, kde-format
 msgid "Replace All"
-msgstr "Aizvietot visu"
+msgstr "Aizstāt visu"
 
 #: widgets/skipdialog.cpp:67
 #, kde-format
@@ -7592,7 +7533,7 @@ msgstr "Šifrēšana:"
 #: widgets/sslinfo.ui:94
 #, kde-format
 msgid "Details:"
-msgstr "Informācija:"
+msgstr "Sīkāka informācija:"
 
 #. i18n: ectx: property (text), widget (QLabel, sslVersionTag)
 #: widgets/sslinfo.ui:114
@@ -7642,8 +7583,8 @@ msgid ""
 "The remote host did not send any SSL certificates.\n"
 "Aborting because the identity of the host cannot be established."
 msgstr ""
-"Attālais dators nenosūtīja SSL sertifikātu.\n"
-"Darbības pārtrauc, jo nevar noteikt datora identitāti."
+"Attālais resursdators nenosūtīja nevienu SSL sertifikātu.\n"
+"Darbība tiek pārtraukta, jo nevar noteikt resursdatora identitāti."
 
 #: widgets/sslui.cpp:50 widgets/widgetsaskuseractionhandler.cpp:519
 #, kde-format
@@ -7651,7 +7592,7 @@ msgid ""
 "The server failed the authenticity check (%1).\n"
 "\n"
 msgstr ""
-"Serveris neizgāja autentiskuma testu (%1).\n"
+"Serveris neizturēja autentiskuma pārbaudi (%1).\n"
 "\n"
 
 #: widgets/widgetsaskuseractionhandler.cpp:236
@@ -7708,46 +7649,32 @@ msgid_plural ""
 "instead?<nl/><nl/><emphasis strong='true'>This action cannot be undone.</"
 "emphasis>"
 msgstr[0] ""
-"Atkritne ir pārāk tukša šīs %1 datnes pārvietošanai. Vai datni dzēst "
-"neatgriezeniski?<nl/><emphasis strong='true'>Šo darbību atsaukt vairs "
-"nevarēs.</emphasis>"
+"Atkritne ir pārāk pilna, lai tajā pārvietotu šo %1 datni. Vai tā vietā to "
+"dzēst neatgriezeniski?<nl/><emphasis strong='true'>Šo darbību nevarēs "
+"atsaukt.</emphasis>"
 msgstr[1] ""
-"Atkritne ir pārāk tukša šo %1 datņu pārvietošanai. Vai datnes dzēst "
-"neatgriezeniski?<nl/><emphasis strong='true'>Šo darbību atsaukt vairs "
-"nevarēs.</emphasis>"
+"Atkritne ir pārāk pilna, lai tajā pārvietotu šīs %1 datnes. Vai tā vietā tās "
+"dzēst neatgriezeniski?<nl/><nl/><emphasis strong='true'>Šo darbību nevarēs "
+"atsaukt.</emphasis>"
 msgstr[2] ""
-"Atkritne ir pārāk tukša šo %1 datņu pārvietošanai. Vai datnes dzēst "
-"neatgriezeniski?<nl/><emphasis strong='true'>Šo darbību atsaukt vairs "
-"nevarēs.</emphasis>"
+"Atkritne ir pārāk pilna, lai tajā pārvietotu šīs %1 datnes. Vai tā vietā tās "
+"dzēst neatgriezeniski?<nl/><nl/><emphasis strong='true'>Šo darbību nevarēs "
+"atsaukt.</emphasis>"
 
 #: widgets/widgetsaskuseractionhandler.cpp:277
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "The trash is too full to accept this file. Permanently delete it instead?"
-#| "<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis strong='true'>This "
-#| "action cannot be undone.</emphasis>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "The trash is not available for this item’s location. Permanently delete it "
 "instead?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis "
 "strong='true'>This action cannot be undone.</emphasis>"
 msgstr ""
-"Atkritne ir pārāk pilna, lai tajā pārvietotu šo datni. Vai datni dzēst "
+"Šī vienuma atrašanās vietai atkritne nav pieejama. Vai tā vietā to dzēst "
 "neatgriezeniski?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis "
-"strong='true'>Šo darbību atsaukt nebūs iespējams.</emphasis>"
+"strong='true'>Šo darbību nevarēs atsaukt.</emphasis>"
 
 #: widgets/widgetsaskuseractionhandler.cpp:284
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "The trash is too full to accept this %1 file. Permanently delete it "
-#| "instead?<nl/><emphasis strong='true'>This action cannot be undone.</"
-#| "emphasis>"
-#| msgid_plural ""
-#| "The trash is too full to accept these %1 files. Permanently delete them "
-#| "instead?<nl/><nl/><emphasis strong='true'>This action cannot be undone.</"
-#| "emphasis>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "The trash is not available for the location of this %1 item. Permanently "
@@ -7758,17 +7685,17 @@ msgid_plural ""
 "delete them instead?<nl/><nl/><emphasis strong='true'>This action cannot be "
 "undone.</emphasis>"
 msgstr[0] ""
-"Atkritne ir pārāk tukša šīs %1 datnes pārvietošanai. Vai datni dzēst "
-"neatgriezeniski?<nl/><emphasis strong='true'>Šo darbību atsaukt vairs "
-"nevarēs.</emphasis>"
+"Šī %1 vienuma atrašanās vietai atkritne nav pieejama. Vai tā vietā to dzēst "
+"neatgriezeniski?<nl/><emphasis strong='true'>Šo darbību nevarēs atsaukt.</"
+"emphasis>"
 msgstr[1] ""
-"Atkritne ir pārāk tukša šo %1 datņu pārvietošanai. Vai datnes dzēst "
-"neatgriezeniski?<nl/><emphasis strong='true'>Šo darbību atsaukt vairs "
-"nevarēs.</emphasis>"
+"Šo %1 vienumu atrašanās vietai atkritne nav pieejama. Vai tā vietā tos dzēst "
+"neatgriezeniski?<nl/><nl/><emphasis strong='true'>Šo darbību nevarēs atsaukt."
+"</emphasis>"
 msgstr[2] ""
-"Atkritne ir pārāk tukša šo %1 datņu pārvietošanai. Vai datnes dzēst "
-"neatgriezeniski?<nl/><emphasis strong='true'>Šo darbību atsaukt vairs "
-"nevarēs.</emphasis>"
+"Šo %1 vienumu atrašanās vietai atkritne nav pieejama. Vai tā vietā tos dzēst "
+"neatgriezeniski?<nl/><nl/><emphasis strong='true'>Šo darbību nevarēs atsaukt."
+"</emphasis>"
 
 #: widgets/widgetsaskuseractionhandler.cpp:312
 #, kde-kuit-format
@@ -7811,7 +7738,7 @@ msgstr "Brīdinājums"
 #, kde-format
 msgctxt "program name follows in a line edit below"
 msgid "This will start the program:"
-msgstr "Šis palaidīs programmu:"
+msgstr "Tiks palaista programma:"
 
 #: widgets/widgetsuntrustedprogramhandler.cpp:136
 #, kde-format
