@@ -26,6 +26,7 @@ Name[ja]=Flathub
 Name[ka]=Flathub
 Name[ko]=Flathub
 Name[lt]=Flathub
+Name[lv]=Flathub
 Name[nan_TW]=Flathub
 Name[nan_TW@latin]=Flathub
 Name[nl]=Flathub
@@ -73,6 +74,7 @@ Query[it]=https://flathub.org/apps/search?q=\\{@}
 Query[ka]=https://flathub.org/apps/search?q=\\{@}
 Query[ko]=https://flathub.org/apps/search?q=\\{@}
 Query[lt]=https://flathub.org/apps/search?q=\\{@}
+Query[lv]=https://flathub.org/apps/search?q=\{@}
 Query[nan_TW]=https://flathub.org/apps/search?q=\\{@}
 Query[nan_TW@latin]=https://flathub.org/apps/search?q=\\{@}
 Query[nl]=https://flathub.org/apps/search?q=\\{@}
