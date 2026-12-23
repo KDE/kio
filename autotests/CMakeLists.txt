@@ -80,6 +80,11 @@ if (NOT WIN32)
   if(ACL_FOUND)
     target_link_libraries(jobtest ${ACL_LIBS}) # copyFilePreservesAcl()
   endif()
+
+  # this should be done by cmake, see bug 371721
+  if(CMAKE_CXX_COMPILER_ID STREQUAL "Clang" OR CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
+    set_property(TARGET jobtest APPEND PROPERTY AUTOMOC_MOC_OPTIONS --include ${CMAKE_BINARY_DIR}/src/core/moc_predefs.h)
+  endif()
 endif()
 
 if (HAVE_QTDBUS)
@@ -327,11 +332,6 @@ ecm_add_test(
 endif()
 
 endif()
-endif()
-
-# this should be done by cmake, see bug 371721
-if(CMAKE_CXX_COMPILER_ID STREQUAL "Clang" OR CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
-    set_property(TARGET jobtest APPEND PROPERTY AUTOMOC_MOC_OPTIONS --include ${CMAKE_BINARY_DIR}/src/core/moc_predefs.h)
 endif()
 
 # Benchmark, compiled, but not run automatically with ctest
