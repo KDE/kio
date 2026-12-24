@@ -18,7 +18,7 @@
 #include <QCollator>
 #include <QDebug>
 #include <QDir>
-#include <QDirIterator>
+#include <QDirListing>
 #include <QFile>
 #include <QMimeDatabase>
 #include <QMutex>
@@ -334,13 +334,13 @@ void DirectoryListThread::run()
     // qDebug() << "Entered DirectoryListThread::run(), m_filter=" << m_filter << ", m_onlyExe=" << m_onlyExe << ", m_onlyDir=" << m_onlyDir << ",
     // m_appendSlashToDir=" << m_appendSlashToDir << ", m_dirList.size()=" << m_dirList.size();
 
-    QDir::Filters iterator_filter = (m_noHidden ? QDir::Filter(0) : QDir::Hidden) | QDir::Readable | QDir::NoDotAndDotDot;
-    if (m_onlyExe) {
-        iterator_filter |= (QDir::Dirs | QDir::Files | QDir::Executable);
-    } else if (m_onlyDir) {
-        iterator_filter |= QDir::Dirs;
-    } else {
-        iterator_filter |= (QDir::Dirs | QDir::Files);
+    using F = QDirListing::IteratorFlag;
+    QDirListing::IteratorFlags flags = F::ExcludeOther | F::ResolveSymlinks;
+    if (!m_noHidden) {
+        flags |= F::IncludeHidden;
+    }
+    if (m_onlyDir && !m_onlyExe) {
+        flags |= F::ExcludeFiles;
     }
 
     QMimeDatabase mimeTypes;
@@ -352,17 +352,19 @@ void DirectoryListThread::run()
 
         // qDebug() << "Scanning directory" << dir;
 
-        QDirIterator current_dir_iterator(dir, iterator_filter);
+        for (const auto &entry : QDirListing(dir, flags)) {
+            if (terminationRequested()) {
+                break;
+            }
 
-        while (current_dir_iterator.hasNext() && !terminationRequested()) {
-            current_dir_iterator.next();
-
-            QFileInfo item_info = current_dir_iterator.fileInfo();
-            QString item_name = item_info.fileName();
-
-            // qDebug() << "Found" << file_name;
-
+            QString item_name = entry.fileName();
             if (!m_filter.isEmpty() && !item_name.startsWith(m_filter)) {
+                continue;
+            }
+
+            // Only for a name that matches, as the permission check costs a stat
+            const QFileInfo item_info = entry.fileInfo();
+            if (!item_info.isReadable() || (m_onlyExe && !item_info.isExecutable())) {
                 continue;
             }
 
