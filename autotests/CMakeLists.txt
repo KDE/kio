@@ -311,8 +311,6 @@ if (NOT WIN32)
   set_tests_properties(kiofilewidgets-dropintonewfolderplugintest PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 endif()
 
-# TODO: fix symbol exports for windows -> 'KSambaShare::KSambaShare': inconsistent dll linkage
-if (NOT WIN32)
 ecm_add_test(
     ksambashareprivatetest.cpp
     ../src/core/kiocoredebug.cpp
@@ -328,7 +326,6 @@ ecm_add_test(
     NAME_PREFIX "kiocore-"
     LINK_LIBRARIES KF6::KIOCore Qt6::Test
 )
-endif()
 
 endif()
 endif()
