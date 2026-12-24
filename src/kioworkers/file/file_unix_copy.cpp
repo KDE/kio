@@ -444,9 +444,7 @@ private:
     // Runs on the helper thread, which owns helperFd.
     static void writeBack([[maybe_unused]] std::shared_ptr<Shared> state, int helperFd)
     {
-        const auto closeFd = qScopeGuard([helperFd] {
-            ::close(helperFd);
-        });
+        const UniqueFd helperFdOwner(helperFd);
 #if HAVE_SYNC_FILE_RANGE
         std::unique_lock lock(state->mutex);
         while (true) {
@@ -756,15 +754,11 @@ CopyReport copyFileAt(int srcDirFd,
     // O_NONBLOCK because opening a named pipe (mkfifo) blocks until another process opens the write
     // end, and a device node can block as well. This command is synchronous, so a blocked open
     // never reaches wasKilled() and the copy could not be cancelled.
-    const int sourceFd = ::openat(srcDirFd, srcName.constData(), O_RDONLY | O_NONBLOCK | O_CLOEXEC);
+    const UniqueFd sourceFdOwner(::openat(srcDirFd, srcName.constData(), O_RDONLY | O_NONBLOCK | O_CLOEXEC));
+    const int sourceFd = sourceFdOwner.get();
     if (sourceFd < 0) {
         return {CopyOutcome::Failed, CopyStage::OpenSource, errno, false};
     }
-    auto cleanupSourceFd = qScopeGuard([sourceFd] {
-        const int e = errno; // close() may clobber errno, and the failure is what the caller reads
-        ::close(sourceFd);
-        errno = e;
-    });
     struct stat st;
     if (::fstat(sourceFd, &st) != 0) {
         return {CopyOutcome::Failed, CopyStage::OpenSource, errno, false};
@@ -801,11 +795,7 @@ CopyReport copyFileAt(int srcDirFd,
         const int err = errno;
         return {err == EEXIST ? CopyOutcome::Conflict : CopyOutcome::Failed, CopyStage::OpenDest, err, false};
     }
-    auto cleanupDestFd = qScopeGuard([destFd] {
-        const int e = errno;
-        ::close(destFd);
-        errno = e;
-    });
+    const UniqueFd destFdOwner(destFd);
 
     const KIO::filesize_t bytesBefore = bytesCopied; // where the running total goes back to
 
@@ -1036,10 +1026,9 @@ struct DestinationWriteback::Private {
 DestinationWriteback::DestinationWriteback(int fd, const QString &folder, std::function<bool()> isKilled)
 {
     WritebackPolicy policy;
-    const int dirFd = ::open(QFile::encodeName(folder).constData(), O_RDONLY | O_DIRECTORY | O_CLOEXEC);
-    if (dirFd >= 0) {
-        policy = writebackPolicyFor(dirFd, folder);
-        ::close(dirFd);
+    const UniqueFd dirFd(::open(QFile::encodeName(folder).constData(), O_RDONLY | O_DIRECTORY | O_CLOEXEC));
+    if (dirFd.isValid()) {
+        policy = writebackPolicyFor(dirFd.get(), folder);
     }
     d = std::make_unique<Private>(fd, policy, folder, std::move(isKilled));
 }
@@ -1079,26 +1068,21 @@ void DestinationWriteback::flushFolder()
     if (!d->fileFlushed) {
         return;
     }
-    const int dirFd = ::open(QFile::encodeName(d->folder).constData(), O_RDONLY | O_DIRECTORY | O_CLOEXEC);
-    if (dirFd < 0 || ::fsync(dirFd) != 0) {
+    const UniqueFd dirFd(::open(QFile::encodeName(d->folder).constData(), O_RDONLY | O_DIRECTORY | O_CLOEXEC));
+    if (!dirFd.isValid() || ::fsync(dirFd.get()) != 0) {
         qCWarning(KIO_FILE) << "Could not flush the folder" << d->folder << ":" << strerror(errno);
-    }
-    if (dirFd >= 0) {
-        ::close(dirFd);
     }
 }
 
 WorkerResult FileProtocol::flushRemovableFolder(const QString &folder)
 {
-    const int fd = ::open(QFile::encodeName(folder).constData(), O_RDONLY | O_DIRECTORY | O_CLOEXEC);
+    const UniqueFd fdOwner(::open(QFile::encodeName(folder).constData(), O_RDONLY | O_DIRECTORY | O_CLOEXEC));
+    const int fd = fdOwner.get();
     if (fd < 0) {
         // The folder that the copy just wrote to cannot be reached, as when the device is unplugged, so
         // the data may not be on it.
         return WorkerResult::fail(KIO::ERR_CANNOT_WRITE, folder);
     }
-    const auto closeFd = qScopeGuard([fd] {
-        ::close(fd);
-    });
     if (!isFolderOnRemovableDevice(fd, folder)) {
         return WorkerResult::pass();
     }
@@ -1114,26 +1098,16 @@ WorkerResult FileProtocol::flushRemovableFolder(const QString &folder)
     return WorkerResult::pass();
 }
 
-HeldDir::~HeldDir()
-{
-    if (m_fd >= 0) {
-        ::close(m_fd);
-    }
-}
-
 HeldDir::HoldResult HeldDir::hold(const QString &dir)
 {
-    if (m_fd >= 0 && dir == m_path) {
+    if (m_fd.isValid() && dir == m_path) {
         return HoldResult::AlreadyHeld;
     }
-    const int fd = ::open(QFile::encodeName(dir).constData(), O_RDONLY | O_DIRECTORY | O_CLOEXEC);
-    if (fd < 0) {
+    UniqueFd fd(::open(QFile::encodeName(dir).constData(), O_RDONLY | O_DIRECTORY | O_CLOEXEC));
+    if (!fd.isValid()) {
         return HoldResult::Failed;
     }
-    if (m_fd >= 0) {
-        ::close(m_fd);
-    }
-    m_fd = fd;
+    m_fd = std::move(fd);
     m_path = dir;
     return HoldResult::Opened;
 }
@@ -1452,13 +1426,11 @@ WorkerResult FileProtocol::copy(const QUrl &_srcUrl, const QUrl &_destUrl, int _
     // the path each time and possibly following a symlink swapped in meanwhile.
     const QByteArray _destDir = QFile::encodeName(destUrl.adjusted(QUrl::RemoveFilename).toLocalFile());
     const QByteArray destName = QFile::encodeName(destUrl.fileName());
-    int dfd = ::open(_destDir.isEmpty() ? "." : _destDir.constData(), O_DIRECTORY | O_CLOEXEC);
+    const UniqueFd dfdOwner(::open(_destDir.isEmpty() ? "." : _destDir.constData(), O_DIRECTORY | O_CLOEXEC));
+    const int dfd = dfdOwner.get();
     if (dfd < 0) {
         return WorkerResult::fail(errno == EACCES ? KIO::ERR_WRITE_ACCESS_DENIED : KIO::ERR_CANNOT_OPEN_FOR_WRITING, dest);
     }
-    const auto closeDfd = qScopeGuard([&dfd] {
-        ::close(dfd);
-    });
 
     // Look at the destination without following a final symlink. The mount it is on is asked for at the
     // same time, so that the filesystem-type probe below costs nothing of its own.
