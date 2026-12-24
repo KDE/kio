@@ -13,6 +13,7 @@
 #include "discspaceutil.h"
 #include "filecopyjob.h"
 #include "kio_trash.h"
+#include "trashsizecache.h"
 
 #include <kprotocolinfo.h>
 
@@ -38,6 +39,7 @@
 #include <QScopedPointer>
 #include <QSignalSpy>
 #include <QStandardPaths>
+#include <QTemporaryDir>
 #include <QTemporaryFile>
 #include <QUrl>
 
@@ -1572,6 +1574,31 @@ void TestTrash::testIcons()
 }
 
 QTEST_GUILESS_MAIN(TestTrash)
+
+void TestTrash::trashSizeCountsHiddenEntries()
+{
+    QTemporaryDir trash;
+    QVERIFY(trash.isValid());
+    const QString files = trash.path() + QLatin1String("/files/");
+    QVERIFY(QDir().mkpath(files + QLatin1String("project/.git")));
+    QVERIFY(QDir().mkpath(trash.path() + QLatin1String("/info")));
+    auto writeFile = [](const QString &path, qint64 size) {
+        QFile file(path);
+        QVERIFY(file.open(QIODevice::WriteOnly));
+        QCOMPARE(file.write(QByteArray(size, 'x')), size);
+    };
+    writeFile(files + QLatin1String(".hidden"), 100);
+    writeFile(files + QLatin1String("project/visible"), 10);
+    writeFile(files + QLatin1String("project/.git/objects"), 1000);
+    const QString target = QStringLiteral("/nonexistent-target");
+    QVERIFY(QFile::link(target, files + QLatin1String("project/broken")));
+    QVERIFY(QFile::link(target, files + QLatin1String("broken")));
+
+    const qint64 projectSize = 10 + 1000 + target.size();
+    QCOMPARE(DiscSpaceUtil::sizeOfPath(files + QLatin1String("project")), projectSize);
+    QCOMPARE(DiscSpaceUtil::sizeOfPath(files + QLatin1String("broken")), target.size());
+    QCOMPARE(TrashSizeCache(trash.path()).calculateSize(), 100 + projectSize + target.size());
+}
 
 // A trash over its size limit, set to delete the oldest files, makes room by deleting a trashed
 // directory. Runs last, as it empties the trash first.

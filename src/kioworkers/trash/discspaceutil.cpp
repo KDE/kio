@@ -26,14 +26,14 @@ DiscSpaceUtil::DiscSpaceUtil(const QString &directory)
 qint64 DiscSpaceUtil::sizeOfPath(const QString &path)
 {
     QFileInfo info(path);
-    if (!info.exists()) {
-        return 0;
-    }
-
     if (info.isSymLink()) {
         // QFileInfo::size does not return the actual size of a symlink. #253776
         QT_STATBUF buff;
         return QT_LSTAT(QFile::encodeName(path).constData(), &buff) == 0 ? buff.st_size : 0;
+    }
+
+    if (!info.exists()) {
+        return 0;
     }
 
     if (info.isFile()) {
@@ -41,7 +41,7 @@ qint64 DiscSpaceUtil::sizeOfPath(const QString &path)
     }
 
     if (info.isDir()) {
-        QDirIterator it(path, QDirIterator::NoIteratorFlags);
+        QDirIterator it(path, QDir::AllEntries | QDir::Hidden | QDir::System);
 
         qint64 sum = 0;
         while (it.hasNext()) {

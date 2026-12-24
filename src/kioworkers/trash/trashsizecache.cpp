@@ -152,7 +152,7 @@ TrashSizeCache::SizeAndModTime TrashSizeCache::scanFilesInTrash(ScanFilesInTrash
 
     // Iterate over the actual trashed files.
     // Orphan items (no .fileinfo) still take space.
-    QDirIterator it(mTrashPath + QLatin1String("/files/"), QDir::Dirs | QDir::Files | QDir::NoDotAndDotDot);
+    QDirIterator it(mTrashPath + QLatin1String("/files/"), QDir::Dirs | QDir::Files | QDir::Hidden | QDir::System | QDir::NoDotAndDotDot);
     qint64 sum = 0;
     qint64 max_mtime = 0;
     const auto checkMaxTime = [&max_mtime](const qint64 lastModTime) {
@@ -185,8 +185,7 @@ TrashSizeCache::SizeAndModTime TrashSizeCache::scanFilesInTrash(ScanFilesInTrash
             if (checkDateTime == ScanFilesInTrashOption::CheckModificationTime) {
                 checkLastModTime(fileName);
             }
-        } else {
-            // directories
+        } else if (fileInfo.isDir()) {
             bool usableCache = false;
             auto dirIt = dirCache.constFind(QFile::encodeName(fileName).toPercentEncoding());
             if (dirIt != dirCache.constEnd()) {
