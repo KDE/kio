@@ -1365,15 +1365,6 @@ void KDirModelTest::testZipFile() // # 171721
     QVERIFY(index.isValid());
 }
 
-class MyDirLister : public KDirLister
-{
-public:
-    void emitItemsDeleted(const KFileItemList &items)
-    {
-        Q_EMIT itemsDeleted(items);
-    }
-};
-
 void KDirModelTest::testBug196695()
 {
     KFileItem rootItem(QUrl::fromLocalFile(m_tempDir->path()), QString(), KFileItem::Unknown);
@@ -1383,8 +1374,7 @@ void KDirModelTest::testBug196695()
     // Important: the root item must not be first in the list to trigger bug 196695
     list << childItem << rootItem;
 
-    MyDirLister *dirLister = static_cast<MyDirLister *>(m_dirModel->dirLister());
-    dirLister->emitItemsDeleted(list);
+    Q_EMIT m_dirModel->dirLister()->itemsDeleted(list);
 
     fillModel(true);
 }
