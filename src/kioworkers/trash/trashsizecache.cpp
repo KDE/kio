@@ -12,7 +12,7 @@
 
 #include <QDateTime>
 #include <QDir>
-#include <QDirIterator>
+#include <QDirListing>
 #include <QFile>
 #include <QSaveFile>
 #include <qplatformdefs.h> // QT_LSTAT, QT_STAT, QT_STATBUF
@@ -152,7 +152,8 @@ TrashSizeCache::SizeAndModTime TrashSizeCache::scanFilesInTrash(ScanFilesInTrash
 
     // Iterate over the actual trashed files.
     // Orphan items (no .fileinfo) still take space.
-    QDirIterator it(mTrashPath + QLatin1String("/files/"), QDir::Dirs | QDir::Files | QDir::NoDotAndDotDot);
+    using F = QDirListing::IteratorFlag;
+    const QDirListing listing(mTrashPath + QLatin1String("/files/"), F::ExcludeOther | F::ResolveSymlinks);
     qint64 sum = 0;
     qint64 max_mtime = 0;
     const auto checkMaxTime = [&max_mtime](const qint64 lastModTime) {
@@ -167,10 +168,9 @@ TrashSizeCache::SizeAndModTime TrashSizeCache::scanFilesInTrash(ScanFilesInTrash
         }
         checkMaxTime(trashFileInfo->lastModified().toMSecsSinceEpoch());
     };
-    while (it.hasNext()) {
-        it.next();
-        const QString fileName = it.fileName();
-        const QFileInfo fileInfo = it.fileInfo();
+    for (const auto &entry : listing) {
+        const QString fileName = entry.fileName();
+        const QFileInfo fileInfo = entry.fileInfo();
         if (fileInfo.isSymLink()) {
             // QFileInfo::size does not return the actual size of a symlink. #253776
             QT_STATBUF buff;
