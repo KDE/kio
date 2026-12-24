@@ -618,8 +618,7 @@ void FilePreviewJob::createThumbnail(const QString &pixPath)
     int thumb_height = m_options.size.height();
     if (save) {
         thumb_width = thumb_height = m_cacheSize;
-    } else if (isRawFolderThumbCapableWorker() && m_fileItem.isDir()) {
-        // request raw content preview without folder background, in case the worker supports it
+    } else if (isRawFolderThumbCapableWorker() && m_fileItem.isDir() && m_plugin.pluginId() == QLatin1String("directorythumbnail")) {
         // first prepare folder icon locally, needs to be done in advance to know the icon dimension
         const int extent = qMin(thumb_width, thumb_height);
         m_folderPreviewBaseLayer = QIcon::fromTheme(m_fileItem.iconName()).pixmap(QSize(extent, extent), m_options.devicePixelRatio).toImage();
@@ -703,7 +702,7 @@ void FilePreviewJob::slotThumbData(KIO::Job *job, const QByteArray &data)
     }
 
     // compose folder thumbnail by blitting the raw content preview onto the folder
-    if (isRawFolderThumbCapableWorker() && m_fileItem.isDir()) {
+    if (!m_folderPreviewBaseLayer.isNull()) {
         QPainter p;
         p.begin(&m_folderPreviewBaseLayer);
         p.drawImage(0, 0, thumb);
