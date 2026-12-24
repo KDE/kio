@@ -43,6 +43,7 @@ private Q_SLOTS:
     void testRefreshWithLocalHostname();
     void testExists();
     void testDotDirectory();
+    void testDotDirectoryEmptyIcon();
     void testMimetypeForRemoteFolder();
     void testMimetypeForRemoteFolderWithFileType();
     void testMimetypeForRemoteFileWithUnknownType();

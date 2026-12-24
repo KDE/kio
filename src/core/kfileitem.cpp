@@ -24,7 +24,7 @@
 #include <QDate>
 #include <QDebug>
 #include <QDir>
-#include <QDirIterator>
+#include <QDirListing>
 #include <QLocale>
 #include <QMimeDatabase>
 #include <QMutex>
@@ -1221,16 +1221,10 @@ static QString iconFromDirectoryFile(const QString &path)
     const KConfigGroup group = cfg.desktopGroup();
     const QString emptyIcon = group.readEntry("EmptyIcon");
     if (!emptyIcon.isEmpty()) {
-        bool isDirEmpty = true;
-        QDirIterator dirIt(path, QDir::Dirs | QDir::Files | QDir::NoDotAndDotDot);
-        while (dirIt.hasNext()) {
-            dirIt.next();
-            if (dirIt.fileName() != QLatin1String(".directory")) {
-                isDirEmpty = false;
-                break;
-            }
-        }
-        if (isDirEmpty) {
+        // Hidden entries, such as .directory, do not count
+        using F = QDirListing::IteratorFlag;
+        const QDirListing listing(path, F::ExcludeOther | F::ResolveSymlinks);
+        if (listing.cbegin() == listing.cend()) {
             icon = emptyIcon;
         }
     }
