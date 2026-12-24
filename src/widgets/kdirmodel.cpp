@@ -25,7 +25,7 @@
 #include <QBitArray>
 #include <QDebug>
 #include <QDir>
-#include <QDirIterator>
+#include <QDirListing>
 #include <QFile>
 #include <QFileInfo>
 #include <QIcon>
@@ -1350,20 +1350,14 @@ bool KDirModel::hasChildren(const QModelIndex &parent) const
         return !static_cast<const KDirModelDirNode *>(parentNode)->m_childNodes.isEmpty();
     }
     if (parentItem.isLocalFile() && !static_cast<const KDirModelDirNode *>(parentNode)->isOnNetwork()) {
-        QDir::Filters filters = QDir::Dirs | QDir::NoDotAndDotDot;
-
-        if (d->m_dirLister->dirOnlyMode()) {
-            filters |= QDir::NoSymLinks;
-        } else {
-            filters |= QDir::Files | QDir::System;
-        }
-
+        using F = QDirListing::IteratorFlag;
+        QDirListing::IteratorFlags flags = d->m_dirLister->dirOnlyMode() ? F::DirsOnly : F::Default;
         if (d->m_dirLister->showHiddenFiles()) {
-            filters |= QDir::Hidden;
+            flags |= F::IncludeHidden;
         }
 
-        QDirIterator it(parentItem.localPath(), filters, QDirIterator::Subdirectories);
-        return it.hasNext();
+        const QDirListing listing(parentItem.localPath(), flags);
+        return listing.cbegin() != listing.cend();
     }
     // Remote and not listed yet, we can't know; let the user click on it so we'll find out
     return true;
