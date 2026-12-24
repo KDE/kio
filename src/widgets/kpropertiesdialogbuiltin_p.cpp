@@ -2117,6 +2117,8 @@ void KFilePermissionsPropsPlugin::applyChanges()
     chmodDirs();
 }
 
+static constexpr int s_checksumChunkSize{64 * 1024};
+
 class KChecksumsPlugin::KChecksumsPluginPrivate
 {
 public:
@@ -2424,19 +2426,27 @@ void KChecksumsPlugin::computeChecksum(QPromise<KChecksumsPlugin::CheckType> &pr
 
         // Basically QCryptographicHash::addData(QIODevice*)
         QCryptographicHash hash(algorithm);
-        char buffer[1024];
+        QByteArray buffer(s_checksumChunkSize, Qt::Uninitialized);
+        const qint64 fileSize = file.size();
+        qint64 bytesHashed = 0;
+        int reportedPercent = -1;
         qint64 length;
-        while ((length = file.read(buffer, sizeof(buffer))) > 0) {
+        while ((length = file.read(buffer.data(), buffer.size())) > 0) {
             promise.suspendIfRequested();
             if (promise.isCanceled()) {
                 return;
             }
 
-            hash.addData({buffer, qsizetype(length)}); // length always <= 1024
+            hash.addData({buffer.constData(), qsizetype(length)});
+            bytesHashed += length;
+
             // setProgressValue takes int, so we cannot just set range to file.size() and progress to file.pos().
             if (!multipleFiles) {
-                const int percent = file.pos() * 100 / file.size();
-                promise.setProgressValueAndText(percent, i18nc("@info:progress Calculating hash", "Calculating… (%1%)", percent));
+                const int percent = (fileSize > 0) ? int(bytesHashed * 100 / fileSize) : 100;
+                if (percent != reportedPercent) {
+                    reportedPercent = percent;
+                    promise.setProgressValue(percent);
+                }
             }
         }
 

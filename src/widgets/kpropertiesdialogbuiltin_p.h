@@ -173,7 +173,16 @@ private:
     static bool isSha1(const QString &input);
     static bool isSha256(const QString &input);
     static bool isSha512(const QString &input);
+#ifdef BUILD_TESTING
+    // kchecksums_benchmark calls this directly, the way worker_p.h and
+    // kcoredirlister_p.h open up a single member for their own tests.
+public:
+    KIOWIDGETS_EXPORT
+#endif
     static void computeChecksum(QPromise<KChecksumsPlugin::CheckType> &promise, QCryptographicHash::Algorithm algorithm, const KFileItemList &items);
+#ifdef BUILD_TESTING
+private:
+#endif
     static std::optional<QCryptographicHash::Algorithm> detectAlgorithm(const QString &input);
 
     void setDefaultState();

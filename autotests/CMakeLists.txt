@@ -346,3 +346,7 @@ target_link_libraries(udsentry_benchmark KF6::KIOCore KF6::KIOWidgets Qt6::Test)
 
 add_executable(ksambashare_benchmark ksambashare_benchmark.cpp)
 target_link_libraries(ksambashare_benchmark KF6::KIOCore Qt6::Test)
+
+add_executable(kchecksums_benchmark kchecksums_benchmark.cpp)
+target_link_libraries(kchecksums_benchmark KF6::KIOCore KF6::KIOWidgets Qt6::Test Qt6::Concurrent)
+target_include_directories(kchecksums_benchmark PRIVATE ${CMAKE_SOURCE_DIR}/src/widgets ${CMAKE_BINARY_DIR}/src/widgets)
