@@ -9,7 +9,9 @@
 
 #include <KUriFilter>
 
-class SearchProvider : public KUriFilterSearchProvider
+#include "kuriikwsfiltereng_private_export.h"
+
+class KURIIKWSFILTERENG_PRIVATE_EXPORT SearchProvider : public KUriFilterSearchProvider
 {
 public:
     SearchProvider()
