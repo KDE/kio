@@ -39,6 +39,7 @@
 #include <QScopeGuard>
 #include <QStringList>
 #include <QStringLiteral>
+#include <QToolBar>
 #include <QUrl>
 
 #include <krecentdocument.h>
@@ -112,6 +113,9 @@ private Q_SLOTS:
     void testDropFile_data();
     void testDropFile();
     void testCreateNestedNewFolders();
+    void testNewFolderAction_data();
+    void testNewFolderAction();
+    void testNewFolderActionFollowsModeChanges();
     void testTokenize_data();
     void testTokenize();
     void testTokenizeForSave_data();
@@ -662,6 +666,55 @@ void KFileWidgetTest::testDropFile()
     const QList<QUrl> urls = fileWidget.selectedUrls();
     QCOMPARE(urls.size(), 1);
     QCOMPARE(urls[0], fileUrl);
+}
+
+void KFileWidgetTest::testNewFolderAction_data()
+{
+    QTest::addColumn<bool>("saving");
+    QTest::addColumn<KFile::Modes>("mode");
+    QTest::addColumn<bool>("available");
+
+    QTest::newRow("open-file") << false << KFile::Modes(KFile::File | KFile::ExistingOnly) << false;
+    QTest::newRow("open-files") << false << KFile::Modes(KFile::Files | KFile::ExistingOnly) << false;
+    QTest::newRow("open-directory") << false << KFile::Modes(KFile::Directory | KFile::ExistingOnly) << true;
+    QTest::newRow("save-file") << true << KFile::Modes(KFile::File) << true;
+    QTest::newRow("save-directory") << true << KFile::Modes(KFile::Directory) << true;
+}
+
+void KFileWidgetTest::testNewFolderAction() // bug 523171
+{
+    QFETCH(bool, saving);
+    QFETCH(KFile::Modes, mode);
+    QFETCH(bool, available);
+
+    KFileWidget fw(QUrl::fromLocalFile(QDir::homePath()));
+    // The same order as the plasma-integration file dialog helper
+    fw.setOperationMode(saving ? KFileWidget::Saving : KFileWidget::Opening);
+    fw.setMode(mode);
+
+    QAction *newFolder = fw.dirOperator()->action(KDirOperator::NewFolder);
+    QVERIFY(fw.findChild<QToolBar *>()->actions().contains(newFolder));
+    QCOMPARE(newFolder->isEnabled(), available);
+    QCOMPARE(newFolder->isVisible(), available);
+}
+
+void KFileWidgetTest::testNewFolderActionFollowsModeChanges()
+{
+    KFileWidget fw(QUrl::fromLocalFile(QDir::homePath()));
+    QAction *newFolder = fw.dirOperator()->action(KDirOperator::NewFolder);
+
+    fw.setMode(KFile::Directory | KFile::ExistingOnly);
+    fw.setOperationMode(KFileWidget::Opening);
+    QVERIFY(newFolder->isEnabled());
+    QVERIFY(newFolder->isVisible());
+
+    fw.setMode(KFile::File | KFile::ExistingOnly);
+    QVERIFY(!newFolder->isEnabled());
+    QVERIFY(!newFolder->isVisible());
+
+    fw.setOperationMode(KFileWidget::Saving);
+    QVERIFY(newFolder->isEnabled());
+    QVERIFY(newFolder->isVisible());
 }
 
 void KFileWidgetTest::testCreateNestedNewFolders()
