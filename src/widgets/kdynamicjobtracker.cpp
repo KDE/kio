@@ -104,7 +104,7 @@ void KDynamicJobTracker::registerJob(KJob *job)
     // so catching ourselves instead of using KJobTrackerInterface::registerJob()
     connect(job, &KJob::finished, this, &KDynamicJobTracker::unregisterJob);
 
-    const bool canHaveWidgets = (qobject_cast<QApplication *>(qApp) != nullptr);
+    const bool canHaveWidgets = (qobject_cast<QApplication *>(QCoreApplication::instance()) != nullptr);
 
     // always add an entry, even with no trackers used at all,
     // so unregisterJob() will work as normal
