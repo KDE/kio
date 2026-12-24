@@ -268,6 +268,10 @@ bool TrashImpl::createInfo(const QString &origPath, quint64 &trashId, QString &f
     trashId = *id;
     // qCDebug(KIO_TRASH) << "trashing to" << trashId;
 
+    if (!adaptTrashSize(origPath, trashId)) {
+        return false;
+    }
+
     // Grab original filename
     auto url = QUrl::fromLocalFile(origPath);
     url = url.adjusted(QUrl::StripTrailingSlash);
@@ -406,10 +410,6 @@ bool TrashImpl::deleteInfoOfMissingFile(quint64 trashId, const QString &fileId)
 bool TrashImpl::moveToTrash(const QString &origPath, quint64 trashId, const QString &fileId)
 {
     // qCDebug(KIO_TRASH) << "Trashing" << origPath << trashId << fileId;
-    if (!adaptTrashSize(origPath, trashId)) {
-        return false;
-    }
-
 #ifdef Q_OS_OSX
     createTrashInfrastructure(trashId);
 #endif
@@ -488,10 +488,6 @@ void TrashImpl::jobFinished(KJob *job)
 bool TrashImpl::copyToTrash(const QString &origPath, quint64 trashId, const QString &fileId)
 {
     // qCDebug(KIO_TRASH);
-    if (!adaptTrashSize(origPath, trashId)) {
-        return false;
-    }
-
 #ifdef Q_OS_OSX
     createTrashInfrastructure(trashId);
 #endif
