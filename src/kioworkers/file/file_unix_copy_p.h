@@ -20,6 +20,7 @@
 #include <fcntl.h>
 #include <functional>
 #include <memory>
+#include <span>
 #include <sys/stat.h>
 #include <unistd.h>
 
@@ -151,6 +152,7 @@ public:
     {
         m_onProgress = std::move(onProgress);
     }
+    virtual ~BatchCopyEngine() = default;
     // Returns the errno that stopped the batch, or 0 once every file was handled.
     int copyFiles(const QList<BatchCopyOp> &ops, const ItemStartFn &onItemStart, const ItemResultFn &onItemResult);
     // The bytes of the files copied so far.
@@ -164,17 +166,40 @@ public:
         return m_copiedToRemovable;
     }
 
-private:
+protected:
+    // Copies the files of run, which share their source folder and their destination folder, and
+    // reports each file. Returns the errno that stops the batch, or 0.
+    virtual int copyRun(std::span<const BatchCopyOp> run, const ItemStartFn &onItemStart, const ItemResultFn &onItemResult);
+    // Called with a source or destination folder just opened, once per folder.
+    virtual void srcDirOpened(int dirFd, const QString &dir)
+    {
+        Q_UNUSED(dirFd)
+        Q_UNUSED(dir)
+    }
+    virtual void destDirOpened(int dirFd, const QString &dir)
+    {
+        Q_UNUSED(dirFd)
+        Q_UNUSED(dir)
+    }
+
+    // Copies one file and reports it. Returns the errno that stops the batch, or 0.
+    int copyOne(const BatchCopyOp &op, const ItemStartFn &onItemStart, const ItemResultFn &onItemResult);
+
     // False with errno set when dir cannot be opened.
     bool ensureSrcDir(const QString &dir)
     {
-        return m_srcDir.hold(dir) != HeldDir::HoldResult::Failed;
+        const HeldDir::HoldResult result = m_srcDir.hold(dir);
+        if (result == HeldDir::HoldResult::Opened) {
+            srcDirOpened(m_srcDir.fd(), dir);
+        }
+        return result != HeldDir::HoldResult::Failed;
     }
     bool ensureDestDir(const QString &dir)
     {
         const HeldDir::HoldResult result = m_destDir.hold(dir);
         if (result == HeldDir::HoldResult::Opened) {
             settleDestDir(dir);
+            destDirOpened(m_destDir.fd(), dir);
         }
         return result != HeldDir::HoldResult::Failed;
     }
