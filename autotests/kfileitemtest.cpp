@@ -840,6 +840,27 @@ void KFileItemTest::testDotDirectory()
     }
 }
 
+void KFileItemTest::testDotDirectoryEmptyIcon()
+{
+    QTemporaryDir tempDir;
+    const QString dir = tempDir.path();
+    QFile file(dir + "/.directory");
+    QVERIFY(file.open(QIODevice::WriteOnly));
+    file.write("[Desktop Entry]\nIcon=foo\nEmptyIcon=foo-empty\n");
+    file.close();
+    const auto iconName = [&dir]() {
+        return KFileItem(QUrl::fromLocalFile(dir), QString(), KFileItem::Unknown).iconName();
+    };
+
+    // Hidden files and broken symlinks do not make the folder non-empty
+    QVERIFY(QFile(dir + "/.hidden").open(QIODevice::WriteOnly));
+    QVERIFY(QFile::link(dir + "/missing", dir + "/broken"));
+    QCOMPARE(iconName(), QStringLiteral("foo-empty"));
+
+    QVERIFY(QFile(dir + "/file").open(QIODevice::WriteOnly));
+    QCOMPARE(iconName(), QStringLiteral("foo"));
+}
+
 void KFileItemTest::testDecodeFileName_data()
 {
     QTest::addColumn<QString>("filename");
