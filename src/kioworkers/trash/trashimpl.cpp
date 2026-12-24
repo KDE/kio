@@ -27,6 +27,7 @@
 #include <QCoreApplication>
 #include <QDebug>
 #include <QDir>
+#include <QDirListing>
 #include <QEventLoop>
 #include <QFile>
 #include <QLockFile>
@@ -733,10 +734,16 @@ TrashImpl::TrashedFileInfoList TrashImpl::list()
     return lst;
 }
 
-// Returns the entries in a given directory - including "." and ".."
+// Returns the entries in a given directory - including "." and "..", in no particular order
 QStringList TrashImpl::listDir(const QString &physicalPath)
 {
-    return QDir(physicalPath).entryList(QDir::Dirs | QDir::Files | QDir::Hidden | QDir::System);
+    QStringList entries;
+    using F = QDirListing::IteratorFlag;
+    constexpr auto lsFlags = F::IncludeHidden | F::IncludeDotAndDotDot;
+    for (const auto &entry : QDirListing(physicalPath, lsFlags)) {
+        entries.append(entry.fileName());
+    }
+    return entries;
 }
 
 bool TrashImpl::infoForFile(quint64 trashId, const QString &fileId, TrashedFileInfo &info)
