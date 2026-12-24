@@ -11,8 +11,6 @@
 
 #include "file.h"
 
-#include <QDirIterator>
-
 #include <QStorageInfo>
 
 #include "../../utils_p.h"

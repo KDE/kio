@@ -13,7 +13,6 @@
 #include <KPluginMetaData>
 
 #include <QCoreApplication>
-#include <QDirIterator>
 #include <QStandardPaths>
 
 #include "kiocoredebug.h"
