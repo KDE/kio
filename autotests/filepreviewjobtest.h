@@ -35,6 +35,8 @@ private Q_SLOTS:
     void testCachedPreviewFoundAtDevicePixelRatio();
     void testNoCacheBucketLeavesTheCacheAlone();
     void testAMissedCacheLookupKeepsItsPlaceInTheQueue();
+    void testFolderPreviewOfAnotherPluginIsShownAsItIs_data();
+    void testFolderPreviewOfAnotherPluginIsShownAsItIs();
     void testRootPathIsClean();
     void testCacheContains_data();
     void testCacheContains();

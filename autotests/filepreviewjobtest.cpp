@@ -16,14 +16,17 @@
 #include "workerfactory.h"
 
 #include <KFileItem>
+#include <KIO/TransferJob>
 #include <KIO/UDSEntry>
 
 #include <QCryptographicHash>
+#include <QDataStream>
 #include <QDateTime>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
 #include <QImage>
+#include <QJsonArray>
 #include <QJsonObject>
 #include <QPointer>
 #include <QProcess>
@@ -943,3 +946,60 @@ void FilePreviewJobTest::testLocalCopiesOfEndedProcessesAreRemoved()
     QVERIFY(QFileInfo::exists(otherFolder + QStringLiteral("/leftover.mp4.part")));
 }
 #endif
+
+void FilePreviewJobTest::testFolderPreviewOfAnotherPluginIsShownAsItIs_data()
+{
+    QTest::addColumn<bool>("cached");
+    QTest::newRow("cached") << true;
+    QTest::newRow("not cached") << false;
+}
+
+// A folder plugin other than directorythumbnail makes the whole preview, such as a cover that
+// replaces the folder icon, and the preview shows it as it is. See bug 530703.
+void FilePreviewJobTest::testFolderPreviewOfAnotherPluginIsShownAsItIs()
+{
+    QFETCH(bool, cached);
+    FilePreviewJob::s_rawFolderThumbCapableWorkerForTesting = true;
+    const auto resetCapability = qScopeGuard([] {
+        FilePreviewJob::s_rawFolderThumbCapableWorkerForTesting.reset();
+    });
+
+    QTemporaryDir thumbRoot;
+    QTemporaryDir folder;
+    QVERIFY(thumbRoot.isValid() && folder.isValid());
+    const KFileItem item(QUrl::fromLocalFile(folder.path()), QStringLiteral("inode/directory"), S_IFDIR);
+    PreviewOptions options;
+    options.size = QSize(128, 128);
+    options.scaleType = cached ? PreviewJob::ScaledAndCached : PreviewJob::Scaled;
+    // The folder and the cache are on the same device, so the cache takes a preview of the folder
+    struct stat folderStat;
+    QCOMPARE(stat(QFile::encodeName(folder.path()).constData(), &folderStat), 0);
+    const int deviceId = folderStat.st_dev;
+    PreviewSetupData setupData;
+    setupData.thumbRoot = thumbRoot.path();
+    setupData.thumbRootDeviceId = deviceId;
+    auto job = std::make_unique<FilePreviewJob>(item, deviceId, options, setupData);
+    job->setAutoDelete(false);
+    job->m_currentDeviceId = deviceId;
+    const QJsonObject pluginInfo{{QStringLiteral("Id"), QStringLiteral("coverthumbnail")},
+                                 {QStringLiteral("MimeTypes"), QJsonArray{QStringLiteral("inode/directory")}}};
+    job->m_plugin = KPluginMetaData(QJsonObject{{QStringLiteral("KPlugin"), pluginInfo}}, QStringLiteral("coverthumbnail"));
+
+    job->createThumbnail(folder.path());
+    QVERIFY(job->m_transferjob);
+    // The image then comes in the data stream, as from a worker without shared memory
+    job->m_shm.reset();
+
+    QImage cover(64, 128, QImage::Format_ARGB32);
+    cover.fill(Qt::red);
+    QByteArray data;
+    QDataStream stream(&data, QIODevice::WriteOnly);
+    stream << cover.width() << cover.height() << cover.format() << cover.devicePixelRatio() << cover;
+    job->slotThumbData(job->m_transferjob.data(), data);
+
+    const QImage preview = job->previewImage();
+    QCOMPARE(preview.size(), cover.size());
+    QCOMPARE(preview.pixelColor(0, 0), QColor(Qt::red));
+    QCOMPARE(preview.pixelColor(63, 127), QColor(Qt::red));
+    job->kill();
+}

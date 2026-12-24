@@ -16,6 +16,7 @@
 #include <QSize>
 #include <kfileitem.h>
 #include <kio/job.h>
+#include <optional>
 
 class QTimer;
 class FilePreviewJobTest;
@@ -51,7 +52,7 @@ struct PreviewSetupData {
     QStringList enabledPluginIds;
 };
 
-class SHM
+class KIOGUI_TEST_EXPORT SHM
 {
 public:
     SHM(int id, uchar *address);
@@ -129,6 +130,13 @@ protected:
 
 private:
     friend class ::FilePreviewJobTest;
+
+    // Whether the thumbnail worker returns the folder content alone, without the folder icon
+    static bool isRawFolderThumbCapableWorker();
+#ifdef BUILD_TESTING
+    // Replaces the capability that the installed thumbnail worker declares, while set
+    static inline std::optional<bool> s_rawFolderThumbCapableWorkerForTesting;
+#endif
 
     enum CachePolicy {
         Prevent,

@@ -97,8 +97,13 @@ static void removeLocalCopy(const QString &path, [[maybe_unused]] int attemptsLe
 // Remove check once kio-extras version with a capable thumbnail worker can be surely assumed on all systems
 // First version is part of Gear 26.12
 // Small disadvantage: KProtocolInfo is cached for process runtime, won't notice when worker is updated
-static bool isRawFolderThumbCapableWorker()
+bool FilePreviewJob::isRawFolderThumbCapableWorker()
 {
+#ifdef BUILD_TESTING
+    if (s_rawFolderThumbCapableWorkerForTesting) {
+        return *s_rawFolderThumbCapableWorkerForTesting;
+    }
+#endif
     static const bool isCapable = KProtocolInfo::capabilities(QStringLiteral("thumbnail")).contains(QLatin1StringView("SupportsProvidedFolderIcon"));
     return isCapable;
 }
