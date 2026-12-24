@@ -32,7 +32,7 @@ public:
     /// This MUST be called before doing anything else
     bool init();
 
-    /// Create info for a file to be trashed
+    /// Create info for a file to be trashed, once the trash has room for it
     /// Returns trashId and fileId
     /// The caller is then responsible for actually trashing the file
     bool createInfo(const QString &origPath, quint64 &trashId, QString &fileId);
