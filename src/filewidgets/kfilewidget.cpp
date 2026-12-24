@@ -112,6 +112,7 @@ public:
     void initQuickFilterWidget();
     void updateLocationWhatsThis();
     void updateAutoSelectExtension();
+    void updateNewFolderAction();
     void initPlacesPanel();
     void setPlacesViewSplitterSizes();
     void initGUI();
@@ -2054,6 +2055,7 @@ void KFileWidget::setMode(KFile::Modes m)
     }
 
     d->updateAutoSelectExtension();
+    d->updateNewFolderAction();
     // Need to make sure we enable the okButton when expected to do so,
     // since it's possible we call setMode and setOperationMode in different order.
     if (d->currentDirSelectable()) {
@@ -2203,9 +2205,6 @@ void KFileWidget::setOperationMode(OperationMode mode)
         // don't use KStandardGuiItem::open() here which has trailing ellipsis!
         d->m_okButton->setText(i18n("&Open"));
         d->m_okButton->setIcon(QIcon::fromTheme(QStringLiteral("document-open")));
-        // hide the new folder actions...usability team says they shouldn't be in open file dialog
-        d->m_ops->action(KDirOperator::NewFolder)->setEnabled(false);
-        d->m_toolbar->removeAction(d->m_ops->action(KDirOperator::NewFolder));
     } else if (mode == Saving) {
         KGuiItem::assign(d->m_okButton, KStandardGuiItem::save());
         d->m_okButton->setEnabled(d->currentDirSelectable() || !d->m_locationEdit->lineEdit()->text().isEmpty());
@@ -2215,11 +2214,21 @@ void KFileWidget::setOperationMode(OperationMode mode)
     }
     d->updateLocationWhatsThis();
     d->updateAutoSelectExtension();
+    d->updateNewFolderAction();
 
     if (d->m_ops) {
         d->m_ops->setIsSaving(mode == Saving);
     }
     d->updateFilterText();
+}
+
+void KFileWidgetPrivate::updateNewFolderAction()
+{
+    // The usability team wants no New Folder when opening files, but a folder picker needs it
+    QAction *newFolder = m_ops->action(KDirOperator::NewFolder);
+    const bool available = m_operationMode != KFileWidget::Opening || m_ops->dirOnlyMode();
+    newFolder->setEnabled(available);
+    newFolder->setVisible(available);
 }
 
 KFileWidget::OperationMode KFileWidget::operationMode() const
