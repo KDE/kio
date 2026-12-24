@@ -7,7 +7,7 @@
 
 #include "discspaceutil.h"
 
-#include <QDirIterator>
+#include <QDirListing>
 #include <QFileInfo>
 #include <QStorageInfo>
 
@@ -41,17 +41,11 @@ qint64 DiscSpaceUtil::sizeOfPath(const QString &path)
     }
 
     if (info.isDir()) {
-        QDirIterator it(path, QDirIterator::NoIteratorFlags);
-
         qint64 sum = 0;
-        while (it.hasNext()) {
-            it.next();
-            const QFileInfo info = it.fileInfo();
-            const QString name = info.fileName();
-
-            if (name != QLatin1Char('.') && name != QLatin1String("..")) {
-                sum += sizeOfPath(info.absoluteFilePath());
-            }
+        using F = QDirListing::IteratorFlag;
+        constexpr auto lsFlags = F::IncludeHidden | F::IncludeDotAndDotDot;
+        for (const auto &entry : QDirListing(path, lsFlags)) {
+            sum += sizeOfPath(entry.filePath());
         }
 
         return sum;
