@@ -1173,73 +1173,104 @@ static bool isReplaceable(int srcDirFd, const QByteArray &srcName, int destDirFd
     return srcSt.st_dev != destSt.st_dev || srcSt.st_ino != destSt.st_ino;
 }
 
+int BatchCopyEngine::copyOne(const BatchCopyOp &op, const ItemStartFn &onItemStart, const ItemResultFn &onItemResult)
+{
+    onItemStart(op.index);
+
+    const QByteArray srcName = QFile::encodeName(QFileInfo(op.src).fileName());
+    const QByteArray destName = QFile::encodeName(QFileInfo(op.dest).fileName());
+    const auto copyWith = [&](const CopyRequest &request) {
+        return copyFileAt(m_srcDir.fd(), srcName, m_destDir.fd(), destName, m_destDirGroup, request, m_bytesCopied, m_preserve, m_isKilled, m_onProgress);
+    };
+    CopyReport report = copyWith(m_request);
+    if (report.outcome == CopyOutcome::Conflict && m_request.overwrite) {
+        // A folder, a special file or the source itself at the name: the job copies this file
+        // on its own.
+        if (!isReplaceable(m_srcDir.fd(), srcName, m_destDir.fd(), destName)) {
+            onItemResult(op.index, BatchItemResult::Deferred);
+            return 0;
+        }
+        // Replace writes a ".part" and renames it over the name, which replaces a symlink
+        // rather than writing through it.
+        CopyRequest replace = m_request;
+        replace.existing = ExistingDest::Replace;
+        report = copyWith(replace);
+    }
+    switch (report.outcome) {
+    case CopyOutcome::Copied:
+        onItemResult(op.index, BatchItemResult::Copied);
+        break;
+    case CopyOutcome::Conflict:
+        onItemResult(op.index, BatchItemResult::Conflict);
+        break;
+    case CopyOutcome::Failed:
+        if (report.err == ECANCELED) {
+            return ECANCELED;
+        }
+        // A read error only concerns its own source file, such as a bad sector.
+        if (!report.readFailed && isFatalBatchCopyError(report.err)) {
+            onItemResult(op.index, BatchItemResult::BatchFailed);
+            return report.err;
+        }
+        onItemResult(op.index, BatchItemResult::Deferred);
+        break;
+    }
+    return 0;
+}
+
 int BatchCopyEngine::copyFiles(const QList<BatchCopyOp> &ops, const ItemStartFn &onItemStart, const ItemResultFn &onItemResult)
 {
-    for (const auto &op : ops) {
+    for (std::span<const BatchCopyOp> rest(ops.constData(), size_t(ops.size())); !rest.empty();) {
         if (m_isKilled()) {
             return ECANCELED;
         }
-        const QFileInfo src(op.src);
-        const QFileInfo dest(op.dest);
+        const QFileInfo src(rest.front().src);
+        const QFileInfo dest(rest.front().dest);
+        const auto runEnd = std::find_if(rest.begin() + 1, rest.end(), [&](const BatchCopyOp &op) {
+            return QFileInfo(op.src).path() != src.path() || QFileInfo(op.dest).path() != dest.path();
+        });
+        const std::span<const BatchCopyOp> run = rest.first(size_t(runEnd - rest.begin()));
+        rest = rest.subspan(run.size());
+        const auto deferRun = [&] {
+            for (const BatchCopyOp &op : run) {
+                onItemResult(op.index, BatchItemResult::Deferred);
+            }
+        };
 
         errno = 0;
         if (!ensureSrcDir(src.path())) {
-            onItemResult(op.index, BatchItemResult::Deferred);
+            deferRun();
             continue;
         }
         if (!ensureDestDir(dest.path())) {
             const int err = errno;
             if (isFatalBatchCopyError(err)) {
-                onItemResult(op.index, BatchItemResult::BatchFailed);
+                onItemResult(run.front().index, BatchItemResult::BatchFailed);
                 return err;
             }
-            onItemResult(op.index, BatchItemResult::Deferred);
+            deferRun();
             continue;
         }
         if (m_deferDestDir) {
-            onItemResult(op.index, BatchItemResult::Deferred);
+            deferRun();
             continue;
         }
 
-        onItemStart(op.index);
-
-        const QByteArray srcName = QFile::encodeName(src.fileName());
-        const QByteArray destName = QFile::encodeName(dest.fileName());
-        const auto copyWith = [&](const CopyRequest &request) {
-            return copyFileAt(m_srcDir.fd(), srcName, m_destDir.fd(), destName, m_destDirGroup, request, m_bytesCopied, m_preserve, m_isKilled, m_onProgress);
-        };
-        CopyReport report = copyWith(m_request);
-        if (report.outcome == CopyOutcome::Conflict && m_request.overwrite) {
-            // A folder, a special file or the source itself at the name: the job copies this file
-            // on its own.
-            if (!isReplaceable(m_srcDir.fd(), srcName, m_destDir.fd(), destName)) {
-                onItemResult(op.index, BatchItemResult::Deferred);
-                continue;
-            }
-            // Replace writes a ".part" and renames it over the name, which replaces a symlink
-            // rather than writing through it.
-            CopyRequest replace = m_request;
-            replace.existing = ExistingDest::Replace;
-            report = copyWith(replace);
+        if (const int err = copyRun(run, onItemStart, onItemResult)) {
+            return err;
         }
-        switch (report.outcome) {
-        case CopyOutcome::Copied:
-            onItemResult(op.index, BatchItemResult::Copied);
-            break;
-        case CopyOutcome::Conflict:
-            onItemResult(op.index, BatchItemResult::Conflict);
-            break;
-        case CopyOutcome::Failed:
-            if (report.err == ECANCELED) {
-                return ECANCELED;
-            }
-            // A read error only concerns its own source file, such as a bad sector.
-            if (!report.readFailed && isFatalBatchCopyError(report.err)) {
-                onItemResult(op.index, BatchItemResult::BatchFailed);
-                return report.err;
-            }
-            onItemResult(op.index, BatchItemResult::Deferred);
-            break;
+    }
+    return 0;
+}
+
+int BatchCopyEngine::copyRun(std::span<const BatchCopyOp> run, const ItemStartFn &onItemStart, const ItemResultFn &onItemResult)
+{
+    for (const BatchCopyOp &op : run) {
+        if (m_isKilled()) {
+            return ECANCELED;
+        }
+        if (const int err = copyOne(op, onItemStart, onItemResult)) {
+            return err;
         }
     }
     return 0;
