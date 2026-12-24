@@ -1341,7 +1341,7 @@ bool TrashImpl::adaptTrashSize(const QString &origPath, quint64 trashId)
     }
 
     const auto dirCache = cache.readDirCache();
-    constexpr QDir::Filters dirFilters = QDir::Files | QDir::AllDirs | QDir::NoDotAndDotDot;
+    constexpr QDir::Filters dirFilters = QDir::Files | QDir::AllDirs | QDir::Hidden | QDir::System | QDir::NoDotAndDotDot;
     const QFileInfoList infoList = QDir(trashPath + QLatin1String("/files")).entryInfoList(dirFilters, sortFlags);
     for (const auto &info : infoList) {
         auto fileSizeFreed = info.size();

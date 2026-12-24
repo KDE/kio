@@ -96,6 +96,7 @@ private Q_SLOTS:
     void emptyTrash();
     void testEmptyTrashSize();
     void trashSizeCountsHiddenEntries();
+    void sizeLimitDeletesOldestDirectory_data();
     void sizeLimitDeletesOldestDirectory();
 
 protected Q_SLOTS:

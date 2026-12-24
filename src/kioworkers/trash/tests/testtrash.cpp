@@ -1600,10 +1600,19 @@ void TestTrash::trashSizeCountsHiddenEntries()
     QCOMPARE(TrashSizeCache(trash.path()).calculateSize(), 100 + projectSize + target.size());
 }
 
+void TestTrash::sizeLimitDeletesOldestDirectory_data()
+{
+    QTest::addColumn<QString>("dirName");
+
+    QTest::newRow("directory") << QStringLiteral("sizeLimitDir");
+    QTest::newRow("hidden directory") << QStringLiteral(".sizeLimitDir");
+}
+
 // A trash over its size limit, set to delete the oldest files, makes room by deleting a trashed
 // directory. Runs last, as it empties the trash first.
 void TestTrash::sizeLimitDeletesOldestDirectory()
 {
+    QFETCH(QString, dirName);
     removeDirRecursive(m_trashDir);
     TrashImpl impl;
     QVERIFY(impl.init());
@@ -1629,7 +1638,7 @@ void TestTrash::sizeLimitDeletesOldestDirectory()
         QCOMPARE(file.write(QByteArray(itemSize, 'x')), itemSize);
     };
 
-    const QString dirPath = homeTmpDir() + QLatin1String("sizeLimitDir");
+    const QString dirPath = homeTmpDir() + dirName;
     QVERIFY(QDir().mkpath(dirPath));
     writeFile(dirPath + QLatin1String("/content"));
     quint64 dirTrashId = 0;
