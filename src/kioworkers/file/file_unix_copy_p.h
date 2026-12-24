@@ -10,6 +10,8 @@
 
 // What the batch copy engines of the file worker share.
 
+#include "uniquefd_p.h"
+
 #include <kio/global.h>
 
 #include <QFile>
@@ -118,17 +120,16 @@ public:
     };
 
     HeldDir() = default;
-    ~HeldDir();
     Q_DISABLE_COPY_MOVE(HeldDir)
 
     HoldResult hold(const QString &dir);
     int fd() const
     {
-        return m_fd;
+        return m_fd.get();
     }
 
 private:
-    int m_fd = -1;
+    UniqueFd m_fd;
     QString m_path;
 };
 
