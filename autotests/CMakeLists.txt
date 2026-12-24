@@ -315,7 +315,6 @@ endif()
 if (NOT WIN32)
 ecm_add_test(
     ksambashareprivatetest.cpp
-    ../src/core/ksambashare.cpp
     ../src/core/kiocoredebug.cpp
     TEST_NAME ksambashareprivatetest
     NAME_PREFIX "kiocore-"

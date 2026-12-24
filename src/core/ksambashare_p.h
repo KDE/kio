@@ -51,7 +51,7 @@ public:
 
     KSambaShareData::UserShareError add(const KSambaShareData &shareData);
     KSambaShareData::UserShareError remove(const KSambaShareData &shareName);
-    static QMap<QString, KSambaShareData> parse(const QByteArray &usershareData);
+    static KIOCORE_EXPORT QMap<QString, KSambaShareData> parse(const QByteArray &usershareData);
 
     void slotFileChange(const QString &path);
 
