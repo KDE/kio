@@ -82,7 +82,9 @@ private Q_SLOTS:
     void listRecursiveRootDir();
     void mostLocalUrlTest();
     void listSubDir();
+    void statMissingFileInTrashedDir();
     void dirListerUpdatesWithoutDBus();
+    void listingKeepsTheInfoOfAFileOnItsWay();
 
     void delRootFile();
     void delFileInDirectory();
