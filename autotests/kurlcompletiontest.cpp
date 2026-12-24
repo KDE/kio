@@ -9,6 +9,7 @@
 #include <QDebug>
 #include <QDir>
 #include <QFile>
+#include <QScopeGuard>
 #include <QTemporaryDir>
 #include <QTest>
 #include <QThread>
@@ -43,6 +44,8 @@ public:
     void testInvalidProtocol();
     void testUser();
     void testCancel();
+    void testExeCompletion();
+    void testDirCompletion();
 
     // remember to register new test methods in runAllTests
 
@@ -427,6 +430,51 @@ void KUrlCompletionTest::testCancel()
     }
 }
 
+void KUrlCompletionTest::testExeCompletion()
+{
+#ifndef Q_OS_WINDOWS // Windows knows a program by its suffix, and QFile::link() makes a shortcut there
+    const QString dir = m_dir + QStringLiteral("exes/");
+    QVERIFY(QDir().mkdir(dir));
+    auto createFile = [](const QString &path, QFile::Permissions permissions) {
+        QFile file(path);
+        QVERIFY(file.open(QIODevice::WriteOnly));
+        QVERIFY(file.setPermissions(permissions));
+    };
+    const QFile::Permissions rw = QFile::ReadOwner | QFile::WriteOwner;
+    createFile(dir + QStringLiteral("run_exe"), rw | QFile::ExeOwner);
+    createFile(dir + QStringLiteral("run_plain"), rw);
+    createFile(dir + QStringLiteral("run_unreadable"), QFile::WriteOwner | QFile::ExeOwner);
+    createFile(dir + QStringLiteral("other_exe"), rw | QFile::ExeOwner);
+    QVERIFY(QDir().mkdir(dir + QStringLiteral("run_dir")));
+    QVERIFY(QDir().mkdir(dir + QStringLiteral("run_closed_dir")));
+    QVERIFY(QFile::setPermissions(dir + QStringLiteral("run_closed_dir"), rw));
+    QVERIFY(QFile::link(dir + QStringLiteral("run_exe"), dir + QStringLiteral("run_link")));
+    QVERIFY(QFile::link(dir + QStringLiteral("missing"), dir + QStringLiteral("run_broken")));
+
+    // A name without a folder is looked up in $PATH
+    const QByteArray path = qgetenv("PATH");
+    qputenv("PATH", QFile::encodeName(dir));
+    const auto restorePath = qScopeGuard([&path] {
+        qputenv("PATH", path);
+    });
+    KUrlCompletion completion(KUrlCompletion::ExeCompletion);
+    completion.makeCompletion(QStringLiteral("run"));
+    waitForCompletion(&completion);
+    QStringList matches = completion.allMatches();
+    matches.sort();
+    QCOMPARE(matches, QStringList({QStringLiteral("run_dir/"), QStringLiteral("run_exe"), QStringLiteral("run_link")}));
+#endif
+}
+
+void KUrlCompletionTest::testDirCompletion()
+{
+    KUrlCompletion completion(KUrlCompletion::DirCompletion);
+    completion.setDir(QUrl::fromLocalFile(m_dir));
+    completion.makeCompletion(QStringLiteral("file"));
+    waitForCompletion(&completion);
+    QCOMPARE(completion.allMatches(), QStringList({QStringLiteral("file_subdir/")}));
+}
+
 void KUrlCompletionTest::test()
 {
     runAllTests();
@@ -445,6 +493,8 @@ void KUrlCompletionTest::runAllTests()
     testInvalidProtocol();
     testUser();
     testCancel();
+    testExeCompletion();
+    testDirCompletion();
     teardown();
 }
 
