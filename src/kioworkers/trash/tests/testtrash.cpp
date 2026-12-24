@@ -792,6 +792,11 @@ void TestTrash::testRemoveStaleInfofile()
     // .trashinfo file still exists
     const QString infoPath = m_trashDir + QLatin1String("/info/disappearingFileInTrash.trashinfo");
     QVERIFY(QFile(infoPath).exists());
+    // A recent one could belong to a file on its way into the trash
+    QFile info(infoPath);
+    QVERIFY(info.open(QIODevice::ReadWrite));
+    QVERIFY(info.setFileTime(QDateTime::currentDateTime().addSecs(-120), QFileDevice::FileModificationTime));
+    info.close();
 
     KIO::ListJob *job = KIO::listDir(QUrl(QStringLiteral("trash:/")), KIO::HideProgressInfo);
     connect(job, &KIO::ListJob::entries, this, &TestTrash::slotEntries);
@@ -1427,6 +1432,16 @@ void TestTrash::listSubDir()
     QCOMPARE(m_displayNameListResult.count(QStringLiteral("subdir")), 1);
 }
 
+// A path that does not exist inside a trashed directory leaves the directory in the trash
+void TestTrash::statMissingFileInTrashedDir()
+{
+    const QString infoPath = m_trashDir + QLatin1String("/info/trashDirFromHome.trashinfo");
+    QVERIFY(QFile::exists(infoPath));
+    KIO::StatJob *job = KIO::stat(QUrl(QStringLiteral("trash:/0-trashDirFromHome/doesNotExist")), KIO::HideProgressInfo);
+    QVERIFY(!job->exec());
+    QVERIFY(QFile::exists(infoPath));
+}
+
 void TestTrash::dirListerUpdatesWithoutDBus()
 {
 #ifdef WITH_QTDBUS
@@ -1480,6 +1495,29 @@ void TestTrash::dirListerUpdatesWithoutDBus()
     QVERIFY(QFile::exists(filePath));
     QVERIFY(QFile::remove(filePath));
 #endif
+}
+
+// Trashing writes the info file before it moves the file, and a listing in between keeps the
+// info file. See bug 530815.
+void TestTrash::listingKeepsTheInfoOfAFileOnItsWay()
+{
+    const QString origPath = homeTmpDir() + QLatin1String("fileOnItsWay");
+    createTestFile(origPath);
+    const auto removeOrig = qScopeGuard([&origPath] {
+        QFile::remove(origPath);
+    });
+    TrashImpl impl;
+    QVERIFY(impl.init());
+    quint64 trashId = 0;
+    QString fileId;
+    QVERIFY(impl.createInfo(origPath, trashId, fileId));
+    const QString infoPath = m_trashDir + QLatin1String("/info/") + fileId + QLatin1String(".trashinfo");
+    QVERIFY(QFile::exists(infoPath));
+
+    KIO::ListJob *job = KIO::listDir(QUrl(QStringLiteral("trash:/")), KIO::HideProgressInfo);
+    QVERIFY(job->exec());
+    QVERIFY(QFile::exists(infoPath));
+    QVERIFY(impl.deleteInfo(trashId, fileId));
 }
 
 void TestTrash::slotEntries(KIO::Job *, const KIO::UDSEntryList &lst)

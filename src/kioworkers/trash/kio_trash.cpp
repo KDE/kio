@@ -462,8 +462,10 @@ bool TrashProtocol::createUDSEntry(const QString &physicalPath,
     QByteArray physicalPath_c = QFile::encodeName(physicalPath);
     QT_STATBUF buff;
     if (QT_LSTAT(physicalPath_c.constData(), &buff) == -1) {
-        qCWarning(KIO_TRASH) << "couldn't stat " << physicalPath << ", relevant trashinfo file will be removed";
-        impl.deleteInfo(info.trashId, info.fileId);
+        // A missing file inside a trashed folder leaves the info of the folder alone
+        if (physicalPath == info.physicalPath && impl.deleteInfoOfMissingFile(info.trashId, info.fileId)) {
+            qCWarning(KIO_TRASH) << "couldn't stat" << physicalPath << ", removed its trashinfo file";
+        }
         return false;
     }
     if (S_ISLNK(buff.st_mode)) {

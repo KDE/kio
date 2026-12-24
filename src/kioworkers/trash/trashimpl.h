@@ -41,6 +41,10 @@ public:
     /// Usually used for undoing what createInfo did if trashing failed
     bool deleteInfo(quint64 trashId, const QString &fileId);
 
+    /// Delete the info file of an item whose file is missing, unless the info file is recent:
+    /// trashing writes it before it moves the file. Returns whether it was deleted.
+    bool deleteInfoOfMissingFile(quint64 trashId, const QString &fileId);
+
     /// Moving a file or directory into the trash. The ids come from createInfo.
     bool moveToTrash(const QString &origPath, quint64 trashId, const QString &fileId);
 

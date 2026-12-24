@@ -392,6 +392,17 @@ bool TrashImpl::deleteInfo(quint64 trashId, const QString &fileId)
     return false;
 }
 
+bool TrashImpl::deleteInfoOfMissingFile(quint64 trashId, const QString &fileId)
+{
+    // Far longer than a move into the trash takes after it wrote the info file
+    constexpr qint64 maxMoveSeconds = 60;
+    const QFileInfo info(infoPath(trashId, fileId));
+    if (info.lastModified().secsTo(QDateTime::currentDateTime()) < maxMoveSeconds) {
+        return false;
+    }
+    return deleteInfo(trashId, fileId);
+}
+
 bool TrashImpl::moveToTrash(const QString &origPath, quint64 trashId, const QString &fileId)
 {
     // qCDebug(KIO_TRASH) << "Trashing" << origPath << trashId << fileId;
