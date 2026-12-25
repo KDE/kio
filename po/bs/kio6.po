@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 00:57+0000\n"
+"POT-Creation-Date: 2026-12-25 00:57+0000\n"
 "PO-Revision-Date: 2026-12-02 22:11+0100\n"
 "Last-Translator: Bolja škola <boljaskola@proton.me>\n"
 "Language-Team: Bosnian <kde-i18n-doc@kde.org>\n"
@@ -6622,56 +6622,49 @@ msgstr[2] "Ove fascikle koriste napredne dozvole."
 msgid "These files use advanced permissions."
 msgstr "Ove datoteke koriste napredne dozvole."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2149
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2151
 #, kde-format
 msgctxt "@title:tab"
 msgid "C&hecksums"
 msgstr "K&ontrolni zbirovi"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2314
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2316
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum… (%1%)"
 msgstr "Provjera kontrolnog zbira… (%1%)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2422
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2644
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2424
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2654
 #, kde-format
 msgctxt "@info:progress Calculating hash for multiple files"
 msgid "Calculating… (%1/%2)"
 msgstr "Izračunavanje… (%1/%2)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2439
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2646
-#, kde-format
-msgctxt "@info:progress Calculating hash"
-msgid "Calculating… (%1%)"
-msgstr "Izračunavanje… (%1%)"
-
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2509
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2519
 #, kde-format
 msgid "Invalid checksum."
 msgstr "Neispravan kontrolni zbir."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2512
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2522
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The given input is not a valid MD5, SHA1 or SHA256 checksum."
 msgstr ""
 "Unesena vrijednost nije ispravan kontrolni zbir tipa MD5, SHA1 ili SHA256."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2523
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2533
 #, kde-format
 msgid "Checksums match."
 msgstr "Kontrolni zbirovi se podudaraju."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2526
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2536
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum match."
 msgstr "Izračunati i očekivani kontrolni zbir se podudaraju."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2538
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2548
 #, kde-format
 msgid ""
 "<p>Checksums do not match.</p>This may be due to a faulty download. Try re-"
@@ -6682,46 +6675,52 @@ msgstr ""
 "preuzimanju. Pokušajte ponovo preuzeti datoteku.<br/>Ako provjera opet ne "
 "uspije, obratite se onome ko je objavio datoteku."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2544
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2554
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum differ."
 msgstr "Izračunati i očekivani kontrolni zbir se razlikuju."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2552
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2562
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum…"
 msgstr "Provjera kontrolnog zbira…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2620
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2630
 #, kde-format
 msgid "The checksums of all files are identical."
 msgstr "Sve datoteke imaju isti kontrolni zbir."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2625
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2635
 #, kde-format
 msgid "The selected files have different checksums."
 msgstr "Odabrane datoteke imaju različite kontrolne zbirove."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2631
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2641
 #, kde-format
 msgctxt "@info:progress"
 msgid "Calculating…"
 msgstr "Izračunavanje…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2762
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2656
+#, kde-format
+msgctxt "@info:progress Calculating hash"
+msgid "Calculating… (%1%)"
+msgstr "Izračunavanje… (%1%)"
+
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2772
 #, kde-format
 msgid "U&RL"
 msgstr "U&RL"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2768
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2778
 #, kde-format
 msgid "URL:"
 msgstr "URL:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2837
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3108
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2847
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3118
 #, kde-format
 msgid ""
 "Could not save properties. Only entries on local file systems are supported."
@@ -6729,27 +6728,27 @@ msgstr ""
 "Nije moguće sačuvati svojstva. Podržane su samo stavke na lokalnim "
 "datotečnim sistemima."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2908
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2918
 #, kde-format
 msgid "&Application"
 msgstr "&Aplikacija"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3048
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3058
 #, kde-format
 msgid "Add File Type for %1"
 msgstr "Dodaj tip datoteke za %1"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3049
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3059
 #, kde-format
 msgid "Select one or more file types to add:"
 msgstr "Odaberite jedan ili više tipova datoteka za dodavanje:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3187
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3197
 #, kde-format
 msgid "Only executables on local file systems are supported."
 msgstr "Podržane su samo izvršne datoteke na lokalnim datotečnim sistemima."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3202
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3212
 #, kde-format
 msgid "Advanced Options for %1"
 msgstr "Napredne opcije za %1"

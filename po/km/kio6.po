@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 00:57+0000\n"
+"POT-Creation-Date: 2026-12-25 00:57+0000\n"
 "PO-Revision-Date: 2012-07-09 10:34+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros.info>\n"
@@ -6772,57 +6772,49 @@ msgstr[0] "ថត​​ប្រើ​សិទ្ធិ​កម្រិត​
 msgid "These files use advanced permissions."
 msgstr "ឯកសារ​ទាំងនេះ​ប្រើ​សិទ្ធិ​កម្រិត​ខ្ពស់ ។"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2149
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2151
 #, kde-format
 msgctxt "@title:tab"
 msgid "C&hecksums"
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2314
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2316
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum… (%1%)"
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2422
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2644
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2424
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2654
 #, fuzzy, kde-format
 #| msgid "Calculating..."
 msgctxt "@info:progress Calculating hash for multiple files"
 msgid "Calculating… (%1/%2)"
 msgstr "កំពុង​គណនា..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2439
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2646
-#, fuzzy, kde-format
-#| msgid "Calculating..."
-msgctxt "@info:progress Calculating hash"
-msgid "Calculating… (%1%)"
-msgstr "កំពុង​គណនា..."
-
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2509
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2519
 #, kde-format
 msgid "Invalid checksum."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2512
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2522
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The given input is not a valid MD5, SHA1 or SHA256 checksum."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2523
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2533
 #, kde-format
 msgid "Checksums match."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2526
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2536
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum match."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2538
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2548
 #, kde-format
 msgid ""
 "<p>Checksums do not match.</p>This may be due to a faulty download. Try re-"
@@ -6830,76 +6822,83 @@ msgid ""
 "source of the file."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2544
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2554
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum differ."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2552
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2562
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum…"
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2620
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2630
 #, fuzzy, kde-format
 #| msgid "The new file name is empty."
 msgid "The checksums of all files are identical."
 msgstr "ឈ្មោះ​ឯកសារ​ថ្មី​គឺ​ទទេ ។"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2625
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2635
 #, fuzzy, kde-format
 #| msgid "The new file name is empty."
 msgid "The selected files have different checksums."
 msgstr "ឈ្មោះ​ឯកសារ​ថ្មី​គឺ​ទទេ ។"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2631
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2641
 #, fuzzy, kde-format
 #| msgid "Calculating..."
 msgctxt "@info:progress"
 msgid "Calculating…"
 msgstr "កំពុង​គណនា..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2762
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2656
+#, fuzzy, kde-format
+#| msgid "Calculating..."
+msgctxt "@info:progress Calculating hash"
+msgid "Calculating… (%1%)"
+msgstr "កំពុង​គណនា..."
+
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2772
 #, kde-format
 msgid "U&RL"
 msgstr "U&RL"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2768
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2778
 #, kde-format
 msgid "URL:"
 msgstr "URL ៖"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2837
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3108
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2847
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3118
 #, fuzzy, kde-format
 #| msgid "Only executables on local file systems are supported."
 msgid ""
 "Could not save properties. Only entries on local file systems are supported."
 msgstr "គាំទ្រ​តែ​ការ​ប្រតិបត្តិ​នលើ​ប្រព័ន្ធ​ឯកសារ​មូលដ្ឋាន​ប៉ុណ្ណោះ ។"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2908
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2918
 #, kde-format
 msgid "&Application"
 msgstr "កម្មវិធី "
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3048
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3058
 #, kde-format
 msgid "Add File Type for %1"
 msgstr "បន្ថែម​ប្រភេទ​ឯកសារ​ទៅ​ឲ្យ %1"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3049
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3059
 #, kde-format
 msgid "Select one or more file types to add:"
 msgstr "ជ្រើស​ប្រភេទ​ឯកសារ​មួយ ឬ​ច្រើន ដើម្បី​បន្ថែម ៖"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3187
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3197
 #, kde-format
 msgid "Only executables on local file systems are supported."
 msgstr "គាំទ្រ​តែ​ការ​ប្រតិបត្តិ​នលើ​ប្រព័ន្ធ​ឯកសារ​មូលដ្ឋាន​ប៉ុណ្ណោះ ។"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3202
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3212
 #, kde-format
 msgid "Advanced Options for %1"
 msgstr "ជម្រើស​កម្រិត​ខ្ពស់សម្រាប់ %1"

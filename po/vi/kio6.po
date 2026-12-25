@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 00:57+0000\n"
+"POT-Creation-Date: 2026-12-25 00:57+0000\n"
 "PO-Revision-Date: 2023-10-24 10:35+0200\n"
 "Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@kde.org>\n"
@@ -6702,13 +6702,13 @@ msgstr[0] "(Các) thư mục này dùng các quyền nâng cao."
 msgid "These files use advanced permissions."
 msgstr "Các tệp này dùng các quyền nâng cao."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2149
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2151
 #, kde-format
 msgctxt "@title:tab"
 msgid "C&hecksums"
 msgstr "Tổng kiể&m"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2314
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2316
 #, fuzzy, kde-format
 #| msgctxt "notify the user about a computation in the background"
 #| msgid "Verifying checksum..."
@@ -6716,8 +6716,8 @@ msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum… (%1%)"
 msgstr "Đang xác minh giá trị tổng kiểm..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2422
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2644
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2424
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2654
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Calculating..."
@@ -6725,21 +6725,12 @@ msgctxt "@info:progress Calculating hash for multiple files"
 msgid "Calculating… (%1/%2)"
 msgstr "Đang tính..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2439
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2646
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Calculating..."
-msgctxt "@info:progress Calculating hash"
-msgid "Calculating… (%1%)"
-msgstr "Đang tính..."
-
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2509
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2519
 #, kde-format
 msgid "Invalid checksum."
 msgstr "Giá trị tổng kiểm không hợp lệ."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2512
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2522
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The given input is not a valid MD5, SHA1 or SHA256 checksum."
@@ -6747,19 +6738,19 @@ msgstr ""
 "Đầu vào đã cho không phải là một giá trị tổng kiểm MD5, SHA1 hay SHA256 hợp "
 "lệ."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2523
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2533
 #, kde-format
 msgid "Checksums match."
 msgstr "Giá trị tổng kiểm khớp."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2526
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2536
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum match."
 msgstr ""
 "Giá trị tổng kiểm tính toán và giá trị tổng kiểm được mong đợi đã khớp nhau."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2538
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2548
 #, kde-format
 msgid ""
 "<p>Checksums do not match.</p>This may be due to a faulty download. Try re-"
@@ -6770,14 +6761,14 @@ msgstr ""
 "lỗi. Hãy thử tải tệp về lại.<br/>Nếu việc xác minh vẫn thất bại, hãy liên hệ "
 "với nguồn của tệp đó."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2544
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2554
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum differ."
 msgstr ""
 "Giá trị tổng kiểm tính toán và giá trị tổng kiểm được mong đợi đã lệch nhau."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2552
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2562
 #, fuzzy, kde-format
 #| msgctxt "notify the user about a computation in the background"
 #| msgid "Verifying checksum..."
@@ -6785,19 +6776,19 @@ msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum…"
 msgstr "Đang xác minh giá trị tổng kiểm..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2620
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2630
 #, fuzzy, kde-format
 #| msgid "The files are identical."
 msgid "The checksums of all files are identical."
 msgstr "Các tệp giống nhau."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2625
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2635
 #, fuzzy, kde-format
 #| msgid "The files are different."
 msgid "The selected files have different checksums."
 msgstr "Các tệp khác nhau."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2631
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2641
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Calculating..."
@@ -6805,45 +6796,53 @@ msgctxt "@info:progress"
 msgid "Calculating…"
 msgstr "Đang tính..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2762
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2656
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Calculating..."
+msgctxt "@info:progress Calculating hash"
+msgid "Calculating… (%1%)"
+msgstr "Đang tính..."
+
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2772
 #, kde-format
 msgid "U&RL"
 msgstr "U&RL"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2768
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2778
 #, kde-format
 msgid "URL:"
 msgstr "URL:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2837
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3108
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2847
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3118
 #, kde-format
 msgid ""
 "Could not save properties. Only entries on local file systems are supported."
 msgstr ""
 "Không lưu được thuộc tính. Chỉ hỗ trợ các mục trên các hệ thống tệp cục bộ."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2908
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2918
 #, kde-format
 msgid "&Application"
 msgstr "Ứ&ng dụng"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3048
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3058
 #, kde-format
 msgid "Add File Type for %1"
 msgstr "Thêm kiểu tệp cho %1"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3049
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3059
 #, kde-format
 msgid "Select one or more file types to add:"
 msgstr "Chọn một hoặc nhiều kiểu tệp để thêm:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3187
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3197
 #, kde-format
 msgid "Only executables on local file systems are supported."
 msgstr "Chỉ tệp thực thi trên các hệ thống tệp cục bộ mới được hỗ trợ."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3202
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3212
 #, kde-format
 msgid "Advanced Options for %1"
 msgstr "Các lựa chọn nâng cao cho %1"
