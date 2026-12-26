@@ -9,8 +9,8 @@
 
 #include "kfileitemlistproperties.h"
 
-#include <kfileitem.h>
-#include <kprotocolmanager.h>
+#include "kfileitem.h"
+#include "kprotocolmanager.h"
 
 #include <QFileInfo>
 

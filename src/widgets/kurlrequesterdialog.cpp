@@ -12,11 +12,11 @@
 #include <QLabel>
 #include <QVBoxLayout>
 
+#include "kurlrequester.h"
 #include <KLineEdit>
 #include <KLocalizedString>
 #include <KStandardGuiItem>
 #include <krecentdocument.h>
-#include <kurlrequester.h>
 
 class KUrlRequesterDialogPrivate
 {

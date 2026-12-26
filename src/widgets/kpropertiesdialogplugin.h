@@ -7,8 +7,8 @@
 #define KPROPERTIESDIALOGPLUGIN_H
 
 #include "kiowidgets_export.h"
+#include "kpropertiesdialog.h"
 #include <QObject>
-#include <kpropertiesdialog.h>
 
 class KPropertiesDialogPluginPrivate;
 /*!

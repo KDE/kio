@@ -14,8 +14,9 @@
 #include "kfileitem.h"
 #include "kio_widgets_debug.h"
 
+#include "kbuildsycocaprogressdialog.h"
+#include "kurlrequester.h"
 #include <gpudetection_p.h>
-#include <kbuildsycocaprogressdialog.h>
 #include <kcoreaddons_version.h>
 #include <kdirnotify.h>
 #include <kfileitemlistproperties.h>
@@ -29,7 +30,6 @@
 #include <kmountpoint.h>
 #include <kprotocolinfo.h>
 #include <kprotocolmanager.h>
-#include <kurlrequester.h>
 
 #include <KApplicationTrader>
 #include <KAuthorized>

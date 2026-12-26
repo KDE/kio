@@ -8,9 +8,9 @@
 
 #include "transferjob.h"
 #include "job_p.h"
+#include "kurlauthorized.h"
 #include "worker_p.h"
 #include <QDebug>
-#include <kurlauthorized.h>
 
 using namespace KIO;
 

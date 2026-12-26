@@ -18,7 +18,7 @@
 #include "../utils_p.h"
 
 #if HAVE_POSIX_ACL
-#include <../../aclhelpers_p.h>
+#include "../../aclhelpers_p.h"
 #endif
 
 #include <QDir>

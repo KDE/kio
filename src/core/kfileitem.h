@@ -8,11 +8,11 @@
 #ifndef KFILEITEM_H
 #define KFILEITEM_H
 
+#include "kacl.h"
 #include "kiocore_export.h"
 #include <QDateTime>
 #include <QFile>
 #include <QUrl>
-#include <kacl.h>
 #include <kio/global.h>
 #include <kio/udsentry.h>
 

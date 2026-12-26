@@ -12,7 +12,7 @@
 
 #include "kfilewidget.h"
 
-#include <defaults-kfile.h>
+#include "defaults-kfile.h"
 
 #include <KConfigGroup>
 #include <KLocalizedString>

@@ -38,10 +38,10 @@
 #include <KDirWatch>
 
 #include "askuseractioninterface.h"
-#include <jobuidelegateextension.h>
+#include "jobuidelegateextension.h"
 #include <kio/jobuidelegatefactory.h>
 
-#include <kdirnotify.h>
+#include "kdirnotify.h"
 
 #ifdef Q_OS_UNIX
 #include <utime.h>

@@ -10,7 +10,7 @@
 #include "workerbase.h"
 #include "workerbase_p.h"
 
-#include <commands_p.h>
+#include "commands_p.h"
 
 namespace KIO
 {

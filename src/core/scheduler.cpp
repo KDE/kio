@@ -14,8 +14,8 @@
 #include "worker_p.h"
 #include "workerconfig.h"
 
-#include <kprotocolinfo.h>
-#include <kprotocolmanager.h>
+#include "kprotocolinfo.h"
+#include "kprotocolmanager.h"
 
 #ifdef WITH_QTDBUS
 #include <QDBusConnection>

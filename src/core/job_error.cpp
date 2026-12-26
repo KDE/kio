@@ -6,9 +6,9 @@
 */
 
 #include "job.h"
+#include "kprotocolmanager.h"
 #include <KLocalizedString>
 #include <KStringHandler>
-#include <kprotocolmanager.h>
 
 #include <QDataStream>
 #include <QDateTime>

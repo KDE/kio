@@ -32,6 +32,7 @@
 #include <QWindow>
 #include <kio/deleteortrashjob.h>
 
+#include "defaults-kfile.h" // ConfigGroup, PlacesIconsAutoresize, PlacesIconsStaticSize
 #include <KColorScheme>
 #include <KColorUtils>
 #include <KConfig>
@@ -41,7 +42,6 @@
 #include <KLocalizedString>
 #include <KProtocolInfo>
 #include <KSharedConfig>
-#include <defaults-kfile.h> // ConfigGroup, PlacesIconsAutoresize, PlacesIconsStaticSize
 #include <kio/filesystemfreespacejob.h>
 #include <kpropertiesdialog.h>
 #include <solid/opticaldisc.h>

@@ -9,8 +9,8 @@
 
 #include "job_p.h"
 #include "kcoredirlister.h"
+#include "kdirnotify.h"
 #include "kiocoredebug.h"
-#include <kdirnotify.h>
 
 #include <QTimer>
 

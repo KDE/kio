@@ -7,9 +7,9 @@
 */
 
 #include "kurlauthorized.h"
+#include "kprotocolinfo.h"
 #include <KConfig>
 #include <QUrl>
-#include <kprotocolinfo.h>
 
 namespace KAuthorizedInternal
 {

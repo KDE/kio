@@ -7,10 +7,10 @@
 
 #include "kurlnavigatorplacesselector_p.h"
 
+#include "kfileplacesmodel.h"
 #include <KLocalizedString>
 #include <KProtocolInfo>
 #include <KUrlMimeData>
-#include <kfileplacesmodel.h>
 
 #include <QDragEnterEvent>
 #include <QDragLeaveEvent>

@@ -6,8 +6,8 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
+#include "defaults-kfile.h" // ConfigGroup, DefaultShowHidden, DefaultDirsFirst, DefaultSortReversed
 #include <config-kiofilewidgets.h>
-#include <defaults-kfile.h> // ConfigGroup, DefaultShowHidden, DefaultDirsFirst, DefaultSortReversed
 
 #include "../utils_p.h"
 
@@ -19,6 +19,7 @@
 #include "kfileitem.h"
 #include "kfileitemselectionemblem.h"
 #include "kfilemetapreview_p.h"
+#include "kfilepreviewgenerator.h"
 #include "knewfilemenu.h"
 #include "kpreviewwidgetbase.h"
 #include "statjob.h"
@@ -39,7 +40,6 @@
 #include <KToggleAction>
 #include <KUrlMimeData>
 #include <kfileitemdelegate.h>
-#include <kfilepreviewgenerator.h>
 #include <kio/askuseractioninterface.h>
 #include <kio/copyjob.h>
 #include <kio/deletejob.h>

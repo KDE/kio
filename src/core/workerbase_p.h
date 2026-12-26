@@ -12,9 +12,9 @@
 
 #include "workerbase.h"
 
-#include <commands_p.h>
-#include <slavebase.h>
-#include <socketconnectionbackend_p.h>
+#include "commands_p.h"
+#include "slavebase.h"
+#include "socketconnectionbackend_p.h"
 
 #include <QFile>
 #include <QUrl>

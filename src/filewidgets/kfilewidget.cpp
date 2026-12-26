@@ -24,9 +24,9 @@
 
 #include <config-kiofilewidgets.h>
 
-#include <defaults-kfile.h>
-#include <kdiroperator.h>
-#include <kfilefiltercombo.h>
+#include "defaults-kfile.h"
+#include "kdiroperator.h"
+#include "kfilefiltercombo.h"
 #include <kfileitemdelegate.h>
 #include <kio/job.h>
 #include <kio/jobuidelegate.h>

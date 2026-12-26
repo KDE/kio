@@ -9,6 +9,8 @@
 #include "faviconscache_p.h"
 #include "kioglobal_p.h"
 
+#include "kfileitem.h"
+#include "kprotocolinfo.h"
 #include <KConfig>
 #include <KConfigGroup>
 #include <KFileUtils>
@@ -17,8 +19,6 @@
 #include <KSharedConfig>
 #include <QMimeDatabase>
 #include <QUrl>
-#include <kfileitem.h>
-#include <kprotocolinfo.h>
 
 #include "kiocoredebug.h"
 

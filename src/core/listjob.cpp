@@ -10,9 +10,9 @@
 #include "../utils_p.h"
 #include "global.h"
 #include "job_p.h"
+#include "kurlauthorized.h"
 #include "worker_p.h"
 #include <QTimer>
-#include <kurlauthorized.h>
 
 #include <QDebug>
 

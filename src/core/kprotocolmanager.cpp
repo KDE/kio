@@ -21,7 +21,7 @@
 #include <KConfigGroup>
 #include <KSharedConfig>
 
-#include <kprotocolinfofactory_p.h>
+#include "kprotocolinfofactory_p.h"
 
 #include "ioworker_defaults.h"
 #include "workerconfig.h"

@@ -10,12 +10,12 @@
 #include "../utils_p.h"
 #include "kio_widgets_debug.h"
 
+#include "kurlcompletion.h"
 #include <KComboBox>
 #include <KDragWidgetDecorator>
 #include <KLineEdit>
 #include <KLocalizedString>
 #include <kprotocolmanager.h>
-#include <kurlcompletion.h>
 
 #include <QAccessibleWidget>
 #include <QAction>

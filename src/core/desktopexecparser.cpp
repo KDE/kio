@@ -11,6 +11,7 @@
 
 #include "fusemountjob.h"
 
+#include "kprotocolinfo.h" // KF6 TODO remove after moving hasSchemeHandler to OpenUrlJob
 #include <KApplicationTrader>
 #include <KConfigGroup>
 #include <KDesktopFile>
@@ -19,7 +20,6 @@
 #include <KService>
 #include <KSharedConfig>
 #include <KShell>
-#include <kprotocolinfo.h> // KF6 TODO remove after moving hasSchemeHandler to OpenUrlJob
 
 #include <QDir>
 #include <QEventLoop>

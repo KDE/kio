@@ -9,7 +9,7 @@
 
 #include "filesystemfreespacejob.h"
 #include "job_p.h"
-#include <worker_p.h>
+#include "worker_p.h"
 
 using namespace KIO;
 

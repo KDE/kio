@@ -8,10 +8,10 @@
 #ifndef KFILEMETAPREVIEW_H
 #define KFILEMETAPREVIEW_H
 
+#include "kpreviewwidgetbase.h"
 #include <QHash>
 #include <QMimeType>
 #include <QStackedWidget>
-#include <kpreviewwidgetbase.h>
 
 // Internal, but exported for KDirOperator (kfile) and KPreviewProps (kdelibs4support)
 class KIOFILEWIDGETS_EXPORT KFileMetaPreview : public KPreviewWidgetBase

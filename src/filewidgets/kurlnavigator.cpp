@@ -18,10 +18,10 @@
 #include "kurlnavigatorschemecombo_p.h"
 #include "kurlnavigatortogglebutton_p.h"
 
+#include "kfileplacesmodel.h"
 #include <KIO/StatJob>
 #include <KLocalizedString>
 #include <kfileitem.h>
-#include <kfileplacesmodel.h>
 #include <kprotocolinfo.h>
 #include <kurifilter.h>
 #include <kurlcombobox.h>

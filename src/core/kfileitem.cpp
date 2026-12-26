@@ -31,14 +31,14 @@
 #include <QRegularExpression>
 #include <QTimeZone>
 
+#include "kmountpoint.h"
 #include <KConfigGroup>
 #include <KDesktopFile>
 #include <KLocalizedString>
 #include <KSharedConfig>
-#include <kmountpoint.h>
 #ifndef Q_OS_WIN
-#include <knfsshare.h>
-#include <ksambashare.h>
+#include "knfsshare.h"
+#include "ksambashare.h"
 #endif
 #include <KProtocolManager>
 #include <KShell>

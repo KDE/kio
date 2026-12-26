@@ -12,11 +12,11 @@
 #include "../utils_p.h"
 #include "job.h" // buildErrorString
 #include "kcoredirlister.h"
+#include "kdirnotify.h"
 #include "kprotocolmanager.h"
 #include "listjob.h"
 #include "statjob.h"
 #include <KDirWatch>
-#include <kdirnotify.h>
 
 #include <KLocalizedString>
 #include <kio/jobuidelegatefactory.h>

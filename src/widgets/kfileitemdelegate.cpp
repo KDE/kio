@@ -24,12 +24,12 @@
 #include <QTextLayout>
 #include <qmath.h>
 
+#include "kdirmodel.h"
 #include <KIconEffect>
 #include <KIconLoader>
 #include <KLocalizedString>
 #include <KStatefulBrush>
 #include <KStringHandler>
-#include <kdirmodel.h>
 #include <kfileitem.h>
 
 struct Margin {

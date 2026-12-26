@@ -11,10 +11,10 @@
 #include <QHash>
 #include <QThreadStorage>
 
+#include "kprotocolinfo.h"
+#include "kprotocolmanager.h"
 #include <KConfig>
 #include <KSharedConfig>
-#include <kprotocolinfo.h>
-#include <kprotocolmanager.h>
 
 using namespace KIO;
 

@@ -18,14 +18,14 @@
 #include "widgetsuntrustedprogramhandler.h"
 #include <kio/jobuidelegatefactory.h>
 
+#include "clipboardupdater_p.h"
+#include "ksslinfodialog.h"
 #include <KConfigGroup>
 #include <KJob>
 #include <KJobWidgets>
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KSharedConfig>
-#include <clipboardupdater_p.h>
-#include <ksslinfodialog.h>
 
 #ifdef WITH_QTDBUS
 #include <QDBusInterface>

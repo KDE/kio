@@ -12,8 +12,8 @@
 #include <stdlib.h>
 
 #include "../utils_p.h"
+#include "kioglobal_p.h" // Defines QT_LSTAT on windows to kio_windows_lstat
 #include <config-kmountpoint.h>
-#include <kioglobal_p.h> // Defines QT_LSTAT on windows to kio_windows_lstat
 
 #include <QAtomicInt>
 #include <QCache>

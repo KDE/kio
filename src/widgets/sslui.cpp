@@ -7,11 +7,11 @@
 
 #include "sslui.h"
 
+#include "ksslinfodialog.h"
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <ksslcertificatemanager.h>
 #include <ksslerroruidata_p.h>
-#include <ksslinfodialog.h>
 
 bool KIO::SslUi::askIgnoreSslErrors(const KSslErrorUiData &uiData, RulesStorage storedRules)
 {

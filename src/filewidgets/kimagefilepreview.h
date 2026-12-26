@@ -10,9 +10,9 @@
 #ifndef KIMAGEFILEPREVIEW_H
 #define KIMAGEFILEPREVIEW_H
 
+#include "kpreviewwidgetbase.h"
 #include <QPixmap>
 #include <QUrl>
-#include <kpreviewwidgetbase.h>
 
 #include <memory>
 

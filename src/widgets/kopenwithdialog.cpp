@@ -28,6 +28,8 @@
 #include <QStyleOptionButton>
 #include <QtAlgorithms>
 
+#include "kurlcompletion.h"
+#include "kurlrequester.h"
 #include <KAuthorized>
 #include <KCollapsibleGroupBox>
 #include <KDesktopFile>
@@ -43,15 +45,13 @@
 #include <QDebug>
 #include <kio/desktopexecparser.h>
 #include <kurlauthorized.h>
-#include <kurlcompletion.h>
-#include <kurlrequester.h>
 #include <openwith.h>
 #include <openwith_p.h>
 
 #include <KConfigGroup>
 #include <assert.h>
 #ifndef Q_OS_ANDROID
-#include <kbuildsycocaprogressdialog.h>
+#include "kbuildsycocaprogressdialog.h"
 #endif
 #include <stdlib.h>
 

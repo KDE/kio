@@ -11,8 +11,8 @@
 
 #include "kiowidgets_export.h"
 
+#include "kfile.h"
 #include <KEditListWidget>
-#include <kfile.h>
 
 #include <QFileDialog>
 #include <QPushButton>

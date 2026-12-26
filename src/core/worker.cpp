@@ -31,8 +31,8 @@
 #include "connectionserver.h"
 #include "dataprotocol_p.h"
 #include "kioglobal_p.h"
+#include "kprotocolinfo.h"
 #include <config-kiocore.h> // KDE_INSTALL_FULL_LIBEXECDIR_KF
-#include <kprotocolinfo.h>
 
 #include "kiocoredebug.h"
 #include "threadconnectionbackend_p.h"
