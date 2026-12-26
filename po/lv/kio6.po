@@ -21,9 +21,9 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -395,7 +395,7 @@ msgstr "Nezināms resursdators „%1“"
 #: core/job_error.cpp:80
 #, kde-format
 msgid "Access denied to %1."
-msgstr "Pieeja „%1“ aizliegta."
+msgstr "Piekļuve „%1“ liegta."
 
 #: core/job_error.cpp:83
 #, kde-format
@@ -403,7 +403,7 @@ msgid ""
 "Access denied.\n"
 "Could not write to %1."
 msgstr ""
-"Pieeja ir aizliegta.\n"
+"Piekļuve liegta.\n"
 "Nevar rakstīt uz „%1“."
 
 #: core/job_error.cpp:86
@@ -848,7 +848,7 @@ msgstr ""
 msgid ""
 "The file may be in use (and thus locked) by another user or application."
 msgstr ""
-"Datni pašlaik izmanto cits lietotājs vai programma (tādēļ tā ir slēgta)."
+"Datni pašlaik izmanto cits lietotājs vai lietotne (tādēļ tā ir slēgta)."
 
 #: core/job_error.cpp:392
 #, kde-format
@@ -856,7 +856,7 @@ msgid ""
 "Check to make sure that no other application or user is using the file or "
 "has locked the file."
 msgstr ""
-"Pārliecinieties, ka cita programma vai lietotājs neizmanto datni vai nav "
+"Pārliecinieties, ka cita lietotne vai lietotājs neizmanto datni vai nav "
 "slēdzis to."
 
 #: core/job_error.cpp:395
@@ -1270,7 +1270,7 @@ msgstr ""
 #: core/job_error.cpp:614
 #, kde-format
 msgid "Access Denied"
-msgstr "Pieeja ir liegta"
+msgstr "Piekļuve liegta"
 
 #: core/job_error.cpp:616
 #, kde-format
@@ -1300,7 +1300,7 @@ msgstr ""
 #: core/job_error.cpp:635
 #, kde-format
 msgid "Write Access Denied"
-msgstr "Rakstīšanas pieeja aizliegta"
+msgstr "Rakstīšanas piekļuve liegta"
 
 #: core/job_error.cpp:637
 #, kde-format
@@ -1358,7 +1358,7 @@ msgid ""
 "itself."
 msgstr ""
 "UNIX vidēs datni vai mapi var piesaistīt ar citu nosaukumu un/vai vietu. KDE "
-"atrada saiti vai saišu sērijas, kuru rezultāts ir bezgalīgā cilpa — proti, "
+"atrada saiti vai saišu virkni, kuras rezultāts ir bezgalīgs cikls — proti, "
 "datne (iespējams, pa apkārtceļu) norāda pati uz sevi."
 
 #: core/job_error.cpp:673 core/job_error.cpp:699
@@ -1367,7 +1367,7 @@ msgid ""
 "Delete one part of the loop in order that it does not cause an infinite "
 "loop, and try again."
 msgstr ""
-"Izdzēsiet kādu no cilpas elementiem, lai tā neveidotu bezgalīgo cilpu, un "
+"Izdzēsiet kādu no cikla elementiem, lai tas neveidotu bezgalīgu ciklu, un "
 "mēģiniet vēlreiz."
 
 #: core/job_error.cpp:683
@@ -1399,8 +1399,8 @@ msgid ""
 "(perhaps in a roundabout way) linked to itself."
 msgstr ""
 "UNIX vidēs datni vai mapi var piesaistīt ar citu nosaukumu un/vai vietu. KDE "
-"pieprasītās kopēšanas laikā atklāja saiti vai saišu sērijas, kuru rezultāts "
-"ir bezgalīgā cilpa — proti, datne (iespējams, pa apkārtceļu) norāda pati uz "
+"pieprasītās kopēšanas laikā atklāja saiti vai saišu virkni, kuras rezultāts "
+"ir bezgalīgs cikls — proti, datne (iespējams, pa apkārtceļu) norāda pati uz "
 "sevi."
 
 #: core/job_error.cpp:705
@@ -1607,7 +1607,7 @@ msgid ""
 "user. Even such things as having an open browser window on a location on "
 "this device may cause the device to remain in use."
 msgstr ""
-"Ierīce var būt aizņemta, proti, to izmanto vēl kāda programma vai lietotājs. "
+"Ierīce var būt aizņemta, proti, to izmanto vēl kāda lietotne vai lietotājs. "
 "Tāpat ierīce var būt aizņemta, jo ir atvērts pārlūka logs ar šīs ierīces "
 "saturu."
 
@@ -1626,7 +1626,7 @@ msgstr ""
 #, kde-format
 msgid "Check that no applications are accessing the device, and try again."
 msgstr ""
-"Pārliecinieties, ka neviena programma neizmanto šo ierīci, un mēģiniet "
+"Pārliecinieties, ka neviena lietotne neizmanto šo ierīci, un mēģiniet "
 "vēlreiz."
 
 #: core/job_error.cpp:816
@@ -1715,14 +1715,14 @@ msgstr "Iespējams, jums nav atļauju pieņemt šo savienojumu."
 #: core/job_error.cpp:891
 #, kde-format
 msgid "Could Not Login: %1"
-msgstr "Nevar pieteikties: %1"
+msgstr "Nevar pierakstīties: %1"
 
 #: core/job_error.cpp:893
 #, kde-format
 msgid ""
 "An attempt to login to perform the requested operation was unsuccessful."
 msgstr ""
-"Mēģinājums pieteikties, lai veiktu pieprasīto operāciju, bija neveiksmīgs."
+"Mēģinājums pierakstīties, lai veiktu pieprasīto operāciju, bija neveiksmīgs."
 
 #: core/job_error.cpp:909
 #, kde-format
@@ -2926,7 +2926,7 @@ msgstr "Izvēlieties &ikonu:"
 #: filewidgets/kfileplaceeditdialog.cpp:135
 #, kde-format
 msgid "&Only show when using this application (%1)"
-msgstr "&Rādīt tikai tad, ja izmanto šo programmu („%1“)"
+msgstr "&Rādīt tikai tad, ja izmanto šo lietotni („%1“)"
 
 #: filewidgets/kfileplaceeditdialog.cpp:138
 #, kde-format
@@ -2936,8 +2936,8 @@ msgid ""
 "entry will be available in all applications.</qt>"
 msgstr ""
 "<qt>Ieslēdziet šo iespēju, ja vēlaties, lai šis ieraksts ir redzams tikai "
-"tad, kad lietojat šo programmu („%1“).<br /><br />Ja šī iespēja nav "
-"ieslēgta, ieraksts būs redzams visās programmās.</qt>"
+"tad, kad lietojat šo lietotni („%1“).<br /><br />Ja šī iespēja nav ieslēgta, "
+"ieraksts būs redzams visās lietotnēs.</qt>"
 
 #: filewidgets/kfileplacesitem.cpp:222
 #, kde-format
@@ -3136,7 +3136,7 @@ msgstr "Gadījusies kļūda, mēģinot piekļūt „%1“"
 #: filewidgets/kfileplacesmodel.cpp:1578
 #, kde-format
 msgid "One or more files on this device are open within an application."
-msgstr "Vienu vai vairākas datnes šajā ierīcē ir atvērusi programma."
+msgstr "Vienu vai vairākas datnes šajā ierīcē ir atvērusi lietotne."
 
 #: filewidgets/kfileplacesmodel.cpp:1581
 #, kde-kuit-format
@@ -3147,13 +3147,13 @@ msgid_plural ""
 "One or more files on this device are opened in following applications: "
 "<application>%2</application>."
 msgstr[0] ""
-"Vienu vai vairākas datnes šajā ierīcē ir atvērusi programma "
+"Vienu vai vairākas datnes šajā ierīcē ir atvērusi lietotne "
 "<application>„%2“</application>."
 msgstr[1] ""
-"Vienu vai vairākas datnes šajā ierīcē ir atvērušas šīs programmas: "
+"Vienu vai vairākas datnes šajā ierīcē ir atvērušas šīs lietotnes: "
 "<application>%2</application>."
 msgstr[2] ""
-"Vienu vai vairākas datnes šajā ierīcē ir atvērušas šīs programmas: "
+"Vienu vai vairākas datnes šajā ierīcē ir atvērušas šīs lietotnes: "
 "<application>%2</application>."
 
 #: filewidgets/kfileplacesmodel.cpp:1584
@@ -3348,7 +3348,7 @@ msgid ""
 "if the current location is file:/home/konqi clicking this button will take "
 "you to file:/home.</qt>"
 msgstr ""
-"<qt>Klikšķiniet uz šīs pogas, lai pārietu uz vecāka mapi.<br /><br /"
+"<qt>Noklikšķiniet uz šīs pogas, lai pārietu uz vecākmapi.<br /><br /"
 ">Piemēram, ja pašreizējā vieta ir file:/home/konqi, šīs pogas nospiešana jūs "
 "aizvedīs uz file:/home.</qt>"
 
@@ -3420,7 +3420,7 @@ msgstr ""
 "<qt>Šī poga ļauj grāmatzīmēm pievienot jaunas vietas. Nospiediet uz šīs "
 "pogas, lai atvērtu grāmatzīmju izvēlni, no kuras varat pievienot, rediģēt "
 "vai izvēlēties grāmatzīmi.<br /><br />Šīs grāmatzīmes ir atrodamas tikai "
-"datnes lodziņā, bet citādi strādā tāpat kā citas KDE grāmatzīmes.</qt>"
+"datnes dialoglodziņā, bet citādi strādā tāpat kā citas KDE grāmatzīmes.</qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
 #: filewidgets/kfilewidget.cpp:1309 widgets/kpropertiesdesktopbase.ui:22
@@ -3571,7 +3571,7 @@ msgstr ""
 "jau pastāv datne ar šādu nosaukumu). Šim paplašinājumam pamatā būs "
 "izvēlētais datnes tips.<br /><br />Ja nevēlaties, lai KDE nodrošina datnes "
 "paplašinājumu, varat vai nu atslēgt šo iespēju, vai arī to novērst, datnes "
-"nosaukuma beigās pieliekot punktu (.) (punktu sistēma automātiski izņems no "
+"nosaukuma beigās pieliekot punktu (.) (punktu sistēma automātiski noņems no "
 "datnes nosaukuma).</li></ol>Ja nezināt, atstājiet šo izvēli ieslēgtu, jo tā "
 "padara datnes vieglāk pārvaldāmas."
 
@@ -3923,13 +3923,13 @@ msgstr ""
 #: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
-msgstr "Jums nav atļauju atlasīt programmu šīs datnes atvēršanai."
+msgstr "Jums nav atļauju atlasīt lietotni šīs datnes atvēršanai."
 
 #: gui/applicationlauncherjob.cpp:310
 #, kde-format
 msgid ""
 "Internal error: could not prompt the user for which application to start"
-msgstr "Iekšēja kļūda: neizdevās vaicāt lietotājam, kuru programmu palaist"
+msgstr "Iekšēja kļūda: neizdevās vaicāt lietotājam, kuru lietotni palaist"
 
 #: gui/commandlauncherjob.cpp:106
 #, kde-format
@@ -4056,8 +4056,8 @@ msgid ""
 "or downloads."
 msgstr ""
 "Šī datne ir nepabeigta un to nevajadzētu atvērt.\n"
-"Pārbaudiet atvērtās programmas un paziņojumu zonu, vai nav kāda iesākta "
-"darba vai lejupielādes."
+"Pārbaudiet atvērtās lietotnes un paziņojumu zonu, vai nav kāda iesākta darba "
+"vai lejupielādes."
 
 #: gui/openurljob.cpp:783
 #, kde-format
@@ -4296,7 +4296,7 @@ msgstr "%1 (kļūda %2)"
 #: kioworkers/ftp/ftp.cpp:527
 #, kde-format
 msgid "Sending login information"
-msgstr "Sūta pieteikšanās informāciju"
+msgstr "Sūta pierakstīšanās informāciju"
 
 #: kioworkers/ftp/ftp.cpp:577
 #, kde-format
@@ -4309,7 +4309,7 @@ msgid ""
 "\n"
 msgstr ""
 "Ziņojums nosūtīts:\n"
-"Pieteikšanās, izmantojot lietotājvārdu=„%1“ un paroli=[slēpta]\n"
+"Pierakstīšanās, izmantojot lietotājvārdu=„%1“ un paroli=[slēpta]\n"
 "\n"
 "Serveris atbildēja:\n"
 "%2\n"
@@ -4333,12 +4333,12 @@ msgstr "<b>%1</b>"
 #: kioworkers/ftp/ftp.cpp:684
 #, kde-format
 msgid "Login OK"
-msgstr "Pieteikšanās veiksmīga"
+msgstr "Pierakstīšanās veiksmīga"
 
 #: kioworkers/ftp/ftp.cpp:712
 #, kde-format
 msgid "Could not login to %1."
-msgstr "Nevar pieteikties „%1“."
+msgstr "Nevar pierakstīties „%1“."
 
 #: kioworkers/ftp/ftp.cpp:1097
 #, kde-format
@@ -4685,7 +4685,7 @@ msgstr "Atjaunot atkritnē izmesto datni tās oriģinālajā atrašanās vietā"
 #: kioworkers/trash/trashimpl.cpp:1327
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
-msgstr "Atkritne ir pilna. Iztukšojiet to vai izņemiet vienumus manuāli."
+msgstr "Atkritne ir pilna. Iztukšojiet to vai noņemiet vienumus manuāli."
 
 #: kpasswdserver/kpasswdserver.cpp:614
 #, kde-format
@@ -4711,7 +4711,7 @@ msgstr "Autentificēšanās dialoglodziņš"
 #: schemehandlers/telnet/ktelnetservice.cpp:54
 #, kde-format
 msgid "Access denied"
-msgstr "Pieeja ir liegta"
+msgstr "Piekļuve liegta"
 
 #: schemehandlers/telnet/ktelnetservice.cpp:54
 #, kde-format
@@ -5595,7 +5595,7 @@ msgstr "Nezināms izmērs"
 #: widgets/kopenwithdialog.cpp:301
 #, kde-format
 msgid "Known Applications"
-msgstr "Zināmās programmas"
+msgstr "Zināmās lietotnes"
 
 #: widgets/kopenwithdialog.cpp:565
 #, kde-format
@@ -5636,12 +5636,12 @@ msgstr[2] ""
 #: widgets/kopenwithdialog.cpp:605 widgets/kopenwithdialog.cpp:638
 #, kde-format
 msgid "Choose Application"
-msgstr "Izvēlieties programmu"
+msgstr "Izvēlieties lietotni"
 
 #: widgets/kopenwithdialog.cpp:622
 #, kde-format
 msgid "Choose Application for %1"
-msgstr "Izvēlieties programmu „%1“ atvēršanai"
+msgstr "Izvēlieties lietotni „%1“ atvēršanai"
 
 #: widgets/kopenwithdialog.cpp:624
 #, kde-format
@@ -5667,7 +5667,7 @@ msgid ""
 "Type to filter the applications below, or specify the name of a command.\n"
 "Press down arrow to navigate the results."
 msgstr ""
-"Rakstiet, lai filtrētu zemāk esošās programmas, vai norādiet komandas "
+"Rakstiet, lai filtrētu zemāk esošās lietotnes, vai norādiet komandas "
 "nosaukumu.\n"
 "Spiediet bultiņu lejup, lai pārvietotos starp rezultātiem."
 
@@ -5706,7 +5706,7 @@ msgid ""
 "&Remember application association for all files of type\n"
 "\"%1\" (%2)"
 msgstr ""
-"Atce&rēties programmas sasaisti ar šo datņu tipu\n"
+"Atce&rēties lietotnes sasaisti ar šo datņu tipu\n"
 "„%1“ (%2)"
 
 #: widgets/kopenwithdialog.cpp:767
@@ -5715,14 +5715,14 @@ msgid ""
 "&Remember application association for all files of type\n"
 "\"%1\""
 msgstr ""
-"Atce&rēties programmas sasaisti ar visām datnēm ar tipu\n"
+"Atce&rēties lietotnes sasaisti ar visām datnēm ar tipu\n"
 "„%1“"
 
 #: widgets/kopenwithdialog.cpp:773
 #, kde-format
 msgctxt "@option:check %1 is a file name extension"
 msgid "&Remember application association for all \"*.%1\" files"
-msgstr "Atce&rēties programmas sasaisti visām „*.%1“ datnēm"
+msgstr "Atce&rēties lietotnes sasaisti visām „*.%1“ datnēm"
 
 #: widgets/kopenwithdialog.cpp:781
 #, kde-format
@@ -5742,7 +5742,7 @@ msgstr "&Neaizvērt, kad komanda beidz darbu"
 #: widgets/kopenwithdialog.cpp:823
 #, kde-format
 msgid "Get more Apps from Discover"
-msgstr "Iegūt vairāk programmu no „Discover“"
+msgstr "Iegūt vairāk lietotņu no „Discover“"
 
 #. i18n: ectx: property (title), widget (QGroupBox, buttonGroup2)
 #: widgets/kpropertiesdesktopadvbase.ui:17
@@ -5761,7 +5761,7 @@ msgid ""
 "application or if you want the information that is provided by the terminal "
 "emulator window."
 msgstr ""
-"Ieslēdziet šo opciju, ja vēlaties palaist programmu teksta režīmā vai "
+"Ieslēdziet šo opciju, ja vēlaties palaist lietotni teksta režīmā vai "
 "vēlaties redzēt informāciju, ko tā izvada termināļa logā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, terminalCheck)
@@ -5784,9 +5784,9 @@ msgid ""
 "on exit. Keeping the terminal emulator open allows you to retrieve this "
 "information."
 msgstr ""
-"Ieslēdziet šo opciju, ja programma, beidzot darbu, terminālī izdrukā "
-"noderīgu informāciju. Paturot termināļa emulatoru atvērtu, jūs varēsiet "
-"izlasīt šo informāciju."
+"Ieslēdziet šo opciju, ja lietotne, beidzot darbu, terminālī izdrukā noderīgu "
+"informāciju. Paturot termināļa emulatoru atvērtu, jūs varēsiet izlasīt šo "
+"informāciju."
 
 #. i18n: ectx: property (text), widget (QCheckBox, terminalCloseCheck)
 #: widgets/kpropertiesdesktopadvbase.ui:62
@@ -5812,9 +5812,9 @@ msgid ""
 "determines file access and other permissions. The password of the user is "
 "required to use this option."
 msgstr ""
-"Ieslēdziet šo opciju, ja vēlaties palaist šo programmu ar citu lietotāja ID. "
+"Ieslēdziet šo opciju, ja vēlaties palaist šo lietotni ar citu lietotāja ID. "
 "Katram procesam ir piesaistīts savs lietotāja ID. Šo ID sistēma lieto, lai "
-"noteiktu pieeju datnēm un citas atļaujas. Lai palaistu programmu, būs "
+"noteiktu pieeju datnēm un citas atļaujas. Lai palaistu lietotni, būs "
 "jāieraksta attiecīgā lietotāja parole."
 
 #. i18n: ectx: property (text), widget (QCheckBox, suidCheck)
@@ -5827,7 +5827,7 @@ msgstr "Darbināt kā citam lietotājam"
 #: widgets/kpropertiesdesktopadvbase.ui:107
 #, kde-format
 msgid "Enter the user name you want to run the application as."
-msgstr "Ierakstiet lietotājvārdu, ar kuru vēlaties darbināt programmu."
+msgstr "Ierakstiet lietotājvārdu, ar kuru vēlaties darbināt lietotni."
 
 #. i18n: ectx: property (text), widget (QLabel, suidEditLabel)
 #: widgets/kpropertiesdesktopadvbase.ui:110
@@ -5839,7 +5839,7 @@ msgstr "Lietotājvārds:"
 #: widgets/kpropertiesdesktopadvbase.ui:120
 #, kde-format
 msgid "Enter the user name you want to run the application as here."
-msgstr "Ierakstiet lietotājvārdu, ar kuru vēlaties darbināt programmu."
+msgstr "Ierakstiet lietotājvārdu, ar kuru vēlaties darbināt lietotni."
 
 #. i18n: ectx: property (title), widget (QGroupBox, discreteGpuGroupBox)
 #: widgets/kpropertiesdesktopadvbase.ui:130
@@ -5869,7 +5869,7 @@ msgid ""
 "Check this option if you want to make clear that your application has "
 "started. This visual feedback may appear as a busy cursor or in the taskbar."
 msgstr ""
-"Ieslēdziet šo opciju, ja vēlaties, lai būtu skaidri redzams, ka programma ir "
+"Ieslēdziet šo opciju, ja vēlaties, lai būtu skaidri redzams, ka lietotne ir "
 "palaista. Šī vizuālā reakcija var parādīties kā aizņemts kursors vai "
 "uzdevumu joslā."
 
@@ -5887,8 +5887,8 @@ msgid ""
 "Type the name you want to give to this application here. This application "
 "will appear under this name in the applications menu and in the panel."
 msgstr ""
-"Te ierakstiet programmas nosaukumu. Programma ar šo nosaukumu parādīsies "
-"programmu izvēlnē un panelī."
+"Te ierakstiet lietotnes nosaukumu. Lietotne ar šo nosaukumu parādīsies "
+"lietotņu izvēlnē un panelī."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, textLabel2)
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, genNameEdit)
@@ -5898,8 +5898,8 @@ msgid ""
 "Type a generic name for the application here. Examples: an image viewing "
 "application would be \"Image Viewer\"."
 msgstr ""
-"Ierakstiet te vispārīgu programmas nosaukumu. Piemēram, attēlu skatīšanas "
-"programmas gadījumā varat rakstīt „Attēlu skatītājs“."
+"Ierakstiet te vispārīgu lietotnes nosaukumu. Piemēram, attēlu skatīšanas "
+"lietotnes gadījumā varat rakstīt „Attēlu skatītājs“."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: widgets/kpropertiesdesktopbase.ui:42
@@ -5915,8 +5915,8 @@ msgid ""
 "Type the description of this application, based on its use, here. Examples: "
 "an image viewing application would be \"View and edit images\"."
 msgstr ""
-"Ierakstiet programmas aprakstu, ievērojot tās lietojumu. Piemēram, attēlu "
-"apskates programmas gadījumā varat rakstīt „Skatīt un rediģēt attēlus“."
+"Ierakstiet lietotnes aprakstu, ievērojot tās lietojumu. Piemēram, attēlu "
+"apskates lietotnes gadījumā varat rakstīt „Skatīt un rediģēt attēlus“."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: widgets/kpropertiesdesktopbase.ui:62
@@ -5935,7 +5935,7 @@ msgstr "Vides mainīgie:"
 #: widgets/kpropertiesdesktopbase.ui:92 widgets/kpropertiesdesktopbase.ui:107
 #, kde-format
 msgid "Type the command to start this application here."
-msgstr "Ievadiet te komandu programmas palaišanai."
+msgstr "Ievadiet te komandu lietotnes palaišanai."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4)
 #: widgets/kpropertiesdesktopbase.ui:95
@@ -6000,7 +6000,7 @@ msgstr "&Parametri:"
 #: widgets/kpropertiesdesktopbase.ui:166 widgets/kpropertiesdesktopbase.ui:179
 #, kde-format
 msgid "Sets the working directory for your application."
-msgstr "Iestata programmas darba mapi."
+msgstr "Iestata lietotnes darba mapi."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel5)
 #: widgets/kpropertiesdesktopbase.ui:169
@@ -6028,19 +6028,19 @@ msgid ""
 "remove them from the list clicking on the button <b>Remove</b> below.</p></"
 "qt>"
 msgstr ""
-"<qt><p>Šim sarakstam vajadzētu parādīt datņu tipus, ko programma spēj "
+"<qt><p>Šim sarakstam vajadzētu parādīt datņu tipus, ko lietotne spēj "
 "apstrādāt. Šis saraksts ir sakārtots pēc <u>MIME tipiem</u>.</p>\n"
 "<p>MIME („Multipurpose Internet (e)Mail Extension“) ir standarta protokols "
 "datu tipa identificēšanai, balstoties uz datņu nosaukuma paplašinājumiem un "
 "atbilstošajiem <u>MIME tipiem</u>. Piemēram: „bmp“ daļa, kas seko punktam "
 "nosaukumā „puķe.bmp“, norāda, ka šis ir attēla datnes paveids — <u>image/x-"
-"bmp</u>. Lai zinātu, ar kuru programmu jāatver kura datne, sistēmai "
-"nepieciešama informācija par katras programmas spējām apstrādāt dažādu "
+"bmp</u>. Lai zinātu, ar kuru lietotni jāatver kura datne, sistēmai "
+"nepieciešama informācija par katras lietotnes spējām apstrādāt dažādu "
 "paplašinājumu un MIME tipu datnes.</p>\n"
-"<p>Ja vēlaties piesaistīt šai programmai kādu MIME tipu, kas nav šajā "
+"<p>Ja vēlaties piesaistīt šai lietotnei kādu MIME tipu, kas nav šajā "
 "sarakstā, nospiediet uz apakšā redzamās pogas <b>Pievienot</b>. Ja sarakstā "
-"ir kādi MIME tipi, ko šī programma nespēj apstrādāt, varat izmantot pogu "
-"<b>Izņemt</b>, lai izņemtu tos no saraksta.</p></qt>"
+"ir kādi MIME tipi, ko šī lietotne nespēj apstrādāt, varat izmantot pogu "
+"<b>Noņemt</b>, lai noņemtu tos no saraksta.</p></qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel7)
 #: widgets/kpropertiesdesktopbase.ui:196
@@ -6068,7 +6068,7 @@ msgid ""
 "application can handle."
 msgstr ""
 "Nospiediet šo pogu, ja vēlaties pievienot datnes tipu (MIME tipu), ko šī "
-"programma spēj apstrādāt."
+"lietotne spēj apstrādāt."
 
 #. i18n: ectx: property (text), widget (QPushButton, addFiletypeButton)
 #: widgets/kpropertiesdesktopbase.ui:245
@@ -6083,14 +6083,14 @@ msgid ""
 "If you want to remove a type of file (mimetype) that your application cannot "
 "handle, select the mimetype in the list above and click on this button."
 msgstr ""
-"Ja vēlaties izņemt datnes tipu (MIME tipu), ko jūsu programma nespēj "
+"Ja vēlaties noņemt datnes tipu (MIME tipu), ko jūsu lietotne nespēj "
 "apstrādāt, atlasiet sarakstā attiecīgo MIME tipu un nospiediet šo pogu."
 
 #. i18n: ectx: property (text), widget (QPushButton, delFiletypeButton)
 #: widgets/kpropertiesdesktopbase.ui:255
 #, kde-format
 msgid "Remove"
-msgstr "Izņemt"
+msgstr "Noņemt"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, advancedButton)
 #: widgets/kpropertiesdesktopbase.ui:278
@@ -6099,7 +6099,7 @@ msgid ""
 "Click here to modify the way this application will run, launch feedback, D-"
 "Bus options or to run it as a different user."
 msgstr ""
-"Spiediet šeit, lai mainītu programmas darbināšanas veidu, palaišanas "
+"Spiediet šeit, lai mainītu lietotnes darbināšanas veidu, palaišanas "
 "reakciju, „D-Bus“ opcijas vai lai to darbinātu kā cits lietotājs."
 
 #. i18n: ectx: property (text), widget (QPushButton, advancedButton)
@@ -6253,7 +6253,7 @@ msgstr "Datnes tips nav reģistrēts"
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1048
 #, kde-format
 msgid "No associated application"
-msgstr "Nav sasaistīta programma"
+msgstr "Nav sasaistīta lietotne"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1054
 #, kde-format
@@ -6271,7 +6271,7 @@ msgstr "Mainīt…"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the default application for opening files of type “%1”."
-msgstr "Mainīt noklusējuma programmu „%1“ datņu atvēršanai."
+msgstr "Mainīt noklusējuma lietotni „%1“ datņu atvēršanai."
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1130
 #: widgets/kpropertiesdialogbuiltin_p.cpp:1131
@@ -6748,7 +6748,7 @@ msgstr ""
 #: widgets/kpropertiesdialogbuiltin_p.cpp:2918
 #, kde-format
 msgid "&Application"
-msgstr "&Programma"
+msgstr "&Lietotne"
 
 #: widgets/kpropertiesdialogbuiltin_p.cpp:3058
 #, kde-format
@@ -7989,20 +7989,16 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Jauna mape..."
 
 #, fuzzy
-#~| msgid "Add..."
 #~ msgctxt "@action:button"
 #~ msgid "Add..."
 #~ msgstr "Pievienot..."
 
 #, fuzzy
-#~| msgid "Edit"
 #~ msgctxt "@action:button"
 #~ msgid "Edit..."
 #~ msgstr "Rediģēt"
 
 #, fuzzy
-#~| msgctxt "@title:menu"
-#~| msgid "&Open With..."
 #~ msgctxt "@title:menu"
 #~ msgid "&Open Folder With..."
 #~ msgstr "&Atvērt ar..."
@@ -8016,8 +8012,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Ielīmēt starpliktuves saturu..."
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "New Folder"
 #~ msgctxt "@title:window"
 #~ msgid "New File"
 #~ msgstr "Jauna mape"
@@ -8123,26 +8117,20 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ "%1"
 
 #, fuzzy
-#~| msgid "Got an invalid reply when calling %1"
 #~ msgid "Got an invalid reply when calling %1 -> %2"
 #~ msgstr "Saņemta nederīga atbilde uz izsaukumu %1"
 
 #, fuzzy
-#~| msgid "Cannot open file"
 #~ msgid "Cannot Save Cookies"
 #~ msgstr "Neizdevās atvērt failu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not create symlink %1.\n"
-#~| "Please check permissions."
 #~ msgid "Could not remove %1, check permissions"
 #~ msgstr ""
 #~ "Nevar izveidot simbolsaiti %1.\n"
 #~ "Lūdzu, pārbaudiet atļaujas."
 
 #, fuzzy
-#~| msgid "Could not write to %1."
 #~ msgid "Could not create directory %1"
 #~ msgstr "Neizdevās ierakstīt %1."
 
@@ -8150,7 +8138,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Sīkdatņu brīdinājums"
 
 #, fuzzy
-#~| msgid "Do you want to accept or reject?"
 #~ msgctxt "%2 hostname, %3 optional cross domain suffix (translated below)"
 #~ msgid ""
 #~ "<p>You received a cookie from<br/><b>%2%3</b><br/>Do you want to accept "
@@ -8163,7 +8150,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr[2] "Vēlaties pieņemt vai noraidīt?"
 
 #, fuzzy
-#~| msgid " <b>[Cross Domain]</b>"
 #~ msgctxt "@item:intext cross domain cookie"
 #~ msgid " [Cross Domain]"
 #~ msgstr " <b>[Starpdomēnu!]</b>"
@@ -8190,10 +8176,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "&Tikai šām sīkdatnēm"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to accept/reject only this cookie. You will be "
-#~| "prompted if another cookie is received. <em>(see WebBrowsing/Cookies in "
-#~| "the System Settings)</em>."
 #~ msgid ""
 #~ "Select this option to only accept or reject this cookie. You will be "
 #~ "prompted again if you receive another cookie."
@@ -8206,12 +8188,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Visām sīkdatnēm no šī do&mēna"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to accept/reject all cookies from this site. Choosing "
-#~| "this option will add a new policy for the site this cookie originated "
-#~| "from. This policy will be permanent until you manually change it from "
-#~| "the System Settings <em>(see WebBrowsing/Cookies in the System "
-#~| "Settings)</em>."
 #~ msgid ""
 #~ "Select this option to accept or reject all cookies from this site. "
 #~ "Choosing this option will add a new policy for the site this cookie "
@@ -8228,11 +8204,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Visām &sīkdatnēm"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to accept/reject all cookies from anywhere. Choosing "
-#~| "this option will change the global cookie policy set in the System "
-#~| "Settings for all cookies <em>(see WebBrowsing/Cookies in the System "
-#~| "Settings)</em>."
 #~ msgid ""
 #~ "Select this option to accept/reject all cookies from anywhere. Choosing "
 #~ "this option will change the global cookie policy for all cookies until "
@@ -8262,7 +8233,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Domēns:"
 
 #, fuzzy
-#~| msgid "Exposure:"
 #~ msgctxt ""
 #~ "@label a description string of how 'accessible' the cookie is (e.g. see "
 #~ "exposure string in this file)"
@@ -8277,26 +8247,22 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Rādīt nākamās sīkdatnes detaļas"
 
 #, fuzzy
-#~| msgid "Not specified"
 #~ msgctxt "@label cookie has no explicit 'Domain' value specified"
 #~ msgid "Not specified"
 #~ msgstr "Nav uzrādīts"
 
 #, fuzzy
-#~| msgid "End of Session"
 #~ msgctxt "@label the cookie expires when the browser session ends"
 #~ msgid "End of Session"
 #~ msgstr "Sesijas beigas"
 
 #, fuzzy
-#~| msgid "Secure servers only"
 #~ msgctxt ""
 #~ "@label exposure string - the cookie may only be used by https servers"
 #~ msgid "Secure servers only"
 #~ msgstr "Tikai drošiem serveriem"
 
 #, fuzzy
-#~| msgid "Secure servers, page scripts"
 #~ msgctxt ""
 #~ "@label exposure string - the cookie may be used by https servers AND "
 #~ "client-side javascripts"
@@ -8304,14 +8270,12 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Drošiem serveriem, skriptiem"
 
 #, fuzzy
-#~| msgid "Servers"
 #~ msgctxt ""
 #~ "@label exposure string - the cookie may only be used by http servers"
 #~ msgid "Servers"
 #~ msgstr "Serveri"
 
 #, fuzzy
-#~| msgid "Servers, page scripts"
 #~ msgctxt ""
 #~ "@label exposure string - the cookie may be used by http servers AND "
 #~ "client-side javascripts"
@@ -8319,7 +8283,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Serveriem, skriptiem"
 
 #, fuzzy
-#~| msgid "Details"
 #~ msgctxt ""
 #~ "@action:button show details about a cookie that needs approval. This "
 #~ "string gets >> and << appended, to visualize if the dialog expands or "
@@ -8328,7 +8291,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Detaļas"
 
 #, fuzzy
-#~| msgid "Remove"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Remove"
 #~ msgstr "Izņemt"
@@ -8383,7 +8345,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Dzēst v&isu"
 
 #, fuzzy
-#~| msgid "Change &Policy..."
 #~ msgid "Configure &Policy..."
 #~ msgstr "Mainīt &noteikumus..."
 
@@ -8461,17 +8422,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "&Pieņemt sīkdatnes tikai no to izcelsmes servera"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "<p>Automatically accept temporary cookies meant to expire at the end of "
-#~| "the current session. Such cookies will not be stored in your computer's "
-#~| "hard drive or storage device. Instead, they are deleted when you close "
-#~| "all applications (e.g. your browser) that use them.</p><p>\n"
-#~| "<u>NOTE:</u> Checking this option along with the next one will override "
-#~| "your default as well as site specific cookie policies. However, doing so "
-#~| "also increases your privacy since all cookies will be removed when the "
-#~| "current session ends.</p>\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<p>\n"
 #~ "Automatically accept temporary cookies meant to expire at the end of the "
@@ -8496,20 +8446,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Automātiski pieņemt &sesijas sīkdatnes"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "Determines how cookies received from a remote machine will be handled: \n"
-#~| "<ul>\n"
-#~| "<li><b>Ask</b> will cause KDE to ask for your confirmation whenever a "
-#~| "server wants to set a cookie.</li>\n"
-#~| "<li><b>Accept</b> will cause cookies to be accepted without prompting "
-#~| "you.</li>\n"
-#~| "<li><b>Reject</b> will cause the cookiejar to refuse all cookies it "
-#~| "receives.</li>\n"
-#~| "</ul><p>\n"
-#~| "<u>NOTE:</u> Domain specific policies, which can be set below, always "
-#~| "take precedence over the default policy.</p>\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "Determines how cookies received from a remote machine will be handled: \n"
@@ -8545,7 +8481,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Pieņemt &visas sīkdatnes"
 
 #, fuzzy
-#~| msgid "End of session"
 #~ msgid "Accept &until end of session"
 #~ msgstr "Sesijas beigas"
 
@@ -8610,7 +8545,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Pieņemt"
 
 #, fuzzy
-#~| msgid "End of Session"
 #~ msgid "Accept For Session"
 #~ msgstr "Sesijas beigas"
 
@@ -8621,7 +8555,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Jautāt"
 
 #, fuzzy
-#~| msgid "Do Not Store"
 #~ msgid "Do Not Know"
 #~ msgstr "Neglabāt"
 
@@ -8645,15 +8578,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ "politika attiecas."
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "Select the desired policy:\n"
-#~| "<ul>\n"
-#~| "<li><b>Accept</b> - Allows this site to set cookies</li>\n"
-#~| "<li><b>Reject</b> - Refuse all cookies sent from this site</li>\n"
-#~| "<li><b>Ask</b> - Prompt when cookies are received from this site</li>\n"
-#~| "</ul>\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "Select the desired policy:\n"
@@ -8679,7 +8603,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Politika:7"
 
 #, fuzzy
-#~| msgid "End of session"
 #~ msgid "Accept until end of session"
 #~ msgstr "Sesijas beigas"
 
@@ -8755,7 +8678,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Servera a&tbilde:"
 
 #, fuzzy
-#~| msgid "Options"
 #~ msgid "Global Options"
 #~ msgstr "Opcijas"
 
@@ -8763,10 +8685,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Atzīmēt &daļēji augšuplādētos failus"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>Marks partially uploaded FTP files.</p><p>When this option is "
-#~| "enabled, partially uploaded files will have a \".part\" extension. This "
-#~| "extension will be removed once the transfer is complete.</p>"
 #~ msgid ""
 #~ "<p>Marks partially uploaded files through SMB, SFTP and other protocols.</"
 #~ "p><p>When this option is enabled, partially uploaded files will have a \"."
@@ -8835,15 +8753,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Bez starpniekservera"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "Automatically detect and configure the proxy settings.<p>\n"
-#~| "Automatic detection is performed using the <b>Web Proxy Auto-Discovery "
-#~| "Protocol (WPAD)</b>.<p>\n"
-#~| "<b>NOTE:</b> This option might not work properly or not work at all in "
-#~| "some UNIX/Linux distributions. If you encounter a problem when using "
-#~| "this option, please check the FAQ section at http://konqueror.kde.org.\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "Automatically detect and configure the proxy settings.<p>\n"
@@ -8988,11 +8897,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "SOCKS starpniekserveris:"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>Enter the name of the environment variable, e.g. <b>SOCKS_PROXY</b>, "
-#~| "used to store the address of the SOCKS proxy server.<p>Alternatively, "
-#~| "you can click on the <b>\"Auto Detect\"</b> button to attempt an "
-#~| "automatic discovery of this variable.</p></qt>"
 #~ msgid ""
 #~ "<qt>Enter the name of the environment variable, e.g. <b>SOCKS_PROXY</b>, "
 #~ "used to store the address of the SOCKS proxy server.<p>Alternatively, you "
@@ -9022,11 +8926,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Izņēmumi:"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>Enter the environment variable, e.g. <b>NO_PROXY</b>, used to store "
-#~| "the addresses of sites for which the above proxy settings should not be "
-#~| "used.<p>Alternatively, you can click on the <b>\"Auto Detect\"</b> "
-#~| "button to attempt an automatic discovery of this variable.</p></qt>"
 #~ msgid ""
 #~ "<qt>Enter the environment variable, e.g. <b>NO_PROXY</b>, used to store "
 #~ "the addresses of sites for which the above proxy settings should not be "
@@ -9122,19 +9021,14 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Noklusētā parole:"
 
 #, fuzzy
-#~| msgid "1 day %2"
-#~| msgid_plural "%1 days %2"
 #~ msgid " days"
 #~ msgstr "%1 diena %2"
 
 #, fuzzy
-#~| msgid "Delete Folder"
 #~ msgid "Delete files older than"
 #~ msgstr "Dzēst mapi"
 
 #, fuzzy
-#~| msgid "1 day %2"
-#~| msgid_plural "%1 days %2"
 #~ msgid " day"
 #~ msgid_plural " days"
 #~ msgstr[0] "%1 diena %2"
@@ -9145,39 +9039,32 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Miskaste ir pilna:"
 
 #, fuzzy
-#~| msgid "Name"
 #~ msgctxt "@title:column Name label from web search keyword column"
 #~ msgid "Name"
 #~ msgstr "Nosaukums"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "@item:inlistbox No default web search keyword"
 #~ msgid "None"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid "Default password:"
 #~ msgid "&Enable Web search keywords"
 #~ msgstr "Noklusētā parole:"
 
 #, fuzzy
-#~| msgid "Default password:"
 #~ msgid "Search for web search keywords"
 #~ msgstr "Noklusētā parole:"
 
 #, fuzzy
-#~| msgid "Default password:"
 #~ msgid "Add a new Web search keyword"
 #~ msgstr "Noklusētā parole:"
 
 #, fuzzy
-#~| msgid "Default password:"
 #~ msgid "Modify the highlighted Web search keyword"
 #~ msgstr "Noklusētā parole:"
 
 #, fuzzy
-#~| msgid "Default password:"
 #~ msgid "Delete the highlighted Web search keyword"
 #~ msgstr "Noklusētā parole:"
 
@@ -9185,7 +9072,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "&Dzēst"
 
 #, fuzzy
-#~| msgid "Default password:"
 #~ msgid "Default Web &search keyword:"
 #~ msgstr "Noklusētā parole:"
 
@@ -9201,8 +9087,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Atdalītājs"
 
 #, fuzzy
-#~| msgctxt "items: folders, files (size)"
-#~| msgid "%1: %2"
 #~ msgctxt "- web short cut (e.g. gg): what it refers to (e.g. Google)"
 #~ msgid "- %1: \"%2\""
 #~ msgstr "%1: %2"
@@ -9211,17 +9095,14 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Paturēt"
 
 #, fuzzy
-#~| msgid "Enter the port number of the FTP proxy server."
 #~ msgid "Enter the human-readable name of the search provider here."
 #~ msgstr "Ievadiet FTP starpniekservera porta numuru."
 
 #, fuzzy
-#~| msgid "&Shortcuts:"
 #~ msgid "Shortcut &name:"
 #~ msgstr "&Saīsnes:"
 
 #, fuzzy
-#~| msgid "&Shortcuts:"
 #~ msgid "Shortcut &URL:"
 #~ msgstr "&Saīsnes:"
 
@@ -9232,8 +9113,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "&Rakstzīmju kopa:"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Interlace Mode"
 #~ msgid "Insert query placeholder"
 #~ msgstr "Rindpārlēces izvērse"
 
@@ -9244,22 +9123,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Nezināms HTTP vārds"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p><h1>Cookies</h1> Cookies contain information that Konqueror (or other "
-#~| "KDE applications using the HTTP protocol) stores on your computer, "
-#~| "initiated by a remote Internet server. This means that a web server can "
-#~| "store information about you and your browsing activities on your machine "
-#~| "for later use. You might consider this an invasion of privacy.</p><p> "
-#~| "However, cookies are useful in certain situations. For example, they are "
-#~| "often used by Internet shops, so you can 'put things into a shopping "
-#~| "basket'. Some sites require you have a browser that supports cookies.</"
-#~| "p><p> Because most people want a compromise between privacy and the "
-#~| "benefits cookies offer, KDE offers you the ability to customize the way "
-#~| "it handles cookies. So you might want to set KDE's default policy to ask "
-#~| "you whenever a server wants to set a cookie, allowing you to decide. For "
-#~| "your favorite shopping web sites that you trust, you might want to set "
-#~| "the policy to accept, then you can access the web sites without being "
-#~| "prompted every time KDE receives a cookie.</p>"
 #~ msgid ""
 #~ "<h1>Cookies</h1><p>Cookies contain information that KDE applications "
 #~ "using the HTTP protocol (like Konqueror) store on your computer, "
@@ -9298,27 +9161,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "<h1>Sīkdatņu pārvaldības ātrā palīdzība</h1>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p><h1>Cookies</h1> Cookies contain information that Konqueror (or any "
-#~| "other KDE application using the HTTP protocol) stores on your computer "
-#~| "from a remote Internet server. This means that a web server can store "
-#~| "information about you and your browsing activities on your machine for "
-#~| "later use. You might consider this an invasion of privacy.</"
-#~| "p><p>However, cookies are useful in certain situations. For example, "
-#~| "they are often used by Internet shops, so you can 'put things into a "
-#~| "shopping basket'. Some sites require you have a browser that supports "
-#~| "cookies.</p><p>Because most people want a compromise between privacy and "
-#~| "the benefits cookies offer, KDE offers you the ability to customize the "
-#~| "way it handles cookies. You might, for example want to set KDE's default "
-#~| "policy to ask you whenever a server wants to set a cookie or simply "
-#~| "reject or accept everything. For example, you might choose to accept all "
-#~| "cookies from your favorite shopping web site. For this all you have to "
-#~| "do is either browse to that particular site and when you are presented "
-#~| "with the cookie dialog box, click on <i> This domain </i> under the "
-#~| "'apply to' tab and choose accept or simply specify the name of the site "
-#~| "in the <i> Domain Specific Policy </i> tab and set it to accept. This "
-#~| "enables you to receive cookies from trusted web sites without being "
-#~| "asked every time KDE receives a cookie.</p>"
 #~ msgid ""
 #~ "<h1>Cookies</h1><p>Cookies contain information that KDE application using "
 #~ "the HTTP protocol (like Konqueror) stores on your computer from a remote "
@@ -9387,14 +9229,10 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ "p>"
 
 #, fuzzy
-#~| msgctxt "@item"
-#~| msgid "Search For"
 #~ msgid "Web Search Keywords"
 #~ msgstr "Meklēt"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Configure Shown Data"
 #~ msgid "Configure enhanced browsing features"
 #~ msgstr "Konfigurēt rādāmos datus"
 
@@ -9417,12 +9255,10 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Darbvirsma nav pieslēgta tīklam"
 
 #, fuzzy
-#~| msgid "mounting is not supported by wince."
 #~ msgid "mounting is not supported by Windows CE."
 #~ msgstr "wince neatbalsta montēšanu."
 
 #, fuzzy
-#~| msgid "mounting is not supported by wince."
 #~ msgid "unmounting is not supported by Windows CE."
 #~ msgstr "wince neatbalsta montēšanu."
 
@@ -9458,7 +9294,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ "qt>"
 
 #, fuzzy
-#~| msgid "Could not change ownership for %1."
 #~ msgid "Could not find any application or handler for %1"
 #~ msgstr "Nevar izmainīt īpašnieku priekš %1."
 
@@ -9481,7 +9316,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Darbināt līdz pabeigts"
 
 #, fuzzy
-#~| msgid "&D-Bus registration:"
 #~ msgid "D-Bus registration:"
 #~ msgstr "&D-Bus reģistrācija:"
 
@@ -9494,10 +9328,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Audio"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Do you really want to permanently delete this item?<nl/><filename>%1</"
@@ -9518,32 +9348,26 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Ikonas izmērs: %1 pikseļi (standarta izmērs)"
 
 #, fuzzy
-#~| msgid "Open With"
 #~ msgid "Open %1 in tab"
 #~ msgstr "Atvērt ar"
 
 #, fuzzy
-#~| msgid "You are not authorized to execute this file."
 #~ msgid "Authentication is required to delete this file."
 #~ msgstr "Jums nav atļauju darbināt šo failu."
 
 #, fuzzy
-#~| msgid "Click this button to create a new folder."
 #~ msgid "Authentication is required to create a folder."
 #~ msgstr "Nospiediet šo pogu, lai izveidotu jaunu mapi."
 
 #, fuzzy
-#~| msgid "Cannot open file"
 #~ msgid "Authentication is required to open this file."
 #~ msgstr "Neizdevās atvērt failu"
 
 #, fuzzy
-#~| msgid "You are not authorized to execute this file."
 #~ msgid "Authentication is required to rename this file."
 #~ msgstr "Jums nav atļauju darbināt šo failu."
 
 #, fuzzy
-#~| msgid "You are not authorized to execute this file."
 #~ msgid "Authentication is required to delete this folder."
 #~ msgstr "Jums nav atļauju darbināt šo failu."
 
@@ -9560,7 +9384,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "&Izņemt ierakstu '%1'"
 
 #, fuzzy
-#~| msgid "Invalid Filenames"
 #~ msgid "Invalid Directory Name"
 #~ msgstr "Nepareizi failu nosaukumi"
 
@@ -9574,7 +9397,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Nevar sazināties ar klauncher: %1"
 
 #, fuzzy
-#~| msgid "Launching %1"
 #~ msgid "klauncher said: %1"
 #~ msgstr "Palaiž %1"
 
@@ -9594,12 +9416,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "wince neatbalsta nomontēšanu."
 
 #, fuzzy
-#~| msgid ""
-#~| "<h1>Cache</h1><p>This module lets you configure your cache settings.</"
-#~| "p><p>The cache is an internal memory in Konqueror where recently read "
-#~| "web pages are stored. If you want to retrieve a web page again that you "
-#~| "have recently read, it will not be downloaded from the Internet, but "
-#~| "rather retrieved from the cache, which is a lot faster.</p>"
 #~ msgid ""
 #~ "<h1>Cache</h1><p>This module lets you configure your cache settings.</"
 #~ "p><p>This specific cache is an area on the disk where recently read web "
@@ -9687,20 +9503,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Dublēt identifikāciju"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p><h1>Browser Identification</h1> The browser-identification module "
-#~| "allows you to have full control over how Konqueror will identify itself "
-#~| "to web sites you browse.</p><p>This ability to fake identification is "
-#~| "necessary because some web sites do not display properly when they "
-#~| "detect that they are not talking to current versions of either Netscape "
-#~| "Navigator or Internet Explorer, even if the browser actually supports "
-#~| "all the necessary features to render those pages properly. For such "
-#~| "sites, you can use this feature to try to browse them. Please understand "
-#~| "that this might not always work, since such sites might be using non-"
-#~| "standard web protocols and or specifications.</p><p><u>NOTE:</u> To "
-#~| "obtain specific help on a particular section of the dialog box, simply "
-#~| "click on the quick help button on the window title bar, then click on "
-#~| "the section for which you are seeking help.</p>"
 #~ msgid ""
 #~ "<h1>Browser Identification</h1><p>The browser-identification module "
 #~ "allows you to have full control over how KDE applications using the HTTP "
@@ -9930,8 +9732,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ "%1"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Invalid Entry"
 #~ msgid "Invalid link target"
 #~ msgstr "Nederīgs ieraksts"
 
@@ -9939,10 +9739,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Pievienot tīkla mapi"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Do you really want to permanently delete these %1 items?<nl/><nl/"
@@ -9951,8 +9747,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ "Vai tiešām vēlaties pilnībā iztukšot miskasti? Šo darbību nevar atcelt."
 
 #, fuzzy
-#~| msgid "Do you really want to move this item to the trash?"
-#~| msgid_plural "Do you really want to move these %1 items to the trash?"
 #~ msgctxt "@info"
 #~ msgid "Do you really want to move these %1 items to the Trash?"
 #~ msgstr "Vai tiešām vēlaties izmest miskastē šo %1 vienību?"
@@ -9987,7 +9781,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ "Sistēmas iestatījumos."
 
 #, fuzzy
-#~| msgid "A folder named %1 already exists."
 #~ msgid "A folder named \"%1\" already exists."
 #~ msgstr "Mape ar nosaukumu %1 jau eksistē."
 
@@ -10000,9 +9793,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid ""
-#~| "The name \"%1\" starts with a dot, so the directory will be hidden by "
-#~| "default."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "The name <filename>%1</filename> ends with a space, which is a bit "
@@ -10015,7 +9805,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Disks: %1"
 
 #, fuzzy
-#~| msgid "The new file name is empty."
 #~ msgid "The source file is bigger."
 #~ msgstr "Jaunais faila nosaukums ir tukšs."
 
@@ -10046,23 +9835,18 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Jums nav atļauju darbināt šo servisu."
 
 #, fuzzy
-#~| msgid "The certificate is invalid."
 #~ msgid "Specified socket path is invalid"
 #~ msgstr "Sertifikāts ir nederīgs."
 
 #, fuzzy
-#~| msgid "The protocol %1 is not supported."
 #~ msgid "The socket operation is not supported"
 #~ msgstr "Protokols %1 netiek uzturēts."
 
 #, fuzzy
-#~| msgid "Connection to Server Refused"
 #~ msgid "Connection refused"
 #~ msgstr "Savienojums ar serveri atteikts"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Permissions"
 #~ msgid "Permission denied"
 #~ msgstr "Atļaujas"
 
@@ -10073,14 +9857,10 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Nezināma kļūda"
 
 #, fuzzy
-#~| msgid "Could not login to %1."
 #~ msgid "Could not set non-blocking mode"
 #~ msgstr "Nevar pieteikties %1."
 
 #, fuzzy
-#~| msgid ""
-#~| "URL cannot be listed\n"
-#~| "%1"
 #~ msgid "Path cannot be used"
 #~ msgstr ""
 #~ "Šim URL nevar iegūt vienību sarakstu\n"
@@ -10093,12 +9873,10 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Tikai lasāma failu sistēma"
 
 #, fuzzy
-#~| msgid "Unknown Error"
 #~ msgid "Unknown socket error"
 #~ msgstr "Nezināma kļūda"
 
 #, fuzzy
-#~| msgid "Writing to %1 is not supported."
 #~ msgid "Operation not supported"
 #~ msgstr "Rakstīšana uz %1 nav atbalstīta."
 
@@ -10109,45 +9887,36 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "SSL atbalsts nav pieejams šajā KDE būvējumā."
 
 #, fuzzy
-#~| msgid "The certificate's CA (Certificate Authority) is invalid."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate authority's certificate is invalid"
 #~ msgstr "Sertifikāta CA (sertifikāta autoritāte) ir nederīga."
 
 #, fuzzy
-#~| msgid "The certificate has been revoked."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate has expired"
 #~ msgstr "Sertifikāts ir anulēts."
 
 #, fuzzy
-#~| msgid "The certificate is invalid."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate is invalid"
 #~ msgstr "Sertifikāts ir nederīgs."
 
 #, fuzzy
-#~| msgid "The certificate has not been issued for this host."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate is not signed by any trusted certificate authority"
 #~ msgstr "Sertifikāts ir izsniegts citai vietnei."
 
 #, fuzzy
-#~| msgid "The certificate has been revoked."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate has been revoked"
 #~ msgstr "Sertifikāts ir anulēts."
 
 #, fuzzy
-#~| msgid "The certificate has not been issued for this host."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate is unsuitable for this purpose"
 #~ msgstr "Sertifikāts ir izsniegts citai vietnei."
 
 #, fuzzy
-#~| msgid ""
-#~| "The CA's (Certificate Authority) certificate can not be found. Most "
-#~| "likely, your trust chain is broken."
 #~ msgctxt "SSL error"
 #~ msgid ""
 #~ "The root certificate authority's certificate is not trusted for this "
@@ -10157,9 +9926,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ "uzticamības ķēde ir bojāta."
 
 #, fuzzy
-#~| msgid ""
-#~| "The certificate's CA (Certificate Authority) is not allowed to sign "
-#~| "certificates."
 #~ msgctxt "SSL error"
 #~ msgid ""
 #~ "The certificate authority's certificate is marked to reject this "
@@ -10169,31 +9935,26 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ "sertifikātus."
 
 #, fuzzy
-#~| msgid "Do not send a certificate"
 #~ msgctxt "SSL error"
 #~ msgid "The peer did not present any certificate"
 #~ msgstr "Nesūtīt sertifikātu"
 
 #, fuzzy
-#~| msgid "The certificate has not been issued for this host."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate does not apply to the given host"
 #~ msgstr "Sertifikāts ir izsniegts citai vietnei."
 
 #, fuzzy
-#~| msgid "The certificate has not been issued for this host."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate cannot be verified for internal reasons"
 #~ msgstr "Sertifikāts ir izsniegts citai vietnei."
 
 #, fuzzy
-#~| msgid "The certificate is valid."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate chain is too long"
 #~ msgstr "Sertifikāts ir derīgs."
 
 #, fuzzy
-#~| msgid "Unknown Error"
 #~ msgctxt "SSL error"
 #~ msgid "Unknown error"
 #~ msgstr "Nezināma kļūda"
@@ -10206,7 +9967,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "Sakne"
 
 #, fuzzy
-#~| msgid "Could not change permissions for %1."
 #~ msgid "Could not change permissions for '%1'"
 #~ msgstr "Nevar izmainīt atļaujas priekš %1."
 
@@ -10265,17 +10025,14 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ msgstr "&Citu..."
 
 #, fuzzy
-#~| msgid "C&ontinue"
 #~ msgid "Continue"
 #~ msgstr "T&urpināt"
 
 #, fuzzy
-#~| msgid "<qt>The template file <b>%1</b> does not exist.</qt>"
 #~ msgid "<qt>The file or folder <b>%1</b> does not exist.</qt>"
 #~ msgstr "<qt>Šablona fails <b>%1</b> neeksistē.</qt>"
 
 #, fuzzy
-#~| msgid "Ad&vanced Options"
 #~ msgid "Advanced options"
 #~ msgstr "&Paplašināti parametri"
 
@@ -10324,7 +10081,6 @@ msgstr "Ja neuzticaties šai programmai, spiediet „Atcelt“"
 #~ "ikonu joslā."
 
 #, fuzzy
-#~| msgid "&Place in system tray"
 #~ msgid "Place in system tray"
 #~ msgstr "&Novietot sistēmas ikonu joslā"
 

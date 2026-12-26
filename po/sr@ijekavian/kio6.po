@@ -5860,7 +5860,7 @@ msgstr "Не &затварај кад се наредба заврши"
 #: widgets/kopenwithdialog.cpp:823
 #, kde-format
 msgid "Get more Apps from Discover"
-msgstr "Добави још програма из Oткривача"
+msgstr "Добави још програма из Откривача"
 
 #. i18n: ectx: property (title), widget (QGroupBox, buttonGroup2)
 #: widgets/kpropertiesdesktopadvbase.ui:17
