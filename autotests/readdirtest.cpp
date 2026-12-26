@@ -43,29 +43,46 @@ static Entry *withLongName(Entry *entry)
     return fake;
 }
 
+// Some FUSE filesystems omit both dot entries, even in an empty directory.
+static std::atomic_bool s_omitDotEntries = false;
+
+template<typename Entry>
+static Entry *readEntry(DIR *dir, Entry *(*read)(DIR *))
+{
+    Entry *entry = read(dir);
+    if (s_omitDotEntries) {
+        while (entry && (std::strcmp(entry->d_name, ".") == 0 || std::strcmp(entry->d_name, "..") == 0)) {
+            entry = read(dir);
+        }
+    }
+    return withLongName(entry);
+}
+
 extern "C" Q_DECL_EXPORT struct dirent *readdir(DIR *dir)
 {
     static auto real = reinterpret_cast<struct dirent *(*)(DIR *)>(dlsym(RTLD_NEXT, "readdir"));
-    return withLongName(real(dir));
+    return readEntry(dir, real);
 }
 
 #ifdef __GLIBC__
 extern "C" Q_DECL_EXPORT struct dirent64 *readdir64(DIR *dir)
 {
     static auto real = reinterpret_cast<struct dirent64 *(*)(DIR *)>(dlsym(RTLD_NEXT, "readdir64"));
-    return withLongName(real(dir));
+    return readEntry(dir, real);
 }
 #endif
 
-class ListDirLongNameTest : public QObject
+class ReadDirTest : public QObject
 {
     Q_OBJECT
 private Q_SLOTS:
     void listsAFolderHoldingANameLongerThanDirent();
+    void missingDotEntries_data();
+    void missingDotEntries();
 };
 
 // The listing asks for the ACL, which builds the full path of every entry from its name.
-void ListDirLongNameTest::listsAFolderHoldingANameLongerThanDirent()
+void ReadDirTest::listsAFolderHoldingANameLongerThanDirent()
 {
     QTemporaryDir tempDir;
     QVERIFY(tempDir.isValid());
@@ -96,6 +113,53 @@ void ListDirLongNameTest::listsAFolderHoldingANameLongerThanDirent()
     QVERIFY(names.contains(QStringLiteral("other-file")));
 }
 
-QTEST_GUILESS_MAIN(ListDirLongNameTest)
+void ReadDirTest::missingDotEntries_data()
+{
+    QTest::addColumn<bool>("empty");
+    QTest::addColumn<KIO::StatDetails>("details");
+    QTest::newRow("empty") << true << KIO::StatDetails(KIO::StatDefaultDetails);
+    QTest::newRow("non-empty") << false << KIO::StatDetails(KIO::StatDefaultDetails);
+    QTest::newRow("basic") << true << KIO::StatDetails(KIO::StatBasic);
+}
 
-#include "listdirlongnametest.moc"
+void ReadDirTest::missingDotEntries()
+{
+    QFETCH(bool, empty);
+    QFETCH(KIO::StatDetails, details);
+    QTemporaryDir dir;
+    QVERIFY(dir.isValid());
+    if (!empty) {
+        QFile file(dir.filePath(QStringLiteral("child")));
+        QVERIFY(file.open(QIODevice::WriteOnly));
+    }
+
+    KIO::UDSEntryList roots;
+    auto *job = KIO::listDir(QUrl::fromLocalFile(dir.path()), KIO::HideProgressInfo);
+    job->setUiDelegate(nullptr);
+    job->setDetails(details);
+    connect(job, &KIO::ListJob::entries, this, [&roots](KIO::Job *, const KIO::UDSEntryList &entries) {
+        for (const auto &entry : entries) {
+            if (entry.stringValue(KIO::UDSEntry::UDS_NAME) == QLatin1String(".")) {
+                roots.append(entry);
+            }
+        }
+    });
+
+    s_omitDotEntries = true;
+    const bool success = job->exec();
+    s_omitDotEntries = false;
+
+    QVERIFY(success);
+    QCOMPARE(roots.size(), 1);
+    QVERIFY(roots.constFirst().isDir());
+    if (details == KIO::StatBasic) {
+        QCOMPARE(roots.constFirst().count(), 2);
+    } else {
+        // QTemporaryDir is private. The generic worker's default entry uses 0775.
+        QCOMPARE(roots.constFirst().numberValue(KIO::UDSEntry::UDS_ACCESS), 0700);
+    }
+}
+
+QTEST_GUILESS_MAIN(ReadDirTest)
+
+#include "readdirtest.moc"

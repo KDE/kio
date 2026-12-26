@@ -46,9 +46,9 @@ ecm_add_tests(
 )
 
 if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
-  ecm_add_test(listdirlongnametest.cpp LINK_LIBRARIES KF6::KIOCore Qt6::Test ${CMAKE_DL_LIBS})
+  ecm_add_test(readdirtest.cpp LINK_LIBRARIES KF6::KIOCore Qt6::Test ${CMAKE_DL_LIBS})
   # The test replaces readdir(), and the file worker loaded at run time has to see it.
-  set_target_properties(listdirlongnametest PROPERTIES ENABLE_EXPORTS ON)
+  set_target_properties(readdirtest PROPERTIES ENABLE_EXPORTS ON)
 endif()
 
 ecm_add_tests(

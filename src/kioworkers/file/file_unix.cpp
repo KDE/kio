@@ -454,6 +454,7 @@ WorkerResult FileProtocol::listDir(const QUrl &url)
 #endif
     // qDebug() << "========= LIST " << url << "details=" << details << " =========";
 
+    bool sawDot = false;
     QT_DIRENT *ep;
     while ((ep = QT_READDIR(dp)) != nullptr) {
         if (wasKilled()) {
@@ -464,6 +465,7 @@ WorkerResult FileProtocol::listDir(const QUrl &url)
         UDSEntry entry;
 
         const QString filename = decodeFileName(ep->d_name);
+        sawDot = sawDot || filename == QLatin1String(".");
 
         /*
          * details == 0 (if statement) is the fast code path.
@@ -542,6 +544,20 @@ WorkerResult FileProtocol::listDir(const QUrl &url)
                 listEntry(std::move(entry));
             }
         }
+    }
+
+    // Some filesystems (e.g. SSHFS) omit "." from readdir(). KCoreDirLister
+    // needs it for rootItem() even when the directory has no children.
+    if (!sawDot) {
+        UDSEntry entry;
+        if (details == KIO::StatBasic) {
+            entry.fastInsert(KIO::UDSEntry::UDS_NAME, QStringLiteral("."));
+            entry.fastInsert(KIO::UDSEntry::UDS_FILE_TYPE, S_IFDIR);
+        } else if (!createUDSEntry(QStringLiteral("."), dirfd(dp), ".", encodedBasePath + '.', entry, details, path)) {
+            closedir(dp);
+            return WorkerResult::fail(KIO::ERR_CANNOT_STAT, path);
+        }
+        listEntry(std::move(entry));
     }
 
     closedir(dp);
