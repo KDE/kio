@@ -38,7 +38,12 @@ namespace
 
 // The control file holds one fault a line, by file name, "*" for every file:
 //   delay_read <name> <ms>, delay_write <name> <ms>, fail_read <name> <errno>,
-//   fail_write <name> <errno>, short_read <name>, short_write <name>
+//   fail_write <name> <errno>, short_read <name>, short_write <name>,
+//   no_dot_entries: a listing has no "." and "..", as with some FUSE filesystems,
+//   list_as <name> <listed name>: a listing shows the entry under the other name, which can be
+//   longer than any local filesystem allows, as on CIFS,
+//   fail_stat_listed_dir <name> <errno>: once its listing is read, the stat of the folder fails
+//   until it is closed. The stat of opendir() itself, before the listing, works.
 // A short read or write moves half of the bytes asked for, every other request on a file.
 struct Faults {
     std::map<std::string, int> readDelays;
@@ -47,6 +52,9 @@ struct Faults {
     std::map<std::string, int> writeErrors;
     std::set<std::string> shortReads;
     std::set<std::string> shortWrites;
+    bool noDotEntries = false;
+    std::map<std::string, std::string> listedNames;
+    std::map<std::string, int> listedDirStatErrors;
 };
 
 int s_folder = -1;
@@ -56,6 +64,7 @@ std::string s_control;
 std::mutex s_mutex;
 Faults s_faults;
 std::set<uint64_t> s_shortenedLast; // the files whose last request was short
+std::set<std::string> s_listedDirs; // the open folders whose listing was read, by path
 
 // Read again at each open, so a test sets the faults before it starts a copy.
 void loadFaults()
@@ -74,6 +83,12 @@ void loadFaults()
             faults.readErrors[name] = value;
         } else if (word == "fail_write" && in >> name >> value) {
             faults.writeErrors[name] = value;
+        } else if (word == "no_dot_entries") {
+            faults.noDotEntries = true;
+        } else if (word == "list_as" && in >> name >> word) {
+            faults.listedNames[name] = word;
+        } else if (word == "fail_stat_listed_dir" && in >> name >> value) {
+            faults.listedDirStatErrors[name] = value;
         } else if (word == "short_read" && in >> name) {
             faults.shortReads.insert(name);
         } else if (word == "short_write" && in >> name) {
@@ -134,6 +149,14 @@ void *faultInit(struct fuse_conn_info *, struct fuse_config *config)
 
 int faultGetattr(const char *path, struct stat *st, struct fuse_file_info *fi)
 {
+    {
+        std::lock_guard lock(s_mutex);
+        if (path && s_listedDirs.count(path)) {
+            if (const int *err = find(s_faults.listedDirStatErrors, fileName(path))) {
+                return -*err;
+            }
+        }
+    }
     if (fi) {
         return result(::fstat(int(fi->fh), st));
     }
@@ -167,8 +190,21 @@ int faultReaddir(const char *path, void *buf, fuse_fill_dir_t filler, off_t, str
         ::close(fd);
         return -err;
     }
+    Faults faults;
+    {
+        std::lock_guard lock(s_mutex);
+        faults = s_faults;
+        if (path) {
+            s_listedDirs.insert(path);
+        }
+    }
     while (struct dirent *entry = ::readdir(dir)) {
-        if (filler(buf, entry->d_name, nullptr, 0, fuse_fill_dir_flags(0))) {
+        const std::string name = entry->d_name;
+        if (faults.noDotEntries && (name == "." || name == "..")) {
+            continue;
+        }
+        const auto listed = faults.listedNames.find(name);
+        if (filler(buf, listed == faults.listedNames.end() ? name.c_str() : listed->second.c_str(), nullptr, 0, fuse_fill_dir_flags(0))) {
             break;
         }
     }
@@ -179,6 +215,26 @@ int faultReaddir(const char *path, void *buf, fuse_fill_dir_t filler, off_t, str
 int faultMkdir(const char *path, mode_t mode)
 {
     return result(::mkdirat(s_folder, relative(path).c_str(), mode));
+}
+
+int faultOpendir(const char *path, struct fuse_file_info *)
+{
+    loadFaults();
+    const int fd = ::openat(s_folder, relative(path).c_str(), O_RDONLY | O_DIRECTORY | O_CLOEXEC);
+    if (fd < 0) {
+        return -errno;
+    }
+    ::close(fd);
+    return 0;
+}
+
+int faultReleasedir(const char *path, struct fuse_file_info *)
+{
+    std::lock_guard lock(s_mutex);
+    if (path) {
+        s_listedDirs.erase(path);
+    }
+    return 0;
 }
 
 int faultMknod(const char *path, mode_t mode, dev_t rdev)
@@ -426,7 +482,9 @@ int main(int argc, char *argv[])
     ops.getattr = faultGetattr;
     ops.access = faultAccess;
     ops.readlink = faultReadlink;
+    ops.opendir = faultOpendir;
     ops.readdir = faultReaddir;
+    ops.releasedir = faultReleasedir;
     ops.mknod = faultMknod;
     ops.mkdir = faultMkdir;
     ops.unlink = faultUnlink;

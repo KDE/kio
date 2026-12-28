@@ -62,10 +62,9 @@ if(CMAKE_SYSTEM_NAME MATCHES "Linux|FreeBSD")
   endif()
 endif()
 
-if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
-  ecm_add_test(readdirtest.cpp LINK_LIBRARIES KF6::KIOCore Qt6::Test ${CMAKE_DL_LIBS})
-  # The test replaces readdir(), and the file worker loaded at run time has to see it.
-  set_target_properties(readdirtest PROPERTIES ENABLE_EXPORTS ON)
+# readdirtest reproduces listings of CIFS and FUSE mounts on Linux.
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND TARGET faultfsmount)
+  ecm_add_test(readdirtest.cpp LINK_LIBRARIES KF6::KIOCore Qt6::Test faultfsmount)
 endif()
 
 ecm_add_tests(
