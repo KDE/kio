@@ -1163,6 +1163,10 @@ void KCoreDirListerCache::slotFileDirty(const QString &path)
             handleDirDirty(dir);
         }
     }
+    // The root folder is not an item of any listing.
+    if (url.fileName().isEmpty()) {
+        return;
+    }
     // Also do this for dirs, e.g. to handle permission changes
     const QList<QUrl> urls = directoriesForCanonicalPath(cleanUpTrailingSlash(url.adjusted(QUrl::RemoveFilename)));
     for (const QUrl &dir : urls) {

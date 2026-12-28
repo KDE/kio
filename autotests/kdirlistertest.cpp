@@ -1693,6 +1693,45 @@ void KDirListerTest::testMimeFilter()
     }
 }
 
+void KDirListerTest::testChangeInRootFolder() // bug 530994
+{
+    const QString filePath = QStringLiteral("/kdirlistertest-%1").arg(QCoreApplication::applicationPid());
+    QFile file(filePath);
+    if (!file.open(QIODevice::WriteOnly)) {
+        QSKIP("The root folder is not writable");
+    }
+    file.close();
+    QVERIFY(QFile::remove(filePath));
+    auto cleanup = qScopeGuard([&filePath] {
+        QFile::remove(filePath);
+    });
+
+    QTemporaryDir tempDir(homeTmpDir());
+    MyDirLister rootLister;
+    rootLister.openUrl(QUrl::fromLocalFile(QStringLiteral("/")));
+    QTRY_VERIFY(rootLister.isFinished());
+    MyDirLister dirLister;
+    dirLister.openUrl(QUrl::fromLocalFile(tempDir.path()));
+    QTRY_VERIFY(dirLister.isFinished());
+    rootLister.spyItemsDeleted.clear();
+    dirLister.spyItemsDeleted.clear();
+
+    // Each change in the root folder updates its listing and the root item.
+    QSignalSpy spyNewItems(&rootLister, &KCoreDirLister::newItems);
+    QVERIFY(file.open(QIODevice::WriteOnly));
+    file.close();
+    QVERIFY(spyNewItems.wait(5000));
+    QVERIFY(QFile::remove(filePath));
+    QTRY_VERIFY(!rootLister.spyItemsDeleted.isEmpty());
+
+    // Only the file is deleted, the root folder and the listings below it stay.
+    QCOMPARE(rootLister.spyItemsDeleted.count(), 1);
+    const auto deletedItems = rootLister.spyItemsDeleted.at(0).at(0).value<KFileItemList>();
+    QCOMPARE(deletedItems.urlList(), QList<QUrl>{QUrl::fromLocalFile(filePath)});
+    QVERIFY(dirLister.spyItemsDeleted.isEmpty());
+    QVERIFY(!dirLister.rootItem().isNull());
+}
+
 void KDirListerTest::testDeleteCurrentDir()
 {
     // ensure m_dirLister holds the items.
