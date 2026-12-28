@@ -425,10 +425,12 @@ void KUrlNavigatorPrivate::applyUncommittedUrl(ApplyUrlMethod method)
     // exist so that "foo" typed in /path/to/dir stays in /path/to/dir instead of
     // being opened as file:///foo.
     auto applyTextUrl = [this, text, textUrl, isAbsolutePath, applyUrl](const QUrl &resolvedUrl) {
-        // Check if text matches a URI filter
-        if (const auto filteredUrl = checkFilters(text); filteredUrl) {
-            applyUrl(*filteredUrl);
-            return;
+        // The filter stats the path in the GUI thread.
+        if (!isAbsolutePath) {
+            if (const auto filteredUrl = checkFilters(text); filteredUrl) {
+                applyUrl(*filteredUrl);
+                return;
+            }
         }
 
         if (textUrl.scheme().isEmpty()) {
