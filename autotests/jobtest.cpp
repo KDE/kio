@@ -118,9 +118,6 @@ void JobTest::initTestCase()
     QStandardPaths::setTestModeEnabled(true);
     QCoreApplication::instance()->setApplicationName("kio/jobtest"); // testing for #357499
 
-    // to make sure io is not too fast
-    qputenv("KIOWORKER_FILE_ENABLE_TESTMODE", "1");
-
     s_referenceTimeStamp = QDateTime::currentDateTime().addSecs(-30); // 30 seconds ago
 
     // Start with a clean base dir
@@ -132,6 +129,11 @@ void JobTest::initTestCase()
             qFatal("couldn't create %s", qPrintable(otherTmpDir()));
         }
     }
+#ifdef FAULTFS_EXECUTABLE
+    const QString appData = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+    m_slowMounted = m_slowMount.mount(appData + QStringLiteral("/slow-served"), appData + QStringLiteral("/slow"), FaultFsMount::Cache)
+        && m_slowMount.setFaults("delay_write * 50\n");
+#endif
 
     /*!***
      * Set platform xattr related commands.
@@ -175,6 +177,34 @@ void JobTest::cleanupTestCase()
 {
     QDir(homeTmpDir()).removeRecursively();
     QDir(otherTmpDir()).removeRecursively();
+#ifdef FAULTFS_EXECUTABLE
+    if (m_slowMount.isMounted()) {
+        m_slowMount.unmount();
+        // Never delete through a mount that is still there.
+        if (!m_slowMount.isMounted()) {
+            QDir(m_slowMount.served()).removeRecursively();
+        }
+    }
+#endif
+}
+
+QString JobTest::slowFolder() const
+{
+#ifdef FAULTFS_EXECUTABLE
+    if (m_slowMounted) {
+        return m_slowMount.mountPoint() + QLatin1Char('/');
+    }
+#endif
+    return {};
+}
+
+QString JobTest::slowFolderSkipReason() const
+{
+#ifdef FAULTFS_EXECUTABLE
+    return m_slowMount.skipReason();
+#else
+    return QStringLiteral("Built without faultfs");
+#endif
 }
 
 struct ScopedCleaner {
@@ -1266,23 +1296,22 @@ void JobTest::killedMoveFlushesRemovableDestination()
 #ifndef Q_OS_LINUX
     QSKIP("The file worker flushes a removable device with syncfs, which only Linux has");
 #endif
-    if (otherTmpDirIsOnSamePartition()) {
-        QSKIP("A move on one partition renames the folder, and copies nothing");
+    if (slowFolder().isEmpty()) {
+        QSKIP(qPrintable(slowFolderSkipReason()));
     }
     qputenv("KIO_FILE_FORCE_REMOVABLE", "1");
     const auto unsetRemovable = qScopeGuard([] {
         qunsetenv("KIO_FILE_FORCE_REMOVABLE");
     });
 
+    // The move from the local disk to the slow folder copies the files, slowly.
     QTemporaryDir sandbox(homeTmpDir() + "flushXXXXXX");
     QVERIFY(sandbox.isValid());
-    QTemporaryDir otherSandbox(otherTmpDir() + "flushXXXXXX");
-    QVERIFY(otherSandbox.isValid());
-    const QString srcFolder = otherSandbox.filePath(QStringLiteral("smallFiles"));
-    const QString srcLarge = otherSandbox.filePath(QStringLiteral("large"));
-    // The test mode of the file worker slows down a copy into a folder named slow.
-    const QString destDir = sandbox.filePath(QStringLiteral("slowDevice"));
-    QVERIFY(QDir().mkpath(destDir));
+    QTemporaryDir deviceSandbox(slowFolder() + "flushXXXXXX");
+    QVERIFY(deviceSandbox.isValid());
+    const QString srcFolder = sandbox.filePath(QStringLiteral("smallFiles"));
+    const QString srcLarge = sandbox.filePath(QStringLiteral("large"));
+    const QString destDir = deviceSandbox.path();
     for (int i = 0; i < 3; ++i) {
         createTestFile(srcFolder + QStringLiteral("/file%1").arg(i));
     }
@@ -4318,9 +4347,12 @@ void JobTest::safeOverwrite()
     QFETCH(bool, destFileExists);
     const QString srcDir = homeTmpDir() + "overwrite";
     const QString srcFile = srcDir + "/testfile";
-    // "slow" makes the worker in test mode pause after each progress report, so dest.part
-    // still exists when processedSize reaches the lambda below.
-    const QString destDir = otherTmpDir() + "overwrite_other_slow";
+    // In the slow folder, dest.part still exists when processedSize reaches the lambda below. It is
+    // another filesystem, so the move copies the file.
+    if (slowFolder().isEmpty()) {
+        QSKIP(qPrintable(slowFolderSkipReason()));
+    }
+    const QString destDir = slowFolder() + "overwrite_other";
     const QString destFile = destDir + "/testfile";
     const QString destPartFile = destFile + ".part";
 
@@ -4340,10 +4372,6 @@ void JobTest::safeOverwrite()
         QVERIFY(QFile::exists(destFile));
     }
     QVERIFY(!QFile::exists(destPartFile));
-
-    if (otherTmpDirIsOnSamePartition()) {
-        QSKIP(qPrintable(QStringLiteral("This test requires %1 and %2 to be on different partitions").arg(srcDir, destDir)));
-    }
 
     KIO::FileCopyJob *job = KIO::file_move(QUrl::fromLocalFile(srcFile), QUrl::fromLocalFile(destFile), -1, KIO::HideProgressInfo | KIO::Overwrite);
     job->setUiDelegate(nullptr);
@@ -4837,9 +4865,14 @@ void JobTest::cancelCopyAndCleanDest()
     QFETCH(bool, suspend);
     QFETCH(bool, overwrite);
 
-    const QString baseDir = homeTmpDir();
-    const QString srcTemplate = baseDir + QStringLiteral("testfile_XXXXXX");
-    const QString destFile = baseDir + QStringLiteral("testfile_copy_slow_") + QString::fromLatin1(QTest::currentDataTag());
+#ifdef Q_OS_FREEBSD
+    QSKIP("On FreeBSD the copy to faultfs ends before a kill can reach it");
+#endif
+    if (slowFolder().isEmpty()) {
+        QSKIP(qPrintable(slowFolderSkipReason()));
+    }
+    const QString srcTemplate = homeTmpDir() + QStringLiteral("testfile_XXXXXX");
+    const QString destFile = slowFolder() + QStringLiteral("testfile_copy_") + QString::fromLatin1(QTest::currentDataTag());
 
     QTemporaryFile f(srcTemplate);
     if (!f.open()) {

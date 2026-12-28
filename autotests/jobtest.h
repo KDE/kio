@@ -14,6 +14,10 @@
 #include <QObject>
 #include <QString>
 
+#ifdef FAULTFS_EXECUTABLE
+#include "faultfsmount.h"
+#endif
+
 namespace KIO
 {
 class Job;
@@ -133,7 +137,7 @@ private Q_SLOTS:
     void mostLocalUrl();
     void mostLocalUrlHttp();
     void chmodFile();
-    void chmodFileSetAcl();    
+    void chmodFileSetAcl();
 #ifdef Q_OS_UNIX
     void chmodSticky();
 #endif
@@ -218,6 +222,10 @@ private:
     void deleteManyDirs(bool using_fast_path);
     void deleteManyFilesTogether(bool using_fast_path);
     void moveDestAlreadyExistsAutoRename(const QString &destDir, bool moveDirs);
+    // A folder where each write takes 50 ms, so a test can act on a copy that runs. Empty when it
+    // is missing, and slowFolderSkipReason() then says why.
+    QString slowFolder() const;
+    QString slowFolderSkipReason() const;
 
     int m_result;
     QByteArray m_data;
@@ -227,6 +235,10 @@ private:
     QString m_setXattrCmd;
     QString m_getXattrCmd;
     std::function<QStringList(const QString &, const QString &, const QString &)> m_setXattrFormatArgs;
+#ifdef FAULTFS_EXECUTABLE
+    FaultFsMount m_slowMount;
+    bool m_slowMounted = false;
+#endif
 };
 
 #endif

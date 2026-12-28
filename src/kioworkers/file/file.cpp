@@ -135,7 +135,6 @@ FileProtocol::FileProtocol(const QByteArray &pool, const QByteArray &app)
     : KIO::WorkerBase(QByteArrayLiteral("file"), pool, app)
     , mFile(nullptr)
 {
-    testMode = !qEnvironmentVariableIsEmpty("KIOWORKER_FILE_ENABLE_TESTMODE");
 }
 
 FileProtocol::~FileProtocol()

@@ -76,9 +76,6 @@ void CopyJobTest::initTestCase()
     QStandardPaths::setTestModeEnabled(true);
     QCoreApplication::instance()->setApplicationName(QStringLiteral("kio/copyjobtest"));
 
-    // to make sure io is not too fast
-    qputenv("KIOWORKER_FILE_ENABLE_TESTMODE", "1");
-
     s_referenceTimeStamp = QDateTime::currentDateTime().addSecs(-30); // 30 seconds ago
 
     cleanupTestCase();

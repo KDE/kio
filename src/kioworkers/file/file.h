@@ -164,7 +164,6 @@ private:
 
     bool resultWasCancelled(KIO::WorkerResult result);
 
-    bool testMode = false;
     KIO::StatDetails getStatDetails();
 };
 

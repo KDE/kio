@@ -29,7 +29,6 @@
 #include <QHash>
 #include <QMutex>
 #include <QScopeGuard>
-#include <QThread>
 #include <QUrl>
 #include <qplatformdefs.h>
 
@@ -1606,8 +1605,6 @@ WorkerResult FileProtocol::copy(const QUrl &_srcUrl, const QUrl &_destUrl, int _
     const auto srcSize = buffSrc.st_size;
     totalSize(srcSize);
 
-    const bool slowTestMode = testMode && dest.contains(QLatin1String("slow"));
-
     // KIO passes -1 to keep the system default permissions. Comparing in mode_t width
     // also matches FreeBSD, where a 16-bit mode_t delivers the sentinel as (mode_t)-1.
     const bool defaultPermissions = mode_t(_mode) == mode_t(-1);
@@ -1619,7 +1616,7 @@ WorkerResult FileProtocol::copy(const QUrl &_srcUrl, const QUrl &_destUrl, int _
     request.preserveOwner = !defaultPermissions;
     // The ACL goes with the source's permissions, and an explicit mode of its own drops it.
     request.preserveAcl = defaultPermissions || (mode_t(_mode) & 07777) == (buffSrc.st_mode & 07777);
-    request.tryReflink = !slowTestMode; // sharing the data is instant, and a slow copy is the point of the test mode
+    request.tryReflink = true;
     const WritebackPolicy writeback = writebackPolicyFor(dfd, QFile::decodeName(_destDir.isEmpty() ? QByteArray(".") : _destDir));
     request.writebackWindow = writeback.window;
     request.flushWindowedFile = writeback.flushWindowedFile;
@@ -1627,12 +1624,8 @@ WorkerResult FileProtocol::copy(const QUrl &_srcUrl, const QUrl &_destUrl, int _
     const auto isKilled = [this] {
         return wasKilled();
     };
-    // The test mode drags each chunk out, so a test has time to suspend or cancel a running copy.
-    const auto onProgress = [this, slowTestMode](KIO::filesize_t copied) {
+    const auto onProgress = [this](KIO::filesize_t copied) {
         processedSize(copied);
-        if (slowTestMode) {
-            QThread::msleep(50);
-        }
     };
 
     KIO::filesize_t bytesCopied = 0;
