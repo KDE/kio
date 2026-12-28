@@ -415,8 +415,8 @@ bool KShortUriFilter::filterUri(KUriFilterData &data) const
         }
     }
 
-    // Short url matches
-    if (!cmd.contains(QLatin1Char(' '))) {
+    // Short url matches. A full local path, such as an expanded ~/name.ext, is never a host name.
+    if (!isLocalFullPath && !cmd.contains(QLatin1Char(' '))) {
         // Okay this is the code that allows users to supply custom matches for specific
         // URLs using Qt's QRegularExpression class.
         for (const URLHint &hint : std::as_const(m_urlHints)) {

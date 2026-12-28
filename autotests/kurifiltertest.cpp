@@ -246,6 +246,9 @@ void KUriFilterTest::localFiles_data()
 
     addRow("~does_not_exist", nullptr, KUriFilterData::Error, QStringList(QStringLiteral("kshorturifilter")));
     addRow("~/does_not_exist", QDir::homePath() + "/does_not_exist", KUriFilterData::LocalFile, QStringList(QStringLiteral("kshorturifilter")));
+    addRow("~/.does_not_exist", QDir::homePath() + "/.does_not_exist", KUriFilterData::LocalFile, QStringList(QStringLiteral("kshorturifilter")));
+    addRow("~/does_not_exist.txt", QDir::homePath() + "/does_not_exist.txt", KUriFilterData::LocalFile, QStringList(QStringLiteral("kshorturifilter")));
+    addRow("$HOME/.does_not_exist", QDir::homePath() + "/.does_not_exist", KUriFilterData::LocalFile, QStringList(QStringLiteral("kshorturifilter")));
 
     // Absolute Path tests for kshorturifilter
     const QStringList kshorturifilter(QStringLiteral("kshorturifilter"));
