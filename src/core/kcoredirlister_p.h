@@ -369,6 +369,9 @@ private:
      */
     QList<QUrl> directoriesForCanonicalPath(const QUrl &dir) const;
 
+    // Resolves the symlinks of a local folder that a job has read, and watches it.
+    void resolveWatchPath(DirItem *dir, const QUrl &url);
+
     // Definition of the cache of ".hidden" files
     struct CacheHiddenFile {
         CacheHiddenFile(const QDateTime &mtime, std::set<QString> &&listedFilesParam)
@@ -407,9 +410,9 @@ private:
     class DirItem
     {
     public:
-        DirItem(const QUrl &dir, const QString &canonicalPath)
+        explicit DirItem(const QUrl &dir)
             : url(dir)
-            , m_canonicalPath(canonicalPath)
+            , m_watchPathResolved(!dir.isLocalFile())
             , lastWanted(std::chrono::steady_clock::now())
             , mayHoldForeignUrlItems(!dir.isLocalFile())
         {
@@ -421,7 +424,7 @@ private:
         ~DirItem()
         {
             if (autoUpdates) {
-                if (KDirWatch::exists() && url.isLocalFile()) {
+                if (KDirWatch::exists() && url.isLocalFile() && m_watchPathResolved) {
                     KDirWatch::self()->removeDir(m_canonicalPath);
                 }
                 // Since sendSignal goes through D-Bus, QCoreApplication has to be available
@@ -453,19 +456,21 @@ private:
         void redirect(const QUrl &newUrl)
         {
             if (autoUpdates) {
-                if (url.isLocalFile()) {
+                if (url.isLocalFile() && m_watchPathResolved) {
                     KDirWatch::self()->removeDir(m_canonicalPath);
                 }
                 sendSignal(false, url);
-
-                if (newUrl.isLocalFile()) {
-                    m_canonicalPath = QFileInfo(newUrl.toLocalFile()).canonicalFilePath();
-                    KDirWatch::self()->addDir(m_canonicalPath);
-                }
-                sendSignal(true, newUrl);
             }
 
             url = newUrl;
+            m_canonicalPath.clear();
+            m_watchPathResolved = !newUrl.isLocalFile();
+            if (newUrl.isLocalFile() && complete) {
+                resolveWatchPath();
+            }
+            if (autoUpdates) {
+                sendSignal(true, newUrl);
+            }
 
             if (!rootItem.isNull()) {
                 rootItem.setUrl(newUrl);
@@ -475,17 +480,31 @@ private:
         void incAutoUpdate()
         {
             if (autoUpdates++ == 0) {
-                if (url.isLocalFile()) {
-                    KDirWatch::self()->addDir(m_canonicalPath);
+                if (m_watchPathResolved) {
+                    if (url.isLocalFile()) {
+                        KDirWatch::self()->addDir(m_canonicalPath);
+                    }
+                } else if (complete) {
+                    resolveWatchPath();
                 }
                 sendSignal(true, url);
+            }
+        }
+
+        // Resolves the symlinks of the local folder, and watches it if a lister wants updates.
+        void resolveWatchPath()
+        {
+            m_canonicalPath = QFileInfo(url.toLocalFile()).canonicalFilePath();
+            m_watchPathResolved = true;
+            if (autoUpdates) {
+                KDirWatch::self()->addDir(m_canonicalPath);
             }
         }
 
         void decAutoUpdate()
         {
             if (--autoUpdates == 0) {
-                if (url.isLocalFile()) {
+                if (url.isLocalFile() && m_watchPathResolved) {
                     KDirWatch::self()->removeDir(m_canonicalPath);
                 }
                 sendSignal(false, url);
@@ -547,6 +566,14 @@ private:
 
         // the local path, with symlinks resolved, so that KDirWatch works
         QString m_canonicalPath;
+
+        // Whether m_canonicalPath is known. A local folder resolves it once a listing has read the
+        // folder, so a folder on an unreachable mount is not read in this thread.
+        bool m_watchPathResolved;
+
+        // The modification time of the folder in the listing that added the watch, or -1
+        qint64 m_listedModificationTime = -1;
+        bool m_watchAddedByThisListing = false;
 
         // when a lister last held this directory or looked for it in the cache
         std::chrono::steady_clock::time_point lastWanted;

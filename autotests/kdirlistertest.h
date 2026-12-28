@@ -116,6 +116,8 @@ private Q_SLOTS:
     void testCacheEviction();
     void testCacheExpiry();
     void testRepeatedSymlinkListing();
+    void testFolderIsWatchedOnceListed();
+    void testChangeBeforeTheWatchIsListed();
     void testUnreadableParentDirectory();
     void testPathWithSquareBrackets();
     void testSFTPRedirect();

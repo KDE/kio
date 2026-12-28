@@ -30,6 +30,7 @@
 
 #include <QDebug>
 #include <QTest>
+#include <QThread>
 
 #include <atomic>
 #include <optional>
@@ -1894,6 +1895,46 @@ void KDirListerTest::testRepeatedSymlinkListing()
         QTRY_COMPARE(lister.spyCompleted.size(), 1);
         QCOMPARE(KCoreDirListerCache::registeredAliasCount(canonicalUrl), 1);
     }
+}
+
+void KDirListerTest::testFolderIsWatchedOnceListed()
+{
+    QTemporaryDir fixture(homeTmpDir());
+    QVERIFY(fixture.isValid());
+    const QString targetPath = fixture.filePath(u"target"_s);
+    const QString linkPath = fixture.filePath(u"link"_s);
+    QVERIFY(QDir().mkdir(targetPath));
+    QVERIFY(KIOPrivate::createSymlink(targetPath, linkPath));
+    const QString canonicalPath = QFileInfo(targetPath).canonicalFilePath();
+    const QUrl canonicalUrl = QUrl::fromLocalFile(canonicalPath);
+
+    MyDirLister lister;
+    QVERIFY(lister.openUrl(QUrl::fromLocalFile(linkPath)));
+    // The lister has not received the listing yet, as no event was processed.
+    QVERIFY(!KDirWatch::self()->contains(canonicalPath));
+    QCOMPARE(KCoreDirListerCache::registeredAliasCount(canonicalUrl), 0);
+
+    QTRY_COMPARE(lister.spyCompleted.size(), 1);
+    QVERIFY(KDirWatch::self()->contains(canonicalPath));
+    QCOMPARE(KCoreDirListerCache::registeredAliasCount(canonicalUrl), 1);
+}
+
+void KDirListerTest::testChangeBeforeTheWatchIsListed()
+{
+    QTemporaryDir fixture(homeTmpDir());
+    QVERIFY(fixture.isValid());
+    const QString path = fixture.path();
+    setTimeStamp(path, s_referenceTimeStamp);
+
+    MyDirLister lister;
+    QVERIFY(lister.openUrl(QUrl::fromLocalFile(path)));
+    // One pass of the event loop starts the job. The worker then reads the folder in its own
+    // thread, and the lister receives the listing only once this thread processes events again.
+    QCoreApplication::processEvents();
+    QThread::msleep(500);
+    createTestFile(path + u"/created_after_the_read"_s);
+
+    QTRY_VERIFY(!lister.findByName(u"created_after_the_read"_s).isNull());
 }
 
 void KDirListerTest::testUnreadableParentDirectory()

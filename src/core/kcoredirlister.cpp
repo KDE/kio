@@ -128,20 +128,6 @@ bool KCoreDirListerCache::listDir(KCoreDirLister *lister, const QUrl &dirUrl, bo
     // like this we don't have to worry about trailing slashes any further
     _url = cleanUpTrailingSlash(_url);
 
-    QString resolved;
-    if (_url.isLocalFile()) {
-        // Resolve symlinks (#213799)
-        const QString local = _url.toLocalFile();
-        resolved = QFileInfo(local).canonicalFilePath();
-        if (!resolved.isEmpty() && local != resolved) {
-            auto &aliases = canonicalUrls[QUrl::fromLocalFile(resolved)];
-            if (!aliases.contains(_url)) {
-                aliases.append(_url);
-            }
-        }
-        // Keep aliases for cached directories as well as active listers.
-    }
-
     qCDebug(KIO_CORE_DIRLISTER) << lister << "url=" << _url << "keep=" << _keep << "reload=" << _reload;
 #ifdef DEBUG_CACHE
     printDebug();
@@ -224,7 +210,7 @@ bool KCoreDirListerCache::listDir(KCoreDirLister *lister, const QUrl &dirUrl, bo
                 qCDebug(KIO_CORE_DIRLISTER) << "Listing directory:" << _url;
             }
 
-            itemU = new DirItem(_url, resolved);
+            itemU = new DirItem(_url);
             itemsInUse.insert(_url, itemU);
             if (lister->d->autoUpdate) {
                 itemU->incAutoUpdate();
@@ -1119,6 +1105,23 @@ qsizetype KCoreDirListerCache::registeredAliasCount(const QUrl &canonicalUrl)
 }
 #endif
 
+void KCoreDirListerCache::resolveWatchPath(DirItem *dir, const QUrl &url)
+{
+    if (dir->m_watchPathResolved) {
+        return;
+    }
+    // A job has read the folder, so resolving its symlinks (#213799) no longer waits on a mount.
+    dir->resolveWatchPath();
+    // Keep aliases for cached directories as well as active listers.
+    const QString &canonicalPath = dir->m_canonicalPath;
+    if (!canonicalPath.isEmpty() && url.toLocalFile() != canonicalPath) {
+        auto &aliases = canonicalUrls[QUrl::fromLocalFile(canonicalPath)];
+        if (!aliases.contains(url)) {
+            aliases.append(url);
+        }
+    }
+}
+
 QList<QUrl> KCoreDirListerCache::directoriesForCanonicalPath(const QUrl &dir) const
 {
     QList<QUrl> urlList = canonicalUrls.value(dir);
@@ -1265,6 +1268,11 @@ void KCoreDirListerCache::slotEntries(KIO::Job *job, const KIO::UDSEntryList &en
         Q_ASSERT(dit != directoryData.end());
         return;
     }
+    if (!dir->m_watchPathResolved) {
+        resolveWatchPath(dir, url);
+        dir->m_watchAddedByThisListing = true;
+    }
+
     KCoreDirListerCacheDirectoryData &dirData = *dit;
     const QList<KCoreDirLister *> listers = dirData.listersByStatus(ListerStatus::Listing);
     if (listers.isEmpty()) {
@@ -1302,6 +1310,9 @@ void KCoreDirListerCache::slotEntries(KIO::Job *job, const KIO::UDSEntryList &en
             // 2) with kio_ftp we can only know that something is a symlink when
             // listing the parent, so prefer that item, which has more info.
             // Note that it gives a funky name() to the root item, rather than "." ;)
+            if (dir->m_watchAddedByThisListing) {
+                dir->m_listedModificationTime = entry.numberValue(KIO::UDSEntry::UDS_MODIFICATION_TIME, -1);
+            }
             dir->rootItem = itemForUrl(url);
             if (dir->rootItem.isNull()) {
                 dir->rootItem = KFileItem(entry, url, delayedMimeTypes, true);
@@ -1432,6 +1443,17 @@ void KCoreDirListerCache::slotResult(KJob *j)
         DirItem *dir = itemsInUse.value(jobUrl);
         Q_ASSERT(dir);
         dir->complete = true;
+
+        if (dir->m_listedModificationTime != -1) {
+            // The watch was added after the worker read the folder, and a change in between shows
+            // in the modification time of the folder.
+            const QDateTime modified = QFileInfo(dir->m_canonicalPath).lastModified();
+            if (modified.isValid() && modified.toSecsSinceEpoch() != dir->m_listedModificationTime) {
+                job->setProperty("need_another_update", true);
+            }
+        }
+        dir->m_listedModificationTime = -1;
+        dir->m_watchAddedByThisListing = false;
 
         for (KCoreDirLister *lister : listers) {
             lister->d->jobDone(job);
@@ -1852,6 +1874,7 @@ void KCoreDirListerCache::slotUpdateResult(KJob *j)
     }
 
     dir->complete = true;
+    resolveWatchPath(dir, jobUrl);
 
     // check if anyone wants the MIME types immediately
     bool delayedMimeTypes = true;
