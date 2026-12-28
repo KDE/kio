@@ -12,10 +12,13 @@
 #include <QTest>
 
 #include <atomic>
+#include <cerrno>
 #include <cstddef>
 #include <cstring>
 #include <dirent.h>
 #include <dlfcn.h>
+#include <fcntl.h>
+#include <sys/stat.h>
 
 // A CIFS mount can return file names longer than the 256 bytes of d_name, which no local
 // filesystem accepts. While s_fakeLongName is set, the entry called longname-marker comes back
@@ -56,6 +59,19 @@ static Entry *readEntry(DIR *dir, Entry *(*read)(DIR *))
         }
     }
     return withLongName(entry);
+}
+
+// While set, the stat of "." through a directory descriptor fails, as it can on a FUSE mount.
+static std::atomic_bool s_failDotStat = false;
+
+extern "C" Q_DECL_EXPORT int statx(int dirfd, const char *path, int flags, unsigned int mask, struct statx *buf)
+{
+    static auto real = reinterpret_cast<int (*)(int, const char *, int, unsigned int, struct statx *)>(dlsym(RTLD_NEXT, "statx"));
+    if (s_failDotStat && dirfd != AT_FDCWD && std::strcmp(path, ".") == 0) {
+        errno = EACCES;
+        return -1;
+    }
+    return real(dirfd, path, flags, mask, buf);
 }
 
 extern "C" Q_DECL_EXPORT struct dirent *readdir(DIR *dir)
@@ -117,15 +133,18 @@ void ReadDirTest::missingDotEntries_data()
 {
     QTest::addColumn<bool>("empty");
     QTest::addColumn<KIO::StatDetails>("details");
-    QTest::newRow("empty") << true << KIO::StatDetails(KIO::StatDefaultDetails);
-    QTest::newRow("non-empty") << false << KIO::StatDetails(KIO::StatDefaultDetails);
-    QTest::newRow("basic") << true << KIO::StatDetails(KIO::StatBasic);
+    QTest::addColumn<bool>("failDotStat");
+    QTest::newRow("empty") << true << KIO::StatDetails(KIO::StatDefaultDetails) << false;
+    QTest::newRow("non-empty") << false << KIO::StatDetails(KIO::StatDefaultDetails) << false;
+    QTest::newRow("basic") << true << KIO::StatDetails(KIO::StatBasic) << false;
+    QTest::newRow("stat-fails") << false << KIO::StatDetails(KIO::StatDefaultDetails) << true;
 }
 
 void ReadDirTest::missingDotEntries()
 {
     QFETCH(bool, empty);
     QFETCH(KIO::StatDetails, details);
+    QFETCH(bool, failDotStat);
     QTemporaryDir dir;
     QVERIFY(dir.isValid());
     if (!empty) {
@@ -146,13 +165,15 @@ void ReadDirTest::missingDotEntries()
     });
 
     s_omitDotEntries = true;
+    s_failDotStat = failDotStat;
     const bool success = job->exec();
+    s_failDotStat = false;
     s_omitDotEntries = false;
 
     QVERIFY(success);
     QCOMPARE(roots.size(), 1);
     QVERIFY(roots.constFirst().isDir());
-    if (details == KIO::StatBasic) {
+    if (details == KIO::StatBasic || failDotStat) {
         QCOMPARE(roots.constFirst().count(), 2);
     } else {
         // QTemporaryDir is private. The generic worker's default entry uses 0775.

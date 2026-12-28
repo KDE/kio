@@ -550,12 +550,11 @@ WorkerResult FileProtocol::listDir(const QUrl &url)
     // needs it for rootItem() even when the directory has no children.
     if (!sawDot) {
         UDSEntry entry;
-        if (details == KIO::StatBasic) {
+        // Without a stat of the folder, its name and type still give KCoreDirLister a root item.
+        if (details == KIO::StatBasic || !createUDSEntry(QStringLiteral("."), dirfd(dp), ".", encodedBasePath + '.', entry, details, path)) {
+            entry.clear();
             entry.fastInsert(KIO::UDSEntry::UDS_NAME, QStringLiteral("."));
             entry.fastInsert(KIO::UDSEntry::UDS_FILE_TYPE, S_IFDIR);
-        } else if (!createUDSEntry(QStringLiteral("."), dirfd(dp), ".", encodedBasePath + '.', entry, details, path)) {
-            closedir(dp);
-            return WorkerResult::fail(KIO::ERR_CANNOT_STAT, path);
         }
         listEntry(std::move(entry));
     }
