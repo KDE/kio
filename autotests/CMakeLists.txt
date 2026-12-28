@@ -45,6 +45,23 @@ ecm_add_tests(
  LINK_LIBRARIES KF6::KIOCore KF6::I18n KF6::ConfigCore KF6::Service Qt6::Test Qt6::Network Qt6::Xml
 )
 
+# faultfs, a FUSE filesystem that delays or fails some requests. A test links faultfsmount and
+# mounts it with FaultFsMount, see faultfsmount.h.
+if(CMAKE_SYSTEM_NAME MATCHES "Linux|FreeBSD")
+  find_package(PkgConfig QUIET)
+  if(PkgConfig_FOUND)
+    pkg_check_modules(FUSE3 QUIET IMPORTED_TARGET fuse3)
+  endif()
+  if(TARGET PkgConfig::FUSE3)
+    add_executable(faultfs faultfs.cpp)
+    target_link_libraries(faultfs PkgConfig::FUSE3)
+    set_target_properties(faultfs PROPERTIES AUTOMOC OFF DISABLE_PRECOMPILE_HEADERS ON)
+    add_library(faultfsmount INTERFACE)
+    target_compile_definitions(faultfsmount INTERFACE FAULTFS_EXECUTABLE="$<TARGET_FILE:faultfs>")
+    add_dependencies(faultfsmount faultfs)
+  endif()
+endif()
+
 if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
   ecm_add_test(readdirtest.cpp LINK_LIBRARIES KF6::KIOCore Qt6::Test ${CMAKE_DL_LIBS})
   # The test replaces readdir(), and the file worker loaded at run time has to see it.
