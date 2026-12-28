@@ -342,6 +342,10 @@ int UringCopyEngine::copyWindow(std::span<const BatchCopyOp> window, const ItemS
 
 void UringCopyEngine::markKilled(WindowFiles &files)
 {
+    // Between two stages nothing is in flight, so a cancel that no wait has seen applies here.
+    if (!m_windowKilled && m_isKilled()) {
+        m_windowKilled = true;
+    }
     if (!m_windowKilled) {
         return;
     }
