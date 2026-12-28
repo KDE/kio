@@ -95,8 +95,8 @@ public:
     qreal m_devicePixelRatio;
     QString m_inputFile;
     QString m_outputFolder;
-    QProcess *m_proc;
-    QTemporaryFile *m_tempFile;
+    QProcess *m_proc = nullptr;
+    QTemporaryFile *m_tempFile = nullptr;
 };
 
 KIO::StandardThumbnailJob::StandardThumbnailJob(const QString &execString,
@@ -109,11 +109,20 @@ KIO::StandardThumbnailJob::StandardThumbnailJob(const QString &execString,
     setAutoDelete(true);
 }
 
-KIO::StandardThumbnailJob::~StandardThumbnailJob() = default;
+KIO::StandardThumbnailJob::~StandardThumbnailJob()
+{
+    // A thumbnailer can take minutes on a large video, so a deleted job stops it.
+    if (d->m_proc && d->m_proc->state() != QProcess::NotRunning) {
+        d->m_proc->kill();
+        d->m_proc->waitForFinished();
+    }
+}
 
 bool KIO::StandardThumbnailJob::StandardThumbnailJob::doKill()
 {
-    d->m_proc->kill();
+    if (d->m_proc) {
+        d->m_proc->kill();
+    }
     return true;
 }
 
@@ -130,7 +139,7 @@ void KIO::StandardThumbnailJob::StandardThumbnailJob::start()
 
     ThumbnailerExpander thumbnailer(d->m_execString, d->m_logicalWidth * d->m_devicePixelRatio, d->m_inputFile, d->m_tempFile->fileName());
     // Emit data on command exit
-    d->m_proc = new QProcess();
+    d->m_proc = new QProcess(this);
     connect(d->m_proc, &QProcess::finished, this, [=, this](const int exitCode, const QProcess::ExitStatus /* exitStatus */) {
         d->m_proc->deleteLater();
         if (exitCode != 0) {

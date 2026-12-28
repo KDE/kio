@@ -48,6 +48,7 @@ private Q_SLOTS:
     void testFileOfTheCacheIsNotCached();
     void testStandardThumbnailerGetsEachPathAsOneArgument_data();
     void testStandardThumbnailerGetsEachPathAsOneArgument();
+    void testADeletedPreviewStopsItsThumbnailer();
     void testAFailedDownloadLeavesNoLocalCopy();
     void testAKilledPreviewStopsItsDownload();
 #ifndef Q_OS_WIN

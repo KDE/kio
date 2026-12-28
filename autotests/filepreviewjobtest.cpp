@@ -39,6 +39,8 @@
 
 #include <sys/stat.h>
 #ifndef Q_OS_WIN
+#include <cerrno>
+#include <signal.h>
 #include <unistd.h>
 #endif
 
@@ -872,6 +874,62 @@ void FilePreviewJobTest::testStandardThumbnailerGetsEachPathAsOneArgument()
     QVERIFY(resultSpy.wait());
     QCOMPARE(dataSpy.count(), 1);
     QCOMPARE(dataSpy.first().at(1).value<QImage>().size(), QSize(16, 16));
+}
+
+/**
+ * Deleting a preview stops its thumbnailer, as killing the preview does. A thumbnailer can run for
+ * minutes on a large video that is still being written.
+ */
+void FilePreviewJobTest::testADeletedPreviewStopsItsThumbnailer()
+{
+#ifdef Q_OS_WIN
+    QSKIP("The test thumbnailer is a shell script");
+#else
+    QTemporaryDir dir;
+    QVERIFY(dir.isValid());
+
+    // The thumbnailer writes its process id, then runs until it is stopped.
+    const QString pidFile = dir.filePath(QStringLiteral("pid"));
+    const QString thumbnailer = dir.filePath(QStringLiteral("thumbnailer.sh"));
+    QFile script(thumbnailer);
+    QVERIFY(script.open(QIODevice::WriteOnly));
+    script.write(R"(#!/bin/sh
+echo $$ > "$1.tmp" && mv "$1.tmp" "$1"
+exec sleep 60
+)");
+    script.close();
+    QVERIFY(script.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner));
+
+    const QString inputFile = dir.filePath(QStringLiteral("video.mkv"));
+    QFile input(inputFile);
+    QVERIFY(input.open(QIODevice::WriteOnly));
+    input.close();
+
+    QJsonObject metaData;
+    metaData[QStringLiteral("Exec")] = QString(thumbnailer + QLatin1Char(' ') + pidFile + QStringLiteral(" %i %o"));
+    PreviewOptions options;
+    options.size = QSize(128, 128);
+    auto job = std::make_unique<FilePreviewJob>(KFileItem(QUrl::fromLocalFile(inputFile)), 1, options, PreviewSetupData());
+    job->setAutoDelete(false);
+    job->m_plugin = KPluginMetaData(metaData, thumbnailer);
+    job->m_standardThumbnailer = true;
+    job->m_currentDeviceId = 1;
+    job->m_currentDeviceCachePolicy = FilePreviewJob::Allow;
+    job->createThumbnail(inputFile);
+    QVERIFY(job->m_standardThumbnailJob);
+
+    QTRY_VERIFY(QFileInfo::exists(pidFile));
+    QFile pidReader(pidFile);
+    QVERIFY(pidReader.open(QIODevice::ReadOnly));
+    const pid_t pid = pidReader.readAll().trimmed().toInt();
+    QVERIFY(pid > 0);
+    QCOMPARE(::kill(pid, 0), 0);
+
+    job.reset();
+    // The thumbnailer is also reaped, so no process with its id is left.
+    QCOMPARE(::kill(pid, 0), -1);
+    QCOMPARE(errno, ESRCH);
+#endif
 }
 
 void FilePreviewJobTest::testAFailedDownloadLeavesNoLocalCopy()
