@@ -424,6 +424,13 @@ WorkerResult FileProtocol::listDir(const QUrl &url)
         case ENOMEDIUM:
             return WorkerResult::fail(ERR_WORKER_DEFINED, i18n("No media in device for %1", path));
 #endif
+        case ENODEV: // e.g. a systemd automount whose mount unit failed
+        case EHOSTDOWN:
+        case EHOSTUNREACH:
+        case ETIMEDOUT:
+        case ESTALE:
+            return WorkerResult::fail(ERR_WORKER_DEFINED,
+                                      i18n("%1 is currently not available. The device or server may be switched off or disconnected.", path));
         default:
             return WorkerResult::fail(KIO::ERR_CANNOT_ENTER_DIRECTORY, path);
             break;
