@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 00:57+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-27 17:20+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -4276,7 +4276,7 @@ msgstr "Raksta nokopētos datus ierīcē..."
 #: kioworkers/file/file_unix_copy.cpp:1481
 #, kde-format
 msgid "Malformed batch copy request"
-msgstr "Nepareizi formatēts pakešu kopēšanas pieprasījums"
+msgstr "Nepareizi formatēts pakeškopēšanas pieprasījums"
 
 #: kioworkers/ftp/ftp.cpp:374
 #, kde-format
@@ -5036,7 +5036,7 @@ msgstr "&Atsaukt datnes izveidošanu"
 #: widgets/fileundomanager.cpp:361
 #, kde-format
 msgid "Und&o: Batch Rename"
-msgstr "&Atsaukt sērijveida pārdēvēšanu"
+msgstr "&Atsaukt pakešpārdēvēšanu"
 
 #: widgets/fileundomanager.cpp:370
 #, kde-format
@@ -5086,7 +5086,7 @@ msgstr "&Atkārtot datnes izveidošanu"
 #: widgets/fileundomanager.cpp:392
 #, kde-format
 msgid "&Redo: Batch Rename"
-msgstr "&Atkārtot sērijveida pārdēvēšanu"
+msgstr "&Atkārtot pakešpārdēvēšanu"
 
 #: widgets/fileundomanager.cpp:922
 #, kde-format
