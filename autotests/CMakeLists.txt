@@ -77,6 +77,14 @@ if (NOT WIN32)
   )
 
   target_link_libraries(kfileitemtest Qt6::Concurrent)
+  if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+    # The batch copy of the file worker goes through io_uring when it can. Run the copies again with
+    # the serial engine, and with the stages of a slow mount on the local disk.
+    add_test(NAME kiocore-copyjobtest-serial COMMAND copyjobtest)
+    set_tests_properties(kiocore-copyjobtest-serial PROPERTIES ENVIRONMENT "KIO_BATCH_URING=0")
+    add_test(NAME kiocore-copyjobtest-slowmount COMMAND copyjobtest)
+    set_tests_properties(kiocore-copyjobtest-slowmount PROPERTIES ENVIRONMENT "KIO_BATCH_URING_FORCE_SLOW=1")
+  endif()
   if(ACL_FOUND)
     target_link_libraries(jobtest ${ACL_LIBS}) # copyFilePreservesAcl()
   endif()
