@@ -57,6 +57,7 @@ private Q_SLOTS:
     void copyFolderBatchedWriteIntoThenOverwriteAll();
     void copyManyFilesBatchedWithUnreadableSource();
     void copyManyFilesBatchedCancelled();
+    void copyManyFilesBatchedCancelledWhileCopying();
     void copyManyFilesKeepsBatchingAfterADeferredFile();
     void killingABatchToARemovableDeviceKeepsItsFlush();
     void copyLargeFilesBatched();
@@ -723,6 +724,60 @@ void CopyJobTest::copyManyFilesBatchedCancelled()
     QVERIFY(!job->exec()); // the cancel must fail the job, not report success
     QVERIFY(killed); // sanity: the cancel actually fired
     QCOMPARE(job->error(), KIO::ERR_USER_CANCELED);
+}
+
+// A cancel that arrives while the files of a batch are being copied stops the job, and every file
+// left at the destination is complete.
+void CopyJobTest::copyManyFilesBatchedCancelledWhileCopying()
+{
+    const QString src = homeTmpDir() + "batchcancelwhile_src/";
+    // In test mode the worker pauses after each progress report to a path with "slow" in it.
+    const QString dst = homeTmpDir() + "batchcancelwhile_slow_dst/";
+    QDir(src).removeRecursively();
+    QDir(dst).removeRecursively();
+    QDir().mkpath(src);
+    QDir().mkpath(dst);
+    auto cleaner = qScopeGuard([&] {
+        QDir(src).removeRecursively();
+        QDir(dst).removeRecursively();
+    });
+
+    // From 1 MiB a file goes through the copy in chunks, even when the source is in the page cache.
+    const int n = 32;
+    const QByteArray blob(1024 * 1024, 'x');
+    QList<QUrl> sources;
+    for (int i = 0; i < n; ++i) {
+        const QString f = src + QStringLiteral("f%1").arg(i);
+        createTestFile(f, true, blob);
+        sources << QUrl::fromLocalFile(f);
+    }
+
+    const int batchesBefore = KIO::TestPrivate::batchCopyCommandsSent();
+    KIO::CopyJob *job = KIO::copy(sources, QUrl::fromLocalFile(dst), KIO::HideProgressInfo);
+    job->setUiDelegate(nullptr);
+    bool killed = false;
+    connect(job, &KIO::Job::processedSize, this, [job, &killed](KJob *, qulonglong processedSize) {
+        if (processedSize > 0 && !killed) {
+            killed = true;
+            job->kill();
+        }
+    });
+
+    QVERIFY(!job->exec());
+    if (KIO::TestPrivate::batchCopyCommandsSent() == batchesBefore) {
+        QSKIP("CopyJob did not take the batch path on this filesystem");
+    }
+    QVERIFY(killed);
+    QCOMPARE(job->error(), KIO::ERR_USER_CANCELED);
+    // The job ends before the worker has taken back the files that it was copying.
+    const auto onlyCompleteFiles = [&] {
+        const QStringList copied = QDir(dst).entryList(QDir::Files);
+        const auto isComplete = [&](const QString &name) {
+            return QFileInfo(dst + name).size() == blob.size();
+        };
+        return copied.count() < n && std::ranges::all_of(copied, isComplete);
+    };
+    QTRY_VERIFY_WITH_TIMEOUT(onlyCompleteFiles(), 10000);
 }
 
 void CopyJobTest::copyManyFilesKeepsBatchingAfterADeferredFile()

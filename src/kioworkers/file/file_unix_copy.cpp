@@ -34,6 +34,7 @@
 #include <QUrl>
 #include <qplatformdefs.h>
 
+#include <algorithm>
 #include <bit>
 #include <chrono>
 
@@ -1347,10 +1348,15 @@ WorkerResult FileProtocol::batchCopy(QDataStream &stream)
         return WorkerResult::fail(KIO::ERR_INTERNAL, i18n("Malformed batch copy request"));
     }
 
+    // As in copy(), the test mode drags each progress report out when the destination has "slow" in
+    // its path, so a test has time to cancel a running batch.
+    const bool slowTestMode = testMode && std::ranges::any_of(request->files, [](const KIO::BatchCopyFile &file) {
+                                  return file.destination.contains(QLatin1String("slow"));
+                              });
     const gid_t egid = ::getegid();
     const CopyRequest copyRequest{
         .overwrite = bool(request->flags & KIO::BatchCopyFlagOverwrite),
-        .tryReflink = bool(request->flags & KIO::BatchCopyFlagReflink),
+        .tryReflink = bool(request->flags & KIO::BatchCopyFlagReflink) && !slowTestMode,
     };
     auto isKilled = [this] {
         return wasKilled();
@@ -1372,6 +1378,9 @@ WorkerResult FileProtocol::batchCopy(QDataStream &stream)
     BatchProgressReporter progress(this);
     engine->setProgressHook([&](KIO::filesize_t bytesDone) {
         progress.copying(bytesDone);
+        if (slowTestMode && !wasKilled()) {
+            QThread::msleep(50);
+        }
     });
 
     QList<qint32> deferred; // indices deferred to the job
