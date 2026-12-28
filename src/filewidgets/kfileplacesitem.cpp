@@ -631,6 +631,9 @@ void KFilePlacesItem::onAccessibilityChanged(bool isAccessible)
     if (m_isTeardownOverlayRecommended) {
         if (m_drive && !m_drive->isRemovable()) {
             m_isTeardownOverlayRecommended = false;
+        } else if (!m_drive && m_block && m_block->isSystem()) {
+            // udisks finds no drive for some internal disks, such as NVMe with native multipath
+            m_isTeardownOverlayRecommended = false;
         }
     }
 
