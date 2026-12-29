@@ -123,6 +123,31 @@ static QString nameFromFileName(QString nameStr)
     return nameStr;
 }
 
+static void checkMagicMimeComment(QPromise<bool> &promise, const QStringList &paths, const QString &magicMimeComment)
+{
+    const QMimeDatabase db;
+    for (const QString &path : paths) {
+        if (promise.isCanceled()) {
+            return;
+        }
+
+        QMimeType mimeType;
+        QFile file(path);
+        if (QFileInfo(path).isFile() && file.open(QIODevice::ReadOnly)) {
+            // mimeTypeForFile() would keep the MIME database locked until the file arrives, and the GUI thread needs it too.
+            mimeType = db.mimeTypeForData(file.read(16384)); // as much as mimeTypeForFile() reads
+        } else {
+            mimeType = db.mimeTypeForFile(path, QMimeDatabase::MatchContent);
+        }
+
+        if (mimeType.comment() != magicMimeComment) {
+            promise.addResult(false);
+            return;
+        }
+    }
+    promise.addResult(true);
+}
+
 class KFilePropsPlugin::KFilePropsPluginPrivate
 {
 public:
@@ -137,6 +162,7 @@ public:
         if (dirSizeJob) {
             dirSizeJob->kill();
         }
+        magicMimeCheck.cancel();
     }
 
     void hideMountPointLabels()
@@ -187,6 +213,7 @@ public:
     std::unique_ptr<Ui_KFilePropsPluginWidget> m_ui;
     KIO::DirectorySizeJob *dirSizeJob = nullptr;
     QTimer *dirSizeUpdateTimer = nullptr;
+    QFuture<bool> magicMimeCheck;
     bool bMultiple;
     bool bIconChanged;
     bool bKDesktopMode;
@@ -267,6 +294,7 @@ KFilePropsPlugin::KFilePropsPlugin(KPropertiesDialog *_props)
     // And those only to 'multiple' mode
     uint iDirCount = hasDirs ? 1 : 0;
     uint iFileCount = 1 - iDirCount;
+    QStringList otherLocalPaths;
 
     properties->addPage(&d->m_mainWidget, i18nc("@title:tab File properties", "&General"));
 
@@ -321,7 +349,7 @@ KFilePropsPlugin::KFilePropsPlugin(KPropertiesDialog *_props)
             if (item.mode() != mode) {
                 mode = static_cast<mode_t>(0);
             }
-            if (KIO::iconNameForUrl(url) != iconStr) {
+            if (item.iconName() != iconStr) {
                 iconStr = QStringLiteral("document-multiple");
             }
             if (url.adjusted(QUrl::RemoveFilename | QUrl::StripTrailingSlash).path() != directory) {
@@ -333,12 +361,8 @@ KFilePropsPlugin::KFilePropsPlugin(KPropertiesDialog *_props)
             if (!mimeComment.isNull() && item.mimeComment() != mimeComment) {
                 mimeComment.clear();
             }
-            if (isLocal && !magicMimeComment.isNull()) {
-                QMimeType magicMimeType = db.mimeTypeForFile(url.toLocalFile(), QMimeDatabase::MatchContent);
-                if (magicMimeType.isValid() && magicMimeType.comment() != magicMimeComment) {
-                    magicMimeName.clear();
-                    magicMimeComment.clear();
-                }
+            if (isLocal) {
+                otherLocalPaths << url.toLocalFile();
             }
 
             if (isLocal && url.path() == QLatin1String("/")) {
@@ -440,6 +464,15 @@ KFilePropsPlugin::KFilePropsPlugin(KPropertiesDialog *_props)
     if (!magicMimeComment.isEmpty() && magicMimeComment != mimeComment) {
         d->m_ui->magicMimeCommentLabel->setText(magicMimeComment);
         d->m_ui->magicMimeCommentLabel->setToolTip(magicMimeName);
+        if (!otherLocalPaths.isEmpty()) {
+            d->m_ui->contentLabel->hide();
+            d->m_ui->magicMimeCommentLabel->hide();
+            d->magicMimeCheck = QtConcurrent::run(checkMagicMimeComment, otherLocalPaths, magicMimeComment);
+            d->magicMimeCheck.then(this, [this](bool same) {
+                d->m_ui->contentLabel->setVisible(same);
+                d->m_ui->magicMimeCommentLabel->setVisible(same);
+            });
+        }
     } else {
         d->m_ui->contentLabel->hide();
         d->m_ui->magicMimeCommentLabel->hide();
