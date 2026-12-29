@@ -2307,6 +2307,9 @@ void KDirListerTest::testUpdateSearchResultOnDeleteAndRename()
 
 void KDirListerTest::testRemoveItemsListedUnderOtherUrls()
 {
+#ifndef WITH_QTDBUS
+    QSKIP("Test requires D-Bus");
+#else
     // Items whose url is not the folder's url and their name (UDS_URL of the same scheme) are
     // not found by url when they are reported as removed, only by their name.
     const QList<QUrl> hits = {
@@ -2352,10 +2355,14 @@ void KDirListerTest::testRemoveItemsListedUnderOtherUrls()
                           QUrl(u"kio-test-otherurls://elsewhere/three/same.txt"_s)}));
     QCOMPARE(sortedUrls(dirLister.items()),
              QList<QUrl>({QUrl(u"kio-test-otherurls://elsewhere/one/b.txt"_s), QUrl(u"kio-test-otherurls://elsewhere/two/same.txt"_s)}));
+#endif
 }
 
 void KDirListerTest::testRemoveItemSharingNameWithItemFromElsewhere()
 {
+#ifndef WITH_QTDBUS
+    QSKIP("Test requires D-Bus");
+#else
     // A folder can list items from another folder, duplicating some item names,
     // removing one item must not remove the other one.
     const QUrl ownUrl(u"kio-test-samename://host/folder/same.txt"_s);
@@ -2373,6 +2380,7 @@ void KDirListerTest::testRemoveItemSharingNameWithItemFromElsewhere()
     const KFileItemList deletedItems = dirLister.spyItemsDeleted.at(0).at(0).value<KFileItemList>();
     QCOMPARE(deletedItems.urlList(), QList<QUrl>{ownUrl});
     QCOMPARE(dirLister.items().urlList(), QList<QUrl>{otherUrl});
+#endif
 }
 
 #include "moc_kdirlistertest.cpp"
