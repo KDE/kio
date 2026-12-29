@@ -1305,7 +1305,7 @@ QString KFileItem::iconName() const
         }
 
         if (isDir()) {
-            bool readDotDirectoryFile = isDirectoryMounted(url) && !d->isSlow();
+            bool readDotDirectoryFile = !d->isSlow() && isDirectoryMounted(url);
             if (!readDotDirectoryFile && d->isSlow()) {
                 // Only read the .directory file when the user has specified
                 // remote directory previews
