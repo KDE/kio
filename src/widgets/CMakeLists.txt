@@ -137,6 +137,31 @@ if(ACL_FOUND)
     target_link_libraries(KF6KIOWidgets PRIVATE ${ACL_LIBS})
 endif()
 
+if(WIN32)
+    # On Windows a DLL is only imported if one of its symbols is used, so an application
+    # that links KIOWidgets without calling into it never loads it, and the job tracker
+    # registered when it loads (see kdynamicjobtracker.cpp) is never installed.
+    # Make every consumer reference a dummy symbol so that the DLL is always loaded.
+    set(_kiowidgets_link_anchor kio_widgets_link_anchor)
+    if(CMAKE_SIZEOF_VOID_P EQUAL 4)
+        # 32-bit x86 decorates C symbols with a leading underscore
+        set(_kiowidgets_link_anchor _${_kiowidgets_link_anchor})
+    endif()
+    # This is a link item, not target_link_options(): INTERFACE_LINK_OPTIONS is a usage
+    # requirement, which CMake drops when KIOWidgets is a PRIVATE dependency of a static
+    # library ($<LINK_ONLY:...>), while link items starting with '-' are kept as linker flags.
+    if(CMAKE_CXX_COMPILER_FRONTEND_VARIANT STREQUAL "MSVC")
+        # cl or clang-cl: CMake runs link.exe or lld-link directly
+        target_link_libraries(KF6KIOWidgets INTERFACE "-INCLUDE:${_kiowidgets_link_anchor}")
+    elseif(CMAKE_CXX_SIMULATE_ID STREQUAL "MSVC")
+        # GNU-style clang driver targeting the MSVC ABI: lld-link runs behind the driver
+        target_link_libraries(KF6KIOWidgets INTERFACE "-Wl,-INCLUDE:${_kiowidgets_link_anchor}")
+    else()
+        # MinGW
+        target_link_libraries(KF6KIOWidgets INTERFACE "-Wl,-u,${_kiowidgets_link_anchor}")
+    endif()
+endif()
+
 # Headers not prefixed with KIO/
 ecm_generate_headers(KIOWidgets_CamelCase_HEADERS
   HEADER_NAMES

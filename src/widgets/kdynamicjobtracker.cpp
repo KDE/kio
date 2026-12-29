@@ -8,6 +8,7 @@
 
 #include "kdynamicjobtracker_p.h"
 #include "kio_widgets_debug.h"
+#include "kiowidgets_export.h"
 
 #include <KInhibitionJobTracker>
 #include <KWidgetJobTracker>
@@ -269,5 +270,15 @@ static int registerDynamicJobTracker()
 }
 
 Q_CONSTRUCTOR_FUNCTION(registerDynamicJobTracker)
+
+#ifdef Q_OS_WIN
+// Windows linkers only import a DLL if one of its symbols is used, so apps that link
+// KIOWidgets without calling into it would never load it, and the job tracker above
+// would never be registered. The KIOWidgets CMake target makes every consumer force
+// a reference to this symbol, which keeps the import (see src/widgets/CMakeLists.txt).
+extern "C" KIOWIDGETS_EXPORT void kio_widgets_link_anchor()
+{
+}
+#endif
 
 #include "moc_kdynamicjobtracker_p.cpp"
