@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 4.1\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 00:57+0000\n"
+"POT-Creation-Date: 2026-12-29 00:54+0000\n"
 "PO-Revision-Date: 2026-05-26 22:49+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -43,7 +43,7 @@ msgstr ""
 "Nem sikerült módosítani a(z) <filename>%1</filename> fájl tulajdonosát. "
 "Nincs jogosultsága a módosítás végrehajtásához."
 
-#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:698
+#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:720
 #, kde-format
 msgctxt ""
 "The first arg is the path to the symlink that couldn't be created, the "
@@ -4294,12 +4294,19 @@ msgstr "Az „umount” program nem található"
 msgid "No media in device for %1"
 msgstr "Nincs adathordozó az eszközben: %1"
 
-#: kioworkers/file/file_unix.cpp:883
+#: kioworkers/file/file_unix.cpp:433
+#, kde-format
+msgid ""
+"%1 is currently not available. The device or server may be switched off or "
+"disconnected."
+msgstr ""
+
+#: kioworkers/file/file_unix.cpp:905
 #, kde-format
 msgid "Could not get user id for given user name %1"
 msgstr "Nem sikerült lekérdezni a(z) %1 felhasználónév azonosítóját"
 
-#: kioworkers/file/file_unix.cpp:894
+#: kioworkers/file/file_unix.cpp:916
 #, kde-format
 msgid "Could not get group id for given group name %1"
 msgstr "Nem sikerült lekérdezni a(z) %1 csoport azonosítóját"

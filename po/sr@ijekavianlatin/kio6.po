@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 00:57+0000\n"
+"POT-Creation-Date: 2026-12-29 00:54+0000\n"
 "PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -48,7 +48,7 @@ msgstr ""
 "Ne mogu da izmijenim vlasništvo nad fajlom <filename>%1</filename>. Nemate "
 "dovoljno dozvola za ovakvu izmjenu."
 
-#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:698
+#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:720
 #, kde-format
 msgctxt ""
 "The first arg is the path to the symlink that couldn't be created, the "
@@ -4315,12 +4315,19 @@ msgstr "Ne mogu da nađem naredbu umount"
 msgid "No media in device for %1"
 msgstr "Nema medijuma u uređaju za %1"
 
-#: kioworkers/file/file_unix.cpp:883
+#: kioworkers/file/file_unix.cpp:433
+#, kde-format
+msgid ""
+"%1 is currently not available. The device or server may be switched off or "
+"disconnected."
+msgstr ""
+
+#: kioworkers/file/file_unix.cpp:905
 #, kde-format
 msgid "Could not get user id for given user name %1"
 msgstr "Ne mogu da dobavim korisnički ID za dato ime korisnika %1"
 
-#: kioworkers/file/file_unix.cpp:894
+#: kioworkers/file/file_unix.cpp:916
 #, kde-format
 msgid "Could not get group id for given group name %1"
 msgstr "Ne mogu da dobavim grupni ID za dato ime grupe %1"
