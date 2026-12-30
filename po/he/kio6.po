@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:54+0000\n"
+"POT-Creation-Date: 2026-12-30 01:01+0000\n"
 "PO-Revision-Date: 2026-11-26 08:27+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -2221,17 +2221,17 @@ msgstr "נא לפרמט את כונן היעד כך שישתמש במערכת ק
 msgid "Undocumented Error"
 msgstr "שגיאה לא מתועדת"
 
-#: core/kfileitem.cpp:1576
+#: core/kfileitem.cpp:1570
 #, kde-format
 msgid "(Symbolic Link to %1)"
 msgstr "(קישור סמלי אל %1)"
 
-#: core/kfileitem.cpp:1578
+#: core/kfileitem.cpp:1572
 #, kde-format
 msgid "(%1, Link to %2)"
 msgstr "(%1, קישור אל %2)"
 
-#: core/kfileitem.cpp:1581
+#: core/kfileitem.cpp:1575
 #, kde-format
 msgid " (Points to %1)"
 msgstr " (מצביע אל %1)"
@@ -2789,7 +2789,7 @@ msgid "All Supported Files"
 msgstr "כל הקבצים הנתמכים"
 
 #: filewidgets/kfilefiltercombo.cpp:169 filewidgets/kfilefiltercombo.cpp:171
-#: filewidgets/kfilewidget.cpp:2053
+#: filewidgets/kfilewidget.cpp:2054
 #, kde-format
 msgid "All Files"
 msgstr "כל הקבצים"
@@ -3222,27 +3222,27 @@ msgctxt "Huge icon size"
 msgid "Huge (%1x%1)"
 msgstr "ענק (%1✕%1)"
 
-#: filewidgets/kfilewidget.cpp:637
+#: filewidgets/kfilewidget.cpp:638
 #, kde-format
 msgid "You can only select one file"
 msgstr "אפשר לבחור רק קובץ אחד"
 
-#: filewidgets/kfilewidget.cpp:637
+#: filewidgets/kfilewidget.cpp:638
 #, kde-format
 msgid "More than one file provided"
 msgstr "נבחר יותר מקובץ אחד"
 
-#: filewidgets/kfilewidget.cpp:813
+#: filewidgets/kfilewidget.cpp:814
 #, kde-format
 msgid "You can only select local files"
 msgstr "אפשר לבחור רק קבצים מקומיים"
 
-#: filewidgets/kfilewidget.cpp:813
+#: filewidgets/kfilewidget.cpp:814
 #, kde-format
 msgid "Remote files not accepted"
 msgstr "אי אפשר לקבל קבצים מרחוק"
 
-#: filewidgets/kfilewidget.cpp:820
+#: filewidgets/kfilewidget.cpp:821
 #, kde-format
 msgid ""
 "The selected URL uses an unsupported scheme. Please use the following "
@@ -3258,22 +3258,22 @@ msgstr[2] ""
 msgstr[3] ""
 "הכתובת הנבחרת משתמשת במבנה שאינו נתמך. נא להשתמש באחד מהמבנים הבאים: %2"
 
-#: filewidgets/kfilewidget.cpp:826
+#: filewidgets/kfilewidget.cpp:827
 #, kde-format
 msgid "Unsupported URL scheme"
 msgstr "מבנה הכתובת לא נתמך"
 
-#: filewidgets/kfilewidget.cpp:847
+#: filewidgets/kfilewidget.cpp:848
 #, kde-format
 msgid "The file \"%1\" could not be found"
 msgstr "אי אפשר למצוא את הקובץ „%1”."
 
-#: filewidgets/kfilewidget.cpp:847
+#: filewidgets/kfilewidget.cpp:848
 #, kde-format
 msgid "Cannot open file"
 msgstr "אי אפשר לפתוח את הקובץ"
 
-#: filewidgets/kfilewidget.cpp:1212
+#: filewidgets/kfilewidget.cpp:1213
 #, kde-format
 msgid ""
 "<qt>Click this button to enter the parent folder.<br /><br />For instance, "
@@ -3283,42 +3283,42 @@ msgstr ""
 "<qt>לחיצה על כפתור זה תכניס אותך לתיקיית ההורה.<br /><br />למשל, אם המקום "
 "הנוכחי הוא file:/home/konqi לחיצה על כפתור זה תעביר אותך אל file:/home.</qt>"
 
-#: filewidgets/kfilewidget.cpp:1216
+#: filewidgets/kfilewidget.cpp:1217
 #, kde-format
 msgid "Click this button to move backwards one step in the browsing history."
 msgstr "לחיצה על כפתור זה תחזור צעד אחד אחורה בהיסטוריית העיון."
 
-#: filewidgets/kfilewidget.cpp:1217
+#: filewidgets/kfilewidget.cpp:1218
 #, kde-format
 msgid "Click this button to move forward one step in the browsing history."
 msgstr "לחיצה על כפתור זה תדלג צעד קדימה בהיסטוריית העיון."
 
-#: filewidgets/kfilewidget.cpp:1219
+#: filewidgets/kfilewidget.cpp:1220
 #, kde-format
 msgid "Click this button to reload the contents of the current location."
 msgstr "לחיצה על כפתור זה תטען את תוכן המקום הנוכחי מחדש."
 
-#: filewidgets/kfilewidget.cpp:1221
+#: filewidgets/kfilewidget.cpp:1222
 #, kde-format
 msgid "Click this button to create a new folder."
 msgstr "לחיצה על כפתור זה תיצור תיקייה חדשה."
 
-#: filewidgets/kfilewidget.cpp:1223
+#: filewidgets/kfilewidget.cpp:1224
 #, kde-format
 msgid "Show Places Panel"
 msgstr "הצגת לוח מקומות"
 
-#: filewidgets/kfilewidget.cpp:1230
+#: filewidgets/kfilewidget.cpp:1231
 #, kde-format
 msgid "Show Quick Filter"
 msgstr "הצגת מסנן מהיר"
 
-#: filewidgets/kfilewidget.cpp:1238
+#: filewidgets/kfilewidget.cpp:1239
 #, kde-format
 msgid "Options"
 msgstr "אפשרויות"
 
-#: filewidgets/kfilewidget.cpp:1241
+#: filewidgets/kfilewidget.cpp:1242
 #, kde-format
 msgid ""
 "<qt>This is the preferences menu for the file dialog. Various options can be "
@@ -3332,12 +3332,12 @@ msgstr ""
 "ורשימה</li><li>הצגת קבצים מוסתרים</li><li>לוח מקומות</li><li>תצוגות מקדימות "
 "של קבצים</li><li>הפרדת תיקיות מקבצים</li></ul></qt>"
 
-#: filewidgets/kfilewidget.cpp:1260
+#: filewidgets/kfilewidget.cpp:1261
 #, kde-format
 msgid "Bookmarks"
 msgstr "סימניות"
 
-#: filewidgets/kfilewidget.cpp:1264
+#: filewidgets/kfilewidget.cpp:1265
 #, kde-format
 msgid ""
 "<qt>This button allows you to bookmark specific locations. Click on this "
@@ -3351,35 +3351,35 @@ msgstr ""
 "מקום אחר ב־KDE. </qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
-#: filewidgets/kfilewidget.cpp:1309 widgets/kpropertiesdesktopbase.ui:22
+#: filewidgets/kfilewidget.cpp:1310 widgets/kpropertiesdesktopbase.ui:22
 #, kde-format
 msgid "&Name:"
 msgstr "&שם:"
 
-#: filewidgets/kfilewidget.cpp:1334
+#: filewidgets/kfilewidget.cpp:1335
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo filename change"
 msgstr "הסגת שינוי שם קובץ"
 
-#: filewidgets/kfilewidget.cpp:1389
+#: filewidgets/kfilewidget.cpp:1390
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Filter When Changing Folders"
 msgstr "השארת המסנן בעת החלפת תיקיות"
 
-#: filewidgets/kfilewidget.cpp:1393
+#: filewidgets/kfilewidget.cpp:1394
 #, kde-format
 msgid "Filter by name…"
 msgstr "סינון לפי שם…"
 
-#: filewidgets/kfilewidget.cpp:1401
+#: filewidgets/kfilewidget.cpp:1402
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Filter Bar"
 msgstr "הסתרת סרגל הסינון"
 
-#: filewidgets/kfilewidget.cpp:1450
+#: filewidgets/kfilewidget.cpp:1451
 #, kde-format
 msgid ""
 "<qt>While typing in the text area, you may be presented with possible "
@@ -3391,12 +3391,12 @@ msgstr ""
 "ביכולת הזאת בלחיצה ימנית עם העכבר ובחירה במצב המועדף מהתפריט <b>השלמת טקסט</"
 "b>. </qt>"
 
-#: filewidgets/kfilewidget.cpp:1457
+#: filewidgets/kfilewidget.cpp:1458
 #, kde-format
 msgid "This is the name to save the file as."
 msgstr "זה השם בו יש לשמור את הקובץ."
 
-#: filewidgets/kfilewidget.cpp:1460
+#: filewidgets/kfilewidget.cpp:1461
 #, kde-format
 msgid ""
 "This is the list of files to open. More than one file can be specified by "
@@ -3405,78 +3405,78 @@ msgstr ""
 "זו רשימת הקבצים לפתיחה. ניתן לציין יותר מקובץ אחד על ידי מילוי שמות של מספר "
 "קבצים, מופרדים ברווחים."
 
-#: filewidgets/kfilewidget.cpp:1465
+#: filewidgets/kfilewidget.cpp:1466
 #, kde-format
 msgid "This is the name of the file to open."
 msgstr "זה שם הקובץ לפתיחה."
 
-#: filewidgets/kfilewidget.cpp:1478
+#: filewidgets/kfilewidget.cpp:1479
 #, kde-format
 msgctxt "@title:window"
 msgid "Places"
 msgstr "מקומות"
 
-#: filewidgets/kfilewidget.cpp:1759
+#: filewidgets/kfilewidget.cpp:1760
 #, kde-format
 msgid "The file \"%1\" already exists. Do you wish to overwrite it?"
 msgstr "הקובץ „%1” כבר קיים. למחוק אותו?"
 
-#: filewidgets/kfilewidget.cpp:1760
+#: filewidgets/kfilewidget.cpp:1761
 #, kde-format
 msgid "Overwrite File?"
 msgstr "לשכתב את הקובץ?"
 
-#: filewidgets/kfilewidget.cpp:1957
+#: filewidgets/kfilewidget.cpp:1958
 #, kde-format
 msgid "You can only select local files."
 msgstr "אפשר לבחור רק קבצים מקומיים."
 
-#: filewidgets/kfilewidget.cpp:1957
+#: filewidgets/kfilewidget.cpp:1958
 #, kde-format
 msgid "Remote Files Not Accepted"
 msgstr "אי אפשר לקבל קבצים מרחוק"
 
-#: filewidgets/kfilewidget.cpp:2051
+#: filewidgets/kfilewidget.cpp:2052
 #, kde-format
 msgid "All Folders"
 msgstr "כל התיקיות"
 
-#: filewidgets/kfilewidget.cpp:2075
+#: filewidgets/kfilewidget.cpp:2077
 #, kde-format
 msgid "Current Directory: %1"
 msgstr "תיקייה נוכחית: %1"
 
-#: filewidgets/kfilewidget.cpp:2204 widgets/kfileitemactions.cpp:869
+#: filewidgets/kfilewidget.cpp:2206 widgets/kfileitemactions.cpp:869
 #, kde-format
 msgid "&Open"
 msgstr "&פתיחה"
 
-#: filewidgets/kfilewidget.cpp:2311
+#: filewidgets/kfilewidget.cpp:2320
 #, kde-format
 msgid "Icon size: %1 pixels"
 msgstr "גודל הסמל: %1 פיקסלים"
 
-#: filewidgets/kfilewidget.cpp:2478
+#: filewidgets/kfilewidget.cpp:2487
 #, kde-format
 msgid "Automatically select filename e&xtension (%1)"
 msgstr "לבחור &סיומת קובץ אוטומטית (%1)"
 
-#: filewidgets/kfilewidget.cpp:2479
+#: filewidgets/kfilewidget.cpp:2488
 #, kde-format
 msgid "the extension <b>%1</b>"
 msgstr "הסיומת <b>%1</b>"
 
-#: filewidgets/kfilewidget.cpp:2485
+#: filewidgets/kfilewidget.cpp:2494
 #, kde-format
 msgid "Automatically select filename e&xtension"
 msgstr "בחירת &סיומת קובץ אוטומטית"
 
-#: filewidgets/kfilewidget.cpp:2486
+#: filewidgets/kfilewidget.cpp:2495
 #, kde-format
 msgid "a suitable extension"
 msgstr "סיומת מתאימה"
 
-#: filewidgets/kfilewidget.cpp:2494
+#: filewidgets/kfilewidget.cpp:2503
 #, kde-format
 msgid ""
 "This option enables some convenient features for saving files with "
@@ -3500,19 +3500,19 @@ msgstr ""
 "הקובץ (הנקודה תוסר אוטומטית).</li></ol>במקרה של ספק, עדיף להשאיר את האפשרות "
 "הזאת פעילה מאחר שהיא מקלה על ניהול הקבצים שלך."
 
-#: filewidgets/kfilewidget.cpp:2972
+#: filewidgets/kfilewidget.cpp:2981
 #, kde-format
 msgid "&File type:"
 msgstr "&סוג קובץ:"
 
-#: filewidgets/kfilewidget.cpp:2976
+#: filewidgets/kfilewidget.cpp:2985
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format that the "
 "file will be saved as.</qt>"
 msgstr "<qt>זה בורר סוג הקובץ. הוא משמש לבחירת סוג הקובץ שיישמר.</qt>"
 
-#: filewidgets/kfilewidget.cpp:2978
+#: filewidgets/kfilewidget.cpp:2987
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format of the "
@@ -3720,45 +3720,45 @@ msgstr "בחירת סמל אחר…"
 msgid "You can change the icon later in folder properties."
 msgstr "אפשר לשנות את הסמל לאחר מכן במאפייני התיקייה."
 
-#: filewidgets/kurlnavigator.cpp:635
+#: filewidgets/kurlnavigator.cpp:637
 #, kde-format
 msgid "Copy Location"
 msgstr "העתקת המקום"
 
 #. i18n: ectx: property (text), widget (QPushButton, pasteButton)
-#: filewidgets/kurlnavigator.cpp:639 widgets/checksumswidget.ui:42
+#: filewidgets/kurlnavigator.cpp:641 widgets/checksumswidget.ui:42
 #, kde-format
 msgid "Paste"
 msgstr "הדבקה"
 
-#: filewidgets/kurlnavigator.cpp:659
+#: filewidgets/kurlnavigator.cpp:661
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Tab"
 msgstr "פתיחת „%1” בלשונית חדשה"
 
-#: filewidgets/kurlnavigator.cpp:667
+#: filewidgets/kurlnavigator.cpp:669
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Window"
 msgstr "פתיחת „%1” בחלון חדש"
 
-#: filewidgets/kurlnavigator.cpp:676
+#: filewidgets/kurlnavigator.cpp:678
 #, kde-format
 msgid "Edit"
 msgstr "עריכה"
 
-#: filewidgets/kurlnavigator.cpp:679
+#: filewidgets/kurlnavigator.cpp:681
 #, kde-format
 msgid "Navigate"
 msgstr "ניווט"
 
-#: filewidgets/kurlnavigator.cpp:694
+#: filewidgets/kurlnavigator.cpp:696
 #, kde-format
 msgid "Show Full Path"
 msgstr "הצגת נתיב מלא"
 
-#: filewidgets/kurlnavigator.cpp:871
+#: filewidgets/kurlnavigator.cpp:873
 #, kde-kuit-format
 msgctxt "@info:tooltip for button. 1 is path"
 msgid "Go to any location on the path <filename>%1</filename>"
@@ -4130,7 +4130,7 @@ msgstr "פקודה להרצה"
 msgid "URL(s) or local file(s) used for 'command'"
 msgstr "כתובות או קבצים מקומיים שמשמשים לטובת ‚command’ (פקודה)"
 
-#: kioworkers/file/file.cpp:763 kioworkers/file/file.cpp:829
+#: kioworkers/file/file.cpp:761 kioworkers/file/file.cpp:827
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4140,7 +4140,7 @@ msgstr ""
 "לא ניתן לשנות את הבעלים והקבוצה של\n"
 "%1"
 
-#: kioworkers/file/file.cpp:820
+#: kioworkers/file/file.cpp:818
 #, kde-format
 msgid ""
 "Could not change permissions for\n"
@@ -4149,17 +4149,17 @@ msgstr ""
 "אי אפשר לשנות את ההרשאות של\n"
 "%1"
 
-#: kioworkers/file/file.cpp:924 kioworkers/file/file.cpp:1016
+#: kioworkers/file/file.cpp:922 kioworkers/file/file.cpp:1014
 #, kde-format
 msgid "Could not open temporary file"
 msgstr "לא ניתן לפתוח קובץ זמני"
 
-#: kioworkers/file/file.cpp:948
+#: kioworkers/file/file.cpp:946
 #, kde-format
 msgid "Could not find program \"mount\""
 msgstr "אי אפשר למצוא את התוכנית „mount”"
 
-#: kioworkers/file/file.cpp:1025
+#: kioworkers/file/file.cpp:1023
 #, kde-format
 msgid "Could not find program \"umount\""
 msgstr "אי אפשר למצוא את התוכנית „umount”"
@@ -4522,8 +4522,8 @@ msgstr "רשת"
 
 #: kioworkers/trash/kio_trash.cpp:117 kioworkers/trash/kio_trash.cpp:161
 #: kioworkers/trash/kio_trash.cpp:221 kioworkers/trash/kio_trash.cpp:384
-#: kioworkers/trash/kio_trash.cpp:416 kioworkers/trash/kio_trash.cpp:595
-#: kioworkers/trash/kio_trash.cpp:605
+#: kioworkers/trash/kio_trash.cpp:416 kioworkers/trash/kio_trash.cpp:597
+#: kioworkers/trash/kio_trash.cpp:607
 #, kde-format
 msgid "Malformed URL %1"
 msgstr "הכתובת %1 משובשת"
@@ -4597,7 +4597,7 @@ msgstr "לפנות את תוכן האשפה"
 msgid "Restore a trashed file to its original location"
 msgstr "שחזור קובץ מהאשפה למקומו המקורי"
 
-#: kioworkers/trash/trashimpl.cpp:1327
+#: kioworkers/trash/trashimpl.cpp:1341
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr "האשפה מלאה. יש לפנות אותה או להסיר את הפריטים ידנית."

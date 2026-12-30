@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:54+0000\n"
+"POT-Creation-Date: 2026-12-30 01:01+0000\n"
 "PO-Revision-Date: 2026-11-02 15:39+0300\n"
 "Last-Translator: Abenezer Wesenseged <wseged@proton.me>\n"
 "Language-Team: Amharic <kde-l10n-am@kde.org>\n"
@@ -2192,17 +2192,17 @@ msgstr "ትላልቅ ፋይሎችን የሚደግፍ የፋይል ስርዓት �
 msgid "Undocumented Error"
 msgstr "ሰነድ አልባ ስህተት"
 
-#: core/kfileitem.cpp:1576
+#: core/kfileitem.cpp:1570
 #, kde-format
 msgid "(Symbolic Link to %1)"
 msgstr "(ተምሳሌታዊ አገናኝ ወደ %1)"
 
-#: core/kfileitem.cpp:1578
+#: core/kfileitem.cpp:1572
 #, kde-format
 msgid "(%1, Link to %2)"
 msgstr "(%1፣ አገናኝ ወደ %2)"
 
-#: core/kfileitem.cpp:1581
+#: core/kfileitem.cpp:1575
 #, kde-format
 msgid " (Points to %1)"
 msgstr "(ወደ %1 ይጠቁማል)"
@@ -2761,7 +2761,7 @@ msgid "All Supported Files"
 msgstr "ሁሉም የተደገፉ ፋይሎች"
 
 #: filewidgets/kfilefiltercombo.cpp:169 filewidgets/kfilefiltercombo.cpp:171
-#: filewidgets/kfilewidget.cpp:2053
+#: filewidgets/kfilewidget.cpp:2054
 #, kde-format
 msgid "All Files"
 msgstr "ሁሉም ፋይሎች"
@@ -3191,27 +3191,27 @@ msgctxt "Huge icon size"
 msgid "Huge (%1x%1)"
 msgstr "ግዙፍ (%1x%1)"
 
-#: filewidgets/kfilewidget.cpp:637
+#: filewidgets/kfilewidget.cpp:638
 #, kde-format
 msgid "You can only select one file"
 msgstr "አንድ ፋይል ብቻ መምረጥ ይችላሉ"
 
-#: filewidgets/kfilewidget.cpp:637
+#: filewidgets/kfilewidget.cpp:638
 #, kde-format
 msgid "More than one file provided"
 msgstr "ከአንድ በላይ ፋይል ቀርቧል"
 
-#: filewidgets/kfilewidget.cpp:813
+#: filewidgets/kfilewidget.cpp:814
 #, kde-format
 msgid "You can only select local files"
 msgstr "የአካባቢ ፋይሎችን ብቻ መምረጥ ይችላሉ"
 
-#: filewidgets/kfilewidget.cpp:813
+#: filewidgets/kfilewidget.cpp:814
 #, kde-format
 msgid "Remote files not accepted"
 msgstr "የርቀት ፋይሎች ተቀባይነት አያገኙም።"
 
-#: filewidgets/kfilewidget.cpp:820
+#: filewidgets/kfilewidget.cpp:821
 #, kde-format
 msgid ""
 "The selected URL uses an unsupported scheme. Please use the following "
@@ -3222,22 +3222,22 @@ msgid_plural ""
 msgstr[0] "የተመረጠው URL የማይደገፍ እቅድ ይጠቀማል። እባክዎ የሚከተለውን ስኪማ ይጠቀሙ፦ %2"
 msgstr[1] "የተመረጠው URL የማይደገፍ እቅድ ይጠቀማል። እባክዎ ከሚከተሉት ስኪማዎች ውስጥ አንዱን ይጠቀሙ፦ %2"
 
-#: filewidgets/kfilewidget.cpp:826
+#: filewidgets/kfilewidget.cpp:827
 #, kde-format
 msgid "Unsupported URL scheme"
 msgstr "የURL እቅድ አይደገፍም"
 
-#: filewidgets/kfilewidget.cpp:847
+#: filewidgets/kfilewidget.cpp:848
 #, kde-format
 msgid "The file \"%1\" could not be found"
 msgstr "\"%1\" ፋይል ሊገኝ አልቻለም"
 
-#: filewidgets/kfilewidget.cpp:847
+#: filewidgets/kfilewidget.cpp:848
 #, kde-format
 msgid "Cannot open file"
 msgstr "ፋይል መክፈት አልተቻለም"
 
-#: filewidgets/kfilewidget.cpp:1212
+#: filewidgets/kfilewidget.cpp:1213
 #, kde-format
 msgid ""
 "<qt>Click this button to enter the parent folder.<br /><br />For instance, "
@@ -3247,42 +3247,42 @@ msgstr ""
 "<qt>ወደ ወላጅ አቃፊው ለመግባት ይህንን አዝራር ጠቅ ያድርጉ።<br /><br />ለምሳሌ፣ የአሁኑ ቦታ ፋይል፦/home/"
 "konqi ከሆነ ይህንን አዝራር ጠቅ ማድረግ ወደ ፋይል፦/home ይወስድዎታል።</qt>"
 
-#: filewidgets/kfilewidget.cpp:1216
+#: filewidgets/kfilewidget.cpp:1217
 #, kde-format
 msgid "Click this button to move backwards one step in the browsing history."
 msgstr "በአሰሳ ታሪክ ውስጥ አንድ እርምጃ ወደ ኋላ ለመመለስ ይህን ቁልፍ ጠቅ ያድርጉ።"
 
-#: filewidgets/kfilewidget.cpp:1217
+#: filewidgets/kfilewidget.cpp:1218
 #, kde-format
 msgid "Click this button to move forward one step in the browsing history."
 msgstr "በአሰሳ ታሪክ ውስጥ አንድ እርምጃ ወደፊት ለመሄድ ይህን ቁልፍ ጠቅ ያድርጉ።"
 
-#: filewidgets/kfilewidget.cpp:1219
+#: filewidgets/kfilewidget.cpp:1220
 #, kde-format
 msgid "Click this button to reload the contents of the current location."
 msgstr "የአሁኑን አካባቢ ይዘቶች እንደገና ለመጫን ይህን ቁልፍ ጠቅ ያድርጉ።"
 
-#: filewidgets/kfilewidget.cpp:1221
+#: filewidgets/kfilewidget.cpp:1222
 #, kde-format
 msgid "Click this button to create a new folder."
 msgstr "አዲስ አቃፊ ለመፍጠር ይህን ቁልፍ ጠቅ ያድርጉ።"
 
-#: filewidgets/kfilewidget.cpp:1223
+#: filewidgets/kfilewidget.cpp:1224
 #, kde-format
 msgid "Show Places Panel"
 msgstr "የቦታዎች ፓነልን አሳይ"
 
-#: filewidgets/kfilewidget.cpp:1230
+#: filewidgets/kfilewidget.cpp:1231
 #, kde-format
 msgid "Show Quick Filter"
 msgstr "ፈጣን ማጣሪያ አሳይ"
 
-#: filewidgets/kfilewidget.cpp:1238
+#: filewidgets/kfilewidget.cpp:1239
 #, kde-format
 msgid "Options"
 msgstr "አማራጮች"
 
-#: filewidgets/kfilewidget.cpp:1241
+#: filewidgets/kfilewidget.cpp:1242
 #, kde-format
 msgid ""
 "<qt>This is the preferences menu for the file dialog. Various options can be "
@@ -3296,12 +3296,12 @@ msgstr ""
 "እና ዝርዝርን ጨምሮ</li><li>የተደበቁ ፋይሎችን ማሳየት</li><li>የቦታዎች ፓነል</li><li>የፋይል ቅድመ "
 "እይታዎች</li><li>አቃፊዎችን ከፋይሎች መለየት</li></ul></qt>"
 
-#: filewidgets/kfilewidget.cpp:1260
+#: filewidgets/kfilewidget.cpp:1261
 #, kde-format
 msgid "Bookmarks"
 msgstr "ዕልባት ያድርጉ"
 
-#: filewidgets/kfilewidget.cpp:1264
+#: filewidgets/kfilewidget.cpp:1265
 #, kde-format
 msgid ""
 "<qt>This button allows you to bookmark specific locations. Click on this "
@@ -3314,35 +3314,35 @@ msgstr ""
 "መገናኛው የተወሰኑ ናቸው፣ ነገር ግን በKDE ውስጥ በሌላ ቦታ እንደ ዕልባት ይሰራሉ።</qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
-#: filewidgets/kfilewidget.cpp:1309 widgets/kpropertiesdesktopbase.ui:22
+#: filewidgets/kfilewidget.cpp:1310 widgets/kpropertiesdesktopbase.ui:22
 #, kde-format
 msgid "&Name:"
 msgstr "ስም(&N)፦"
 
-#: filewidgets/kfilewidget.cpp:1334
+#: filewidgets/kfilewidget.cpp:1335
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo filename change"
 msgstr "የፋይል ስም ለውጥ ቀልብስ"
 
-#: filewidgets/kfilewidget.cpp:1389
+#: filewidgets/kfilewidget.cpp:1390
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Filter When Changing Folders"
 msgstr "አቃፊዎችን በሚቀይሩበት ጊዜ ማጣሪያን ያስቀምጡ"
 
-#: filewidgets/kfilewidget.cpp:1393
+#: filewidgets/kfilewidget.cpp:1394
 #, kde-format
 msgid "Filter by name…"
 msgstr "በስም አጣራ…"
 
-#: filewidgets/kfilewidget.cpp:1401
+#: filewidgets/kfilewidget.cpp:1402
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Filter Bar"
 msgstr "የማጣሪያ አሞሌን ደብቅ"
 
-#: filewidgets/kfilewidget.cpp:1450
+#: filewidgets/kfilewidget.cpp:1451
 #, kde-format
 msgid ""
 "<qt>While typing in the text area, you may be presented with possible "
@@ -3353,12 +3353,12 @@ msgstr ""
 "<qt>በጽሑፍ ቦታው ላይ ሲተይቡ፣ ሊሆኑ የሚችሉ ተዛማጆች ሊቀርቡልዎ ይችላሉ። ይህ ባህሪ በቀኝ መዳፊት ቁልፍ ጠቅ "
 "በማድረግ እና ከ<b>ጽሑፍ ማጠናቀቂያ</b> ምናሌ ውስጥ የሚመረጥ ሁነታን በመምረጥ ሊቆጣጠር ይችላል።</qt>"
 
-#: filewidgets/kfilewidget.cpp:1457
+#: filewidgets/kfilewidget.cpp:1458
 #, kde-format
 msgid "This is the name to save the file as."
 msgstr "ፋይሉን ለማስቀመጥ የሚጠቀመው ስም ይህ ነው።"
 
-#: filewidgets/kfilewidget.cpp:1460
+#: filewidgets/kfilewidget.cpp:1461
 #, kde-format
 msgid ""
 "This is the list of files to open. More than one file can be specified by "
@@ -3366,78 +3366,78 @@ msgid ""
 msgstr ""
 "ይህ ሊከፈቱ የሚገቡ ፋይሎች ዝርዝር ነው። ከአንድ በላይ ፋይል ለመግለጽ ፋይሎችን በቦታ በመለየት መዝረዝ ይቻላል።"
 
-#: filewidgets/kfilewidget.cpp:1465
+#: filewidgets/kfilewidget.cpp:1466
 #, kde-format
 msgid "This is the name of the file to open."
 msgstr "ይህ የሚከፈተው የፋይሉ ስም ነው።"
 
-#: filewidgets/kfilewidget.cpp:1478
+#: filewidgets/kfilewidget.cpp:1479
 #, kde-format
 msgctxt "@title:window"
 msgid "Places"
 msgstr "ቦታዎች"
 
-#: filewidgets/kfilewidget.cpp:1759
+#: filewidgets/kfilewidget.cpp:1760
 #, kde-format
 msgid "The file \"%1\" already exists. Do you wish to overwrite it?"
 msgstr "\"%1\" ፋይል አስቀድሞ አለ። በላዩ ላይ መፃፍ ይፈልጋሉ?"
 
-#: filewidgets/kfilewidget.cpp:1760
+#: filewidgets/kfilewidget.cpp:1761
 #, kde-format
 msgid "Overwrite File?"
 msgstr "ፋይል ይተካ?"
 
-#: filewidgets/kfilewidget.cpp:1957
+#: filewidgets/kfilewidget.cpp:1958
 #, kde-format
 msgid "You can only select local files."
 msgstr "የአካባቢ ፋይሎችን ብቻ መምረጥ ይችላሉ።"
 
-#: filewidgets/kfilewidget.cpp:1957
+#: filewidgets/kfilewidget.cpp:1958
 #, kde-format
 msgid "Remote Files Not Accepted"
 msgstr "የርቀት ፋይሎች ተቀባይነት የላቸውም"
 
-#: filewidgets/kfilewidget.cpp:2051
+#: filewidgets/kfilewidget.cpp:2052
 #, kde-format
 msgid "All Folders"
 msgstr "ሁሉም አቃፊዎች"
 
-#: filewidgets/kfilewidget.cpp:2075
+#: filewidgets/kfilewidget.cpp:2077
 #, kde-format
 msgid "Current Directory: %1"
 msgstr "አሁኑ ያላህበት ማውጫ፦ %1"
 
-#: filewidgets/kfilewidget.cpp:2204 widgets/kfileitemactions.cpp:869
+#: filewidgets/kfilewidget.cpp:2206 widgets/kfileitemactions.cpp:869
 #, kde-format
 msgid "&Open"
 msgstr "ክፈት(&O)"
 
-#: filewidgets/kfilewidget.cpp:2311
+#: filewidgets/kfilewidget.cpp:2320
 #, kde-format
 msgid "Icon size: %1 pixels"
 msgstr "የአዶ መጠን፦ %1 ፒክስሎች"
 
-#: filewidgets/kfilewidget.cpp:2478
+#: filewidgets/kfilewidget.cpp:2487
 #, kde-format
 msgid "Automatically select filename e&xtension (%1)"
 msgstr "የፋይል ስም ቅጥያ (%1) በራስ-ሰር ምረጥ(%X)"
 
-#: filewidgets/kfilewidget.cpp:2479
+#: filewidgets/kfilewidget.cpp:2488
 #, kde-format
 msgid "the extension <b>%1</b>"
 msgstr "ቅጥያው <b>%1</b>"
 
-#: filewidgets/kfilewidget.cpp:2485
+#: filewidgets/kfilewidget.cpp:2494
 #, kde-format
 msgid "Automatically select filename e&xtension"
 msgstr "የፋይል ስም ቅጥያውን በራስ-ሰር ይምረጡ"
 
-#: filewidgets/kfilewidget.cpp:2486
+#: filewidgets/kfilewidget.cpp:2495
 #, kde-format
 msgid "a suitable extension"
 msgstr "ተስማሚ ቅጥያ"
 
-#: filewidgets/kfilewidget.cpp:2494
+#: filewidgets/kfilewidget.cpp:2503
 #, kde-format
 msgid ""
 "This option enables some convenient features for saving files with "
@@ -3460,19 +3460,19 @@ msgstr ""
 "በፋይል ስሙ መጨረሻ ላይ ነጥብ (.) በመጨመር ማፈን ይችላሉ (ወቅቱ በራስ-ሰር ይወገዳል)።</li></ol>እርግጠኛ "
 "ካልሆኑ፣ ይህ አማራጭ ፋይሎችዎን የበለጠ ማስተዳደር ስለሚያስችል እንዲነቃ ያድርጉት።"
 
-#: filewidgets/kfilewidget.cpp:2972
+#: filewidgets/kfilewidget.cpp:2981
 #, kde-format
 msgid "&File type:"
 msgstr "የፋይል አይነት(&F)፦"
 
-#: filewidgets/kfilewidget.cpp:2976
+#: filewidgets/kfilewidget.cpp:2985
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format that the "
 "file will be saved as.</qt>"
 msgstr "<qt>ይህ የፋይል አይነት መምረጫ ነው። ፋይሉ የሚቀመጥበትን ቅርጸት ለመምረጥ ይጠቀማል።</qt>"
 
-#: filewidgets/kfilewidget.cpp:2978
+#: filewidgets/kfilewidget.cpp:2987
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format of the "
@@ -3684,45 +3684,45 @@ msgstr "ሌላ አዶ ይምረጡ…"
 msgid "You can change the icon later in folder properties."
 msgstr "አዶውን በኋላ በአቃፊ ባህሪያት ውስጥ መቀየር ይችላሉ።"
 
-#: filewidgets/kurlnavigator.cpp:635
+#: filewidgets/kurlnavigator.cpp:637
 #, kde-format
 msgid "Copy Location"
 msgstr "መገኛ ቅዳ"
 
 #. i18n: ectx: property (text), widget (QPushButton, pasteButton)
-#: filewidgets/kurlnavigator.cpp:639 widgets/checksumswidget.ui:42
+#: filewidgets/kurlnavigator.cpp:641 widgets/checksumswidget.ui:42
 #, kde-format
 msgid "Paste"
 msgstr "ገልብጥ"
 
-#: filewidgets/kurlnavigator.cpp:659
+#: filewidgets/kurlnavigator.cpp:661
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Tab"
 msgstr "\"%1\"ን በአዲስ ታብ ክፈት"
 
-#: filewidgets/kurlnavigator.cpp:667
+#: filewidgets/kurlnavigator.cpp:669
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Window"
 msgstr "በአዲስ መስኮት ውስጥ \"%1\" ክፈት"
 
-#: filewidgets/kurlnavigator.cpp:676
+#: filewidgets/kurlnavigator.cpp:678
 #, kde-format
 msgid "Edit"
 msgstr "አርትዕ"
 
-#: filewidgets/kurlnavigator.cpp:679
+#: filewidgets/kurlnavigator.cpp:681
 #, kde-format
 msgid "Navigate"
 msgstr "ማሰስ"
 
-#: filewidgets/kurlnavigator.cpp:694
+#: filewidgets/kurlnavigator.cpp:696
 #, kde-format
 msgid "Show Full Path"
 msgstr "ሙሉ ዱካን አሳይ"
 
-#: filewidgets/kurlnavigator.cpp:871
+#: filewidgets/kurlnavigator.cpp:873
 #, kde-kuit-format
 msgctxt "@info:tooltip for button. 1 is path"
 msgid "Go to any location on the path <filename>%1</filename>"
@@ -4093,7 +4093,7 @@ msgstr "ለማስፈጸም ትእዛዝ"
 msgid "URL(s) or local file(s) used for 'command'"
 msgstr "ለ'ትዕዛዝ' ጥቅም ላይ የዋሉ URL(ዎች) ወይም አካባቢያዊ ፋይሎች"
 
-#: kioworkers/file/file.cpp:763 kioworkers/file/file.cpp:829
+#: kioworkers/file/file.cpp:761 kioworkers/file/file.cpp:827
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4103,7 +4103,7 @@ msgstr ""
 "ባለቤት እና ቡድን መቀየር አልተቻለም ለ\n"
 "%1"
 
-#: kioworkers/file/file.cpp:820
+#: kioworkers/file/file.cpp:818
 #, kde-format
 msgid ""
 "Could not change permissions for\n"
@@ -4112,17 +4112,17 @@ msgstr ""
 "ፈቃዶችን መቀየር አልተቻለም ለ\n"
 "%1"
 
-#: kioworkers/file/file.cpp:924 kioworkers/file/file.cpp:1016
+#: kioworkers/file/file.cpp:922 kioworkers/file/file.cpp:1014
 #, kde-format
 msgid "Could not open temporary file"
 msgstr "ጊዜያዊ ፋይል መክፈት አልተቻለም"
 
-#: kioworkers/file/file.cpp:948
+#: kioworkers/file/file.cpp:946
 #, kde-format
 msgid "Could not find program \"mount\""
 msgstr "\"mount\" የተባለውን ፕሮግራም ማግኘት አልተቻለም"
 
-#: kioworkers/file/file.cpp:1025
+#: kioworkers/file/file.cpp:1023
 #, kde-format
 msgid "Could not find program \"umount\""
 msgstr "\"umount\" የተባለውን ፕሮግራም ማግኘት አልተቻለም"
@@ -4485,8 +4485,8 @@ msgstr "አውታረ መረብ"
 
 #: kioworkers/trash/kio_trash.cpp:117 kioworkers/trash/kio_trash.cpp:161
 #: kioworkers/trash/kio_trash.cpp:221 kioworkers/trash/kio_trash.cpp:384
-#: kioworkers/trash/kio_trash.cpp:416 kioworkers/trash/kio_trash.cpp:595
-#: kioworkers/trash/kio_trash.cpp:605
+#: kioworkers/trash/kio_trash.cpp:416 kioworkers/trash/kio_trash.cpp:597
+#: kioworkers/trash/kio_trash.cpp:607
 #, kde-format
 msgid "Malformed URL %1"
 msgstr "የተበላሸ URL %1"
@@ -4559,7 +4559,7 @@ msgstr "የቆሻሻ መጣያውን ይዘቶች ባዶ ያድርጉ"
 msgid "Restore a trashed file to its original location"
 msgstr "የተጣለ ፋይልን ወደ መጀመሪያው ቦታው ይመልሱ"
 
-#: kioworkers/trash/trashimpl.cpp:1327
+#: kioworkers/trash/trashimpl.cpp:1341
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr "መጣያው ሞልቷል። ባዶ ያድርጉት ወይም ንጥሎችን ያስወግዱ።"
