@@ -8,7 +8,6 @@
 #include "applicationlauncherjob.h"
 #include "../core/global.h"
 #include "jobuidelegatefactory.h"
-#include "kiogui_debug.h"
 #include "kprocessrunner_p.h"
 #include "mimetypefinderjob.h"
 #include "openwithhandlerinterface.h"

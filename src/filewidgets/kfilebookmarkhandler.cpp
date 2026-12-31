@@ -7,8 +7,6 @@
 
 #include "kfilebookmarkhandler_p.h"
 
-#include <stdlib.h>
-
 #include <QMenu>
 
 #include <QStandardPaths>

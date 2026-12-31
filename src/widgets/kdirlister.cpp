@@ -9,7 +9,6 @@
 */
 
 #include "kdirlister.h"
-#include <KJobUiDelegate>
 #include <KJobWidgets>
 #include <kio/listjob.h>
 

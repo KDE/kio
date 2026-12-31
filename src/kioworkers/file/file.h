@@ -12,9 +12,7 @@
 #include <kio/global.h>
 #include <kio/workerbase.h>
 
-#include <KUser>
 #include <QFile>
-#include <QHash>
 #include <QObject>
 
 #include <config-kioworker-file.h>
@@ -22,9 +20,6 @@
 
 #if HAVE_SYS_ACL_H
 #include <sys/acl.h>
-#endif
-#if HAVE_ACL_LIBACL_H
-#include <acl/libacl.h>
 #endif
 
 #include <QLoggingCategory>

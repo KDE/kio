@@ -8,13 +8,13 @@
 #include "thumbnailcache_p.h"
 
 #include <QCryptographicHash>
-#include <QDateTime>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
 #include <QStandardPaths>
 
 #include <algorithm>
+#include <kio/udsentry.h>
 
 namespace KIO
 {

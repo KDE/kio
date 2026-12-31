@@ -16,13 +16,11 @@ QTEST_GUILESS_MAIN(DesktopExecParserTest)
 
 #include <desktopexecparser.h>
 
-#include <KApplicationTrader>
 #include <KConfigGroup>
 #include <KProcess>
 #include <KService>
 #include <KSharedConfig>
 #include <KShell>
-#include <KSycoca>
 
 void DesktopExecParserTest::initTestCase()
 {

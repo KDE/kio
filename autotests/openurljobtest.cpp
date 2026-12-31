@@ -11,7 +11,6 @@
 #include <KApplicationTrader>
 #include <kprocessrunner_p.h>
 
-#include "kiotesthelper.h" // createTestFile etc.
 #include "mockcoredelegateextensions.h"
 #include "mockguidelegateextensions.h"
 
@@ -19,11 +18,6 @@
 #include <KDesktopFile>
 #include <KJobUiDelegate>
 #include <KService>
-#include <KSycoca>
-
-#ifdef Q_OS_UNIX
-#include <signal.h> // kill
-#endif
 
 #include <KSharedConfig>
 #include <QStandardPaths>

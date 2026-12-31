@@ -12,9 +12,7 @@
 #include "connectionbackend_p.h"
 #include "kiocoredebug.h"
 #include "socketconnectionbackend_p.h"
-#include <QDataStream>
 #include <QDebug>
-#include <QIODevice>
 
 using namespace KIO;
 

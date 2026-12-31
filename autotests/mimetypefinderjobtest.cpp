@@ -10,8 +10,6 @@
 
 #include <kio/global.h>
 
-#include <KConfigGroup>
-#include <KSharedConfig>
 #include <QMimeDatabase>
 #include <QStandardPaths>
 #include <QTemporaryDir>

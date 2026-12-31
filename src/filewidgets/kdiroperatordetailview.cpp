@@ -7,7 +7,6 @@
 #include "kdiroperatordetailview_p.h"
 #include "kfileitemselectionemblem.h"
 
-#include <kdirlister.h>
 #include <kdirmodel.h>
 
 #include <QApplication>

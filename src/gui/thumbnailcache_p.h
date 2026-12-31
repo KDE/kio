@@ -8,7 +8,6 @@
 #ifndef THUMBNAILCACHE_P_H
 #define THUMBNAILCACHE_P_H
 
-#include <kfileitem.h>
 #include <kio/global.h>
 
 #include <QByteArray>

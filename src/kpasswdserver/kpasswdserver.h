@@ -15,7 +15,7 @@
 #include <QDBusMessage>
 #include <QHash>
 #include <QList>
-#include <QWidget>
+#include <qwindowdefs.h> // WId
 
 #include <functional>
 

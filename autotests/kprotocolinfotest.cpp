@@ -4,8 +4,6 @@
     SPDX-License-Identifier: LGPL-2.0-only
 */
 
-#include <KConfig>
-#include <KConfigGroup>
 #include <KPluginMetaData>
 #include <QDebug>
 #include <QFile>

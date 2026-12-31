@@ -7,9 +7,8 @@
 
 #include "dropjob.h"
 
+#include "askuseractioninterface.h"
 #include "job_p.h"
-#include "jobuidelegate.h"
-#include "jobuidelegateextension.h"
 #include "kio_widgets_debug.h"
 #include "pastejob.h"
 #include "pastejob_p.h"

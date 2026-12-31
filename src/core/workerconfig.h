@@ -9,13 +9,13 @@
 #ifndef KIO_WORKER_CONFIG_H
 #define KIO_WORKER_CONFIG_H
 
-#include "metadata.h"
 #include <QObject>
 
 #include <memory>
 
 namespace KIO
 {
+class MetaData;
 class WorkerConfigPrivate;
 /*!
  * \class KIO::WorkerConfig

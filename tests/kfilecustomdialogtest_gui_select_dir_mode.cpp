@@ -10,8 +10,6 @@
 
 #include <QApplication>
 #include <QDebug>
-#include <QDialog>
-#include <QLabel>
 #include <QObject>
 #include <QUrl>
 

@@ -6,6 +6,7 @@
 */
 
 #include "emptytrashjob.h"
+#include "commands_p.h"
 #include "job_p.h"
 // #include <KNotification>
 

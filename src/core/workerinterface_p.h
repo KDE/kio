@@ -10,19 +10,19 @@
 
 #include <qplatformdefs.h>
 
-#include <QHostInfo>
 #include <QObject>
 #include <QTimer>
 
-#include "connection_p.h"
+#include "connectionbackend_p.h"
 #include "global.h"
-#include "metadata.h"
 #include "udsentry.h"
 
 class QUrl;
 
 namespace KIO
 {
+class MetaData;
+class Connection;
 
 // Definition of enum Command has been moved to global.h
 

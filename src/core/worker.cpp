@@ -15,13 +15,11 @@
 #include <QDataStream>
 #include <QDir>
 #include <QFile>
-#include <QLibraryInfo>
 #include <QMutex>
 #include <QPluginLoader>
 #include <QProcess>
 #include <QSet>
 #include <QStandardPaths>
-#include <QTimer>
 
 #include <KLibexec>
 #include <KLocalizedString>

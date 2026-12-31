@@ -22,9 +22,6 @@
 #include <KProtocolInfo>
 #include <QStandardPaths>
 #include <kfileplacesmodel.h>
-#include <solid/device.h>
-
-#include <stdlib.h>
 
 Q_DECLARE_METATYPE(KFilePlacesModel::GroupType)
 

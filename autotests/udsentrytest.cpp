@@ -11,10 +11,10 @@
 #include <QList>
 #include <QTemporaryFile>
 #include <QTest>
+#include <qplatformdefs.h>
 
+#include "kioglobal_p.h" // QT_LSTAT on Windows
 #include <udsentry.h>
-
-#include "kiotesthelper.h"
 
 struct UDSTestField {
     UDSTestField()

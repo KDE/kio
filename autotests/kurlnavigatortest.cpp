@@ -11,7 +11,6 @@
 #include <QPushButton>
 #include <QRegularExpression>
 #include <QStandardPaths>
-#include <QtTestWidgets>
 
 #include "kiotesthelper.h" // createTestDirectory(), createTestSymlink()
 #include "kurlcombobox.h"

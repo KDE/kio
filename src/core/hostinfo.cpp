@@ -14,10 +14,8 @@
 #include <QSemaphore>
 #include <QThread>
 #include <QTime>
-#include <QTimer>
 
 #ifdef Q_OS_UNIX
-#include <QFileInfo>
 #include <arpa/nameser.h>
 #include <netinet/in.h>
 #include <resolv.h> // for _PATH_RESCONF

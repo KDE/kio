@@ -7,8 +7,6 @@
 
 #include "clipboardupdatertest.h"
 
-#include <QtTestWidgets>
-
 #include "kiotesthelper.h"
 #include <kio/copyjob.h>
 #include <kio/deletejob.h>

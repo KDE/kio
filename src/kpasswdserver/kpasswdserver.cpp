@@ -23,7 +23,6 @@
 #include <KWallet>
 #endif
 
-#include <QPushButton>
 #include <QTimer>
 #include <ctime>
 

@@ -7,11 +7,9 @@
     SPDX-License-Identifier: LGPL-2.0-only
 */
 
-#include <cerrno>
 #include <locale.h>
 #include <signal.h>
 #include <stdio.h>
-#include <stdlib.h>
 
 #include <QFile>
 #include <QLibrary>

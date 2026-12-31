@@ -6,6 +6,7 @@
 */
 
 #include "kruntest.h"
+#include <QVBoxLayout>
 
 #include <KIO/ApplicationLauncherJob>
 #include <KIO/JobUiDelegate>
@@ -17,7 +18,6 @@
 #include <QApplication>
 #include <QDebug>
 #include <QLabel>
-#include <QLayout>
 #include <QPushButton>
 #include <QTest> // QFINDTESTDATA
 

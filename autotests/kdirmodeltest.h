@@ -7,15 +7,15 @@
 #ifndef KDIRMODELTEST_H
 #define KDIRMODELTEST_H
 
-#include <kdirmodel.h>
+#include <QAbstractItemModel>
+#include <QUrl>
 
-#include <QEventLoop>
 #include <QObject>
 #include <QTemporaryDir>
-#include <QTest>
-#include <QTestEventLoop>
 
 #include <memory>
+
+class KDirModel;
 
 class KDirModelTest : public QObject
 {

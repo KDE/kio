@@ -10,7 +10,6 @@
 #include "imagefilter_p.h"
 
 #include <QApplication>
-#include <QCache>
 #include <QImage>
 #include <QListView>
 #include <QLocale>

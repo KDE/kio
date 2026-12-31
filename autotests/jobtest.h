@@ -9,7 +9,6 @@
 #define JOBTEST_H
 
 #include <kio/udsentry.h>
-#include <kiocore_export.h>
 
 #include <QObject>
 #include <QString>

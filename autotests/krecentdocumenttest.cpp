@@ -11,7 +11,6 @@
 
 #include <QDomDocument>
 #include <QStandardPaths>
-#include <QTemporaryFile>
 #include <QTest>
 
 void KRecentDocumentTest::initTestCase()

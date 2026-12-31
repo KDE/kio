@@ -8,13 +8,13 @@
 
 #include "fileundomanager.h"
 #include "askuseractioninterface.h"
-#include "clipboardupdater_p.h"
+#include "jobtracker.h"
+#include "jobuidelegatefactory.h"
 #ifdef WITH_QTDBUS
 #include "fileundomanager_adaptor.h"
 #endif
 #include "fileundomanager_p.h"
 #include "kio_widgets_debug.h"
-#include <job_p.h>
 #include <kdirnotify.h>
 #include <kio/batchrenamejob.h>
 #include <kio/copyjob.h>

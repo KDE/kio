@@ -16,9 +16,7 @@
 #include "../../utils_p.h"
 #include "batchcopypackets_p.h"
 #include "kioglobal_p.h"
-#include "statjob.h"
 
-#include <assert.h>
 #include <cerrno>
 #ifndef Q_OS_WIN
 #include <fcntl.h>
@@ -32,13 +30,11 @@
 #include <QCoreApplication>
 #include <QDate>
 #include <QTemporaryFile>
-#include <QVarLengthArray>
 #ifdef Q_OS_WIN
 #include <QDir>
 #include <QFileInfo>
 #endif
 
-#include <KConfigGroup>
 #include <KLocalizedString>
 #include <KShell>
 #include <QDataStream>

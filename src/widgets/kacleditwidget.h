@@ -14,9 +14,9 @@
 
 #include <QWidget>
 
-#include <kacl.h>
-
 #include <memory>
+
+class KACL;
 
 class KACLEditWidget : public QWidget
 {

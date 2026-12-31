@@ -14,7 +14,6 @@
 #include <QTest>
 
 #include "jobuidelegatefactory.h"
-#include "kiotesthelper.h"
 #include "mockcoredelegateextensions.h"
 #include <KConfigGroup>
 #include <KDesktopFile>

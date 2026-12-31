@@ -11,8 +11,6 @@
 
 #include <QString>
 
-#include <KConfig>
-
 class QFileInfo;
 
 /*!

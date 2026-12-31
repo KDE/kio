@@ -12,9 +12,6 @@
 
 #include <KPluginMetaData>
 
-#include <QCoreApplication>
-#include <QStandardPaths>
-
 #include "kiocoredebug.h"
 
 Q_GLOBAL_STATIC(KProtocolInfoFactory, kProtocolInfoFactoryInstance)

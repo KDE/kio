@@ -10,12 +10,14 @@
 #ifndef _kio_scheduler_h
 #define _kio_scheduler_h
 
-#include "simplejob.h"
-#include <QMap>
+#include "kiocore_export.h"
 #include <QTimer>
+
+class QUrl;
 
 namespace KIO
 {
+class SimpleJob;
 class Worker;
 
 class SchedulerPrivate;

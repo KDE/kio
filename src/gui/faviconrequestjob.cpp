@@ -11,18 +11,15 @@
 
 #include "favicons_debug.h"
 
-#include <KConfig>
 #include <KIO/TransferJob>
 #include <KLocalizedString>
 
 #include <QBuffer>
-#include <QCache>
 #include <QDate>
 #include <QFileInfo>
 #include <QImage>
 #include <QImageReader>
 #include <QSaveFile>
-#include <QStandardPaths>
 #include <QUrl>
 
 using namespace KIO;

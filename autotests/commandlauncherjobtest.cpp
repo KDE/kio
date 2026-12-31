@@ -9,8 +9,6 @@
 #include "../core/global.h"
 #include "commandlauncherjob.h"
 
-#include "kiotesthelper.h" // createTestFile etc.
-
 #include <QStandardPaths>
 #include <QTemporaryDir>
 #include <QTest>

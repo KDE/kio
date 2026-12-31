@@ -7,12 +7,13 @@
 
 #include "testtrash.h"
 
+#include <KConfig>
 #include <QTest>
 
 #include "../../../utils_p.h"
 #include "discspaceutil.h"
 #include "filecopyjob.h"
-#include "kio_trash.h"
+#include "trashimpl.h"
 
 #include <kprotocolinfo.h>
 
@@ -26,8 +27,6 @@
 #include <kio/listjob.h>
 #include <kio/restorejob.h>
 #include <kio/statjob.h>
-
-#include <KJobUiDelegate>
 
 #include <QDataStream>
 #include <QDebug>

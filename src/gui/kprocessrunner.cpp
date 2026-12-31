@@ -31,9 +31,6 @@
 #endif
 
 #ifdef WITH_QTDBUS
-#include <QDBusConnection>
-#include <QDBusInterface>
-#include <QDBusReply>
 
 #include "dbusactivationrunner_p.h"
 #endif

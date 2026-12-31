@@ -15,7 +15,6 @@
 #include <QAbstractItemDelegate>
 #include <QActionGroup>
 #include <QApplication>
-#include <QDir>
 #include <QKeyEvent>
 #include <QLibraryInfo>
 #include <QMenu>
@@ -34,7 +33,6 @@
 
 #include "defaults-kfile.h" // ConfigGroup, PlacesIconsAutoresize, PlacesIconsStaticSize
 #include <KColorScheme>
-#include <KColorUtils>
 #include <KConfig>
 #include <KConfigGroup>
 #include <KIconLoader>
@@ -45,12 +43,8 @@
 #include <kio/filesystemfreespacejob.h>
 #include <kpropertiesdialog.h>
 #include <solid/opticaldisc.h>
-#include <solid/opticaldrive.h>
 #include <solid/storageaccess.h>
-#include <solid/storagedrive.h>
-#include <solid/storagevolume.h>
 
-#include <chrono>
 #include <cmath>
 #include <set>
 

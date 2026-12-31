@@ -8,6 +8,8 @@
 
 #include <QSocketNotifier>
 #include <cerrno>
+#include <iostream>
+#include <unistd.h>
 
 #include "sharefd_p.h"
 

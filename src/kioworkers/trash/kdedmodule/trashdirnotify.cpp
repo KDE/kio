@@ -7,6 +7,7 @@
 
 #include "trashdirnotify.h"
 #include "debug.h"
+#include <kio/udsentry.h>
 
 #include <KDirNotify>
 #include <KDirWatch>

@@ -8,8 +8,10 @@
 
 #include "listjob.h"
 #include "../utils_p.h"
+#include "commands_p.h"
 #include "global.h"
 #include "job_p.h"
+#include "kiocoredebug.h"
 #include "kurlauthorized.h"
 #include "worker_p.h"
 #include <QTimer>

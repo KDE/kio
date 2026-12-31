@@ -8,7 +8,6 @@
 #define URLNAVIGATORTEST_H
 
 #include <QObject>
-#include <kiofilewidgets_export.h>
 class KUrlNavigator;
 
 class KUrlNavigatorTest : public QObject

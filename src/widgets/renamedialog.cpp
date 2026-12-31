@@ -12,7 +12,6 @@
 #include "kio_widgets_debug.h"
 #include "kshell.h"
 
-#include <QApplication>
 #include <QCheckBox>
 #include <QDate>
 #include <QLabel>
@@ -22,9 +21,6 @@
 #include <QMimeDatabase>
 #include <QPixmap>
 #include <QPushButton>
-#include <QScreen>
-#include <QScrollArea>
-#include <QScrollBar>
 #include <QToolButton>
 
 #include <KContextualHelpButton>
@@ -35,7 +31,6 @@
 #include <KIconLoader>
 #include <KLocalizedString>
 #include <KMessageBox>
-#include <KSeparator>
 #include <KService>
 #include <KSqueezedTextLabel>
 #include <KStandardGuiItem>

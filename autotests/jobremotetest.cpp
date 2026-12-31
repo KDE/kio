@@ -15,8 +15,6 @@
 #include <QTest>
 #include <QUrl>
 
-#include <KLocalizedString>
-
 #include <kio/copyjob.h>
 #include <kio/deletejob.h>
 #include <kio/directorysizejob.h>
@@ -24,7 +22,6 @@
 #include <kio/mkdirjob.h>
 #include <kio/statjob.h>
 #include <kio/storedtransferjob.h>
-#include <kprotocolinfo.h>
 // #include "kiotesthelper.h" // createTestFile etc.
 
 QTEST_MAIN(JobRemoteTest)

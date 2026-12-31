@@ -21,7 +21,6 @@
 #include <kio_widgets_debug.h>
 
 #include <QApplication>
-#include <QDialogButtonBox>
 #include <QPointer>
 #include <QRegularExpression>
 #include <QUrl>

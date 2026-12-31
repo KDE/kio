@@ -14,7 +14,7 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 
-#include <cstdlib>
+#include <kdirlister.h>
 
 KDirListerTest::KDirListerTest(QWidget *parent, const QUrl &initialUrl)
     : QWidget(parent)

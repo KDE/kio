@@ -14,6 +14,7 @@
 #include "worker_p.h"
 #include "workerbase.h"
 #include "workerfactory.h"
+#include <QTemporaryFile>
 #include <kio/copyjob.h>
 #include <kio/deletejob.h>
 #include <kio/jobuidelegateextension.h>

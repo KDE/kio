@@ -18,8 +18,6 @@
 #include <QRegularExpression>
 #include <QTimer>
 
-#include <KLocalizedString>
-
 #include <set>
 
 using namespace KIO;

@@ -11,7 +11,6 @@
 #include <QTest>
 
 #include "jobuidelegatefactory.h"
-#include "kiotesthelper.h"
 #include <KConfigGroup>
 #include <KFileCopyToMenu>
 #include <KSharedConfig>

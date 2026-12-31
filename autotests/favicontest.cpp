@@ -18,7 +18,6 @@
 #include <QTest>
 #include <QThread>
 
-#include <QFutureSynchronizer>
 #include <QThreadPool>
 #include <QtConcurrentRun>
 

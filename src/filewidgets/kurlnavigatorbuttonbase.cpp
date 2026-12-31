@@ -7,7 +7,6 @@ SPDX-License-Identifier: LGPL-2.0-or-later
 
 #include "kurlnavigatorbuttonbase_p.h"
 
-#include <KLocalizedString>
 #include <KUrlNavigator>
 
 #include <QStyle>

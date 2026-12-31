@@ -9,13 +9,18 @@
 #define TRASHIMPL_H
 
 #include "global.h"
-#include "udsentry.h"
+
 #include <kio/job.h>
 
 #include <KConfig>
 
 #include <QDateTime>
 #include <QMap>
+
+namespace KIO
+{
+class UDSEntry;
+}
 
 /*!
  * Implementation of all low-level operations done by kio_trash.

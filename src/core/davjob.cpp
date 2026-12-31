@@ -11,6 +11,7 @@
 #include <QDataStream>
 #include <QDomDocument>
 
+#include "commands_p.h"
 #include "httpmethod_p.h"
 #include "job_p.h"
 

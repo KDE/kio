@@ -7,12 +7,11 @@
 #ifndef SHAREFD_P_H
 #define SHAREFD_P_H
 
-#include <iostream>
 #include <stddef.h>
 #include <string.h>
+#include <string>
 #include <sys/socket.h>
 #include <sys/un.h>
-#include <unistd.h>
 
 // fix SOCK_NONBLOCK for e.g. macOS
 #ifndef SOCK_NONBLOCK

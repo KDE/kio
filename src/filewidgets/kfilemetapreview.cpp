@@ -11,10 +11,7 @@
 #include <QMimeDatabase>
 
 #include "kimagefilepreview.h"
-#include <KConfigGroup>
-#include <KPluginFactory>
 #include <KSharedConfig>
-#include <QDebug>
 #include <kio/previewjob.h>
 
 KFileMetaPreview::KFileMetaPreview(QWidget *parent)

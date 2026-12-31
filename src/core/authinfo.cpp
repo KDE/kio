@@ -12,11 +12,6 @@
 #include <QDBusMetaType>
 #endif
 #include <QDataStream>
-#include <QDir>
-#include <QFile>
-#include <QTextStream>
-
-#include <QStandardPaths>
 
 using namespace KIO;
 

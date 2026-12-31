@@ -10,7 +10,9 @@
 #include "scheduler.h"
 #include "scheduler_p.h"
 
+#include "commands_p.h"
 #include "job_p.h"
+#include "kiocoredebug.h"
 #include "worker_p.h"
 #include "workerconfig.h"
 
@@ -22,7 +24,6 @@
 #include <QDBusMessage>
 #endif
 #include <QHash>
-#include <QThread>
 #include <QThreadStorage>
 
 // Workers may be idle for a certain time (3 minutes) before they are killed.

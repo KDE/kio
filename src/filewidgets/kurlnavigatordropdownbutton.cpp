@@ -4,7 +4,6 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
-#include "kurlnavigator.h"
 #include "kurlnavigatordropdownbutton_p.h"
 
 #include <KLocalizedString>
@@ -12,6 +11,8 @@
 #include <QKeyEvent>
 #include <QPainter>
 #include <QStyleOption>
+
+class KUrlNavigator;
 
 namespace KDEPrivate
 {

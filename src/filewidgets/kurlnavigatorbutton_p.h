@@ -9,7 +9,6 @@
 #define KURLNAVIGATORBUTTON_P_H
 
 #include "kurlnavigatorbuttonbase_p.h"
-#include "kurlnavigatormenu_p.h"
 
 #include <kio/global.h>
 #include <kio/udsentry.h>
@@ -29,6 +28,7 @@ class Job;
 
 namespace KDEPrivate
 {
+class KUrlNavigatorMenu;
 /*!
  * Button of the URL navigator which contains one part of an URL.
  *

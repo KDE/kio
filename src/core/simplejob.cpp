@@ -7,10 +7,11 @@
 */
 
 #include "simplejob.h"
+#include "commands_p.h"
 #include "copyjob.h"
 #include "job_p.h"
 #include "kdirnotify.h"
-#include "kprotocolinfo.h"
+#include "kiocoredebug.h"
 #include "scheduler.h"
 #include "worker_p.h"
 #include <QDebug>

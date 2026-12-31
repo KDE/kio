@@ -8,14 +8,12 @@
 #include "kurlrequesterdialog.h"
 
 #include <QDialogButtonBox>
-#include <QFileDialog>
 #include <QLabel>
 #include <QVBoxLayout>
 
 #include "kurlrequester.h"
 #include <KLineEdit>
 #include <KLocalizedString>
-#include <KStandardGuiItem>
 #include <krecentdocument.h>
 
 class KUrlRequesterDialogPrivate

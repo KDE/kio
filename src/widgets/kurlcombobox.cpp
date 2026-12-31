@@ -10,13 +10,11 @@
 #include "../utils_p.h"
 
 #include <QApplication>
-#include <QDir>
 #include <QDrag>
 #include <QMimeData>
 #include <QMouseEvent>
 
 #include <KIconLoader>
-#include <KLocalizedString>
 #include <QDebug>
 #include <kio/global.h>
 

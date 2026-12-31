@@ -15,9 +15,6 @@
 #include <KPluginFactory>
 #include <KPluginMetaData>
 
-#include <QHashIterator>
-#include <QHostAddress>
-#include <QHostInfo>
 #include <QIcon>
 
 #include "kurifilterplugin_p.h"

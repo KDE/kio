@@ -15,7 +15,6 @@
 #include "kiocoredebug.h"
 
 #include <KApplicationTrader>
-#include <KConfig>
 #include <KConfigGroup>
 #include <KJsonUtils>
 #include <KPluginMetaData>

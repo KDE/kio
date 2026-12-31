@@ -8,21 +8,18 @@
 
 #include "kfileplaceeditdialog.h"
 
-#include <KAboutData>
-#include <KConfig>
 #include <KIconButton>
 #include <KIconLoader>
 #include <KLineEdit> // For KUrlRequester::lineEdit()
 #include <KLocalizedString>
+#include <QCoreApplication>
+#include <QGuiApplication>
 #include <kio/global.h>
 #include <kurlrequester.h>
 
-#include <QApplication>
 #include <QCheckBox>
 #include <QDialogButtonBox>
 #include <QFormLayout>
-
-#include <KConfigGroup>
 
 bool KFilePlaceEditDialog::getInformation(bool allowGlobal,
                                           QUrl &url,

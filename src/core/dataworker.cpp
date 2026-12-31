@@ -7,11 +7,8 @@
 */
 
 #include "commands_p.h"
-#include "dataprotocol_p.h"
 #include "dataworker_p.h"
 #include "workerbase.h"
-
-#include <KLocalizedString>
 
 #include <QDataStream>
 #include <QTimer>

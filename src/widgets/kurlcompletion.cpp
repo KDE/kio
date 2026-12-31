@@ -12,8 +12,6 @@
 #include "kurlcompletion.h"
 #include "../utils_p.h"
 #include <assert.h>
-#include <limits.h>
-#include <stdlib.h>
 
 #include <QCollator>
 #include <QDebug>
@@ -28,7 +26,6 @@
 #include <QUrl>
 #include <qplatformdefs.h> // QT_LSTAT, QT_STAT, QT_STATBUF
 
-#include <KConfig>
 #include <KConfigGroup>
 #include <KSharedConfig>
 #include <KUser>
@@ -39,13 +36,10 @@
 #include <kprotocolmanager.h>
 #include <kurlauthorized.h>
 
-#include <time.h>
-
 #ifdef Q_OS_WIN
 #include <qt_windows.h>
 #else
 #include <pwd.h>
-#include <sys/param.h>
 #endif
 
 static bool expandTilde(QString &);

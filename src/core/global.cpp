@@ -13,7 +13,6 @@
 #include "kprotocolinfo.h"
 #include <KConfig>
 #include <KConfigGroup>
-#include <KFileUtils>
 #include <KFormat>
 #include <KLocalizedString>
 #include <KSharedConfig>

@@ -18,7 +18,6 @@
 #include "statjob.h"
 #include <KDirWatch>
 
-#include <KLocalizedString>
 #include <kio/jobuidelegatefactory.h>
 
 #include <QDir>

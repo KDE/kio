@@ -7,9 +7,7 @@
 
 #include "kshellcompletion.h"
 
-#include <KCompletion>
 #include <KCompletionMatches>
-#include <stdlib.h>
 
 class KShellCompletionPrivate
 {

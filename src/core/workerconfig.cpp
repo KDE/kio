@@ -13,6 +13,7 @@
 
 #include "kprotocolinfo.h"
 #include "kprotocolmanager.h"
+#include "metadata.h"
 #include <KConfig>
 #include <KSharedConfig>
 

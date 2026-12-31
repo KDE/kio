@@ -23,7 +23,6 @@
 #include <KUiServerV2JobTracker>
 
 #include <QDBusConnection>
-#include <QDBusConnectionInterface>
 #include <QDBusServiceWatcher>
 #include <QXmlStreamReader>
 #endif

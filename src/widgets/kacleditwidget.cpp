@@ -21,7 +21,6 @@
 #include <QLabel>
 #include <QLayout>
 #include <QMouseEvent>
-#include <QPainter>
 #include <QPushButton>
 #include <QRadioButton>
 #include <QScrollBar>
@@ -30,14 +29,10 @@
 #include <KLocalizedString>
 #include <kfileitem.h>
 
-#if HAVE_ACL_LIBACL_H
-#include <acl/libacl.h>
-#endif
 extern "C" {
 #include <grp.h>
 #include <pwd.h>
 }
-#include <assert.h>
 
 class KACLEditWidget::KACLEditWidgetPrivate
 {

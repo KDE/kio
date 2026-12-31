@@ -10,7 +10,6 @@
 
 #include "previewjob.h"
 #include <KPluginMetaData>
-#include <QDir>
 #include <QImage>
 #include <QPointer>
 #include <QSize>

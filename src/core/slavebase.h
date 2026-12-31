@@ -14,8 +14,6 @@
 #include <kio/udsentry.h>
 
 #include <QByteArray>
-#include <QHostInfo>
-#include <QSsl>
 
 #include <memory>
 

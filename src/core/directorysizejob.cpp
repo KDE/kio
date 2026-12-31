@@ -8,7 +8,6 @@
 #include "directorysizejob.h"
 #include "global.h"
 #include "listjob.h"
-#include <QDebug>
 #include <QTimer>
 #include <kio/jobuidelegatefactory.h>
 

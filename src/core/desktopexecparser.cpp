@@ -24,7 +24,6 @@
 #include <QDir>
 #include <QEventLoop>
 #include <QFile>
-#include <QProcessEnvironment>
 #include <QStandardPaths>
 #include <QUrl>
 

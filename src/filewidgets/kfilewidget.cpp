@@ -16,18 +16,15 @@
 
 #include "../utils_p.h"
 #include "kfilebookmarkhandler_p.h"
-#include "kfilepreviewgenerator.h"
 #include "kfilewidgetdocktitlebar_p.h"
 #include "kurlcombobox.h"
 #include "kurlnavigator.h"
-#include "kurlnavigatorbuttonbase_p.h"
 
 #include <config-kiofilewidgets.h>
 
 #include "defaults-kfile.h"
 #include "kdiroperator.h"
 #include "kfilefiltercombo.h"
-#include <kfileitemdelegate.h>
 #include <kio/job.h>
 #include <kio/jobuidelegate.h>
 #include <kio/statjob.h>

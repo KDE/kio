@@ -18,7 +18,6 @@
 #include "pastejob_p.h"
 #include <kdirnotify.h>
 #include <kfileitem.h>
-#include <kfileitemlistproperties.h>
 #include <kio/storedtransferjob.h>
 
 #include <KJobWidgets>
@@ -30,10 +29,8 @@
 #include <QClipboard>
 #include <QDebug>
 #include <QFileInfo>
-#include <QInputDialog>
 #include <QMimeData>
 #include <QMimeDatabase>
-#include <QTemporaryFile>
 
 static QUrl getDestinationUrl(const QUrl &srcUrl, const QUrl &destUrl, QWidget *widget)
 {

@@ -8,15 +8,10 @@
 */
 
 #include "kurisearchfilter.h"
-#include "kurifilterdata_p.h"
 #include "kuriikwsfiltereng_p.h"
 #include "searchprovider.h"
 
 #include <KPluginFactory>
-
-#ifdef WITH_QTDBUS
-#include <QDBusConnection>
-#endif
 
 #include <QLoggingCategory>
 

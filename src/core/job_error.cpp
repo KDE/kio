@@ -6,14 +6,17 @@
 */
 
 #include "job.h"
-#include "kprotocolmanager.h"
 #include <KLocalizedString>
 #include <KStringHandler>
 
 #include <QDataStream>
 #include <QDateTime>
+#include <QFile>
+#include <QIODevice>
 #include <QLocale>
 #include <QUrl>
+#include <kio/global.h>
+#include <kprotocolinfo.h>
 
 #ifdef Q_OS_WIN
 #include "kioglobal_p.h"

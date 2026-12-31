@@ -13,7 +13,6 @@
 
 #include "workerinterface_p.h"
 
-#include <QDateTime>
 #include <QElapsedTimer>
 #include <QObject>
 

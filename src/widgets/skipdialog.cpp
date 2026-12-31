@@ -7,8 +7,6 @@
 
 #include "kio/skipdialog.h"
 
-#include <assert.h>
-
 #include <QDialogButtonBox>
 #include <QLabel>
 #include <QPushButton>

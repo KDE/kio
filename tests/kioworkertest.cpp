@@ -9,6 +9,8 @@
 
 #include "../src/utils_p.h"
 
+#include <QGridLayout>
+#include <QVBoxLayout>
 #include <kio/copyjob.h>
 #include <kio/deletejob.h>
 #include <kio/listjob.h>
@@ -26,7 +28,6 @@
 #include <QDebug>
 #include <QDir>
 #include <QGroupBox>
-#include <QLayout>
 #include <QLocale>
 #include <QMessageBox>
 #include <QStatusBar>

@@ -8,14 +8,18 @@
 #ifndef SCHEDULER_P_H
 #define SCHEDULER_P_H
 
-#include "worker_p.h"
+#include "simplejob.h"
 
+#include <QMap>
 #include <QSet>
 #include <QTimer>
+#include <QUrl>
+
 // #define SCHEDULER_DEBUG
 
 namespace KIO
 {
+class Worker;
 // The worker manager manages the list of idle workers that can be reused
 class WorkerManager : public QObject
 {

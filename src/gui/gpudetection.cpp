@@ -6,6 +6,7 @@
 */
 
 #include "gpudetection_p.h"
+#include <QProcess>
 
 #ifdef WITH_QTDBUS
 #include <QDBusArgument>
@@ -16,8 +17,6 @@
 #endif
 #include <QMap>
 #include <QString>
-
-#include <KProcess>
 
 static void checkGpu();
 // Returns true if switcheroo present

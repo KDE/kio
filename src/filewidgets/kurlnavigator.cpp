@@ -37,7 +37,6 @@
 #include <QMenu>
 #include <QMetaMethod>
 #include <QMimeData>
-#include <QMimeDatabase>
 #include <QPainter>
 #include <QStyle>
 #include <QTimer>

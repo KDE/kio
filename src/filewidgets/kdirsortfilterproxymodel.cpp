@@ -13,7 +13,6 @@
 #include "defaults-kfile.h"
 
 #include <KConfigGroup>
-#include <KLocalizedString>
 #include <KSharedConfig>
 #include <kdirmodel.h>
 #include <kfileitem.h>

@@ -9,8 +9,6 @@
 #define KSSLD_H
 
 #include <KDEDModule>
-#include <QList>
-#include <QVariant>
 #include <memory>
 class QString;
 class QSslCertificate;

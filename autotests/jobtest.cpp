@@ -36,7 +36,6 @@
 #include <kio/statjob.h>
 #include <kio/storedtransferjob.h>
 #include <kmountpoint.h>
-#include <kprotocolinfo.h>
 
 #include <KJobUiDelegate>
 #include <KLocalizedString>

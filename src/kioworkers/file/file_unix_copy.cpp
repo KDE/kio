@@ -51,12 +51,10 @@
 #include <memory>
 #include <mutex>
 #include <poll.h>
-#include <stdint.h>
 #include <sys/stat.h>
 #include <sys/time.h>
 #include <thread>
 #include <unistd.h>
-#include <utime.h>
 
 #ifdef Q_OS_LINUX
 

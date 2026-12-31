@@ -8,10 +8,10 @@
 */
 
 #include "job.h"
+#include "commands_p.h"
 #include "job_p.h"
 
 #include <KLocalizedString>
-#include <KStringHandler>
 
 #include "worker_p.h"
 #include <kio/jobuidelegateextension.h>

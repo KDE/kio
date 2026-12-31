@@ -9,9 +9,6 @@
 #define KSSLD_ADAPTOR_H
 
 #include <QDBusAbstractAdaptor>
-#include <QDBusArgument>
-#include <QDBusInterface>
-#include <QDBusMetaType>
 
 #include "kssld_dbusmetatypes.h"
 

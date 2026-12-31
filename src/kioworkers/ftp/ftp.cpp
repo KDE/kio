@@ -32,7 +32,6 @@
 #include <cstring>
 #include <optional>
 
-#include <QAuthenticator>
 #include <QCoreApplication>
 #include <QDir>
 #include <QHostAddress>
@@ -42,7 +41,6 @@
 #include <QTcpServer>
 #include <QTcpSocket>
 
-#include <KConfigGroup>
 #include <KLocalizedString>
 #include <QDebug>
 #include <authinfo.h>

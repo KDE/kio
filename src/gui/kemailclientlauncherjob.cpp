@@ -8,14 +8,9 @@
 #include "kemailclientlauncherjob.h"
 
 #include <KApplicationTrader>
-#include <KConfigGroup>
 #include <KLocalizedString>
-#include <KMacroExpander>
 #include <KService>
-#include <KSharedConfig>
-#include <KShell>
 #include <QDesktopServices>
-#include <QProcessEnvironment>
 #include <QUrlQuery>
 
 #include "desktopexecparser.h"

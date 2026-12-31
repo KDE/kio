@@ -32,12 +32,10 @@
 
 #include "kpropertiesdialog.h"
 #include "../utils_p.h"
-#include "kio_widgets_debug.h"
 #include "kpropertiesdialogbuiltin_p.h"
 
 #include <config-kiowidgets.h>
 
-#include <kacl.h>
 #include <kio/global.h>
 #include <kio/statjob.h>
 #include <kioglobal_p.h>
@@ -51,16 +49,10 @@
 
 #include <QDebug>
 #include <QDir>
-#include <QLayout>
 #include <QList>
-#include <QMimeData>
-#include <QMimeDatabase>
-#include <QRegularExpression>
-#include <QStandardPaths>
 #include <QUrl>
 
 #include <algorithm>
-#include <functional>
 #include <vector>
 
 #ifdef Q_OS_WIN

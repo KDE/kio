@@ -10,8 +10,6 @@
 #include <KIconLoader>
 #include <KLocalizedString>
 
-#include <QApplication>
-#include <QClipboard>
 #include <QComboBox>
 #include <QDialogButtonBox>
 #include <QLabel>

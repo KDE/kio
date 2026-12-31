@@ -9,7 +9,6 @@
 
 #include "kimagefilepreview.h"
 
-#include <QCheckBox>
 #include <QLabel>
 #include <QPainter>
 #include <QResizeEvent>
@@ -17,10 +16,7 @@
 #include <QTimeLine>
 #include <QVBoxLayout>
 
-#include <KConfig>
-#include <KConfigGroup>
 #include <KIconLoader>
-#include <KLocalizedString>
 #include <kfileitem.h>
 #include <kio/previewjob.h>
 

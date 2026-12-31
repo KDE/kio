@@ -8,7 +8,6 @@
 #include "kssld.h"
 
 #include "ksslcertificatemanager.h"
-#include "ksslcertificatemanager_p.h"
 #include "kssld_adaptor.h"
 
 #include <KConfig>

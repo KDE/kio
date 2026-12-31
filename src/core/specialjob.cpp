@@ -7,6 +7,7 @@
 */
 
 #include "specialjob.h"
+#include "commands_p.h"
 #include "job_p.h"
 
 using namespace KIO;

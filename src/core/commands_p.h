@@ -8,8 +8,6 @@
 #ifndef KIO_COMMANDS_P_H
 #define KIO_COMMANDS_P_H
 
-#include "kiocore_export.h"
-
 namespace KIO
 {
 /*!

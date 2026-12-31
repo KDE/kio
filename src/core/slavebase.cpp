@@ -23,7 +23,6 @@
 #include <QDataStream>
 #include <QDateTime>
 #include <QElapsedTimer>
-#include <QFile>
 #include <QList>
 #include <QMap>
 #include <QtGlobal>

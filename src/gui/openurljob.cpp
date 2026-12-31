@@ -12,7 +12,6 @@
 #include "global.h"
 #include "job.h" // for buildErrorString
 #include "jobuidelegatefactory.h"
-#include "kiogui_debug.h"
 #include "openorexecutefileinterface.h"
 #include "openwithhandlerinterface.h"
 #include "untrustedprogramhandlerinterface.h"
@@ -27,7 +26,6 @@
 #include <QFileInfo>
 
 #include <KProtocolManager>
-#include <KSharedConfig>
 #include <QDesktopServices>
 #include <QHostInfo>
 #include <QMimeDatabase>

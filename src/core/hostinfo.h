@@ -8,7 +8,6 @@
 #define HOSTINFO_H_
 
 #include "kiocore_export.h"
-#include <QObject>
 #include <QString>
 
 class QHostInfo;

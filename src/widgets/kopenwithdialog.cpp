@@ -23,7 +23,6 @@
 #include <QList>
 #include <QMimeDatabase>
 #include <QScreen>
-#include <QStandardPaths>
 #include <QStyle>
 #include <QStyleOptionButton>
 #include <QtAlgorithms>
@@ -32,7 +31,6 @@
 #include "kurlrequester.h"
 #include <KAuthorized>
 #include <KCollapsibleGroupBox>
-#include <KDesktopFile>
 #include <KHistoryComboBox>
 #include <KIO/CommandLauncherJob>
 #include <KLineEdit>
@@ -44,16 +42,13 @@
 #include <KStringHandler>
 #include <QDebug>
 #include <kio/desktopexecparser.h>
-#include <kurlauthorized.h>
 #include <openwith.h>
 #include <openwith_p.h>
 
 #include <KConfigGroup>
-#include <assert.h>
 #ifndef Q_OS_ANDROID
 #include "kbuildsycocaprogressdialog.h"
 #endif
-#include <stdlib.h>
 
 inline void
 writeEntry(KConfigGroup &group, const char *key, const KCompletion::CompletionMode &aValue, KConfigBase::WriteConfigFlags flags = KConfigBase::Normal)

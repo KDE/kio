@@ -12,6 +12,7 @@
 #include <KDirWatch>
 #include <KSambaShare>
 #include <kdirlister.h>
+#include <kdirmodel.h>
 #include <kdirnotify.h>
 #include <kio/chmodjob.h>
 #include <kio/copyjob.h>
@@ -30,9 +31,6 @@
 #include <QTemporaryDir>
 #include <QUrl>
 
-#ifdef Q_OS_UNIX
-#include <utime.h>
-#endif
 #include "kiotesthelper.h"
 #include "mockcoredelegateextensions.h"
 

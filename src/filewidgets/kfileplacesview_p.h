@@ -13,15 +13,12 @@
 #include <KIO/Global>
 
 #include <QAbstractItemDelegate>
-#include <QDateTime>
 #include <QDeadlineTimer>
 #include <QGestureEvent>
 #include <QMouseEvent>
 #include <QPointer>
 #include <QScroller>
 #include <QTimer>
-
-#include <set>
 
 class KFilePlacesView;
 class QTimeLine;

@@ -3,7 +3,6 @@
 
 #include <QApplication>
 #include <QLabel>
-#include <QLayout>
 #include <QLineEdit>
 #include <QPushButton>
 
@@ -11,6 +10,7 @@
 #include <KIconLoader>
 #include <KSharedConfig>
 #include <QDebug>
+#include <QGridLayout>
 #include <kio/previewjob.h>
 #include <kurlrequester.h>
 

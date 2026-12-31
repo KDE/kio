@@ -17,7 +17,6 @@
 #include <kio/listjob.h>
 
 #include <KJobUiDelegate>
-#include <KLocalizedString>
 
 #include <QDir>
 #include <QFile>

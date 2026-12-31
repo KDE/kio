@@ -13,6 +13,7 @@
 #include "config-kiowidgets.h"
 #include "kfileitem.h"
 #include "kio_widgets_debug.h"
+#include <KUser>
 
 #include "kbuildsycocaprogressdialog.h"
 #include "kurlrequester.h"
@@ -63,12 +64,6 @@
 #include <QClipboard>
 #include <QComboBox>
 
-#ifdef WITH_QTDBUS
-#include <QDBusConnection>
-#include <QDBusInterface>
-#include <QDBusReply>
-#endif
-
 #include <QDialogButtonBox>
 #include <QFile>
 #include <QFileDialog>
@@ -79,7 +74,6 @@
 #include <QLayout>
 #include <QLocale>
 #include <QMimeDatabase>
-#include <QProgressBar>
 #include <QPushButton>
 #include <QSizePolicy>
 #include <QStyle>
@@ -101,9 +95,6 @@ extern "C" {
 #endif
 #if HAVE_SYS_EXTATTR_H
 #include <sys/extattr.h>
-#endif
-#if HAVE_SYS_MOUNT_H
-#include <sys/mount.h>
 #endif
 }
 

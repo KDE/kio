@@ -12,8 +12,6 @@
 #include <QObject>
 #include <QUrl>
 
-#include "connectionbackend_p.h"
-
 namespace KIO
 {
 class Connection;

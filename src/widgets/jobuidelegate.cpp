@@ -10,8 +10,6 @@
 */
 
 #include "jobuidelegate.h"
-#include "kio_widgets_debug.h"
-#include "kiogui_export.h"
 #include "widgetsaskuseractionhandler.h"
 #include "widgetsopenorexecutefilehandler.h"
 #include "widgetsopenwithhandler.h"
@@ -19,10 +17,7 @@
 #include <kio/jobuidelegatefactory.h>
 
 #include "clipboardupdater_p.h"
-#include "ksslinfodialog.h"
 #include <KConfigGroup>
-#include <KJob>
-#include <KJobWidgets>
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KSharedConfig>
@@ -33,7 +28,6 @@
 #include <QApplication>
 #include <QGuiApplication>
 #include <QIcon>
-#include <QPointer>
 #include <QRegularExpression>
 #include <QUrl>
 #include <QWidget>

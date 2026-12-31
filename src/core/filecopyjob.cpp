@@ -8,8 +8,10 @@
 
 #include "filecopyjob.h"
 #include "askuseractioninterface.h"
+#include "commands_p.h"
 #include "filecopyjob_p.h"
 #include "job_p.h"
+#include "kiocoredebug.h"
 #include "kprotocolmanager.h"
 #include "scheduler.h"
 #include "worker_p.h"

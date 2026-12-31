@@ -20,11 +20,9 @@
 #include <QFutureWatcher>
 #include <QImage>
 #include <QMetaMethod>
-#include <QMimeDatabase>
 #include <QPixmap>
 #include <QPointer>
 #include <QSet>
-#include <QStandardPaths>
 #include <QThreadPool>
 #include <QTimer>
 #include <QtConcurrentMap>
@@ -35,7 +33,6 @@
 #include "thumbnailcache_p.h"
 
 #ifdef WITH_QTDBUS
-#include <QDBusConnection>
 #include <QDBusError>
 
 #endif

@@ -11,6 +11,7 @@
 #include "copyjob.h"
 #include "../utils_p.h"
 #include "batchcopypackets_p.h"
+#include "commands_p.h"
 #include "copyjob_p.h"
 #include "deletejob.h"
 #include "filecopyjob.h"
@@ -26,7 +27,7 @@
 #include "simplejob.h"
 #include "specialjob.h"
 #include "statjob.h"
-#include <cerrno>
+#include <QElapsedTimer>
 #include <ranges>
 
 #include <KConfigGroup>
@@ -34,7 +35,6 @@
 #include <KLocalizedString>
 
 #include "kprotocolmanager.h"
-#include "worker_p.h"
 #include <KDirWatch>
 
 #include "askuseractioninterface.h"
@@ -42,10 +42,6 @@
 #include <kio/jobuidelegatefactory.h>
 
 #include "kdirnotify.h"
-
-#ifdef Q_OS_UNIX
-#include <utime.h>
-#endif
 
 #include <KMountPoint>
 
@@ -56,7 +52,6 @@
 #include <QPointer>
 #include <QQueue>
 #include <QSet>
-#include <QTemporaryFile>
 #include <QTimeZone>
 #include <QTimer>
 

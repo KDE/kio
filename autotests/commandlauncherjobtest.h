@@ -9,7 +9,6 @@
 #define COMMANDLAUNCHERJOBTEST_H
 
 #include <QObject>
-#include <QStringList>
 
 class CommandLauncherJobTest : public QObject
 {

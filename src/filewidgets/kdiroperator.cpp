@@ -68,8 +68,6 @@
 #include <QTimer>
 #include <QWheelEvent>
 
-#include <memory>
-
 template class QHash<QString, KFileItem>;
 
 // QDir::SortByMask is not only undocumented, it also omits QDir::Type which  is another

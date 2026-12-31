@@ -13,7 +13,6 @@
 #include <QObject>
 #include <QSignalSpy>
 #include <QTemporaryDir>
-#include <QTemporaryFile>
 #include <kdirlister.h>
 #include <kio/workerbase.h>
 #include <memory>

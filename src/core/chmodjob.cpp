@@ -12,7 +12,6 @@
 
 #include <KLocalizedString>
 #include <KUser>
-#include <QDebug>
 
 #include "askuseractioninterface.h"
 #include "job_p.h"

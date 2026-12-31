@@ -7,9 +7,6 @@
 
 #include "openwithhandlerinterface.h"
 
-#include <QFile>
-#include <QSaveFile>
-
 using namespace KIO;
 
 class KIO::OpenWithHandlerInterfacePrivate

@@ -12,18 +12,16 @@
 #ifndef KIO_JOB_P_H
 #define KIO_JOB_P_H
 
-#include "commands_p.h"
 #include "connectionbackend_p.h" // for KIO::TaskPayload
 #include "global.h"
 #include "jobtracker.h"
-#include "kiocoredebug.h"
 #include "simplejob.h"
 #include "transferjob.h"
-#include "worker_p.h"
 #include <KJobTrackerInterface>
 #include <QDataStream>
 #include <QPointer>
 #include <QUrl>
+
 #include <kio/jobuidelegateextension.h>
 #include <kio/jobuidelegatefactory.h>
 
@@ -36,6 +34,7 @@
 
 namespace KIO
 {
+class Worker;
 
 static constexpr filesize_t invalidFilesize = static_cast<KIO::filesize_t>(-1);
 

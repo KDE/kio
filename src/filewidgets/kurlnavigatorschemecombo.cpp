@@ -13,10 +13,11 @@
 #include <QPainter>
 #include <QStyleOption>
 
-#include "kurlnavigator.h"
 #include <KLocalizedString>
 #include <kprotocolinfo.h>
 #include <kprotocolmanager.h>
+
+class KUrlNavigator;
 
 namespace
 {

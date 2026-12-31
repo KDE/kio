@@ -12,7 +12,6 @@
 #include "../src/utils_p.h"
 
 #include <QDateTime>
-#include <QDebug>
 #include <QDir>
 #include <QStandardPaths>
 #include <QTest>

@@ -8,8 +8,6 @@
 #include <KIO/JobUiDelegateFactory>
 #include <KTerminalLauncherJob>
 
-#include <KService>
-
 #include <QApplication>
 #include <QDebug>
 #include <QProcessEnvironment>

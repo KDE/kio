@@ -9,7 +9,6 @@
 #define KFILEITEMACTIONS_P_H
 
 #include "config-kiowidgets.h"
-#include "kabstractfileitemactionplugin.h"
 #include <KConfig>
 #include <KDesktopFileAction>
 #include <KService>
@@ -19,6 +18,8 @@
 #include <QActionGroup>
 #include <QObject>
 #include <QPointer>
+
+class KAbstractFileItemActionPlugin;
 
 class KFileItemActions;
 

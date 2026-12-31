@@ -6,9 +6,10 @@
 */
 
 #include "askuseractioninterface.h"
+#include "jobuidelegatefactory.h"
+#include "simplejob.h"
 #include "usernotificationhandler_p.h"
 
-#include "job_p.h"
 #include "kiocoredebug.h"
 #include "worker_p.h"
 #include "workerbase.h"

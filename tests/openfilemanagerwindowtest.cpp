@@ -6,7 +6,6 @@
 */
 
 #include <QApplication>
-#include <QDebug>
 #include <QList>
 #include <QUrl>
 

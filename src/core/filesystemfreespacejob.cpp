@@ -8,8 +8,9 @@
 */
 
 #include "filesystemfreespacejob.h"
+#include "commands_p.h"
 #include "job_p.h"
-#include "worker_p.h"
+#include "kiocoredebug.h"
 
 using namespace KIO;
 

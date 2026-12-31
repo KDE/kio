@@ -20,24 +20,20 @@
 
 #include <KConfigGroup>
 #include <KFileUtils>
-#include <KJobUiDelegate>
 #include <KLocalizedString>
 #include <KSharedConfig>
 
-#include <QCoreApplication>
 #include <QDebug>
 #include <QDir>
 #include <QDirListing>
 #include <QEventLoop>
 #include <QFile>
-#include <QLockFile>
 #include <QStandardPaths>
 #include <QUrl>
 
 #include <cerrno>
 #include <dirent.h>
 #include <fcntl.h>
-#include <stdlib.h>
 #include <sys/param.h>
 #include <sys/stat.h>
 #include <sys/types.h>

@@ -7,10 +7,9 @@
 */
 
 #include "storedtransferjob.h"
+#include "commands_p.h"
 #include "job_p.h"
 #include "kurlauthorized.h"
-#include <KConfig>
-#include <KConfigGroup>
 #include <QTimer>
 
 using namespace KIO;

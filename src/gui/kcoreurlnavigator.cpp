@@ -12,11 +12,8 @@
 #include "urlutil_p.h"
 
 #include <KIO/StatJob>
-#include <KLocalizedString>
 #include <kprotocolinfo.h>
 
-#include <QDir>
-#include <QMimeData>
 #include <QMimeDatabase>
 
 #include <algorithm>

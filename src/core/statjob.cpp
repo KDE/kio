@@ -8,7 +8,9 @@
 
 #include "statjob.h"
 
+#include "commands_p.h"
 #include "job_p.h"
+#include "kiocoredebug.h"
 #include "kurlauthorized.h"
 #include "scheduler.h"
 #include "worker_p.h"

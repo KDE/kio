@@ -7,7 +7,9 @@
 */
 
 #include "transferjob.h"
+#include "commands_p.h"
 #include "job_p.h"
+#include "kiocoredebug.h"
 #include "kurlauthorized.h"
 #include "worker_p.h"
 #include <QDebug>

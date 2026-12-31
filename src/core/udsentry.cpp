@@ -17,8 +17,6 @@
 #include <QDebug>
 #include <QString>
 
-#include <KUser>
-
 using namespace KIO;
 
 // BEGIN UDSEntryPrivate

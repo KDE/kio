@@ -8,12 +8,16 @@
 #ifndef OPENFILEMANAGERWINDOWJOB_P_H
 #define OPENFILEMANAGERWINDOWJOB_P_H
 
-#include <KJob>
+#include <QList>
+#include <QObject>
+#include <QString>
 
-#include "openfilemanagerwindowjob.h"
+class QByteArray;
+class QUrl;
 
 namespace KIO
 {
+class OpenFileManagerWindowJob;
 class AbstractOpenFileManagerWindowStrategy : public QObject
 {
     Q_OBJECT

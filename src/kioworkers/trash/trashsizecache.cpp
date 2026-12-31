@@ -11,9 +11,9 @@
 #include "discspaceutil.h"
 
 #include <QDateTime>
-#include <QDir>
 #include <QDirListing>
 #include <QFile>
+#include <QFileInfo>
 #include <QSaveFile>
 #include <qplatformdefs.h> // QT_LSTAT, QT_STAT, QT_STATBUF
 

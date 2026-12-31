@@ -7,11 +7,10 @@
 
 #include "widgetsopenwithhandler.h"
 #include "kopenwithdialog.h"
-#include "openurljob.h"
 
 #include <KConfigGroup>
+#include <KJob>
 #include <KJobWidgets>
-#include <KLocalizedString>
 #include <KSharedConfig>
 
 #include <QApplication>

@@ -29,7 +29,6 @@
 #include <solid/devicenotifier.h>
 #include <solid/opticaldisc.h>
 #include <solid/opticaldrive.h>
-#include <solid/portablemediaplayer.h>
 #include <solid/predicate.h>
 #include <solid/storageaccess.h>
 #include <solid/storagedrive.h>

@@ -12,10 +12,11 @@
 #include <QUrl>
 #include <QWidget>
 
-#include <kdirlister.h>
 #include <kfileitem.h>
 
 #include <iostream>
+
+class KDirLister;
 
 using namespace std;
 

@@ -7,6 +7,7 @@
 
 #include "filejob.h"
 
+#include "commands_p.h"
 #include "job_p.h"
 #include "worker_p.h"
 

@@ -5,10 +5,8 @@
 */
 
 #include "krecentdirs.h"
-#include <KConfig>
 #include <KConfigGroup>
 #include <KSharedConfig>
-#include <QDebug>
 
 static constexpr int s_maxDirHistory = 3;
 

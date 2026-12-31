@@ -16,11 +16,8 @@
 
 #include <QMutex>
 #include <QString>
-#include <QUrl>
 
 #include <KSharedConfig>
-
-#include "kprotocolmanager.h"
 
 class KIOCORE_EXPORT KProtocolManagerPrivate
 {

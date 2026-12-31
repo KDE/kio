@@ -16,8 +16,10 @@
 #include <QtGlobal>
 #include <qplatformdefs.h>
 
+#ifdef Q_OS_WIN
 // QT_STAT_LNK on Windows MinGW
 #include "kioglobal_p.h"
+#endif
 
 namespace Utils
 {

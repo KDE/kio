@@ -12,13 +12,9 @@
 #include "kssld_interface.h"
 #endif
 
-#include "ksslerroruidata_p.h"
-
 #include <KConfig>
 #include <KConfigGroup>
-#include <KLocalizedString>
 
-#include <QDebug>
 #include <QDir>
 #include <QFile>
 #include <QSslConfiguration>

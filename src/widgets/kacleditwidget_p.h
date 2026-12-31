@@ -19,7 +19,6 @@
 #include <QTreeWidget>
 
 #include <QComboBox>
-#include <kfileitem.h>
 
 class KACLListViewItem;
 class QButtonGroup;

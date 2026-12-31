@@ -24,27 +24,24 @@
 #include <KPluginMetaData>
 #include <KSandbox>
 #include <KWindowSystem>
+#include <QGuiApplication>
 #include <jobuidelegatefactory.h>
 #include <kapplicationtrader.h>
-#include <kdirnotify.h>
-#include <kurlauthorized.h>
 
 #if HAVE_WAYLAND
 #include <KWaylandExtras>
 #endif
 
-#include <QApplication>
 #include <QFile>
 #include <QMenu>
 #include <QMimeDatabase>
-#include <QtAlgorithms>
 #include <QUrl>
+#include <QtAlgorithms>
 
 #ifdef WITH_QTDBUS
 #include <QDBusConnection>
-#include <QDBusConnectionInterface>
-#include <QDBusInterface>
 #include <QDBusMessage>
+#include <QDBusPendingCallWatcher>
 #include <QDBusUnixFileDescriptor>
 #endif
 #include <algorithm>

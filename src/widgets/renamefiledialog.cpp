@@ -28,7 +28,6 @@
 #include <QLineEdit>
 #include <QMimeDatabase>
 #include <QPushButton>
-#include <QShowEvent>
 #include <QSpinBox>
 #include <QTimer>
 

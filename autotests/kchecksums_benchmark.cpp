@@ -11,7 +11,6 @@
 
 #include <QCryptographicHash>
 #include <QFile>
-#include <QFutureWatcher>
 #include <QPromise>
 #include <QTemporaryDir>
 #include <QTest>

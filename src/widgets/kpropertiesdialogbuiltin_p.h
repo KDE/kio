@@ -15,13 +15,16 @@
 
 #pragma once
 
-#include "kpropertiesdialog.h"
 #include "kpropertiesdialogplugin.h"
 
 #include <QCryptographicHash>
 #include <QPromise>
 
 #include <optional>
+
+class KFileItemList;
+class KPropertiesDialog;
+class QUrl;
 
 class QComboBox;
 class KJob;

@@ -8,11 +8,8 @@
 #ifndef KSSLD_DBUSMETATYPES_H
 #define KSSLD_DBUSMETATYPES_H
 
-#include "ksslcertificatemanager_p.h"
-
 #include <QDBusArgument>
 #include <QDBusMetaType>
-#include <qglobal.h>
 
 Q_DECLARE_METATYPE(KSslCertificateRule)
 Q_DECLARE_METATYPE(QSslError::SslError)
