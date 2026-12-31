@@ -12,6 +12,10 @@
 
 KIOCORE_EXPORT void KIOPrivate::sendTerminateSignal(qint64 pid)
 {
+    // pid 0 and negative values address process groups or every process, never a single worker
+    if (pid <= 0) {
+        return;
+    }
     ::kill(pid, SIGTERM);
 }
 

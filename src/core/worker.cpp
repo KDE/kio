@@ -328,7 +328,7 @@ void Worker::gotInput()
 void Worker::kill()
 {
     m_dead = true; // OO can be such simple.
-    if (m_pid) {
+    if (m_pid > 0) {
         qCDebug(KIO_CORE) << "killing worker process pid" << m_pid << "(" << m_protocol + QLatin1String("://") + m_host << ")";
         KIOPrivate::sendTerminateSignal(m_pid);
         m_pid = 0;
@@ -528,7 +528,12 @@ Worker *Worker::createWorker(const QString &protocol, const QUrl &url, int &erro
 #ifdef Q_OS_UNIX
     process.setUnixProcessParameters(QProcess::UnixProcessFlag::CloseFileDescriptors);
 #endif
-    process.startDetached(&pid);
+    if (!process.startDetached(&pid) || pid <= 0) {
+        error_text = process.errorString();
+        error = KIO::ERR_CANNOT_CREATE_WORKER;
+        delete worker;
+        return nullptr;
+    }
     worker->setPID(pid);
 
     return worker;

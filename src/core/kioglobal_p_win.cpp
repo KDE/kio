@@ -51,6 +51,9 @@ BOOL CALLBACK closeProcessCallback(HWND hwnd, LPARAM lParam)
 
 KIOCORE_EXPORT void KIOPrivate::sendTerminateSignal(qint64 pid)
 {
+    if (pid <= 0) {
+        return;
+    }
     // no error checking whether kill succeeded, Linux code also just sends a SIGTERM without checking
     // A worker has no window, so it waits for this event instead, see startTerminateWatcher().
     if (HANDLE event = OpenEventW(EVENT_MODIFY_STATE, FALSE, reinterpret_cast<LPCWSTR>(terminateEventName(pid).utf16()))) {
