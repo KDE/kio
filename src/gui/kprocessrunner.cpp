@@ -425,15 +425,24 @@ QString KProcessRunner::name() const
 }
 
 // Only alphanum, ':' and '_' allowed in systemd unit names
-QString KProcessRunner::escapeUnitName(const QString &input)
+QString KProcessRunner::sanitizeUnitName(const QString &input)
 {
+    constexpr int unitMaxLength = 255;
+    constexpr QLatin1String unitNameStaticContent = QLatin1String("app-@.service");
+    constexpr int unitNameUUIDLength = 32;
+    constexpr int unitNameDynamicContentMaxLength = unitMaxLength - unitNameStaticContent.length() - unitNameUUIDLength;
+
     QString res;
+    QString escaped;
     const QByteArray bytes = input.toUtf8();
     for (const unsigned char c : bytes) {
         if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == ':' || c == '_' || c == '.') {
-            res += QLatin1Char(c);
+            escaped += QLatin1Char(c);
         } else {
-            res += QStringLiteral("\\x%1").arg(c, 2, 16, QLatin1Char('0'));
+            escaped += QStringLiteral("\\x%1").arg(c, 2, 16, QLatin1Char('0'));
+        }
+        if (res.length() + escaped.length() > unitNameDynamicContentMaxLength) {
+            break;
         }
     }
     return res;

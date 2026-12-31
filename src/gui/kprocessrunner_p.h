@@ -150,7 +150,7 @@ protected:
     void terminateStartupNotification();
     QString name() const;
     QString resolveServiceAlias() const;
-    static QString escapeUnitName(const QString &input);
+    static QString sanitizeUnitName(const QString &input);
     void emitDelayedError(const QString &errorMsg);
 
     std::unique_ptr<KProcess> m_process;

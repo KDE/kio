@@ -32,7 +32,7 @@ void ScopedProcessRunner::startProcess()
     Q_ASSERT(m_process->processId());
 
     // As specified in "XDG standardization for applications" in https://systemd.io/DESKTOP_ENVIRONMENTS/
-    const QString serviceName = QStringLiteral("app-%1-%2.scope").arg(escapeUnitName(resolveServiceAlias()), QUuid::createUuid().toString(QUuid::Id128));
+    const QString serviceName = QStringLiteral("app-%1-%2.scope").arg(sanitizeUnitName(resolveServiceAlias()), QUuid::createUuid().toString(QUuid::Id128));
 
     const auto manager = new systemd1::Manager(systemdService, systemdPath, QDBusConnection::sessionBus(), this);
 
