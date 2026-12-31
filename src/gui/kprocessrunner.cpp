@@ -444,6 +444,7 @@ QString KProcessRunner::sanitizeUnitName(const QString &input)
         if (res.length() + escaped.length() > unitNameDynamicContentMaxLength) {
             break;
         }
+        res += escaped;
     }
     return res;
 }
