@@ -433,13 +433,13 @@ QString KProcessRunner::sanitizeUnitName(const QString &input)
     constexpr int unitNameDynamicContentMaxLength = unitMaxLength - unitNameStaticContent.length() - unitNameUUIDLength;
 
     QString res;
-    QString escaped;
     const QByteArray bytes = input.toUtf8();
     for (const unsigned char c : bytes) {
+        QString escaped;
         if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == ':' || c == '_' || c == '.') {
-            escaped += QLatin1Char(c);
+            escaped = QLatin1Char(c);
         } else {
-            escaped += QStringLiteral("\\x%1").arg(c, 2, 16, QLatin1Char('0'));
+            escaped = QStringLiteral("\\x%1").arg(c, 2, 16, QLatin1Char('0'));
         }
         if (res.length() + escaped.length() > unitNameDynamicContentMaxLength) {
             break;
