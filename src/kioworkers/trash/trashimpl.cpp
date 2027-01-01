@@ -405,6 +405,40 @@ void TrashImpl::rememberFilesDirStat(quint64 trashId)
     }
 }
 
+std::optional<qint64> TrashImpl::sizeToFree(quint64 trashId, const QString &fileId) const
+{
+    // If someone else changed the trash, keep the old folder time, so that adaptTrashSize() measures it again
+    const auto allowance = m_sizeAllowances.constFind(trashId);
+    if (allowance == m_sizeAllowances.cend() || !allowance->filesDirStat || allowance->filesDirStat != filesDirStat(trashId)) {
+        return {};
+    }
+
+    // Count it as measuring the trash does (TrashSizeCache::scanFilesInTrash()), not more:
+    // a directory counts by its cached size, which can be less than its real size
+    const QString file = filesPath(trashId, fileId);
+    const QFileInfo fileInfo(file);
+    if (fileInfo.isDir() && !fileInfo.isSymLink()) {
+        const auto dirCache = TrashSizeCache(trashDirectoryPath(trashId)).readDirCache();
+        const auto cached = dirCache.constFind(QFile::encodeName(fileId).toPercentEncoding());
+        const QFileInfo info(infoPath(trashId, fileId));
+        if (cached != dirCache.cend() && info.exists() && info.lastModified().toMSecsSinceEpoch() == cached->mtime) {
+            return cached->size;
+        }
+    }
+    return DiscSpaceUtil::sizeOfPath(file);
+}
+
+void TrashImpl::addFreedSize(quint64 trashId, std::optional<qint64> size)
+{
+    if (!size) {
+        return;
+    }
+    if (const auto it = m_sizeAllowances.find(trashId); it != m_sizeAllowances.end()) {
+        it->bytes += *size;
+        it->filesDirStat = filesDirStat(trashId);
+    }
+}
+
 bool TrashImpl::deleteInfo(quint64 trashId, const QString &fileId)
 {
 #ifdef Q_OS_OSX
@@ -625,9 +659,11 @@ bool TrashImpl::del(quint64 trashId, const QString &fileId)
     }
 
     const bool isDir = QFileInfo(file).isDir();
+    const auto freedSize = sizeToFree(trashId, fileId);
     if (!synchronousDel(file, true, isDir)) {
         return false;
     }
+    addFreedSize(trashId, freedSize);
 
     if (isDir) {
         TrashSizeCache trashSize(trashDirectoryPath(trashId));

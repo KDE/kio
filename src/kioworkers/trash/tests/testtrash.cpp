@@ -1812,4 +1812,57 @@ void TestTrash::sizeLimitHoldsAfterOffAndOn()
     QCOMPARE(impl.lastErrorCode(), int(KIO::ERR_WORKER_DEFINED));
 }
 
+void TestTrash::freedSpaceIsRemembered()
+{
+    removeDirRecursive(m_trashDir);
+    TrashImpl impl;
+    QVERIFY(impl.init());
+    QVERIFY(DiscSpaceUtil(m_trashDir + QLatin1String("/files/")).size() > 0);
+    setTrashSizeLimit(m_trashDir, 1024 * 1024);
+    const auto resetLimit = qScopeGuard([this] {
+        removeTrashSizeLimit(m_trashDir);
+    });
+
+    // As in trashIsMeasuredOnce()
+    QVERIFY(QDir().mkpath(m_trashDir + QLatin1String("/files/dir")));
+    const QString directorySizes = m_trashDir + QLatin1String("/directorysizes");
+    QFile dirInfo(m_trashDir + QLatin1String("/info/dir.trashinfo"));
+    QVERIFY(dirInfo.open(QIODevice::WriteOnly));
+    dirInfo.close();
+
+    QVERIFY2(trashNewFile(impl, homeTmpDir() + QLatin1String("freed1"), 300 * 1024), qPrintable(impl.lastErrorMessage()));
+    QVERIFY(QFile::remove(directorySizes));
+    QVERIFY2(trashNewFile(impl, homeTmpDir() + QLatin1String("freed2"), 300 * 1024), qPrintable(impl.lastErrorMessage()));
+
+    QVERIFY(impl.del(0, QStringLiteral("freed1")));
+    QVERIFY(impl.del(0, QStringLiteral("freed2")));
+
+    // This one fits in the remembered space only with what both freed
+    QVERIFY2(trashNewFile(impl, homeTmpDir() + QLatin1String("freed3"), 600 * 1024), qPrintable(impl.lastErrorMessage()));
+    QVERIFY(!QFile::exists(directorySizes));
+}
+
+void TestTrash::trashChangeIsNoticedWhenFreeing()
+{
+    removeDirRecursive(m_trashDir);
+    TrashImpl impl1;
+    QVERIFY(impl1.init());
+    TrashImpl impl2;
+    QVERIFY(impl2.init());
+    QVERIFY(DiscSpaceUtil(m_trashDir + QLatin1String("/files/")).size() > 0);
+    setTrashSizeLimit(m_trashDir, 1024 * 1024);
+    const auto resetLimit = qScopeGuard([this] {
+        removeTrashSizeLimit(m_trashDir);
+    });
+
+    QVERIFY2(trashNewFile(impl1, homeTmpDir() + QLatin1String("freeing1a"), 10 * 1024), qPrintable(impl1.lastErrorMessage()));
+    QTest::qWait(1000); // for a later timestamp
+    QVERIFY2(trashNewFile(impl2, homeTmpDir() + QLatin1String("freeing2"), 600 * 1024), qPrintable(impl2.lastErrorMessage()));
+    QVERIFY(impl1.del(0, QStringLiteral("freeing1a")));
+
+    // This one would fit if the first worker went by what it had measured before, plus what it freed
+    QVERIFY(!trashNewFile(impl1, homeTmpDir() + QLatin1String("freeing1b"), 500 * 1024));
+    QCOMPARE(impl1.lastErrorCode(), int(KIO::ERR_WORKER_DEFINED));
+}
+
 #include "moc_testtrash.cpp"

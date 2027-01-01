@@ -103,6 +103,8 @@ private Q_SLOTS:
     void sizeLimitHoldsWithMissedFile();
     void sizeLimitChangeIsNoticed();
     void sizeLimitHoldsAfterOffAndOn();
+    void freedSpaceIsRemembered();
+    void trashChangeIsNoticedWhenFreeing();
 
 protected Q_SLOTS:
     void slotEntries(KIO::Job *, const KIO::UDSEntryList &);

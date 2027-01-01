@@ -234,6 +234,8 @@ private:
     };
     QHash<quint64, SizeAllowance> m_sizeAllowances;
     void rememberFilesDirStat(quint64 trashId);
+    std::optional<qint64> sizeToFree(quint64 trashId, const QString &fileId) const;
+    void addFreedSize(quint64 trashId, std::optional<qint64> size);
 
     // Apart from that, we don't cache any data related to the trashed files.
     // Another KIO worker could change that behind our feet.
