@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ante-toki-pi-ilo-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:01+0000\n"
+"POT-Creation-Date: 2027-01-01 00:56+0000\n"
 "PO-Revision-Date: 2026-10-07 18:49-0500\n"
 "Last-Translator: Mizufuwa <mizuf@tutamail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -3845,7 +3845,7 @@ msgstr ""
 msgid "Launching %1"
 msgstr "mi open e ilo %1"
 
-#: gui/kprocessrunner.cpp:487
+#: gui/kprocessrunner.cpp:497
 #, fuzzy, kde-kuit-format
 #| msgid "The file \"%1\" could not be found"
 msgctxt "@info"

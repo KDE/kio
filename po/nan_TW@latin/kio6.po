@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:01+0000\n"
+"POT-Creation-Date: 2027-01-01 00:56+0000\n"
 "PO-Revision-Date: 2026-10-16 20:09+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Min Nan Chinese Latin <zh-l10n@lists.slat.org>\n"
@@ -3917,7 +3917,7 @@ msgstr ""
 msgid "Launching %1"
 msgstr "Tī khé-tōng %1"
 
-#: gui/kprocessrunner.cpp:487
+#: gui/kprocessrunner.cpp:497
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The command <command>%1</command> could not be found."

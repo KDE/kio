@@ -19,8 +19,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:01+0000\n"
-"PO-Revision-Date: 2026-11-26 08:27+0200\n"
+"POT-Creation-Date: 2027-01-01 00:56+0000\n"
+"PO-Revision-Date: 2026-12-29 12:01+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -29,7 +29,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -3901,7 +3901,7 @@ msgstr ""
 msgid "Launching %1"
 msgstr "%1 מופעל"
 
-#: gui/kprocessrunner.cpp:487
+#: gui/kprocessrunner.cpp:497
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The command <command>%1</command> could not be found."
@@ -4174,7 +4174,7 @@ msgstr "אין מדיה בהתקן עבור %1"
 msgid ""
 "%1 is currently not available. The device or server may be switched off or "
 "disconnected."
-msgstr ""
+msgstr "%1 לא זמין כרגע. יכול להיות שהמכשיר או השרת נכבו או התנתקו."
 
 #: kioworkers/file/file_unix.cpp:905
 #, kde-format

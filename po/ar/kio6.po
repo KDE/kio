@@ -15,8 +15,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:01+0000\n"
-"PO-Revision-Date: 2026-12-03 10:01+0400\n"
+"POT-Creation-Date: 2027-01-01 00:56+0000\n"
+"PO-Revision-Date: 2026-12-31 08:36+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -3935,7 +3935,7 @@ msgstr ""
 msgid "Launching %1"
 msgstr "يُطلق %1"
 
-#: gui/kprocessrunner.cpp:487
+#: gui/kprocessrunner.cpp:497
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The command <command>%1</command> could not be found."
@@ -4208,7 +4208,7 @@ msgstr "لا يوجد وسائط في الجهاز لـ%1"
 msgid ""
 "%1 is currently not available. The device or server may be switched off or "
 "disconnected."
-msgstr ""
+msgstr "%1 غير متاح حاليًا. ربما يكون الجهاز أو الخادم مغلقًا أو غير متصل."
 
 #: kioworkers/file/file_unix.cpp:905
 #, kde-format
