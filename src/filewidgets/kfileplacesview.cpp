@@ -187,14 +187,12 @@ void KFilePlacesViewDelegate::paint(QPainter *painter, const QStyleOptionViewIte
 
     if (!actionIcon.isNull()) {
         const int iconSize = actionIconSize();
-        QIcon::Mode mode = QIcon::Normal;
-        if (selectedAndActive) {
-            mode = QIcon::Selected;
-        } else if (m_hoveredAction == index) {
-            mode = QIcon::Active;
+        QIcon::Mode actionMode = mode;
+        if (actionMode == QIcon::Normal && m_hoveredAction == index) {
+            actionMode = QIcon::Active;
         }
 
-        const QPixmap pixmap = actionIcon.pixmap(iconSize, iconSize, mode);
+        const QPixmap pixmap = actionIcon.pixmap(iconSize, iconSize, actionMode);
 
         const QRectF rect(isLTR ? opt.rect.right() - actionAreaWidth : opt.rect.left() + s_lateralMargin,
                           opt.rect.top() + (opt.rect.height() - iconSize) / 2,
