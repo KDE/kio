@@ -177,8 +177,32 @@ void KFilePlacesViewDelegate::paint(QPainter *painter, const QStyleOptionViewIte
         KIconLoader::global()->setCustomPalette(opt.palette);
     }
 
-    const bool selectedAndActive = (opt.state & QStyle::State_Selected) && (opt.state & QStyle::State_Active);
-    QIcon::Mode mode = selectedAndActive ? QIcon::Selected : QIcon::Normal;
+    QPalette::ColorGroup colorGroup = QPalette::Active;
+    if (!(opt.state & QStyle::State_Enabled)) {
+        colorGroup = QPalette::Disabled;
+    } else if (!(opt.state & QStyle::State_Active)) {
+        colorGroup = QPalette::Inactive;
+    }
+
+    const bool isSelected = opt.state & QStyle::State_Selected;
+
+    QIcon::Mode mode = QIcon::Normal;
+    if (colorGroup == QPalette::Disabled) {
+        mode = QIcon::Disabled;
+    } else if (isSelected) {
+        mode = QIcon::Selected;
+        if (colorGroup == QPalette::Inactive) {
+            const QColor inactiveHighlightText = opt.palette.color(QPalette::Inactive, QPalette::HighlightedText);
+            const QColor activeHighlightText = opt.palette.color(QPalette::Active, QPalette::HighlightedText);
+            const QColor normalText = opt.palette.color(QPalette::Inactive, QPalette::Text);
+
+            // Use QIcon::Normal when inactive highlighted text is closer to normal text than to active highlighted text
+            // (e.g. when "Use different colors for inactive selection" is enabled)
+            if (KColorUtils::contrastRatio(inactiveHighlightText, normalText) < KColorUtils::contrastRatio(inactiveHighlightText, activeHighlightText)) {
+                mode = QIcon::Normal;
+            }
+        }
+    }
     QIcon icon = index.model()->data(index, Qt::DecorationRole).value<QIcon>();
     QPixmap pm = icon.pixmap(m_iconSize, m_iconSize, mode);
     QPoint point(isLTR ? opt.rect.left() + s_lateralMargin : opt.rect.right() - s_lateralMargin - m_iconSize,
@@ -220,10 +244,10 @@ void KFilePlacesViewDelegate::paint(QPainter *painter, const QStyleOptionViewIte
         }
     }
 
-    if (selectedAndActive) {
-        painter->setPen(opt.palette.highlightedText().color());
+    if (isSelected) {
+        painter->setPen(opt.palette.color(colorGroup, QPalette::HighlightedText));
     } else {
-        painter->setPen(opt.palette.text().color());
+        painter->setPen(opt.palette.color(colorGroup, QPalette::Text));
     }
 
     if (placesModel->data(index, KFilePlacesModel::CapacityBarRecommendedRole).toBool()) {
@@ -255,7 +279,7 @@ void KFilePlacesViewDelegate::paint(QPainter *painter, const QStyleOptionViewIte
             QColor capacityBgColor(opt.palette.color(QPalette::WindowText));
             capacityBgColor.setAlphaF(0.2 * capacityBgColor.alphaF());
 
-            QColor capacityFgColor(selectedAndActive ? opt.palette.color(cg, QPalette::HighlightedText) : opt.palette.color(cg, QPalette::Highlight));
+            QColor capacityFgColor(isSelected ? opt.palette.color(colorGroup, QPalette::HighlightedText) : opt.palette.color(cg, QPalette::Highlight));
             if (usedSpace > 0.95) {
                 if (!m_warningCapacityBarColor.isValid()) {
                     m_warningCapacityBarColor = KColorScheme(cg, KColorScheme::View).foreground(KColorScheme::NegativeText).color();
