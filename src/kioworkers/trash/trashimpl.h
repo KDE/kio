@@ -17,6 +17,8 @@
 #include <QDateTime>
 #include <QMap>
 
+#include <sys/types.h>
+
 namespace KIO
 {
 class UDSEntry;

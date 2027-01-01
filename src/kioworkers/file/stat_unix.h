@@ -11,6 +11,8 @@
 #include <config-stat-unix.h>
 #include <kio/statjob.h>
 
+#include <sys/types.h>
+
 #if HAVE_STATX
 #include <sys/stat.h>
 #include <sys/sysmacros.h> // for makedev()

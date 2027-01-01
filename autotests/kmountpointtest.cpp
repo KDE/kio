@@ -16,6 +16,8 @@
 #include <limits>
 #include <qplatformdefs.h>
 
+#include <sys/types.h>
+
 #ifdef Q_OS_LINUX
 #include <linux/fs.h>
 #include <sys/ioctl.h>

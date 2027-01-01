@@ -64,6 +64,8 @@
 #include <QVariant>
 #include <ranges>
 
+#include <sys/types.h>
+
 #ifndef Q_OS_WIN
 #include <fcntl.h>
 #include <sys/stat.h>
