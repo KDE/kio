@@ -188,7 +188,7 @@ public:
 
     // the enum KFile::FileView as an int
     int m_viewKind;
-    int m_defaultView;
+    int m_defaultView = KFile::DetailTree;
 
     KFile::Modes m_mode;
     QProgressBar *m_progressBar = nullptr;

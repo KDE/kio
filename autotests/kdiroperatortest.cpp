@@ -60,6 +60,14 @@ private Q_SLOTS:
         QCOMPARE(dirOp.iconSize(), 50);
     }
 
+    void testDefaultViewWithoutConfig()
+    {
+        // Without readConfig(), the default view is the one of an empty configuration
+        KDirOperator dirOp;
+        dirOp.setViewMode(KFile::Default);
+        QCOMPARE(dirOp.viewMode(), KFile::DetailTree);
+    }
+
     void testReadConfig()
     {
         // Test: Make sure readConfig() and then setViewMode() restores
