@@ -726,7 +726,11 @@ void FileUndoManagerPrivate::undoStepMovingFiles()
         }
     } else if (m_currentCmd.isMoveOrRename() || m_currentCmd.m_type == FileUndoManager::Trash) {
         m_currentJob = KIO::file_move(op.m_dst, op.m_src, -1, KIO::HideProgressInfo);
-        m_currentJob->uiDelegateExtension()->createClipboardUpdater(m_currentJob, JobUiDelegateExtension::UpdateContent);
+
+        if (auto *extension = m_currentJob->uiDelegateExtension()) {
+            extension->createClipboardUpdater(m_currentJob, JobUiDelegateExtension::UpdateContent);
+        }
+
         m_undoJob->emitMovingOrRenaming(op.m_dst, op.m_src, m_currentCmd.m_type);
     }
 
@@ -773,7 +777,11 @@ void FileUndoManagerPrivate::redoStepMovingFiles()
         m_undoJob->emitCopying(op.m_src, op.m_dst);
     } else if (m_currentCmd.isMoveOrRename() || m_currentCmd.m_type == FileUndoManager::Put) {
         m_currentJob = KIO::file_move(op.m_src, op.m_dst, -1, KIO::HideProgressInfo);
-        m_currentJob->uiDelegateExtension()->createClipboardUpdater(m_currentJob, JobUiDelegateExtension::UpdateContent);
+
+        if (auto *extension = m_currentJob->uiDelegateExtension()) {
+            extension->createClipboardUpdater(m_currentJob, JobUiDelegateExtension::UpdateContent);
+        }
+
         m_undoJob->emitMovingOrRenaming(op.m_src, op.m_dst, m_currentCmd.m_type);
     }
 
