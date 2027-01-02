@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2027-01-01 00:56+0000\n"
+"POT-Creation-Date: 2027-01-02 00:55+0000\n"
 "PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -34,12 +34,12 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "toptan@kde.org.yu,caslav.ilic@gmx.net,nemhirsl@gmail.com"
 
-#: core/chmodjob.cpp:197
+#: core/chmodjob.cpp:196
 #, kde-format
 msgid "Could not modify the ownership of file %1"
 msgstr "Не могу да измијеним власништво над фајлом ‘%1’"
 
-#: core/chmodjob.cpp:231
+#: core/chmodjob.cpp:230
 #, kde-kuit-format
 msgid ""
 "Could not modify the ownership of file <filename>%1</filename>. You have "
@@ -48,7 +48,7 @@ msgstr ""
 "Не могу да измијеним власништво над фајлом <filename>%1</filename>. Немате "
 "довољно дозвола за овакву измјену."
 
-#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:720
+#: core/copyjob.cpp:184 kioworkers/file/file_unix.cpp:720
 #, kde-format
 msgctxt ""
 "The first arg is the path to the symlink that couldn't be created, the "
@@ -60,7 +60,7 @@ msgstr ""
 "Не могу да направим симболичку везу „%1“.\n"
 "Одредишни фајл систем (%2) не подржава симболичке везе."
 
-#: core/copyjob.cpp:201
+#: core/copyjob.cpp:196
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -75,7 +75,7 @@ msgstr ""
 "Избором „Замијени“ сви лоши знакови (у имену одредишне фасцикле) биће "
 "замијењени подвлаком „_“."
 
-#: core/copyjob.cpp:209
+#: core/copyjob.cpp:204
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -90,69 +90,69 @@ msgstr ""
 "Избором „Замијени“ сви лоши знакови (у имену одредишног фајла) биће "
 "замијењени подвлаком „_“."
 
-#: core/copyjob.cpp:1649 core/job_error.cpp:588
+#: core/copyjob.cpp:1644 core/job_error.cpp:591
 #, kde-format
 msgid "Folder Already Exists"
 msgstr "Фасцикла већ постоји"
 
-#: core/copyjob.cpp:1984 core/copyjob.cpp:3219 core/filecopyjob.cpp:394
-#: core/job_error.cpp:577 widgets/paste.cpp:50
+#: core/copyjob.cpp:1979 core/copyjob.cpp:3214 core/filecopyjob.cpp:396
+#: core/job_error.cpp:580 widgets/paste.cpp:47
 #, kde-format
 msgid "File Already Exists"
 msgstr "Фајл већ постоји"
 
-#: core/copyjob.cpp:1984 core/copyjob.cpp:3219
+#: core/copyjob.cpp:1979 core/copyjob.cpp:3214
 #, kde-format
 msgid "Already Exists as Folder"
 msgstr "Већ постоји као фасцикла"
 
-#: core/copyjob.cpp:2142 kioworkers/trash/kio_trash.cpp:294
+#: core/copyjob.cpp:2137 kioworkers/trash/kio_trash.cpp:294
 #, kde-format
 msgid "Trash"
 msgstr "Смеће"
 
-#: core/copyjob.cpp:2939
+#: core/copyjob.cpp:2934
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
 msgstr "%1 је измијењено послије копирања, па није обрисано."
 
-#: core/desktopexecparser.cpp:335
+#: core/desktopexecparser.cpp:334
 #, kde-format
 msgid "No Exec field in %1"
 msgstr "Нема извршног поља у %1"
 
-#: core/desktopexecparser.cpp:360
+#: core/desktopexecparser.cpp:359
 #, kde-format
 msgid "Could not find the program '%1'"
 msgstr "Не могу да нађем програм „%1“"
 
-#: core/desktopexecparser.cpp:363
+#: core/desktopexecparser.cpp:362
 #, kde-format
 msgid ""
 "The program '%1' was found at '%2' but it is missing executable permissions."
 msgstr "Програм „%1“ нађен је на „%2“, али нема дозволе за извршавање."
 
-#: core/desktopexecparser.cpp:365
+#: core/desktopexecparser.cpp:364
 #, kde-format
 msgid "The program '%1' is missing executable permissions."
 msgstr "Програм „%1“ нема дозволе за извршавање."
 
-#: core/desktopexecparser.cpp:379
+#: core/desktopexecparser.cpp:378
 #, kde-format
 msgid "Syntax error in command %1 coming from %2"
 msgstr "Синтаксна грешка у наредби %1 која долази из %2"
 
-#: core/desktopexecparser.cpp:450
+#: core/desktopexecparser.cpp:449
 #, kde-format
 msgid "Mounting the network location was interrupted."
 msgstr "Монтирање мрежне локације је прекинуто."
 
-#: core/desktopexecparser.cpp:524
+#: core/desktopexecparser.cpp:523
 #, kde-format
 msgid "Terminal %1 not found while trying to run %2"
 msgstr "Терминал %1 није нађен при покушају извршавања %2"
 
-#: core/desktopexecparser.cpp:541
+#: core/desktopexecparser.cpp:540
 #, kde-format
 msgid "Syntax error in command %1 while trying to run %2"
 msgstr "Синтаксна грешка у наредби %1 при покушају извршавања %2"
@@ -169,7 +169,7 @@ msgid ""
 msgstr ""
 "Приступ до %1 преко локалне путање захтијева kio-fuse, који није доступан."
 
-#: core/global.cpp:79
+#: core/global.cpp:78
 #, kde-format
 msgid "1 day %2"
 msgid_plural "%1 days %2"
@@ -178,7 +178,7 @@ msgstr[1] "%1 дана %2"
 msgstr[2] "%1 дана %2"
 msgstr[3] "1 дан %2"
 
-#: core/global.cpp:88 core/global.cpp:104
+#: core/global.cpp:87 core/global.cpp:103
 #, kde-format
 msgid "%1 Item"
 msgid_plural "%1 Items"
@@ -187,7 +187,7 @@ msgstr[1] "%1 ставке"
 msgstr[2] "%1 ставки"
 msgstr[3] "%1 ставка"
 
-#: core/global.cpp:92
+#: core/global.cpp:91
 #, kde-format
 msgid "1 Folder"
 msgid_plural "%1 Folders"
@@ -196,7 +196,7 @@ msgstr[1] "%1 фасцикле"
 msgstr[2] "%1 фасцикли"
 msgstr[3] "1 фасцикла"
 
-#: core/global.cpp:93
+#: core/global.cpp:92
 #, kde-format
 msgid "1 File"
 msgid_plural "%1 Files"
@@ -205,25 +205,25 @@ msgstr[1] "%1 фајла"
 msgstr[2] "%1 фајлова"
 msgstr[3] "1 фајл"
 
-#: core/global.cpp:95
+#: core/global.cpp:94
 #, kde-format
 msgctxt "folders, files (size)"
 msgid "%1, %2 (%3)"
 msgstr "%1, %2 (%3)"
 
-#: core/global.cpp:96
+#: core/global.cpp:95
 #, kde-format
 msgctxt "folders, files"
 msgid "%1, %2"
 msgstr "%1, %2"
 
-#: core/global.cpp:98
+#: core/global.cpp:97
 #, kde-format
 msgctxt "files (size)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: core/global.cpp:105
+#: core/global.cpp:104
 #, kde-format
 msgctxt "items: folders, files (size)"
 msgid "%1: %2"
@@ -320,22 +320,22 @@ msgctxt "@title job"
 msgid "Unmounting"
 msgstr "Демонтирање"
 
-#: core/job_error.cpp:37
+#: core/job_error.cpp:40
 #, kde-format
 msgid "Could not read %1."
 msgstr "Не могу да читам ‘%1’."
 
-#: core/job_error.cpp:40
+#: core/job_error.cpp:43
 #, kde-format
 msgid "Could not write to %1."
 msgstr "Не могу да пишем у ‘%1’."
 
-#: core/job_error.cpp:43
+#: core/job_error.cpp:46
 #, kde-format
 msgid "Could not start process %1."
 msgstr "Не могу да покренем процес %1."
 
-#: core/job_error.cpp:46
+#: core/job_error.cpp:49
 #, kde-format
 msgid ""
 "Internal Error\n"
@@ -346,62 +346,62 @@ msgstr ""
 "Извијестите о овој грешци преко https://bugs.kde.org\n"
 "%1"
 
-#: core/job_error.cpp:49
+#: core/job_error.cpp:52
 #, kde-format
 msgid "Malformed URL %1."
 msgstr "Лоше формиран УРЛ %1."
 
-#: core/job_error.cpp:52
+#: core/job_error.cpp:55
 #, kde-format
 msgid "The protocol %1 is not supported."
 msgstr "Протокол %1 није подржан."
 
-#: core/job_error.cpp:55
+#: core/job_error.cpp:58
 #, kde-format
 msgid "The protocol %1 is only a filter protocol."
 msgstr "Протокол %1 је само филтерски протокол."
 
-#: core/job_error.cpp:62
+#: core/job_error.cpp:65
 #, kde-format
 msgid "%1 is a folder, but a file was expected."
 msgstr "‘%1’ је фасцикла, а очекиван је фајл."
 
-#: core/job_error.cpp:65
+#: core/job_error.cpp:68
 #, kde-format
 msgid "%1 is a file, but a folder was expected."
 msgstr "‘%1’ је фајл, а очекивана је фасцикла."
 
-#: core/job_error.cpp:68
+#: core/job_error.cpp:71
 #, kde-format
 msgid "The file or folder %1 does not exist."
 msgstr "Фајл или фасцикла ‘%1’ не постоји."
 
-#: core/job_error.cpp:71
+#: core/job_error.cpp:74
 #, kde-format
 msgid "A file named %1 already exists."
 msgstr "Фајл по имену ‘%1’ већ постоји."
 
-#: core/job_error.cpp:74
+#: core/job_error.cpp:77
 #, kde-format
 msgid "A folder named %1 already exists."
 msgstr "Фасцикла по имену ‘%1’ већ постоји."
 
-#: core/job_error.cpp:77
+#: core/job_error.cpp:80
 #, kde-format
 msgid "No hostname specified."
 msgstr "Није наведено име домаћина."
 
-#: core/job_error.cpp:77
+#: core/job_error.cpp:80
 #, kde-format
 msgid "Unknown host %1"
 msgstr "Непознат домаћин %1"
 
-#: core/job_error.cpp:80
+#: core/job_error.cpp:83
 #, kde-format
 msgid "Access denied to %1."
 msgstr "Одбијен приступ до ‘%1’."
 
-#: core/job_error.cpp:83
+#: core/job_error.cpp:86
 #, kde-format
 msgid ""
 "Access denied.\n"
@@ -410,47 +410,47 @@ msgstr ""
 "Приступ одбијен.\n"
 "Не могу да пишем у ‘%1’."
 
-#: core/job_error.cpp:86
+#: core/job_error.cpp:89
 #, kde-format
 msgid "Could not enter folder %1."
 msgstr "Не могу да уђем у фасциклу ‘%1’."
 
-#: core/job_error.cpp:89
+#: core/job_error.cpp:92
 #, kde-format
 msgid "The protocol %1 does not implement a folder service."
 msgstr "Протокол %1 не имплементира сервис фасцикли."
 
-#: core/job_error.cpp:92
+#: core/job_error.cpp:95
 #, kde-format
 msgid "Found a cyclic link in %1."
 msgstr "Нађена кружна веза у ‘%1’."
 
-#: core/job_error.cpp:95
+#: core/job_error.cpp:98
 #, kde-format
 msgid "Found a cyclic link while copying %1."
 msgstr "Нађена кружна веза приликом копирања ‘%1’."
 
-#: core/job_error.cpp:98
+#: core/job_error.cpp:101
 #, kde-format
 msgid "Could not create socket for accessing %1."
 msgstr "Не могу да направим сокет за приступ ‘%1’."
 
-#: core/job_error.cpp:101
+#: core/job_error.cpp:104
 #, kde-format
 msgid "Could not connect to host %1."
 msgstr "Не могу да се повежем са домаћином %1."
 
-#: core/job_error.cpp:104
+#: core/job_error.cpp:107
 #, kde-format
 msgid "Connection to host %1 is broken."
 msgstr "Прекинута веза са домаћином %1."
 
-#: core/job_error.cpp:107
+#: core/job_error.cpp:110
 #, kde-format
 msgid "The protocol %1 is not a filter protocol."
 msgstr "Протокол %1 није филтерски протокол."
 
-#: core/job_error.cpp:110
+#: core/job_error.cpp:113
 #, kde-format
 msgid ""
 "Could not mount device.\n"
@@ -461,7 +461,7 @@ msgstr ""
 "Пријављена је грешка:\n"
 "%1"
 
-#: core/job_error.cpp:113
+#: core/job_error.cpp:116
 #, kde-format
 msgid ""
 "Could not unmount device.\n"
@@ -472,82 +472,82 @@ msgstr ""
 "Пријављена је грешка:\n"
 "%1"
 
-#: core/job_error.cpp:116
+#: core/job_error.cpp:119
 #, kde-format
 msgid "Could not read file %1."
 msgstr "Не могу да читам фајл ‘%1’."
 
-#: core/job_error.cpp:119
+#: core/job_error.cpp:122
 #, kde-format
 msgid "Could not write to file %1."
 msgstr "Не могу да пишем у фајл ‘%1’."
 
-#: core/job_error.cpp:122
+#: core/job_error.cpp:125
 #, kde-format
 msgid "Could not bind %1."
 msgstr "Не могу да вежем %1."
 
-#: core/job_error.cpp:125
+#: core/job_error.cpp:128
 #, kde-format
 msgid "Could not listen %1."
 msgstr "Не могу да слушам %1."
 
-#: core/job_error.cpp:128
+#: core/job_error.cpp:131
 #, kde-format
 msgid "Could not accept %1."
 msgstr "Не могу да прихватим %1."
 
-#: core/job_error.cpp:134
+#: core/job_error.cpp:137
 #, kde-format
 msgid "Could not access %1."
 msgstr "Не могу да приступим до %1."
 
-#: core/job_error.cpp:137
+#: core/job_error.cpp:140
 #, kde-format
 msgid "Could not terminate listing %1."
 msgstr "Не могу да прекинем испис %1."
 
-#: core/job_error.cpp:140
+#: core/job_error.cpp:143
 #, kde-format
 msgid "Could not make folder %1."
 msgstr "Не могу да направим фасциклу ‘%1’."
 
-#: core/job_error.cpp:143
+#: core/job_error.cpp:146
 #, kde-format
 msgid "Could not remove folder %1."
 msgstr "Не могу да уклоним фасциклу ‘%1’."
 
-#: core/job_error.cpp:146
+#: core/job_error.cpp:149
 #, kde-format
 msgid "Could not resume file %1."
 msgstr "Не могу да наставим фајл ‘%1’."
 
-#: core/job_error.cpp:149
+#: core/job_error.cpp:152
 #, kde-format
 msgid "Could not rename file %1."
 msgstr "Не могу да преименујем фајл ‘%1’."
 
-#: core/job_error.cpp:152
+#: core/job_error.cpp:155
 #, kde-format
 msgid "Could not change permissions for %1."
 msgstr "Не могу да промијеним дозволе за ‘%1’."
 
-#: core/job_error.cpp:155
+#: core/job_error.cpp:158
 #, kde-format
 msgid "Could not change ownership for %1."
 msgstr "Не могу да промијеним власништво над ‘%1’."
 
-#: core/job_error.cpp:158
+#: core/job_error.cpp:161
 #, kde-format
 msgid "Could not delete file %1."
 msgstr "Не могу да обришем фајл ‘%1’."
 
-#: core/job_error.cpp:161
+#: core/job_error.cpp:164
 #, kde-format
 msgid "The process for the %1 protocol died unexpectedly."
 msgstr "Процес протокола %1 је неочекивано умро."
 
-#: core/job_error.cpp:164
+#: core/job_error.cpp:167
 #, kde-format
 msgid ""
 "Error. Out of memory.\n"
@@ -556,7 +556,7 @@ msgstr ""
 "Грешка. Нема више меморије.\n"
 "%1"
 
-#: core/job_error.cpp:167
+#: core/job_error.cpp:170
 #, kde-format
 msgid ""
 "Unknown proxy host\n"
@@ -565,12 +565,12 @@ msgstr ""
 "Непознат прокси домаћин\n"
 "%1"
 
-#: core/job_error.cpp:170
+#: core/job_error.cpp:173
 #, kde-format
 msgid "Authorization failed, %1 authentication not supported"
 msgstr "Овлашћивање пропало, аутентификација %1 није подржана"
 
-#: core/job_error.cpp:176
+#: core/job_error.cpp:179
 #, kde-format
 msgid ""
 "User canceled action\n"
@@ -579,7 +579,7 @@ msgstr ""
 "Корисник је одустао од радње\n"
 "%1"
 
-#: core/job_error.cpp:179
+#: core/job_error.cpp:182
 #, kde-format
 msgid ""
 "Internal error in server\n"
@@ -589,7 +589,7 @@ msgstr ""
 "%1"
 
 # rewrite-msgid: /Timeout/Timed out/
-#: core/job_error.cpp:182
+#: core/job_error.cpp:185
 #, kde-format
 msgid ""
 "Timeout on server\n"
@@ -598,7 +598,7 @@ msgstr ""
 "Истекло вријеме на серверу\n"
 "%1"
 
-#: core/job_error.cpp:185
+#: core/job_error.cpp:188
 #, kde-format
 msgid ""
 "Unknown error\n"
@@ -607,7 +607,7 @@ msgstr ""
 "Непозната грешка\n"
 "%1"
 
-#: core/job_error.cpp:188
+#: core/job_error.cpp:191
 #, kde-format
 msgid ""
 "Unknown interrupt\n"
@@ -616,7 +616,7 @@ msgstr ""
 "Непознат прекид\n"
 "%1"
 
-#: core/job_error.cpp:199
+#: core/job_error.cpp:202
 #, kde-format
 msgid ""
 "Could not delete original file %1.\n"
@@ -625,7 +625,7 @@ msgstr ""
 "Не могу да обришем изворни фајл ‘%1’.\n"
 "Провјерите дозволе."
 
-#: core/job_error.cpp:202
+#: core/job_error.cpp:205
 #, kde-format
 msgid ""
 "Could not delete partial file %1.\n"
@@ -634,7 +634,7 @@ msgstr ""
 "Не могу да обришем дјелимични фајл ‘%1’.\n"
 "Провјерите дозволе."
 
-#: core/job_error.cpp:205
+#: core/job_error.cpp:208
 #, kde-format
 msgid ""
 "Could not rename original file %1.\n"
@@ -643,7 +643,7 @@ msgstr ""
 "Не могу да преименујем изворни фајл ‘%1’.\n"
 "Провјерите дозволе."
 
-#: core/job_error.cpp:208
+#: core/job_error.cpp:211
 #, kde-format
 msgid ""
 "Could not rename partial file %1.\n"
@@ -652,7 +652,7 @@ msgstr ""
 "Не могу да преименујем дјелимични фајл ‘%1’.\n"
 "Провјерите дозволе."
 
-#: core/job_error.cpp:211
+#: core/job_error.cpp:214
 #, kde-format
 msgid ""
 "Could not create symlink %1.\n"
@@ -661,7 +661,7 @@ msgstr ""
 "Не могу да направим симболичку везу ‘%1’.\n"
 "Провјерите дозволе."
 
-#: core/job_error.cpp:214
+#: core/job_error.cpp:217
 #, kde-format
 msgid ""
 "Cannot create symlinks at %1.\n"
@@ -670,12 +670,12 @@ msgstr ""
 "Не могу да правим симболичке везе на %1.\n"
 "Одредишни фајл систем не подржава симболичке везе."
 
-#: core/job_error.cpp:220
+#: core/job_error.cpp:223
 #, kde-format
 msgid "There is not enough space on the disk to write %1."
 msgstr "Нема довољно простора на диску за упис %1."
 
-#: core/job_error.cpp:223
+#: core/job_error.cpp:226
 #, kde-format
 msgid ""
 "The source and destination are the same file.\n"
@@ -684,43 +684,43 @@ msgstr ""
 "Изворни и одредишни фајл су један те исти.\n"
 "%1"
 
-#: core/job_error.cpp:231
+#: core/job_error.cpp:234
 #, kde-format
 msgid "%1 is required by the server, but is not available."
 msgstr "Сервер захтијева %1, али није доступан."
 
-#: core/job_error.cpp:234
+#: core/job_error.cpp:237
 #, kde-format
 msgid "Access to restricted port in POST denied."
 msgstr "Одбијен приступ ограниченом порту у ПОСТ‑у."
 
-#: core/job_error.cpp:237
+#: core/job_error.cpp:240
 #, kde-format
 msgid ""
 "The required content size information was not provided for a POST operation."
 msgstr "Неопходан податак о величини садржаја није дат уз ПОСТ поступак."
 
-#: core/job_error.cpp:240
+#: core/job_error.cpp:243
 #, kde-format
 msgid "A file or folder cannot be dropped onto itself"
 msgstr "Фајл или фасцикла не може да се превуче сама на себе"
 
-#: core/job_error.cpp:243
+#: core/job_error.cpp:246
 #, kde-format
 msgid "A folder cannot be moved into itself"
 msgstr "Фасцикла не може да се премјести сама у себе"
 
-#: core/job_error.cpp:246
+#: core/job_error.cpp:249
 #, kde-format
 msgid "Communication with the local password server failed"
 msgstr "Пропала комуникација са локалним сервером лозинки"
 
-#: core/job_error.cpp:249
+#: core/job_error.cpp:252
 #, kde-format
 msgid "Unable to create KIO worker. %1"
 msgstr "Не могу да направим У/И захват. %1"
 
-#: core/job_error.cpp:253
+#: core/job_error.cpp:256
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -730,7 +730,7 @@ msgstr ""
 "Не могу да пренесем <filename>%1</filename> зато што је превелик. Одредишни "
 "фајл систем подржава фајлове само до 4 GiB"
 
-#: core/job_error.cpp:258
+#: core/job_error.cpp:261
 #, kde-format
 msgid ""
 "Privilege escalation is not necessary because \n"
@@ -741,17 +741,17 @@ msgstr ""
 "„%1“ припада текућем кориснику.\n"
 "Покушајте поново након измјене дозвола."
 
-#: core/job_error.cpp:261
+#: core/job_error.cpp:264
 #, kde-format
 msgid "File is too large to be trashed."
 msgstr "Фајл је превелик за смеће."
 
-#: core/job_error.cpp:264
+#: core/job_error.cpp:267
 #, kde-format
 msgid "A trash folder could not be found or created for this location."
 msgstr "Не могу да нађем ни да направим фасциклу смећа за ову локацију."
 
-#: core/job_error.cpp:267
+#: core/job_error.cpp:270
 #, kde-format
 msgid ""
 "Unknown error code %1\n"
@@ -762,65 +762,65 @@ msgstr ""
 "%2\n"
 "Пошаљите извјештај о грешци на https://bugs.kde.org."
 
-#: core/job_error.cpp:298
+#: core/job_error.cpp:301
 #, kde-format
 msgctxt "@info url"
 msgid "(unknown)"
 msgstr "(непознат)"
 
-#: core/job_error.cpp:304
+#: core/job_error.cpp:307
 #, kde-format
 msgctxt "@info %1 error name, %2 description"
 msgid "<qt><p><b>%1</b></p><p>%2</p></qt>"
 msgstr "<qt><p><b>%1</b></p><p>%2</p></qt>"
 
-#: core/job_error.cpp:308
+#: core/job_error.cpp:311
 #, kde-format
 msgid "<b>Technical reason</b>: "
 msgstr "<b>Технички разлог</b>: "
 
-#: core/job_error.cpp:310
+#: core/job_error.cpp:313
 #, kde-format
 msgid "<b>Details of the request</b>:"
 msgstr "<b>Детаљи захтјева</b>:"
 
-#: core/job_error.cpp:310
+#: core/job_error.cpp:313
 #, kde-format
 msgid "<li>URL: %1</li>"
 msgstr "<li>УРЛ: %1</li>"
 
-#: core/job_error.cpp:312
+#: core/job_error.cpp:315
 #, kde-format
 msgid "<li>Protocol: %1</li>"
 msgstr "<li>Протокол: %1</li>"
 
-#: core/job_error.cpp:314
+#: core/job_error.cpp:317
 #, kde-format
 msgid "<li>Date and time: %1</li>"
 msgstr "<li>Датум и вријеме: %1</li>"
 
-#: core/job_error.cpp:314
+#: core/job_error.cpp:317
 #, kde-format
 msgid "<li>Additional information: %1</li>"
 msgstr "<li>Додатни подаци: %1</li>"
 
-#: core/job_error.cpp:316
+#: core/job_error.cpp:319
 #, kde-format
 msgid "<b>Possible causes</b>:"
 msgstr "<b>Могући узроци</b>:"
 
-#: core/job_error.cpp:320
+#: core/job_error.cpp:323
 #, kde-format
 msgid "<b>Possible solutions</b>:"
 msgstr "<b>Могућа рјешења</b>:"
 
-#: core/job_error.cpp:364
+#: core/job_error.cpp:367
 #, kde-format
 msgctxt "@info protocol"
 msgid "(unknown)"
 msgstr "(непознат)"
 
-#: core/job_error.cpp:377
+#: core/job_error.cpp:380
 #, kde-format
 msgid ""
 "Contact your appropriate computer support system, whether the system "
@@ -829,17 +829,17 @@ msgstr ""
 "Обратите се подршци ради даље помоћи, било да се ради о систем-"
 "администратору или групи за техничку подршку."
 
-#: core/job_error.cpp:381
+#: core/job_error.cpp:384
 #, kde-format
 msgid "Contact the administrator of the server for further assistance."
 msgstr "Обратите се администратору сервера ради даље помоћи."
 
-#: core/job_error.cpp:384
+#: core/job_error.cpp:387
 #, kde-format
 msgid "Check your access permissions on this resource."
 msgstr "Провјерите ваша права приступа за овај ресурс."
 
-#: core/job_error.cpp:386
+#: core/job_error.cpp:389
 #, kde-format
 msgid ""
 "Your access permissions may be inadequate to perform the requested operation "
@@ -848,14 +848,14 @@ msgstr ""
 "Можда су вам права приступа недовољна за извођење захтијеваног поступка над "
 "овим ресурсом."
 
-#: core/job_error.cpp:389
+#: core/job_error.cpp:392
 #, kde-format
 msgid ""
 "The file may be in use (and thus locked) by another user or application."
 msgstr ""
 "Фајл можда користи неки други корисник или програм (због чега је закључан)."
 
-#: core/job_error.cpp:392
+#: core/job_error.cpp:395
 #, kde-format
 msgid ""
 "Check to make sure that no other application or user is using the file or "
@@ -864,17 +864,17 @@ msgstr ""
 "Провјерите да ли неки други програм или корисник користи дати фајл или га је "
 "закључао."
 
-#: core/job_error.cpp:395
+#: core/job_error.cpp:398
 #, kde-format
 msgid "Although unlikely, a hardware error may have occurred."
 msgstr "Иако мало вјероватно, можда је дошло до хардверске грешке."
 
-#: core/job_error.cpp:397
+#: core/job_error.cpp:400
 #, kde-format
 msgid "You may have encountered a bug in the program."
 msgstr "Можда сте наишли на грешку у програму."
 
-#: core/job_error.cpp:399
+#: core/job_error.cpp:402
 #, kde-format
 msgid ""
 "This is most likely to be caused by a bug in the program. Please consider "
@@ -883,7 +883,7 @@ msgstr ""
 "Ово је највјероватније проузроковано грешком у програму. Размислите о слању "
 "извјештаја о грешци као што је описано испод."
 
-#: core/job_error.cpp:402
+#: core/job_error.cpp:405
 #, kde-format
 msgid ""
 "Update your software to the latest version. Your distribution should provide "
@@ -892,7 +892,7 @@ msgstr ""
 "Ажурирајте програм на најновију верзију. Ваша дистрибуција би требало да "
 "обезбјеђује алатке за ажурирање програмâ."
 
-#: core/job_error.cpp:405
+#: core/job_error.cpp:408
 #, kde-format
 msgid ""
 "When all else fails, please consider helping the KDE team or the third party "
@@ -911,12 +911,12 @@ msgstr ""
 "податке дате изнад и додајте их у свој извјештај, заједно са свим осталим "
 "детаљима за које мислите да могу бити од помоћи."
 
-#: core/job_error.cpp:414
+#: core/job_error.cpp:417
 #, kde-format
 msgid "There may have been a problem with your network connection."
 msgstr "Можда постоји проблем са вашом везом ка мрежи."
 
-#: core/job_error.cpp:418
+#: core/job_error.cpp:421
 #, kde-format
 msgid ""
 "There may have been a problem with your network configuration. If you have "
@@ -925,7 +925,7 @@ msgstr ""
 "Можда постоји проблем у мрежној постави. Ако сте недавно без проблема "
 "приступали Интернету, ово је мало вјероватно."
 
-#: core/job_error.cpp:422
+#: core/job_error.cpp:425
 #, kde-format
 msgid ""
 "There may have been a problem at some point along the network path between "
@@ -934,42 +934,42 @@ msgstr ""
 "Можда постоји проблем у некој тачки дуж мрежног пута између сервера и овог "
 "рачунара."
 
-#: core/job_error.cpp:424
+#: core/job_error.cpp:427
 #, kde-format
 msgid "Try again, either now or at a later time."
 msgstr "Покушајте поново, одмах или мало касније."
 
-#: core/job_error.cpp:425
+#: core/job_error.cpp:428
 #, kde-format
 msgid "A protocol error or incompatibility may have occurred."
 msgstr "Можда је дошло до грешке или несагласности протокола."
 
-#: core/job_error.cpp:426
+#: core/job_error.cpp:429
 #, kde-format
 msgid "Ensure that the resource exists, and try again."
 msgstr "Увјерите се да ресурс постоји и покушајте поново."
 
-#: core/job_error.cpp:427
+#: core/job_error.cpp:430
 #, kde-format
 msgid "The specified resource may not exist."
 msgstr "Наведени ресурс можда не постоји."
 
-#: core/job_error.cpp:429
+#: core/job_error.cpp:432
 #, kde-format
 msgid "Double-check that you have entered the correct location and try again."
 msgstr "Провјерите да ли сте унијели тачну локацију и покушајте поново."
 
-#: core/job_error.cpp:431
+#: core/job_error.cpp:434
 #, kde-format
 msgid "Check your network connection status."
 msgstr "Провјерите стање везе ка мрежи."
 
-#: core/job_error.cpp:435
+#: core/job_error.cpp:438
 #, kde-format
 msgid "Cannot Open Resource For Reading"
 msgstr "Не могу да отворим ресурс за читање"
 
-#: core/job_error.cpp:437
+#: core/job_error.cpp:440
 #, kde-format
 msgid ""
 "This means that the contents of the requested file or folder <strong>%1</"
@@ -978,17 +978,17 @@ msgstr ""
 "Ово значи да садржај захтијеваног фајла или фасцикле <strong>%1</strong> не "
 "може бити добављен јер није могао бити обезбјеђен приступ за читање."
 
-#: core/job_error.cpp:442
+#: core/job_error.cpp:445
 #, kde-format
 msgid "You may not have permissions to read the file or open the folder."
 msgstr "Можда немате дозволе да читате фајл или отворите фасциклу."
 
-#: core/job_error.cpp:449
+#: core/job_error.cpp:452
 #, kde-format
 msgid "Cannot Open Resource For Writing"
 msgstr "Не могу да отворим ресурс за уписивање"
 
-#: core/job_error.cpp:451
+#: core/job_error.cpp:454
 #, kde-format
 msgid ""
 "This means that the file, <strong>%1</strong>, could not be written to as "
@@ -997,19 +997,19 @@ msgstr ""
 "Ово значи да фајл <strong>%1</strong> не може бити записан као што је "
 "захтијевано, зато што се не може добити приступ за упис."
 
-#: core/job_error.cpp:460
+#: core/job_error.cpp:463
 #, kde-format
 msgid "Cannot Launch Process required by the %1 Protocol"
 msgstr ""
 "Не могу да покренем процес захтијеван протоколом %1|/|Не могу да покренем "
 "процес захтијеван протоколом $[ном %1]"
 
-#: core/job_error.cpp:461
+#: core/job_error.cpp:464
 #, kde-format
 msgid "Unable to Launch Process"
 msgstr "Не могу да покренем процес"
 
-#: core/job_error.cpp:463
+#: core/job_error.cpp:466
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1022,7 +1022,7 @@ msgstr ""
 "<strong>$[ном %1]</strong> не може да се нађе или покрене. Ово је обично из "
 "техничких разлога."
 
-#: core/job_error.cpp:468
+#: core/job_error.cpp:471
 #, kde-format
 msgid ""
 "The program which provides compatibility with this protocol may not have "
@@ -1033,12 +1033,12 @@ msgstr ""
 "при посљедњој надоградњи КДЕ‑а. То може изазвати несагласност програма са "
 "текућом верзијом и стога онемогућити покретање."
 
-#: core/job_error.cpp:477
+#: core/job_error.cpp:480
 #, kde-format
 msgid "Internal Error"
 msgstr "Унутрашња грешка"
 
-#: core/job_error.cpp:479
+#: core/job_error.cpp:482
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1047,12 +1047,12 @@ msgstr ""
 "Програм на вашем рачунару који обезбјеђује приступ протоколу <strong>%1</"
 "strong> пријавио је унутрашњу грешку."
 
-#: core/job_error.cpp:487
+#: core/job_error.cpp:490
 #, kde-format
 msgid "Improperly Formatted URL"
 msgstr "Неправилно форматиран УРЛ"
 
-#: core/job_error.cpp:489
+#: core/job_error.cpp:492
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
@@ -1067,12 +1067,12 @@ msgstr ""
 "lozinka@www.primjer.org:port/fascikla/ime.nastavak?upit=vrijednost</strong></"
 "blockquote>"
 
-#: core/job_error.cpp:498
+#: core/job_error.cpp:501
 #, kde-format
 msgid "Unsupported Protocol %1"
 msgstr "Протокол %1 није подржан"
 
-#: core/job_error.cpp:500
+#: core/job_error.cpp:503
 #, kde-format
 msgid ""
 "The protocol <strong>%1</strong> is not supported by the KDE programs "
@@ -1081,12 +1081,12 @@ msgstr ""
 "КДЕ програми тренутно инсталирани на овом рачунару не подржавају протокол "
 "<strong>%1</strong>."
 
-#: core/job_error.cpp:503
+#: core/job_error.cpp:506
 #, kde-format
 msgid "The requested protocol may not be supported."
 msgstr "Захтијевани протокол можда није подржан."
 
-#: core/job_error.cpp:505
+#: core/job_error.cpp:508
 #, kde-format
 msgid ""
 "The versions of the %1 protocol supported by this computer and the server "
@@ -1095,7 +1095,7 @@ msgstr ""
 "Верзије протокола %1 које подржавају овај рачунар и сервер можда нису "
 "сагласне."
 
-#: core/job_error.cpp:509
+#: core/job_error.cpp:512
 #, kde-format
 msgid ""
 "You may perform a search on the Internet for a software plugin (called a "
@@ -1106,17 +1106,17 @@ msgstr ""
 "подржава овај протокол. Добро полазиште је <a href=\"https://store.kde.org/"
 "\">https://store.kde.org</a>."
 
-#: core/job_error.cpp:517
+#: core/job_error.cpp:520
 #, kde-format
 msgid "URL Does Not Refer to a Resource."
 msgstr "УРЛ не упућује на ресурс."
 
-#: core/job_error.cpp:518
+#: core/job_error.cpp:521
 #, kde-format
 msgid "Protocol is a Filter Protocol"
 msgstr "Протокол је филтерски протокол"
 
-#: core/job_error.cpp:520
+#: core/job_error.cpp:523
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
@@ -1125,7 +1125,7 @@ msgstr ""
 "<strong>У</strong>ниформни <strong>р</strong>есурсни <strong>л</"
 "strong>окатор (УРЛ) који сте унијели не упућује на неки одређени ресурс."
 
-#: core/job_error.cpp:524
+#: core/job_error.cpp:527
 #, kde-format
 msgid ""
 "KDE is able to communicate through a protocol within a protocol; the "
@@ -1137,12 +1137,12 @@ msgstr ""
 "за коришћење само у таквим случајевима, али ово није један од тих. Ово је "
 "риједак догађај, и врло вјероватно указује на грешку у програмирању."
 
-#: core/job_error.cpp:532
+#: core/job_error.cpp:535
 #, kde-format
 msgid "Unsupported Action: %1"
 msgstr "Неподржана радња: %1"
 
-#: core/job_error.cpp:534
+#: core/job_error.cpp:537
 #, kde-format
 msgid ""
 "The requested action is not supported by the KDE program which is "
@@ -1151,7 +1151,7 @@ msgstr ""
 "КДЕ програм који имплементира протокол <strong>%1</strong> не подржава "
 "захтијевану радњу."
 
-#: core/job_error.cpp:538
+#: core/job_error.cpp:541
 #, kde-format
 msgid ""
 "This error is very much dependent on the KDE program. The additional "
@@ -1164,17 +1164,17 @@ msgstr ""
 
 # >> Advice to the user, as in 'Please, attempt to find...',
 # >> and similar for many messages below after the problem has been stated
-#: core/job_error.cpp:542
+#: core/job_error.cpp:545
 #, kde-format
 msgid "Attempt to find another way to accomplish the same outcome."
 msgstr "Покушајте да нађете други начин за постизање истог исхода."
 
-#: core/job_error.cpp:547
+#: core/job_error.cpp:550
 #, kde-format
 msgid "File Expected"
 msgstr "Очекиван је фајл"
 
-#: core/job_error.cpp:549
+#: core/job_error.cpp:552
 #, kde-format
 msgid ""
 "The request expected a file, however the folder <strong>%1</strong> was "
@@ -1183,17 +1183,17 @@ msgstr ""
 "Захтјев је очекивао фајл, али умјесто тога је нађена фасцикла <strong>%1</"
 "strong>."
 
-#: core/job_error.cpp:552
+#: core/job_error.cpp:555
 #, kde-format
 msgid "This may be an error on the server side."
 msgstr "Ово је можда грешка на страни сервера."
 
-#: core/job_error.cpp:557
+#: core/job_error.cpp:560
 #, kde-format
 msgid "Folder Expected"
 msgstr "Очекивана је фасцикла"
 
-#: core/job_error.cpp:559
+#: core/job_error.cpp:562
 #, kde-format
 msgid ""
 "The request expected a folder, however the file <strong>%1</strong> was "
@@ -1202,17 +1202,17 @@ msgstr ""
 "Захтјев је очекивао фасциклу, али умјесто тога је нађен фајл <strong>%1</"
 "strong>."
 
-#: core/job_error.cpp:567
+#: core/job_error.cpp:570
 #, kde-format
 msgid "File or Folder Does Not Exist"
 msgstr "Фајл или фасцикла не постоји"
 
-#: core/job_error.cpp:569
+#: core/job_error.cpp:572
 #, kde-format
 msgid "The specified file or folder <strong>%1</strong> does not exist."
 msgstr "Назначени фајл или фасцикла <strong>%1</strong> не постоји."
 
-#: core/job_error.cpp:579
+#: core/job_error.cpp:582
 #, kde-format
 msgid ""
 "The requested file could not be created because a file with the same name "
@@ -1220,22 +1220,22 @@ msgid ""
 msgstr ""
 "Захтијевани фајл не може бити направљен зато што истоимени фајл већ постоји."
 
-#: core/job_error.cpp:582
+#: core/job_error.cpp:585
 #, kde-format
 msgid "Try moving the current file out of the way first, and then try again."
 msgstr "Премјестите тренутни фајл негдје другдје, па покушајте поново."
 
-#: core/job_error.cpp:584
+#: core/job_error.cpp:587
 #, kde-format
 msgid "Delete the current file and try again."
 msgstr "Обришите тренутни фајл и покушајте поново."
 
-#: core/job_error.cpp:584
+#: core/job_error.cpp:587
 #, kde-format
 msgid "Choose an alternate filename for the new file."
 msgstr "Изаберите друго име за нови фајл."
 
-#: core/job_error.cpp:590
+#: core/job_error.cpp:593
 #, kde-format
 msgid ""
 "The requested folder could not be created because a folder with the same "
@@ -1244,27 +1244,27 @@ msgstr ""
 "Захтијевана фасцикла не може бити направљена зато што истоимена фасцикла већ "
 "постоји."
 
-#: core/job_error.cpp:593
+#: core/job_error.cpp:596
 #, kde-format
 msgid "Try moving the current folder out of the way first, and then try again."
 msgstr "Премјестите тренутну фасциклу негдје другдје, па покушајте поново."
 
-#: core/job_error.cpp:595
+#: core/job_error.cpp:598
 #, kde-format
 msgid "Delete the current folder and try again."
 msgstr "Обришите тренутну фасциклу и покушајте поново."
 
-#: core/job_error.cpp:595
+#: core/job_error.cpp:598
 #, kde-format
 msgid "Choose an alternate name for the new folder."
 msgstr "Изаберите друго име за нову фасциклу."
 
-#: core/job_error.cpp:599
+#: core/job_error.cpp:602
 #, kde-format
 msgid "Unknown Host"
 msgstr "Непознат домаћин"
 
-#: core/job_error.cpp:601
+#: core/job_error.cpp:604
 #, kde-format
 msgid ""
 "An unknown host error indicates that the server with the requested name, "
@@ -1273,35 +1273,35 @@ msgstr ""
 "Грешка „непознат домаћин“ указује да сервер са захтијеваним именом, <strong>"
 "%1</strong>, не може бити пронађен на Интернету."
 
-#: core/job_error.cpp:606
+#: core/job_error.cpp:609
 #, kde-format
 msgid ""
 "The name that you typed, %1, may not exist: it may be incorrectly typed."
 msgstr "Име које сте унијели, %1, можда не постоји: можда је погрешно унијето."
 
-#: core/job_error.cpp:614
+#: core/job_error.cpp:617
 #, kde-format
 msgid "Access Denied"
 msgstr "Приступ је одбијен"
 
-#: core/job_error.cpp:616
+#: core/job_error.cpp:619
 #, kde-format
 msgid "Access was denied to the specified resource, <strong>%1</strong>."
 msgstr "Приступ задатом ресурсу <strong>%1</strong> је одбијен."
 
-#: core/job_error.cpp:620 core/job_error.cpp:896
+#: core/job_error.cpp:623 core/job_error.cpp:899
 #, kde-format
 msgid "You may have supplied incorrect authentication details or none at all."
 msgstr ""
 "Можда сте навели нетачне детаље за аутентификацију или их уопште нисте ни "
 "навели."
 
-#: core/job_error.cpp:623 core/job_error.cpp:899
+#: core/job_error.cpp:626 core/job_error.cpp:902
 #, kde-format
 msgid "Your account may not have permission to access the specified resource."
 msgstr "Ваш налог нема дозволу да приступа датом ресурсу."
 
-#: core/job_error.cpp:626 core/job_error.cpp:903 core/job_error.cpp:921
+#: core/job_error.cpp:629 core/job_error.cpp:906 core/job_error.cpp:924
 #, kde-format
 msgid ""
 "Retry the request and ensure your authentication details are entered "
@@ -1310,24 +1310,24 @@ msgstr ""
 "Поновите захтјев и увјерите се да су детаљи за аутентификацију исправно "
 "унијети."
 
-#: core/job_error.cpp:635
+#: core/job_error.cpp:638
 #, kde-format
 msgid "Write Access Denied"
 msgstr "Приступ за упис је одбијен"
 
-#: core/job_error.cpp:637
+#: core/job_error.cpp:640
 #, kde-format
 msgid ""
 "This means that an attempt to write to the file <strong>%1</strong> was "
 "rejected."
 msgstr "Ово значи да је покушај уписа у фајл <strong>%1</strong> одбијен."
 
-#: core/job_error.cpp:645
+#: core/job_error.cpp:648
 #, kde-format
 msgid "Unable to Enter Folder"
 msgstr "Не могу да уђем у фасциклу"
 
-#: core/job_error.cpp:647
+#: core/job_error.cpp:650
 #, kde-format
 msgid ""
 "This means that an attempt to enter (in other words, to open) the requested "
@@ -1336,17 +1336,17 @@ msgstr ""
 "Ово значи да је покушај уласка (другим ријечима отварања) у захтијевану "
 "фасциклу <strong>%1</strong> одбијен."
 
-#: core/job_error.cpp:655
+#: core/job_error.cpp:658
 #, kde-format
 msgid "Folder Listing Unavailable"
 msgstr "Листање фасцикле није доступно"
 
-#: core/job_error.cpp:656
+#: core/job_error.cpp:659
 #, kde-format
 msgid "Protocol %1 is not a Filesystem"
 msgstr "Протокол %1 није фајл систем"
 
-#: core/job_error.cpp:658
+#: core/job_error.cpp:661
 #, kde-format
 msgid ""
 "This means that a request was made which requires determining the contents "
@@ -1356,12 +1356,12 @@ msgstr ""
 "Ово значи да је упућен захтјев који захтијева утврђивање садржаја фасцикле, "
 "а КДЕ програм који подржава овај протокол не може да то уради."
 
-#: core/job_error.cpp:666
+#: core/job_error.cpp:669
 #, kde-format
 msgid "Cyclic Link Detected"
 msgstr "Откривена је кружна веза"
 
-#: core/job_error.cpp:668
+#: core/job_error.cpp:671
 #, kde-format
 msgid ""
 "UNIX environments are commonly able to link a file or folder to a separate "
@@ -1373,7 +1373,7 @@ msgstr ""
 "или локацијом. КДЕ је открио везу или низ веза које резултују бесконачном "
 "петљом — тј. фајл је (можда неким изоколним путем) повезан са самим собом."
 
-#: core/job_error.cpp:673 core/job_error.cpp:699
+#: core/job_error.cpp:676 core/job_error.cpp:702
 #, kde-format
 msgid ""
 "Delete one part of the loop in order that it does not cause an infinite "
@@ -1382,27 +1382,27 @@ msgstr ""
 "Обришите један дио петље тако да више не буде бесконачна, па покушајте "
 "поново."
 
-#: core/job_error.cpp:683
+#: core/job_error.cpp:686
 #, kde-format
 msgid "Request Aborted By User"
 msgstr "Корисник је обуставио захтјев"
 
-#: core/job_error.cpp:685 core/job_error.cpp:1074
+#: core/job_error.cpp:688 core/job_error.cpp:1077
 #, kde-format
 msgid "The request was not completed because it was aborted."
 msgstr "Захтјев није довршен зато што га је корисник обуставио."
 
-#: core/job_error.cpp:687 core/job_error.cpp:942 core/job_error.cpp:1076
+#: core/job_error.cpp:690 core/job_error.cpp:945 core/job_error.cpp:1079
 #, kde-format
 msgid "Retry the request."
 msgstr "Поново покушајте захтјев."
 
-#: core/job_error.cpp:691
+#: core/job_error.cpp:694
 #, kde-format
 msgid "Cyclic Link Detected During Copy"
 msgstr "Откривена је кружна веза при копирању"
 
-#: core/job_error.cpp:693
+#: core/job_error.cpp:696
 #, kde-format
 msgid ""
 "UNIX environments are commonly able to link a file or folder to a separate "
@@ -1415,17 +1415,17 @@ msgstr ""
 "које резултују бесконачном петљом — тј. фајл је (можда неким изоколним "
 "путем) повезан са самим собом."
 
-#: core/job_error.cpp:705
+#: core/job_error.cpp:708
 #, kde-format
 msgid "Could Not Create Network Connection"
 msgstr "Не могу да остварим мрежну везу"
 
-#: core/job_error.cpp:706
+#: core/job_error.cpp:709
 #, kde-format
 msgid "Could Not Create Socket"
 msgstr "Не могу да створим сокет"
 
-#: core/job_error.cpp:708
+#: core/job_error.cpp:711
 #, kde-format
 msgid ""
 "This is a fairly technical error in which a required device for network "
@@ -1434,8 +1434,8 @@ msgstr ""
 "Ово је прилично техничка грешка у којој потребни уређај за мрежну "
 "комуникацију (сокет) није могао бити створен."
 
-#: core/job_error.cpp:711 core/job_error.cpp:860 core/job_error.cpp:873
-#: core/job_error.cpp:884
+#: core/job_error.cpp:714 core/job_error.cpp:863 core/job_error.cpp:876
+#: core/job_error.cpp:887
 #, kde-format
 msgid ""
 "The network connection may be incorrectly configured, or the network "
@@ -1443,12 +1443,12 @@ msgid ""
 msgstr ""
 "Мрежна веза није можда добро подешена, или можда мрежно сучеље није укључено."
 
-#: core/job_error.cpp:717
+#: core/job_error.cpp:720
 #, kde-format
 msgid "Connection to Server Refused"
 msgstr "Веза ка серверу је одбијена"
 
-#: core/job_error.cpp:719
+#: core/job_error.cpp:722
 #, kde-format
 msgid ""
 "The server <strong>%1</strong> refused to allow this computer to make a "
@@ -1456,7 +1456,7 @@ msgid ""
 msgstr ""
 "Сервер <strong>%1</strong> је одбио да дозволи овом рачунару да направи везу."
 
-#: core/job_error.cpp:723
+#: core/job_error.cpp:726
 #, kde-format
 msgid ""
 "The server, while currently connected to the Internet, may not be configured "
@@ -1465,7 +1465,7 @@ msgstr ""
 "Сервер, док је тренутно повезан на Интернет, можда није подешен да дозвољава "
 "захтјеве."
 
-#: core/job_error.cpp:726
+#: core/job_error.cpp:729
 #, kde-format
 msgid ""
 "The server, while currently connected to the Internet, may not be running "
@@ -1474,7 +1474,7 @@ msgstr ""
 "На серверу, док је тренутно повезан на Интернет, можда није покренут "
 "захтијевани сервис (%1)."
 
-#: core/job_error.cpp:730
+#: core/job_error.cpp:733
 #, kde-format
 msgid ""
 "A network firewall (a device which restricts Internet requests), either "
@@ -1484,12 +1484,12 @@ msgstr ""
 "Мрежни заштитни зид (уређај који ограничава интернет захтјеве), или штитећи "
 "вашу или мрежу сервера, можда је интервенисао и спријечио захтјев."
 
-#: core/job_error.cpp:737
+#: core/job_error.cpp:740
 #, kde-format
 msgid "Connection to Server Closed Unexpectedly"
 msgstr "Веза са сервером је неочекивано затворена"
 
-#: core/job_error.cpp:739
+#: core/job_error.cpp:742
 #, kde-format
 msgid ""
 "Although a connection was established to <strong>%1</strong>, the connection "
@@ -1498,7 +1498,7 @@ msgstr ""
 "Иако је успостављена веза са <strong>%1</strong>, затворена је на "
 "неочекиваној тачки комуникације."
 
-#: core/job_error.cpp:745
+#: core/job_error.cpp:748
 #, kde-format
 msgid ""
 "A protocol error may have occurred, causing the server to close the "
@@ -1507,17 +1507,17 @@ msgstr ""
 "Можда је дошло до грешке у протоколу, која је проузроковала да сервер у "
 "одговор затвори везу."
 
-#: core/job_error.cpp:751
+#: core/job_error.cpp:754
 #, kde-format
 msgid "URL Resource Invalid"
 msgstr "УРЛ ресурс је неисправан"
 
-#: core/job_error.cpp:752
+#: core/job_error.cpp:755
 #, kde-format
 msgid "Protocol %1 is not a Filter Protocol"
 msgstr "Протокол %1 није филтерски протокол"
 
-#: core/job_error.cpp:754
+#: core/job_error.cpp:757
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
@@ -1529,7 +1529,7 @@ msgstr ""
 "приступање датом ресурсу, <strong>%1%2</strong>."
 
 # rewrite-msgid: /such an action/that/
-#: core/job_error.cpp:761
+#: core/job_error.cpp:764
 #, kde-format
 msgid ""
 "KDE is able to communicate through a protocol within a protocol. This "
@@ -1542,17 +1542,17 @@ msgstr ""
 "може учинити. Ово је риједак догађај, и врло вјероватно указује на грешку у "
 "програмирању."
 
-#: core/job_error.cpp:769
+#: core/job_error.cpp:772
 #, kde-format
 msgid "Unable to Initialize Input/Output Device"
 msgstr "Не могу да припремим улазно/излазни уређај"
 
-#: core/job_error.cpp:770
+#: core/job_error.cpp:773
 #, kde-format
 msgid "Could Not Mount Device"
 msgstr "Не могу да монтирам уређај"
 
-#: core/job_error.cpp:772
+#: core/job_error.cpp:775
 #, kde-format
 msgid ""
 "The requested device could not be initialized (\"mounted\"). The reported "
@@ -1561,7 +1561,7 @@ msgstr ""
 "Захтијевани уређај није могао бити припремљен („монтиран“). Пријављена "
 "грешка је: <strong>%1</strong>"
 
-#: core/job_error.cpp:776
+#: core/job_error.cpp:779
 #, kde-format
 msgid ""
 "The device may not be ready, for example there may be no media in a "
@@ -1571,7 +1571,7 @@ msgstr ""
 "Уређај можда није спреман, нпр. можда није убачен медијум у ЦД јединицу; "
 "или, ако се ради о периферном/преносном уређају, можда није исправно повезан."
 
-#: core/job_error.cpp:781
+#: core/job_error.cpp:784
 #, kde-format
 msgid ""
 "You may not have permissions to initialize (\"mount\") the device. On UNIX "
@@ -1581,7 +1581,7 @@ msgstr ""
 "Можда немате дозволе да припремите („монтирате“) уређај. На уникс системима "
 "често су потребна овлашћења систем-администратора за припремање уређаја."
 
-#: core/job_error.cpp:786
+#: core/job_error.cpp:789
 #, kde-format
 msgid ""
 "Check that the device is ready; removable drives must contain media, and "
@@ -1591,17 +1591,17 @@ msgstr ""
 "медијум, а преносни уређаји морају бити повезани и укључени; затим покушајте "
 "поново."
 
-#: core/job_error.cpp:793
+#: core/job_error.cpp:796
 #, kde-format
 msgid "Unable to Uninitialize Input/Output Device"
 msgstr "Не могу да отпустим улазно/излазни уређај"
 
-#: core/job_error.cpp:794
+#: core/job_error.cpp:797
 #, kde-format
 msgid "Could Not Unmount Device"
 msgstr "Не могу да демонтирам уређај"
 
-#: core/job_error.cpp:796
+#: core/job_error.cpp:799
 #, kde-format
 msgid ""
 "The requested device could not be uninitialized (\"unmounted\"). The "
@@ -1610,7 +1610,7 @@ msgstr ""
 "Захтијевани уређај није могао бити отпуштен („демонтиран“). Пријављена "
 "грешка је: <strong>%1</strong>"
 
-#: core/job_error.cpp:800
+#: core/job_error.cpp:803
 #, kde-format
 msgid ""
 "The device may be busy, that is, still in use by another application or "
@@ -1621,7 +1621,7 @@ msgstr ""
 "и отворен прозор прегледача на локацији на овом уређају може да изазове "
 "овакво заузеће."
 
-#: core/job_error.cpp:805
+#: core/job_error.cpp:808
 #, kde-format
 msgid ""
 "You may not have permissions to uninitialize (\"unmount\") the device. On "
@@ -1632,18 +1632,18 @@ msgstr ""
 "системима често су потребна овлашћења систем-администратора за отпуштање "
 "уређаја."
 
-#: core/job_error.cpp:810
+#: core/job_error.cpp:813
 #, kde-format
 msgid "Check that no applications are accessing the device, and try again."
 msgstr ""
 "Увјерите се да ниједан програм не приступа уређају, па покушајте поново."
 
-#: core/job_error.cpp:816
+#: core/job_error.cpp:819
 #, kde-format
 msgid "Cannot Read From Resource"
 msgstr "Не могу да читам из ресурса"
 
-#: core/job_error.cpp:818
+#: core/job_error.cpp:821
 #, kde-format
 msgid ""
 "This means that although the resource, <strong>%1</strong>, was able to be "
@@ -1652,17 +1652,17 @@ msgstr ""
 "Ово значи да иако је ресурс <strong>%1</strong> могао бити отворен, дошло је "
 "до грешке при читању садржаја из њега."
 
-#: core/job_error.cpp:822
+#: core/job_error.cpp:825
 #, kde-format
 msgid "You may not have permissions to read from the resource."
 msgstr "Можда немате дозволе за читање из овог ресурса."
 
-#: core/job_error.cpp:835
+#: core/job_error.cpp:838
 #, kde-format
 msgid "Cannot Write to Resource"
 msgstr "Не могу да пишем у ресурс"
 
-#: core/job_error.cpp:837
+#: core/job_error.cpp:840
 #, kde-format
 msgid ""
 "This means that although the resource, <strong>%1</strong>, was able to be "
@@ -1671,22 +1671,22 @@ msgstr ""
 "Ово значи да иако је ресурс <strong>%1</strong> могао бити отворен, дошло је "
 "до грешке при упису садржаја у њега."
 
-#: core/job_error.cpp:840
+#: core/job_error.cpp:843
 #, kde-format
 msgid "You may not have permissions to write to the resource."
 msgstr "Можда немате дозволе за писање у овај ресурс."
 
-#: core/job_error.cpp:853 core/job_error.cpp:866
+#: core/job_error.cpp:856 core/job_error.cpp:869
 #, kde-format
 msgid "Could Not Listen for Network Connections"
 msgstr "Не могу да слушам за мрежним везама"
 
-#: core/job_error.cpp:854
+#: core/job_error.cpp:857
 #, kde-format
 msgid "Could Not Bind"
 msgstr "Не могу да повежем"
 
-#: core/job_error.cpp:856 core/job_error.cpp:869
+#: core/job_error.cpp:859 core/job_error.cpp:872
 #, kde-format
 msgid ""
 "This is a fairly technical error in which a required device for network "
@@ -1697,17 +1697,17 @@ msgstr ""
 "комуникацију (сокет) није могао бити успостављен тако да слуша долазеће "
 "мрежне везе."
 
-#: core/job_error.cpp:867
+#: core/job_error.cpp:870
 #, kde-format
 msgid "Could Not Listen"
 msgstr "Не могу да слушам"
 
-#: core/job_error.cpp:879
+#: core/job_error.cpp:882
 #, kde-format
 msgid "Could Not Accept Network Connection"
 msgstr "Не могу да прихватим мрежну везу"
 
-#: core/job_error.cpp:881
+#: core/job_error.cpp:884
 #, kde-format
 msgid ""
 "This is a fairly technical error in which an error occurred while attempting "
@@ -1716,33 +1716,33 @@ msgstr ""
 "Ово је прилично техничка грешка до које је дошло приликом покушаја да се "
 "прихвати долазећа мрежна веза."
 
-#: core/job_error.cpp:886
+#: core/job_error.cpp:889
 #, kde-format
 msgid "You may not have permissions to accept the connection."
 msgstr "Можда немате дозволе за прихватање ове везе."
 
-#: core/job_error.cpp:891
+#: core/job_error.cpp:894
 #, kde-format
 msgid "Could Not Login: %1"
 msgstr "Не могу да се пријавим: %1"
 
-#: core/job_error.cpp:893
+#: core/job_error.cpp:896
 #, kde-format
 msgid ""
 "An attempt to login to perform the requested operation was unsuccessful."
 msgstr "Пријављивање ради извођења захтијеваног поступка није успјело."
 
-#: core/job_error.cpp:909
+#: core/job_error.cpp:912
 #, kde-format
 msgid "Could Not Determine Resource Status"
 msgstr "Не могу да одредим стање ресурса"
 
-#: core/job_error.cpp:910
+#: core/job_error.cpp:913
 #, kde-format
 msgid "Could Not Stat Resource"
 msgstr "Не могу да испитам ресурс"
 
-#: core/job_error.cpp:912
+#: core/job_error.cpp:915
 #, kde-format
 msgid ""
 "An attempt to determine information about the status of the resource <strong>"
@@ -1751,69 +1751,69 @@ msgstr ""
 "Одређивање податка о стању ресурса <strong>%1</strong> (име, тип, величина, "
 "итд.) није успјело."
 
-#: core/job_error.cpp:917
+#: core/job_error.cpp:920
 #, kde-format
 msgid "The specified resource may not have existed or may not be accessible."
 msgstr "Задати ресурс можда не постоји или није приступачан."
 
 #. i18n( "Could not terminate listing %1" ).arg( errorText );
-#: core/job_error.cpp:928
+#: core/job_error.cpp:931
 #, kde-format
 msgid "Could Not Cancel Listing"
 msgstr "Не могу да откажем листање"
 
 # well-spelled: ПОПРАВИМЕ
-#: core/job_error.cpp:929
+#: core/job_error.cpp:932
 #, kde-format
 msgid "FIXME: Document this"
 msgstr "ПОПРАВИМЕ: Документуј ово"
 
-#: core/job_error.cpp:933
+#: core/job_error.cpp:936
 #, kde-format
 msgid "Could Not Create Folder"
 msgstr "Не могу да направим фасциклу"
 
-#: core/job_error.cpp:934
+#: core/job_error.cpp:937
 #, kde-format
 msgid "An attempt to create the requested folder failed."
 msgstr "Прављење захтијеване фасцикле није успјело."
 
-#: core/job_error.cpp:937
+#: core/job_error.cpp:940
 #, kde-format
 msgid "The location where the folder was to be created may not exist."
 msgstr "Локација гдје је фасцикла требало да се направи можда не постоји."
 
-#: core/job_error.cpp:946
+#: core/job_error.cpp:949
 #, kde-format
 msgid "Could Not Remove Folder"
 msgstr "Не могу да уклоним фасциклу"
 
-#: core/job_error.cpp:948
+#: core/job_error.cpp:951
 #, kde-format
 msgid "An attempt to remove the specified folder, <strong>%1</strong>, failed."
 msgstr "Уклањање задате фасцикле <strong>%1</strong> није успјело."
 
-#: core/job_error.cpp:951
+#: core/job_error.cpp:954
 #, kde-format
 msgid "The specified folder may not exist."
 msgstr "Задата фасцикла можда не постоји."
 
-#: core/job_error.cpp:951
+#: core/job_error.cpp:954
 #, kde-format
 msgid "The specified folder may not be empty."
 msgstr "Задата фасцикла можда није празна."
 
-#: core/job_error.cpp:956
+#: core/job_error.cpp:959
 #, kde-format
 msgid "Ensure that the folder exists and is empty, and try again."
 msgstr "Увјерите се да фасцикла постоји и да је празна, па покушајте поново."
 
-#: core/job_error.cpp:962
+#: core/job_error.cpp:965
 #, kde-format
 msgid "Could Not Resume File Transfer"
 msgstr "Не могу да наставим пренос фајла"
 
-#: core/job_error.cpp:964
+#: core/job_error.cpp:967
 #, kde-format
 msgid ""
 "The specified request asked that the transfer of file <strong>%1</strong> be "
@@ -1822,44 +1822,44 @@ msgstr ""
 "Задати захтјев је затражио да се пренос фајла <strong>%1</strong> настави од "
 "одређене тачке. То није било могуће."
 
-#: core/job_error.cpp:969
+#: core/job_error.cpp:972
 #, kde-format
 msgid "The protocol, or the server, may not support file resuming."
 msgstr "Протокол, или сервер, можда не подржава наставак преноса."
 
-#: core/job_error.cpp:972
+#: core/job_error.cpp:975
 #, kde-format
 msgid "Retry the request without attempting to resume transfer."
 msgstr "Поновите захтјев без покушаја да се пренос настави."
 
-#: core/job_error.cpp:977
+#: core/job_error.cpp:980
 #, kde-format
 msgid "Could Not Rename Resource"
 msgstr "Не могу да преименујем ресурс"
 
-#: core/job_error.cpp:979
+#: core/job_error.cpp:982
 #, kde-format
 msgid "An attempt to rename the specified resource <strong>%1</strong> failed."
 msgstr "Преименовање наведеног ресурса <strong>%1</strong> није успјело."
 
-#: core/job_error.cpp:990
+#: core/job_error.cpp:993
 #, kde-format
 msgid "Could Not Alter Permissions of Resource"
 msgstr "Не могу да измијеним дозволе ресурса"
 
-#: core/job_error.cpp:992
+#: core/job_error.cpp:995
 #, kde-format
 msgid ""
 "An attempt to alter the permissions on the specified resource <strong>%1</"
 "strong> failed."
 msgstr "Промјена дозвола за наведени ресурс <strong>%1</strong> није успјела."
 
-#: core/job_error.cpp:1000
+#: core/job_error.cpp:1003
 #, kde-format
 msgid "Could Not Change Ownership of Resource"
 msgstr "Не могу да промијеним власништво над ресурсом"
 
-#: core/job_error.cpp:1002
+#: core/job_error.cpp:1005
 #, kde-format
 msgid ""
 "An attempt to change the ownership of the specified resource <strong>%1</"
@@ -1867,22 +1867,22 @@ msgid ""
 msgstr ""
 "Промјена власништва над наведеним ресурсом <strong>%1</strong> није успјела."
 
-#: core/job_error.cpp:1010
+#: core/job_error.cpp:1013
 #, kde-format
 msgid "Could Not Delete Resource"
 msgstr "Не могу да обришем ресурс"
 
-#: core/job_error.cpp:1012
+#: core/job_error.cpp:1015
 #, kde-format
 msgid "An attempt to delete the specified resource <strong>%1</strong> failed."
 msgstr "Брисање наведеног ресурса <strong>%1</strong> није успјело."
 
-#: core/job_error.cpp:1020
+#: core/job_error.cpp:1023
 #, kde-format
 msgid "Unexpected Program Termination"
 msgstr "Неочекивано окончање програма"
 
-#: core/job_error.cpp:1022
+#: core/job_error.cpp:1025
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1891,12 +1891,12 @@ msgstr ""
 "Програм на вашем рачунару који обезбјеђује приступ протоколу <strong>%1</"
 "strong> неочекивано је прекинут."
 
-#: core/job_error.cpp:1030
+#: core/job_error.cpp:1033
 #, kde-format
 msgid "Out of Memory"
 msgstr "Нема више меморије"
 
-#: core/job_error.cpp:1032
+#: core/job_error.cpp:1035
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1905,12 +1905,12 @@ msgstr ""
 "Програм на вашем рачунару који обезбјеђује приступ протоколу <strong>%1</"
 "strong> није могао да добије меморију потребну за наставак."
 
-#: core/job_error.cpp:1041
+#: core/job_error.cpp:1044
 #, kde-format
 msgid "Unknown Proxy Host"
 msgstr "Непознат прокси домаћин"
 
-#: core/job_error.cpp:1043
+#: core/job_error.cpp:1046
 #, kde-format
 msgid ""
 "While retrieving information about the specified proxy host, <strong>%1</"
@@ -1921,7 +1921,7 @@ msgstr ""
 "strong>, дошло је до грешке „непознат домаћин“. Ова грешка значи да "
 "захтијевано име није могло да се пронађе на Интернету."
 
-#: core/job_error.cpp:1049
+#: core/job_error.cpp:1052
 #, kde-format
 msgid ""
 "There may have been a problem with your network configuration, specifically "
@@ -1932,17 +1932,17 @@ msgstr ""
 "проксија. Ако сте недавно приступали Интернету без проблема, ово је мало "
 "вјероватно."
 
-#: core/job_error.cpp:1053
+#: core/job_error.cpp:1056
 #, kde-format
 msgid "Double-check your proxy settings and try again."
 msgstr "Пажљиво провјерите поставке проксија и покушајте поново."
 
-#: core/job_error.cpp:1057
+#: core/job_error.cpp:1060
 #, kde-format
 msgid "Authentication Failed: Method %1 Not Supported"
 msgstr "Аутентификација није успјела: метод %1 није подржан"
 
-#: core/job_error.cpp:1059
+#: core/job_error.cpp:1062
 #, kde-format
 msgid ""
 "Although you may have supplied the correct authentication details, the "
@@ -1953,7 +1953,7 @@ msgstr ""
 "зато што КДЕ програм који изводи протокол %1 не подржава метод који сервер "
 "користи."
 
-#: core/job_error.cpp:1065
+#: core/job_error.cpp:1068
 #, kde-format
 msgid ""
 "Please file a bug at <a href=\"https://bugs.kde.org/\">https://bugs.kde.org/"
@@ -1963,17 +1963,17 @@ msgstr ""
 "bugs.kde.org/</a> да обавијестите програмере КДЕ‑а о неподржаном методу "
 "аутентификације."
 
-#: core/job_error.cpp:1072
+#: core/job_error.cpp:1075
 #, kde-format
 msgid "Request Aborted"
 msgstr "Захтјев је отказан"
 
-#: core/job_error.cpp:1080
+#: core/job_error.cpp:1083
 #, kde-format
 msgid "Internal Error in Server"
 msgstr "Унутрашња грешка у серверу"
 
-#: core/job_error.cpp:1082
+#: core/job_error.cpp:1085
 #, kde-format
 msgid ""
 "The program on the server which provides access to the <strong>%1</strong> "
@@ -1982,7 +1982,7 @@ msgstr ""
 "Програм на серверу који обезбјеђује приступ протоколу <strong>%1</strong> "
 "пријавио је унутрашњу грешку: %2."
 
-#: core/job_error.cpp:1088
+#: core/job_error.cpp:1091
 #, kde-format
 msgid ""
 "This is most likely to be caused by a bug in the server program. Please "
@@ -1991,12 +1991,12 @@ msgstr ""
 "Ово је највјероватније изазвано грешком у програму на серверу. Размислите о "
 "слању извјештаја о грешци као што је објашњено испод."
 
-#: core/job_error.cpp:1092
+#: core/job_error.cpp:1095
 #, kde-format
 msgid "Contact the administrator of the server to advise them of the problem."
 msgstr "Обратите се администратору сервера да бисте му указали на проблем."
 
-#: core/job_error.cpp:1095
+#: core/job_error.cpp:1098
 #, kde-format
 msgid ""
 "If you know who the authors of the server software are, submit the bug "
@@ -2004,12 +2004,12 @@ msgid ""
 msgstr ""
 "Ако знате ко су аутори програма на серверу, пошаљите извјештај директно њима."
 
-#: core/job_error.cpp:1100
+#: core/job_error.cpp:1103
 #, kde-format
 msgid "Timeout Error"
 msgstr "Грешка прековремена"
 
-#: core/job_error.cpp:1102
+#: core/job_error.cpp:1105
 #, kde-format
 msgid ""
 "Although contact was made with the server, a response was not received "
@@ -2018,17 +2018,17 @@ msgstr ""
 "Иако је сервер контактиран, одговор није примљен у времену додијељеном за "
 "захтјев."
 
-#: core/job_error.cpp:1107
+#: core/job_error.cpp:1110
 #, kde-format
 msgid "The server was too busy responding to other requests to respond."
 msgstr "Сервер је био презаузет одговарањем на друге захтјеве да би одговорио."
 
-#: core/job_error.cpp:1113
+#: core/job_error.cpp:1116
 #, kde-format
 msgid "Unknown Error"
 msgstr "Непозната грешка"
 
-#: core/job_error.cpp:1115
+#: core/job_error.cpp:1118
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -2037,12 +2037,12 @@ msgstr ""
 "Програм на вашем рачунару који пружа приступ протоколу <strong>%1</strong> "
 "пријавио је непознату грешку: %2."
 
-#: core/job_error.cpp:1125
+#: core/job_error.cpp:1128
 #, kde-format
 msgid "Unknown Interruption"
 msgstr "Непознат прекид"
 
-#: core/job_error.cpp:1127
+#: core/job_error.cpp:1130
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -2051,12 +2051,12 @@ msgstr ""
 "Програм на вашем рачунару који пружа приступ протоколу <strong>%1</strong> "
 "пријавио је прекид непознатог типа: %2."
 
-#: core/job_error.cpp:1137
+#: core/job_error.cpp:1140
 #, kde-format
 msgid "Could Not Delete Original File"
 msgstr "Не могу да обришем изворни фајл"
 
-#: core/job_error.cpp:1139
+#: core/job_error.cpp:1142
 #, kde-format
 msgid ""
 "The requested operation required the deleting of the original file, most "
@@ -2067,12 +2067,12 @@ msgstr ""
 "поступка премијештања. Изворни фајл <strong>%1</strong> није могао бити "
 "обрисан."
 
-#: core/job_error.cpp:1148
+#: core/job_error.cpp:1151
 #, kde-format
 msgid "Could Not Delete Temporary File"
 msgstr "Не могу да обришем привремени фајл"
 
-#: core/job_error.cpp:1150
+#: core/job_error.cpp:1153
 #, kde-format
 msgid ""
 "The requested operation required the creation of a temporary file in which "
@@ -2083,12 +2083,12 @@ msgstr ""
 "садржај који се преузима. Тај привремени фајл <strong>%1</strong> није могао "
 "бити обрисан."
 
-#: core/job_error.cpp:1160
+#: core/job_error.cpp:1163
 #, kde-format
 msgid "Could Not Rename Original File"
 msgstr "Не могу да преименујем изворни фајл"
 
-#: core/job_error.cpp:1162
+#: core/job_error.cpp:1165
 #, kde-format
 msgid ""
 "The requested operation required the renaming of the original file <strong>"
@@ -2097,12 +2097,12 @@ msgstr ""
 "Поступак је захтијевао преименовање изворног фајла <strong>%1</strong>, али "
 "се то није могло извести."
 
-#: core/job_error.cpp:1171
+#: core/job_error.cpp:1174
 #, kde-format
 msgid "Could Not Rename Temporary File"
 msgstr "Не могу да преименујем привремени фајл"
 
-#: core/job_error.cpp:1173
+#: core/job_error.cpp:1176
 #, kde-format
 msgid ""
 "The requested operation required the creation of a temporary file <strong>"
@@ -2111,32 +2111,32 @@ msgstr ""
 "Поступак је захтијевао стварање привременог фајла <strong>%1</strong>, али "
 "се то није могло извести."
 
-#: core/job_error.cpp:1182
+#: core/job_error.cpp:1185
 #, kde-format
 msgid "Could Not Create Link"
 msgstr "Не могу да направим везу"
 
-#: core/job_error.cpp:1183
+#: core/job_error.cpp:1186
 #, kde-format
 msgid "Could Not Create Symbolic Link"
 msgstr "Не могу да направим симболичку везу"
 
-#: core/job_error.cpp:1184
+#: core/job_error.cpp:1187
 #, kde-format
 msgid "The requested symbolic link %1 could not be created."
 msgstr "Захтијевана симболичка веза %1 није могла бити направљена."
 
-#: core/job_error.cpp:1190
+#: core/job_error.cpp:1193
 #, kde-format
 msgid "No Content"
 msgstr "Без садржаја"
 
-#: core/job_error.cpp:1195
+#: core/job_error.cpp:1198
 #, kde-format
 msgid "Disk Full"
 msgstr "Диск је пун"
 
-#: core/job_error.cpp:1197
+#: core/job_error.cpp:1200
 #, kde-format
 msgid ""
 "The requested file <strong>%1</strong> could not be written to as there is "
@@ -2145,7 +2145,7 @@ msgstr ""
 "Захтијевани фајл <strong>%1</strong> није могао да буде записан јер нема "
 "довољно простора на диску."
 
-#: core/job_error.cpp:1201
+#: core/job_error.cpp:1204
 #, kde-format
 msgid ""
 "Free up enough disk space by 1) deleting unwanted and temporary files; 2) "
@@ -2156,12 +2156,12 @@ msgstr ""
 "привремене фајлове, 2) архивирати неке на уклоњиви медијум попут ЦД‑а, или "
 "3) набавити већи диск."
 
-#: core/job_error.cpp:1208
+#: core/job_error.cpp:1211
 #, kde-format
 msgid "Source and Destination Files Identical"
 msgstr "Изворни и одредишни фајл су истовјетни"
 
-#: core/job_error.cpp:1210
+#: core/job_error.cpp:1213
 #, kde-format
 msgid ""
 "The operation could not be completed because the source and destination "
@@ -2170,17 +2170,17 @@ msgstr ""
 "Поступак није могао бити довршен зато што су изворни и одредишни фајл један "
 "те исти."
 
-#: core/job_error.cpp:1212
+#: core/job_error.cpp:1215
 #, kde-format
 msgid "Choose a different filename for the destination file."
 msgstr "Изаберите другачије име за одредишни фајл."
 
-#: core/job_error.cpp:1216
+#: core/job_error.cpp:1219
 #, kde-format
 msgid "File or Folder dropped onto itself"
 msgstr "Фајл или фасцикла превучена сама на себе"
 
-#: core/job_error.cpp:1218
+#: core/job_error.cpp:1221
 #, kde-format
 msgid ""
 "The operation could not be completed because the source and destination file "
@@ -2189,17 +2189,17 @@ msgstr ""
 "Поступак није могао бити довршен зато што су изворни и одредишни фајл или "
 "фасцикла једно те исто."
 
-#: core/job_error.cpp:1220
+#: core/job_error.cpp:1223
 #, kde-format
 msgid "Drop the item into a different file or folder."
 msgstr "Превуците ставку на различит фајл или фасциклу."
 
-#: core/job_error.cpp:1230
+#: core/job_error.cpp:1233
 #, kde-format
 msgid "Folder moved into itself"
 msgstr "Фасцикла премјештена сама у себе"
 
-#: core/job_error.cpp:1232
+#: core/job_error.cpp:1235
 #, kde-format
 msgid ""
 "The operation could not be completed because the source can not be moved "
@@ -2208,17 +2208,17 @@ msgstr ""
 "Поступак није могао бити довршен зато што извор не може да се премјести сам "
 "у себе."
 
-#: core/job_error.cpp:1234
+#: core/job_error.cpp:1237
 #, kde-format
 msgid "Move the item into a different folder."
 msgstr "Премјестите ставку у различиту фасциклу."
 
-#: core/job_error.cpp:1238
+#: core/job_error.cpp:1241
 #, kde-format
 msgid "Could not communicate with password server"
 msgstr "Не могу да комуницирам са сервером лозинки"
 
-#: core/job_error.cpp:1240
+#: core/job_error.cpp:1243
 #, kde-format
 msgid ""
 "The operation could not be completed because the service for requesting "
@@ -2228,23 +2228,23 @@ msgstr ""
 "сервисом за захтијевање лозинки (kpasswdserver)"
 
 # rewrite-msgid: /your session/your desktop session/
-#: core/job_error.cpp:1242
+#: core/job_error.cpp:1245
 #, kde-format
 msgid "Try restarting your session, or look in the logs for errors from kiod."
 msgstr ""
 "Покушајте ресетујете сесију површи, или потражите грешке у дневнику kiod."
 
-#: core/job_error.cpp:1246
+#: core/job_error.cpp:1249
 #, kde-format
 msgid "Cannot Initiate the %1 Protocol"
 msgstr "Не могу да припремим протокол %1"
 
-#: core/job_error.cpp:1247
+#: core/job_error.cpp:1250
 #, kde-format
 msgid "Unable to Create KIO Worker"
 msgstr "Не могу да направим У/И захват"
 
-#: core/job_error.cpp:1249
+#: core/job_error.cpp:1252
 #, kde-format
 msgid ""
 "The KIO worker which provides access to the <strong>%1</strong> protocol "
@@ -2255,7 +2255,7 @@ msgstr ""
 "обезбјеђује приступ протоколу <strong>$[ном %1]</strong> не може да се "
 "покрене. Ово је обично из техничких разлога."
 
-#: core/job_error.cpp:1254
+#: core/job_error.cpp:1257
 #, kde-format
 msgid ""
 "klauncher could not find or start the plugin which provides the protocol. "
@@ -2264,13 +2264,13 @@ msgstr ""
 "К‑лансер не може да нађе или покрене прикључак који обезбјеђује протокол. "
 "Ово значи да можда имате застарјелу верзију прикључка."
 
-#: core/job_error.cpp:1260
+#: core/job_error.cpp:1263
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot transfer <filename>%1</filename>"
 msgstr "Не могу да пренесем <filename>%1</filename>"
 
-#: core/job_error.cpp:1262
+#: core/job_error.cpp:1265
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2280,7 +2280,7 @@ msgstr ""
 "Фајл <filename>%1</filename> не може бити пренесен зато што одредишни фајл "
 "систем не подржава толико велике фајлове"
 
-#: core/job_error.cpp:1265
+#: core/job_error.cpp:1268
 #, kde-format
 msgid ""
 "Reformat the destination drive to use a filesystem that supports files that "
@@ -2289,7 +2289,7 @@ msgstr ""
 "Форматирајте одредишну јединицу фајл системом који подржава толико велике "
 "фајлове."
 
-#: core/job_error.cpp:1270
+#: core/job_error.cpp:1273
 #, kde-format
 msgid "Undocumented Error"
 msgstr "Недокументована грешка"
@@ -2309,8 +2309,8 @@ msgstr "(%1, веза ка %2)"
 msgid " (Points to %1)"
 msgstr " (показује на %1)"
 
-#: core/mimetypefinderjob.cpp:57 gui/openurljob.cpp:171
-#: widgets/renamedialog.cpp:679
+#: core/mimetypefinderjob.cpp:57 gui/openurljob.cpp:169
+#: widgets/renamedialog.cpp:674
 #, kde-format
 msgid ""
 "Malformed URL\n"
@@ -2324,44 +2324,44 @@ msgstr ""
 msgid "Unable to determine the type of file for %1"
 msgstr "Не могу да одредим тип фајла за %1"
 
-#: core/openwith.cpp:85
+#: core/openwith.cpp:84
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "No file type can be defined for the extension \"%1\"."
 msgstr "Не може се одредити тип фајла за наставак „%1“."
 
-#: core/openwith.cpp:96
+#: core/openwith.cpp:95
 #, kde-format
 msgctxt "@info %1 is a folder path"
 msgid "Could not create the folder %1."
 msgstr "Не могу да направим фасциклу %1."
 
-#: core/openwith.cpp:100 core/openwith.cpp:113
+#: core/openwith.cpp:99 core/openwith.cpp:112
 #, kde-format
 msgctxt "@info %1 is a file path, %2 the error"
 msgid "Could not write the file type definition %1: %2"
 msgstr "Не могу да упишем дефиницију типа фајла %1: %2"
 
-#: core/openwith.cpp:120
+#: core/openwith.cpp:119
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "Could not update the file type database with the extension \"%1\"."
 msgstr "Не могу да додам наставак „%1“ у базу типова фајлова."
 
-#: core/openwith.cpp:149
+#: core/openwith.cpp:148
 #, kde-format
 msgid ""
 "Could not extract executable name from '%1', please type a valid program "
 "name."
 msgstr "Не могу да извучем извршно име из ‘%1’, унесите исправно име програма."
 
-#: core/openwith.cpp:201
+#: core/openwith.cpp:200
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename> does not appear to be an executable program."
 msgstr "<filename>%1</filename> не изгледа као извршни програм."
 
-#: core/openwith.cpp:202
+#: core/openwith.cpp:201
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2371,98 +2371,98 @@ msgstr ""
 "<filename>%1</filename> није нађен; унесите исправну путању до извршног "
 "програма."
 
-#: core/slavebase.cpp:796
+#: core/slavebase.cpp:795
 #, kde-format
 msgid "Opening connections is not supported with the protocol %1."
 msgstr "Протокол %1 не подржава отварање веза."
 
-#: core/slavebase.cpp:798
+#: core/slavebase.cpp:797
 #, kde-format
 msgid "Closing connections is not supported with the protocol %1."
 msgstr "Протокол %1 не подржава затварање веза."
 
-#: core/slavebase.cpp:800
+#: core/slavebase.cpp:799
 #, kde-format
 msgid "Accessing files is not supported with the protocol %1."
 msgstr "Протокол %1 не подржава приступање фајловима."
 
-#: core/slavebase.cpp:802
+#: core/slavebase.cpp:801
 #, kde-format
 msgid "Writing to %1 is not supported."
 msgstr "Упис у %1 није подржан.|/|Упис у $[аку %1] није подржан."
 
-#: core/slavebase.cpp:804
+#: core/slavebase.cpp:803
 #, kde-format
 msgid "There are no special actions available for protocol %1."
 msgstr "Нема никаквих посебних радњи за протокол %1."
 
-#: core/slavebase.cpp:806
+#: core/slavebase.cpp:805
 #, kde-format
 msgid "Listing folders is not supported for protocol %1."
 msgstr "Протокол %1 не подржава листање фасцикли."
 
-#: core/slavebase.cpp:808
+#: core/slavebase.cpp:807
 #, kde-format
 msgid "Retrieving data from %1 is not supported."
 msgstr ""
 "Преузимање података преко %1 није подржано.|/|Преузимање података преко "
 "$[ген %1] није подржано."
 
-#: core/slavebase.cpp:810
+#: core/slavebase.cpp:809
 #, kde-format
 msgid "Retrieving mime type information from %1 is not supported."
 msgstr ""
 "Добављање податка о МИМЕ типу преко %1 није подржано.|/|Добављање податка о "
 "МИМЕ типу преко $[ген %1] није подржано."
 
-#: core/slavebase.cpp:812
+#: core/slavebase.cpp:811
 #, kde-format
 msgid "Renaming or moving files within %1 is not supported."
 msgstr ""
 "Преименовање или премијештање фајлова унутар %1 није подржано.|/|"
 "Преименовање или премијештање фајлова унутар $[ген %1] није подржано."
 
-#: core/slavebase.cpp:814
+#: core/slavebase.cpp:813
 #, kde-format
 msgid "Creating symlinks is not supported with protocol %1."
 msgstr "Протокол %1 не подржава стварање симболичких веза."
 
-#: core/slavebase.cpp:816
+#: core/slavebase.cpp:815
 #, kde-format
 msgid "Copying files within %1 is not supported."
 msgstr ""
 "Копирање фајлова унутар %1 није подржано.|/|Копирање фајлова унутар $[ген "
 "%1] није подржано."
 
-#: core/slavebase.cpp:818
+#: core/slavebase.cpp:817
 #, kde-format
 msgid "Deleting files from %1 is not supported."
 msgstr ""
 "Брисање фајлова преко %1 није подржано.|/|Брисање фајлова преко $[ген %1] "
 "није подржано."
 
-#: core/slavebase.cpp:820
+#: core/slavebase.cpp:819
 #, kde-format
 msgid "Creating folders is not supported with protocol %1."
 msgstr "Протокол %1 не подржава стварање фасцикли."
 
-#: core/slavebase.cpp:822
+#: core/slavebase.cpp:821
 #, kde-format
 msgid "Changing the attributes of files is not supported with protocol %1."
 msgstr "Протокол %1 не подржава мијењање атрибута фајловима."
 
-#: core/slavebase.cpp:824
+#: core/slavebase.cpp:823
 #, kde-format
 msgid "Changing the ownership of files is not supported with protocol %1."
 msgstr "Протокол %1 не подржава мијењање власништва над фајловима."
 
-#: core/slavebase.cpp:826
+#: core/slavebase.cpp:825
 #, kde-format
 msgid "Opening files is not supported with protocol %1."
 msgstr "Протокол %1 не подржава отварање фајлова."
 
 # >> %2 is a numeric code of the action
-#: core/slavebase.cpp:828
+#: core/slavebase.cpp:827
 #, kde-format
 msgid "Protocol %1 does not support action %2."
 msgstr "Протокол %1 не подржава радњу %2."
@@ -2472,7 +2472,7 @@ msgstr "Протокол %1 не подржава радњу %2."
 msgid "Unable to create KIO worker: %1"
 msgstr "Не могу да направим У/И захват: %1"
 
-#: core/worker.cpp:403
+#: core/worker.cpp:401
 #, kde-format
 msgctxt "@info %2 is a path"
 msgid ""
@@ -2484,17 +2484,17 @@ msgstr ""
 "дозволе, не може се гарантовати јер и корисници осим коријена имају дозволу "
 "да га мијењају у %2."
 
-#: core/worker.cpp:440
+#: core/worker.cpp:438
 #, kde-format
 msgid "Unknown protocol '%1'."
 msgstr "Непознат протокол „%1“."
 
-#: core/worker.cpp:451
+#: core/worker.cpp:449
 #, kde-format
 msgid "Can not find a KIO worker for protocol '%1'."
 msgstr "Не могу да нађем У/И захват за протокол „%1“."
 
-#: core/worker.cpp:458
+#: core/worker.cpp:456
 #, kde-format
 msgctxt "@info %2 and %3 are paths"
 msgid ""
@@ -2505,19 +2505,19 @@ msgstr ""
 "У/И захват за протокол „%1“ у %2 није учитан зато што се сви У/И захвати "
 "изван %3 који траже повишена овлашћења сматрају небезбједним."
 
-#: core/worker.cpp:498
+#: core/worker.cpp:496
 #, kde-format
 msgid "Can not create a socket for launching a KIO worker for protocol '%1'."
 msgstr "Не могу да направим сокет за покретање У/И захвата за протокол „%1“."
 
 # literal-segment: kioslave
-#: core/worker.cpp:518
+#: core/worker.cpp:516
 #, kde-format
 msgid "Can not find 'kioworker' executable at '%1'"
 msgstr "Не могу да нађем извршни фајл kioworker на „%1“"
 
 #: core/workerinterface.cpp:333 widgets/sslui.cpp:61
-#: widgets/widgetsaskuseractionhandler.cpp:528
+#: widgets/widgetsaskuseractionhandler.cpp:527
 #, kde-format
 msgid "&Details"
 msgstr "&Детаљи"
@@ -2551,251 +2551,251 @@ msgctxt "@title:window"
 msgid "Create New Folder for These Items"
 msgstr "Стварање нове фасцикле за ове ставке"
 
-#: filewidgets/kdiroperator.cpp:314
+#: filewidgets/kdiroperator.cpp:312
 #, kde-format
 msgctxt "Loading bar percent value"
 msgid "%p%"
 msgstr "%p%"
 
-#: filewidgets/kdiroperator.cpp:728 filewidgets/kdiroperator.cpp:761
+#: filewidgets/kdiroperator.cpp:726 filewidgets/kdiroperator.cpp:759
 #, kde-format
 msgid "You did not select a file to delete."
 msgstr "Нисте изабрали фајл за брисање."
 
-#: filewidgets/kdiroperator.cpp:728 filewidgets/kdiroperator.cpp:761
+#: filewidgets/kdiroperator.cpp:726 filewidgets/kdiroperator.cpp:759
 #, kde-format
 msgid "Nothing to Delete"
 msgstr "Ничег за брисање"
 
-#: filewidgets/kdiroperator.cpp:774 filewidgets/kdiroperator.cpp:862
+#: filewidgets/kdiroperator.cpp:772 filewidgets/kdiroperator.cpp:860
 #, kde-format
 msgid "You did not select a file to trash."
 msgstr "Нисте изабрали фајл за бацање у смеће."
 
-#: filewidgets/kdiroperator.cpp:774 filewidgets/kdiroperator.cpp:862
+#: filewidgets/kdiroperator.cpp:772 filewidgets/kdiroperator.cpp:860
 #, kde-format
 msgid "Nothing to Trash"
 msgstr "Ничег за смеће"
 
-#: filewidgets/kdiroperator.cpp:934 filewidgets/kdiroperator.cpp:1057
+#: filewidgets/kdiroperator.cpp:932 filewidgets/kdiroperator.cpp:1055
 #, kde-format
 msgid "The specified folder does not exist or was not readable."
 msgstr "Наведена фасцикла не постоји или се не може читати."
 
-#: filewidgets/kdiroperator.cpp:2045
+#: filewidgets/kdiroperator.cpp:2043
 #, kde-format
 msgid "Menu"
 msgstr "Мени"
 
-#: filewidgets/kdiroperator.cpp:2050
+#: filewidgets/kdiroperator.cpp:2048
 #, kde-format
 msgid "Parent Folder"
 msgstr "Родитељска фасцикла"
 
-#: filewidgets/kdiroperator.cpp:2057
+#: filewidgets/kdiroperator.cpp:2055
 #, kde-format
 msgctxt "@info"
 msgid "Go back"
 msgstr "Иди назад"
 
-#: filewidgets/kdiroperator.cpp:2061
+#: filewidgets/kdiroperator.cpp:2059
 #, kde-format
 msgctxt "@info"
 msgid "Go forward"
 msgstr "Иди напријед"
 
-#: filewidgets/kdiroperator.cpp:2065
+#: filewidgets/kdiroperator.cpp:2063
 #, kde-format
 msgid "Home Folder"
 msgstr "Домаћа фасцикла"
 
-#: filewidgets/kdiroperator.cpp:2069
+#: filewidgets/kdiroperator.cpp:2067
 #, kde-format
 msgid "Reload"
 msgstr "Учитај поново"
 
-#: filewidgets/kdiroperator.cpp:2072
+#: filewidgets/kdiroperator.cpp:2070
 #, kde-format
 msgctxt "@action"
 msgid "New Folder…"
 msgstr "Нова фасцикла…"
 
-#: filewidgets/kdiroperator.cpp:2082 widgets/jobuidelegate.cpp:272
-#: widgets/jobuidelegate.cpp:273 widgets/jobuidelegate.cpp:282
-#: widgets/jobuidelegate.cpp:283 widgets/widgetsaskuseractionhandler.cpp:314
+#: filewidgets/kdiroperator.cpp:2080 widgets/jobuidelegate.cpp:266
+#: widgets/jobuidelegate.cpp:267 widgets/jobuidelegate.cpp:276
+#: widgets/jobuidelegate.cpp:277 widgets/widgetsaskuseractionhandler.cpp:313
 #, kde-format
 msgid "Move to Trash"
 msgstr "Премјести у смеће"
 
-#: filewidgets/kdiroperator.cpp:2088
+#: filewidgets/kdiroperator.cpp:2086
 #, kde-format
 msgid "Delete"
 msgstr "Обриши"
 
-#: filewidgets/kdiroperator.cpp:2095
+#: filewidgets/kdiroperator.cpp:2093
 #, kde-format
 msgid "Sorting"
 msgstr "Ређање"
 
 # >> @title:column Site Specific Identification
-#: filewidgets/kdiroperator.cpp:2100
+#: filewidgets/kdiroperator.cpp:2098
 #, kde-format
 msgid "Sort by Name"
 msgstr "по имену"
 
-#: filewidgets/kdiroperator.cpp:2106
+#: filewidgets/kdiroperator.cpp:2104
 #, kde-format
 msgid "Sort by Size"
 msgstr "по величини"
 
-#: filewidgets/kdiroperator.cpp:2112
+#: filewidgets/kdiroperator.cpp:2110
 #, kde-format
 msgid "Sort by Date"
 msgstr "по датуму"
 
-#: filewidgets/kdiroperator.cpp:2118
+#: filewidgets/kdiroperator.cpp:2116
 #, kde-format
 msgid "Sort by Type"
 msgstr "по типу"
 
-#: filewidgets/kdiroperator.cpp:2127
+#: filewidgets/kdiroperator.cpp:2125
 #, kde-format
 msgid "Ascending"
 msgstr "растуће"
 
-#: filewidgets/kdiroperator.cpp:2134
+#: filewidgets/kdiroperator.cpp:2132
 #, kde-format
 msgid "Descending"
 msgstr "опадајуће"
 
-#: filewidgets/kdiroperator.cpp:2141
+#: filewidgets/kdiroperator.cpp:2139
 #, kde-format
 msgid "Folders First"
 msgstr "прво фасцикле"
 
-#: filewidgets/kdiroperator.cpp:2147
+#: filewidgets/kdiroperator.cpp:2145
 #, kde-format
 msgid "Hidden Files Last"
 msgstr "скривени фајлови на крају"
 
-#: filewidgets/kdiroperator.cpp:2154
+#: filewidgets/kdiroperator.cpp:2152
 #, kde-format
 msgid "Icons View"
 msgstr "Приказ иконица"
 
-#: filewidgets/kdiroperator.cpp:2161
+#: filewidgets/kdiroperator.cpp:2159
 #, kde-format
 msgid "Compact View"
 msgstr "Сажети приказ"
 
-#: filewidgets/kdiroperator.cpp:2168
+#: filewidgets/kdiroperator.cpp:2166
 #, kde-format
 msgid "Details View"
 msgstr "Детаљни приказ"
 
-#: filewidgets/kdiroperator.cpp:2187
+#: filewidgets/kdiroperator.cpp:2185
 #, kde-format
 msgid "Icon Position"
 msgstr "Положај иконица"
 
 # @item:inmenu Icon Position
-#: filewidgets/kdiroperator.cpp:2190
+#: filewidgets/kdiroperator.cpp:2188
 #, kde-format
 msgid "Next to File Name"
 msgstr "поред имена фајла|/|$[својства списковно 'иконице поред имена фајла']"
 
 # @item:inmenu Icon Position
-#: filewidgets/kdiroperator.cpp:2196
+#: filewidgets/kdiroperator.cpp:2194
 #, kde-format
 msgid "Above File Name"
 msgstr "изнад имена фајла|/|$[својства списковно 'иконице изнад имена фајла']"
 
-#: filewidgets/kdiroperator.cpp:2210
+#: filewidgets/kdiroperator.cpp:2208
 #, kde-format
 msgid "Short View"
 msgstr "Сажети приказ"
 
-#: filewidgets/kdiroperator.cpp:2217
+#: filewidgets/kdiroperator.cpp:2215
 #, kde-format
 msgid "Detailed View"
 msgstr "Детаљан приказ"
 
-#: filewidgets/kdiroperator.cpp:2224
+#: filewidgets/kdiroperator.cpp:2222
 #, kde-format
 msgid "Tree View"
 msgstr "Приказ стабла"
 
-#: filewidgets/kdiroperator.cpp:2231
+#: filewidgets/kdiroperator.cpp:2229
 #, kde-format
 msgid "Detailed Tree View"
 msgstr "Детаљни приказ стабла"
 
-#: filewidgets/kdiroperator.cpp:2244
+#: filewidgets/kdiroperator.cpp:2242
 #, kde-format
 msgid "Allow Expansion in Details View"
 msgstr "Дозволи гранање у детаљном приказу"
 
-#: filewidgets/kdiroperator.cpp:2250
+#: filewidgets/kdiroperator.cpp:2248
 #, kde-format
 msgid "Show Hidden Files"
 msgstr "Прикажи скривене фајлове"
 
-#: filewidgets/kdiroperator.cpp:2257
+#: filewidgets/kdiroperator.cpp:2255
 #, kde-format
 msgid "Show Preview Panel"
 msgstr "Прикажи панел прегледа"
 
-#: filewidgets/kdiroperator.cpp:2264
+#: filewidgets/kdiroperator.cpp:2262
 #, kde-format
 msgid "Show Preview"
 msgstr "Прикажи преглед"
 
-#: filewidgets/kdiroperator.cpp:2271
+#: filewidgets/kdiroperator.cpp:2269
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Отвори обухватајућу фасциклу"
 
-#: filewidgets/kdiroperator.cpp:2278 filewidgets/kfileplacesview.cpp:1272
+#: filewidgets/kdiroperator.cpp:2276 filewidgets/kfileplacesview.cpp:1266
 #, kde-format
 msgid "Properties"
 msgstr "Својства"
 
-#: filewidgets/kdiroperator.cpp:2287
+#: filewidgets/kdiroperator.cpp:2285
 #, kde-format
 msgid "&View Mode"
 msgstr "&Режим приказа"
 
-#: filewidgets/kdiroperator.cpp:2390 filewidgets/kdiroperator.cpp:2402
+#: filewidgets/kdiroperator.cpp:2388 filewidgets/kdiroperator.cpp:2400
 #, kde-format
 msgctxt "Sort descending"
 msgid "Z-A"
 msgstr "Ш–А"
 
-#: filewidgets/kdiroperator.cpp:2391 filewidgets/kdiroperator.cpp:2403
+#: filewidgets/kdiroperator.cpp:2389 filewidgets/kdiroperator.cpp:2401
 #, kde-format
 msgctxt "Sort ascending"
 msgid "A-Z"
 msgstr "А–Ш"
 
-#: filewidgets/kdiroperator.cpp:2394
+#: filewidgets/kdiroperator.cpp:2392
 #, kde-format
 msgctxt "Sort ascending"
 msgid "Oldest First"
 msgstr "прво најстарије"
 
-#: filewidgets/kdiroperator.cpp:2395
+#: filewidgets/kdiroperator.cpp:2393
 #, kde-format
 msgctxt "Sort descending"
 msgid "Newest First"
 msgstr "прво најновије"
 
-#: filewidgets/kdiroperator.cpp:2398
+#: filewidgets/kdiroperator.cpp:2396
 #, kde-format
 msgctxt "Sort descending"
 msgid "Largest First"
 msgstr "прво највеће"
 
-#: filewidgets/kdiroperator.cpp:2399
+#: filewidgets/kdiroperator.cpp:2397
 #, kde-format
 msgctxt "Sort ascending"
 msgid "Smallest First"
@@ -2809,7 +2809,7 @@ msgstr "Кодирање:"
 #: filewidgets/kencodingfiledialog.cpp:123
 #: filewidgets/kencodingfiledialog.cpp:137
 #: filewidgets/kencodingfiledialog.cpp:150
-#: filewidgets/kencodingfiledialog.cpp:164 widgets/kurlrequesterdialog.cpp:105
+#: filewidgets/kencodingfiledialog.cpp:164 widgets/kurlrequesterdialog.cpp:103
 #, kde-format
 msgid "Open"
 msgstr "Отвори"
@@ -2887,24 +2887,24 @@ msgid "All Supported Files"
 msgstr "сви подржани типови фајлова"
 
 #: filewidgets/kfilefiltercombo.cpp:169 filewidgets/kfilefiltercombo.cpp:171
-#: filewidgets/kfilewidget.cpp:2054
+#: filewidgets/kfilewidget.cpp:2051
 #, kde-format
 msgid "All Files"
 msgstr "сви фајлови"
 
 # >> @title:window
-#: filewidgets/kfileplaceeditdialog.cpp:65
+#: filewidgets/kfileplaceeditdialog.cpp:62
 #, kde-format
 msgid "Add Places Entry"
 msgstr "Додавање ставке у Мјеста"
 
 # >> @title:window
-#: filewidgets/kfileplaceeditdialog.cpp:67
+#: filewidgets/kfileplaceeditdialog.cpp:64
 #, kde-format
 msgid "Edit Places Entry"
 msgstr "Уређивање ставке у Мјестима"
 
-#: filewidgets/kfileplaceeditdialog.cpp:77
+#: filewidgets/kfileplaceeditdialog.cpp:74
 #, kde-format
 msgid ""
 "<qt>This is the text that will appear in the Places panel.<br /><br />The "
@@ -2916,17 +2916,17 @@ msgstr ""
 "требало да буде једна или двије ријечи које ће вас подсјетити на шта ова "
 "ставка упућује. Ако је не унесете, биће изведена из УРЛ‑а локације.</p></qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:83
+#: filewidgets/kfileplaceeditdialog.cpp:80
 #, kde-format
 msgid "L&abel:"
 msgstr "&Етикета:"
 
-#: filewidgets/kfileplaceeditdialog.cpp:85
+#: filewidgets/kfileplaceeditdialog.cpp:82
 #, kde-format
 msgid "Enter descriptive label here"
 msgstr "Овдје иде описна етикета"
 
-#: filewidgets/kfileplaceeditdialog.cpp:90
+#: filewidgets/kfileplaceeditdialog.cpp:87
 #, kde-format
 msgid ""
 "<qt>This is the location associated with the entry. Any valid URL may be "
@@ -2939,12 +2939,12 @@ msgstr ""
 "kde/stable<br /><br />Кликом на дугме поред поља за унос текста можете "
 "прегледати наведени УРЛ.</qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:97
+#: filewidgets/kfileplaceeditdialog.cpp:94
 #, kde-format
 msgid "&Location:"
 msgstr "&Локација:"
 
-#: filewidgets/kfileplaceeditdialog.cpp:104
+#: filewidgets/kfileplaceeditdialog.cpp:101
 #, kde-format
 msgid ""
 "<qt>This is the icon that will appear in the Places panel.<br /><br />Click "
@@ -2953,17 +2953,17 @@ msgstr ""
 "<qt>Ово је иконица која ће стајати уз ставку у панелу Мјеста.<br /><br /"
 ">Кликните на дугме да изаберете неку другу.</qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:125
+#: filewidgets/kfileplaceeditdialog.cpp:122
 #, kde-format
 msgid "Choose an &icon:"
 msgstr "Изаберите &иконицу:"
 
-#: filewidgets/kfileplaceeditdialog.cpp:135
+#: filewidgets/kfileplaceeditdialog.cpp:132
 #, kde-format
 msgid "&Only show when using this application (%1)"
 msgstr "Приказуј само у оквиру &овог програма (%1)"
 
-#: filewidgets/kfileplaceeditdialog.cpp:138
+#: filewidgets/kfileplaceeditdialog.cpp:135
 #, kde-format
 msgid ""
 "<qt>Select this setting if you want this entry to show only when using the "
@@ -3022,162 +3022,162 @@ msgctxt "@info:tooltip path (mounted from)"
 msgid "%1 (from %2)"
 msgstr "%1 (са %2)"
 
-#: filewidgets/kfileplacesmodel.cpp:162
+#: filewidgets/kfileplacesmodel.cpp:161
 msgctxt "KFile System Bookmarks"
 msgid "All tags"
 msgstr "Све ознаке"
 
 #. i18nc calls has to be "KFile System Bookmarks".
 #. The real i18nc call is made later, with this context, so the two must match.
-#: filewidgets/kfileplacesmodel.cpp:258
+#: filewidgets/kfileplacesmodel.cpp:257
 msgctxt "KFile System Bookmarks"
 msgid "Home"
 msgstr "Домаће"
 
-#: filewidgets/kfileplacesmodel.cpp:267
+#: filewidgets/kfileplacesmodel.cpp:266
 msgctxt "KFile System Bookmarks"
 msgid "Desktop"
 msgstr "Површ"
 
-#: filewidgets/kfileplacesmodel.cpp:274
+#: filewidgets/kfileplacesmodel.cpp:273
 msgctxt "KFile System Bookmarks"
 msgid "Documents"
 msgstr "Документи"
 
-#: filewidgets/kfileplacesmodel.cpp:281
+#: filewidgets/kfileplacesmodel.cpp:280
 msgctxt "KFile System Bookmarks"
 msgid "Downloads"
 msgstr "Преузимања"
 
-#: filewidgets/kfileplacesmodel.cpp:286
+#: filewidgets/kfileplacesmodel.cpp:285
 msgctxt "KFile System Bookmarks"
 msgid "Network"
 msgstr "Мрежа"
 
-#: filewidgets/kfileplacesmodel.cpp:291
+#: filewidgets/kfileplacesmodel.cpp:290
 msgctxt "KFile System Bookmarks"
 msgid "Trash"
 msgstr "Смеће"
 
-#: filewidgets/kfileplacesmodel.cpp:352
+#: filewidgets/kfileplacesmodel.cpp:351
 msgctxt "KFile System Bookmarks"
 msgid "Music"
 msgstr "Музика"
 
-#: filewidgets/kfileplacesmodel.cpp:359
+#: filewidgets/kfileplacesmodel.cpp:358
 msgctxt "KFile System Bookmarks"
 msgid "Pictures"
 msgstr "Слике"
 
-#: filewidgets/kfileplacesmodel.cpp:368
+#: filewidgets/kfileplacesmodel.cpp:367
 msgctxt "KFile System Bookmarks"
 msgid "Videos"
 msgstr "Видео"
 
 # >> @title:window
-#: filewidgets/kfileplacesmodel.cpp:395
+#: filewidgets/kfileplacesmodel.cpp:394
 msgctxt "KFile System Bookmarks"
 msgid "Recent Files"
 msgstr "Недавни фајлови"
 
-#: filewidgets/kfileplacesmodel.cpp:400
+#: filewidgets/kfileplacesmodel.cpp:399
 msgctxt "KFile System Bookmarks"
 msgid "Recent Locations"
 msgstr "Недавне локације"
 
-#: filewidgets/kfileplacesmodel.cpp:423
+#: filewidgets/kfileplacesmodel.cpp:422
 msgctxt "KFile System Bookmarks"
 msgid "Modified Today"
 msgstr "Измијењено данас"
 
-#: filewidgets/kfileplacesmodel.cpp:427
+#: filewidgets/kfileplacesmodel.cpp:426
 msgctxt "KFile System Bookmarks"
 msgid "Modified Yesterday"
 msgstr "Измијењено јуче"
 
-#: filewidgets/kfileplacesmodel.cpp:1141
+#: filewidgets/kfileplacesmodel.cpp:1140
 #, kde-format
 msgctxt "Placeholder is error message"
 msgid "Could not add to the Places panel: %1"
 msgstr "Не могу да додам у панел Мјеста: %1"
 
-#: filewidgets/kfileplacesmodel.cpp:1148
+#: filewidgets/kfileplacesmodel.cpp:1147
 #, kde-format
 msgid "Only folders can be added to the Places panel."
 msgstr "Само фасцикле могу да се додају у панел Мјеста."
 
-#: filewidgets/kfileplacesmodel.cpp:1391
+#: filewidgets/kfileplacesmodel.cpp:1390
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure…"
 msgstr "Подеси…"
 
-#: filewidgets/kfileplacesmodel.cpp:1427
+#: filewidgets/kfileplacesmodel.cpp:1426
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Releasing…"
 msgstr "Ослобађам…"
 
 # >> Release a removable device, so that it can be unplugged.
-#: filewidgets/kfileplacesmodel.cpp:1429
+#: filewidgets/kfileplacesmodel.cpp:1428
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Release"
 msgstr "&Ослободи"
 
-#: filewidgets/kfileplacesmodel.cpp:1433
+#: filewidgets/kfileplacesmodel.cpp:1432
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Safely Removing…"
 msgstr "Безбједно уклањам…"
 
-#: filewidgets/kfileplacesmodel.cpp:1435
+#: filewidgets/kfileplacesmodel.cpp:1434
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Safely Remove"
 msgstr "&Безбједно уклони"
 
-#: filewidgets/kfileplacesmodel.cpp:1440
+#: filewidgets/kfileplacesmodel.cpp:1439
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmounting…"
 msgstr "Демонтирам…"
 
-#: filewidgets/kfileplacesmodel.cpp:1442
+#: filewidgets/kfileplacesmodel.cpp:1441
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Unmount"
 msgstr "&Демонтирај"
 
-#: filewidgets/kfileplacesmodel.cpp:1466
+#: filewidgets/kfileplacesmodel.cpp:1465
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Eject"
 msgstr "&Избаци"
 
-#: filewidgets/kfileplacesmodel.cpp:1513
+#: filewidgets/kfileplacesmodel.cpp:1512
 #, kde-format
 msgid "The device '%1' is not a disk and cannot be ejected."
 msgstr "Уређај „%1“ није диск и не може се избацити."
 
-#: filewidgets/kfileplacesmodel.cpp:1549
+#: filewidgets/kfileplacesmodel.cpp:1548
 #, kde-format
 msgid "An error occurred while accessing '%1', the system responded: %2"
 msgstr ""
 "Грешка при приступу „%1“, систем јавља: %2|/|Грешка при приступу „$[дат "
 "%1]“, систем јавља: %2"
 
-#: filewidgets/kfileplacesmodel.cpp:1551
+#: filewidgets/kfileplacesmodel.cpp:1550
 #, kde-format
 msgid "An error occurred while accessing '%1'"
 msgstr "Грешка при приступу „%1“|/|Грешка при приступу „$[дат %1]“"
 
-#: filewidgets/kfileplacesmodel.cpp:1578
+#: filewidgets/kfileplacesmodel.cpp:1577
 #, kde-format
 msgid "One or more files on this device are open within an application."
 msgstr "Један или више фајлова на овом уређају отворени су у неком програму."
 
-#: filewidgets/kfileplacesmodel.cpp:1581
+#: filewidgets/kfileplacesmodel.cpp:1580
 #, kde-kuit-format
 msgid ""
 "One or more files on this device are opened in application <application>"
@@ -3198,108 +3198,108 @@ msgstr[3] ""
 "Један или више фајлова на овом уређају отворени су у програму "
 "<application>„%2“</application>."
 
-#: filewidgets/kfileplacesmodel.cpp:1584
+#: filewidgets/kfileplacesmodel.cpp:1583
 #, kde-format
 msgctxt "separator in list of apps blocking device unmount"
 msgid ", "
 msgstr ", "
 
-#: filewidgets/kfileplacesmodel.cpp:1631
+#: filewidgets/kfileplacesmodel.cpp:1630
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reformat or Edit with Partition Manager"
 msgstr "Форматирај или уреди помоћу КДЕ‑овог менаџера партиција"
 
-#: filewidgets/kfileplacesview.cpp:333
+#: filewidgets/kfileplacesview.cpp:327
 #, kde-format
 msgctxt "@info:tooltip full display text since it is elided: original tooltip"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: filewidgets/kfileplacesview.cpp:350
-#: widgets/kpropertiesdialogbuiltin_p.cpp:730
+#: filewidgets/kfileplacesview.cpp:344
+#: widgets/kpropertiesdialogbuiltin_p.cpp:721
 #, kde-format
 msgctxt "Available space out of total partition size (percent used)"
 msgid "%1 free of %2 (%3% used)"
 msgstr "Слободно %1 од %2 (%3% попуњено)"
 
-#: filewidgets/kfileplacesview.cpp:676
+#: filewidgets/kfileplacesview.cpp:670
 #, kde-format
 msgid "%1 (hidden)"
 msgstr "%1 (скривено)"
 
-#: filewidgets/kfileplacesview.cpp:1230
+#: filewidgets/kfileplacesview.cpp:1224
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Empty Trash"
 msgstr "Испразни смеће"
 
-#: filewidgets/kfileplacesview.cpp:1255
+#: filewidgets/kfileplacesview.cpp:1249
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Mount"
 msgstr "Монтирај"
 
-#: filewidgets/kfileplacesview.cpp:1265
+#: filewidgets/kfileplacesview.cpp:1259
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open in New Tab"
 msgstr "Отвори у новом језичку"
 
-#: filewidgets/kfileplacesview.cpp:1268
+#: filewidgets/kfileplacesview.cpp:1262
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open in New Window"
 msgstr "Отвори у новом прозору"
 
-#: filewidgets/kfileplacesview.cpp:1277
+#: filewidgets/kfileplacesview.cpp:1271
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Entry…"
 msgstr "Додај ставку…"
 
-#: filewidgets/kfileplacesview.cpp:1283
+#: filewidgets/kfileplacesview.cpp:1277
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "&Уреди…"
 
-#: filewidgets/kfileplacesview.cpp:1288
+#: filewidgets/kfileplacesview.cpp:1282
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove from Places"
 msgstr "Уклони из Мјеста"
 
-#: filewidgets/kfileplacesview.cpp:1292
+#: filewidgets/kfileplacesview.cpp:1286
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Hide"
 msgstr "&Сакриј"
 
-#: filewidgets/kfileplacesview.cpp:1300
+#: filewidgets/kfileplacesview.cpp:1294
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Hide Section '%1'"
 msgstr "Сакриј одјељак „%1“"
 
-#: filewidgets/kfileplacesview.cpp:1300
+#: filewidgets/kfileplacesview.cpp:1294
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Hide Section"
 msgstr "Сакриј одјељак"
 
-#: filewidgets/kfileplacesview.cpp:1308
+#: filewidgets/kfileplacesview.cpp:1302
 #, kde-format
 msgid "&Show All Entries"
 msgstr "&Прикажи све уносе"
 
-#: filewidgets/kfileplacesview.cpp:1313
+#: filewidgets/kfileplacesview.cpp:1307
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Icon Size"
 msgstr "Величина иконица"
 
-#: filewidgets/kfileplacesview.cpp:1434
+#: filewidgets/kfileplacesview.cpp:1428
 #, kde-format
 msgctxt ""
 "@item:inmenu Auto set icon size based on available space inthe Places side-"
@@ -3307,53 +3307,53 @@ msgctxt ""
 msgid "Auto Resize"
 msgstr "Аутоматска величина"
 
-#: filewidgets/kfileplacesview.cpp:1454
+#: filewidgets/kfileplacesview.cpp:1448
 #, kde-format
 msgctxt "Small icon size"
 msgid "Small (%1x%1)"
 msgstr "Мала (%1x%1)"
 
-#: filewidgets/kfileplacesview.cpp:1457
+#: filewidgets/kfileplacesview.cpp:1451
 #, kde-format
 msgctxt "Medium icon size"
 msgid "Medium (%1x%1)"
 msgstr "Средња (%1x%1)"
 
-#: filewidgets/kfileplacesview.cpp:1460
+#: filewidgets/kfileplacesview.cpp:1454
 #, kde-format
 msgctxt "Large icon size"
 msgid "Large (%1x%1)"
 msgstr "Велика (%1x%1)"
 
-#: filewidgets/kfileplacesview.cpp:1463
+#: filewidgets/kfileplacesview.cpp:1457
 #, kde-format
 msgctxt "Huge icon size"
 msgid "Huge (%1x%1)"
 msgstr "Огромна (%1x%1)"
 
-#: filewidgets/kfilewidget.cpp:638
+#: filewidgets/kfilewidget.cpp:635
 #, kde-format
 msgid "You can only select one file"
 msgstr "Можете изабрати само један фајл"
 
 # >> @title:window
-#: filewidgets/kfilewidget.cpp:638
+#: filewidgets/kfilewidget.cpp:635
 #, kde-format
 msgid "More than one file provided"
 msgstr "Задато више од једног фајла"
 
-#: filewidgets/kfilewidget.cpp:814
+#: filewidgets/kfilewidget.cpp:811
 #, kde-format
 msgid "You can only select local files"
 msgstr "Можете бирати само локалне фајлове"
 
 # >> @title:window
-#: filewidgets/kfilewidget.cpp:814
+#: filewidgets/kfilewidget.cpp:811
 #, kde-format
 msgid "Remote files not accepted"
 msgstr "Удаљени фајлови се не прихватају"
 
-#: filewidgets/kfilewidget.cpp:821
+#: filewidgets/kfilewidget.cpp:818
 #, kde-format
 msgid ""
 "The selected URL uses an unsupported scheme. Please use the following "
@@ -3369,22 +3369,22 @@ msgstr[2] ""
 "Изабрани УРЛ користи неподржану шему. Употријебите неку од сљедећих шема: %2"
 msgstr[3] "Изабрани УРЛ користи неподржану шему. Употријебите сљедећу шему: %2"
 
-#: filewidgets/kfilewidget.cpp:827
+#: filewidgets/kfilewidget.cpp:824
 #, kde-format
 msgid "Unsupported URL scheme"
 msgstr "Неподржана шема УРЛ‑а"
 
-#: filewidgets/kfilewidget.cpp:848
+#: filewidgets/kfilewidget.cpp:845
 #, kde-format
 msgid "The file \"%1\" could not be found"
 msgstr "Не могу да нађем фајл ‘%1’"
 
-#: filewidgets/kfilewidget.cpp:848
+#: filewidgets/kfilewidget.cpp:845
 #, kde-format
 msgid "Cannot open file"
 msgstr "Не могу да отворим фајл"
 
-#: filewidgets/kfilewidget.cpp:1213
+#: filewidgets/kfilewidget.cpp:1210
 #, kde-format
 msgid ""
 "<qt>Click this button to enter the parent folder.<br /><br />For instance, "
@@ -3395,42 +3395,42 @@ msgstr ""
 "ако је тренутна локација file:/home/konqi, ово дугме ће вас одвести у file:/"
 "home.</qt>"
 
-#: filewidgets/kfilewidget.cpp:1217
+#: filewidgets/kfilewidget.cpp:1214
 #, kde-format
 msgid "Click this button to move backwards one step in the browsing history."
 msgstr "Кликните овдје да одете један корак уназад у историјату прегледања."
 
-#: filewidgets/kfilewidget.cpp:1218
+#: filewidgets/kfilewidget.cpp:1215
 #, kde-format
 msgid "Click this button to move forward one step in the browsing history."
 msgstr "Кликните овдје да одете један корак унапријед у историјату прегледања."
 
-#: filewidgets/kfilewidget.cpp:1220
+#: filewidgets/kfilewidget.cpp:1217
 #, kde-format
 msgid "Click this button to reload the contents of the current location."
 msgstr "Кликните овдје да поново учитате садржај текуће локације."
 
-#: filewidgets/kfilewidget.cpp:1222
+#: filewidgets/kfilewidget.cpp:1219
 #, kde-format
 msgid "Click this button to create a new folder."
 msgstr "Кликните овдје да направите нову фасциклу."
 
-#: filewidgets/kfilewidget.cpp:1224
+#: filewidgets/kfilewidget.cpp:1221
 #, kde-format
 msgid "Show Places Panel"
 msgstr "Прикажи панел Мјеста"
 
-#: filewidgets/kfilewidget.cpp:1231
+#: filewidgets/kfilewidget.cpp:1228
 #, kde-format
 msgid "Show Quick Filter"
 msgstr "Прикажи брзи филтер"
 
-#: filewidgets/kfilewidget.cpp:1239
+#: filewidgets/kfilewidget.cpp:1236
 #, kde-format
 msgid "Options"
 msgstr "Опције"
 
-#: filewidgets/kfilewidget.cpp:1242
+#: filewidgets/kfilewidget.cpp:1239
 #, kde-format
 msgid ""
 "<qt>This is the preferences menu for the file dialog. Various options can be "
@@ -3445,12 +3445,12 @@ msgstr ""
 "li><li>панел Мјеста</li><li>прегледи фајлова</li><li>одвајање фасцикли од "
 "фајлова</li></ul></qt>"
 
-#: filewidgets/kfilewidget.cpp:1261
+#: filewidgets/kfilewidget.cpp:1258
 #, kde-format
 msgid "Bookmarks"
 msgstr "Обиљеживачи"
 
-#: filewidgets/kfilewidget.cpp:1265
+#: filewidgets/kfilewidget.cpp:1262
 #, kde-format
 msgid ""
 "<qt>This button allows you to bookmark specific locations. Click on this "
@@ -3464,36 +3464,36 @@ msgstr ""
 "се иначе понашају као било гдје другдје у КДЕ‑у.</qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
-#: filewidgets/kfilewidget.cpp:1310 widgets/kpropertiesdesktopbase.ui:22
+#: filewidgets/kfilewidget.cpp:1307 widgets/kpropertiesdesktopbase.ui:22
 #, kde-format
 msgid "&Name:"
 msgstr "&Име:"
 
 # >> @title:window
-#: filewidgets/kfilewidget.cpp:1335
+#: filewidgets/kfilewidget.cpp:1332
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo filename change"
 msgstr "Опозови промјену имена фајла"
 
-#: filewidgets/kfilewidget.cpp:1390
+#: filewidgets/kfilewidget.cpp:1387
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Filter When Changing Folders"
 msgstr "Задржи филтер при промјени фасцикле"
 
-#: filewidgets/kfilewidget.cpp:1394
+#: filewidgets/kfilewidget.cpp:1391
 #, kde-format
 msgid "Filter by name…"
 msgstr "Филтрирај по имену…"
 
-#: filewidgets/kfilewidget.cpp:1402
+#: filewidgets/kfilewidget.cpp:1399
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Filter Bar"
 msgstr "Сакриј траку филтера"
 
-#: filewidgets/kfilewidget.cpp:1451
+#: filewidgets/kfilewidget.cpp:1448
 #, kde-format
 msgid ""
 "<qt>While typing in the text area, you may be presented with possible "
@@ -3505,12 +3505,12 @@ msgstr ""
 "поклапања. Ову могућност можете контролисати десним кликом и избором "
 "пожељног режима из менија <i>Допуна текста</i>.</qt>"
 
-#: filewidgets/kfilewidget.cpp:1458
+#: filewidgets/kfilewidget.cpp:1455
 #, kde-format
 msgid "This is the name to save the file as."
 msgstr "Ово је име под којим ће се фајл сачувати."
 
-#: filewidgets/kfilewidget.cpp:1461
+#: filewidgets/kfilewidget.cpp:1458
 #, kde-format
 msgid ""
 "This is the list of files to open. More than one file can be specified by "
@@ -3519,79 +3519,79 @@ msgstr ""
 "Ово је списак фајлова за отварање. Више фајлова се може задати навођењем "
 "њихових имена раздвојених размацима."
 
-#: filewidgets/kfilewidget.cpp:1466
+#: filewidgets/kfilewidget.cpp:1463
 #, kde-format
 msgid "This is the name of the file to open."
 msgstr "Ово је име фајла који треба отворити."
 
-#: filewidgets/kfilewidget.cpp:1479
+#: filewidgets/kfilewidget.cpp:1476
 #, kde-format
 msgctxt "@title:window"
 msgid "Places"
 msgstr "Мјеста"
 
-#: filewidgets/kfilewidget.cpp:1760
+#: filewidgets/kfilewidget.cpp:1757
 #, kde-format
 msgid "The file \"%1\" already exists. Do you wish to overwrite it?"
 msgstr "Фајл ‘%1’ већ постоји. Желите ли да га пребришете?"
 
-#: filewidgets/kfilewidget.cpp:1761
+#: filewidgets/kfilewidget.cpp:1758
 #, kde-format
 msgid "Overwrite File?"
 msgstr "Пребрисати фајл?"
 
-#: filewidgets/kfilewidget.cpp:1958
+#: filewidgets/kfilewidget.cpp:1955
 #, kde-format
 msgid "You can only select local files."
 msgstr "Можете бирати само локалне фајлове."
 
-#: filewidgets/kfilewidget.cpp:1958
+#: filewidgets/kfilewidget.cpp:1955
 #, kde-format
 msgid "Remote Files Not Accepted"
 msgstr "Удаљени фајлови се не прихватају"
 
-#: filewidgets/kfilewidget.cpp:2052
+#: filewidgets/kfilewidget.cpp:2049
 #, kde-format
 msgid "All Folders"
 msgstr "све фасцикле"
 
-#: filewidgets/kfilewidget.cpp:2077
+#: filewidgets/kfilewidget.cpp:2074
 #, kde-format
 msgid "Current Directory: %1"
 msgstr "Текућа фасцикла: %1"
 
-#: filewidgets/kfilewidget.cpp:2206 widgets/kfileitemactions.cpp:869
+#: filewidgets/kfilewidget.cpp:2203 widgets/kfileitemactions.cpp:866
 #, kde-format
 msgid "&Open"
 msgstr "&Отвори"
 
 # >! Needs plurals.
-#: filewidgets/kfilewidget.cpp:2320
+#: filewidgets/kfilewidget.cpp:2317
 #, kde-format
 msgid "Icon size: %1 pixels"
 msgstr "Величина иконица: %1 пиксела"
 
-#: filewidgets/kfilewidget.cpp:2487
+#: filewidgets/kfilewidget.cpp:2484
 #, kde-format
 msgid "Automatically select filename e&xtension (%1)"
 msgstr "Аутоматски изабери &наставак имена фајла (%1)"
 
-#: filewidgets/kfilewidget.cpp:2488
+#: filewidgets/kfilewidget.cpp:2485
 #, kde-format
 msgid "the extension <b>%1</b>"
 msgstr "наставак <b>%1</b>"
 
-#: filewidgets/kfilewidget.cpp:2494
+#: filewidgets/kfilewidget.cpp:2491
 #, kde-format
 msgid "Automatically select filename e&xtension"
 msgstr "Аутоматски изабери &наставак имена фајла"
 
-#: filewidgets/kfilewidget.cpp:2495
+#: filewidgets/kfilewidget.cpp:2492
 #, kde-format
 msgid "a suitable extension"
 msgstr "прикладан наставак"
 
-#: filewidgets/kfilewidget.cpp:2503
+#: filewidgets/kfilewidget.cpp:2500
 #, kde-format
 msgid ""
 "This option enables some convenient features for saving files with "
@@ -3616,12 +3616,12 @@ msgstr ""
 "имена фајла (тачка ће бити аутоматски уклоњена).</li></ol>Ако нисте сигурни, "
 "оставите ову опцију укљученом јер је тако лакше руковати фајловима.</qt>"
 
-#: filewidgets/kfilewidget.cpp:2981
+#: filewidgets/kfilewidget.cpp:2978
 #, kde-format
 msgid "&File type:"
 msgstr "&Тип фајла:"
 
-#: filewidgets/kfilewidget.cpp:2985
+#: filewidgets/kfilewidget.cpp:2982
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format that the "
@@ -3630,7 +3630,7 @@ msgstr ""
 "<qt>Ово је бирач типа фајла. Њиме се бира формат у којем ће фајл бити "
 "сачуван.</qt>"
 
-#: filewidgets/kfilewidget.cpp:2987
+#: filewidgets/kfilewidget.cpp:2984
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format of the "
@@ -3805,7 +3805,7 @@ msgctxt "@label"
 msgid "Create new folder in <filename>%1</filename>:"
 msgstr "Направи нову фасциклу у <filename>%1</filename>:"
 
-#: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:405
+#: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:396
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter folder name"
@@ -3848,45 +3848,45 @@ msgstr "Изабери другу иконицу…"
 msgid "You can change the icon later in folder properties."
 msgstr "Иконицу можете касније промијенити у својствима фасцикле."
 
-#: filewidgets/kurlnavigator.cpp:637
+#: filewidgets/kurlnavigator.cpp:636
 #, kde-format
 msgid "Copy Location"
 msgstr "Копирај локацију"
 
 #. i18n: ectx: property (text), widget (QPushButton, pasteButton)
-#: filewidgets/kurlnavigator.cpp:641 widgets/checksumswidget.ui:42
+#: filewidgets/kurlnavigator.cpp:640 widgets/checksumswidget.ui:42
 #, kde-format
 msgid "Paste"
 msgstr "Налијепи"
 
-#: filewidgets/kurlnavigator.cpp:661
+#: filewidgets/kurlnavigator.cpp:660
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Tab"
 msgstr "Отвори „%1“ у новом језичку"
 
-#: filewidgets/kurlnavigator.cpp:669
+#: filewidgets/kurlnavigator.cpp:668
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Window"
 msgstr "Отвори „%1“ у новом прозору"
 
-#: filewidgets/kurlnavigator.cpp:678
+#: filewidgets/kurlnavigator.cpp:677
 #, kde-format
 msgid "Edit"
 msgstr "Уреди"
 
-#: filewidgets/kurlnavigator.cpp:681
+#: filewidgets/kurlnavigator.cpp:680
 #, kde-format
 msgid "Navigate"
 msgstr "Навигација"
 
-#: filewidgets/kurlnavigator.cpp:696
+#: filewidgets/kurlnavigator.cpp:695
 #, kde-format
 msgid "Show Full Path"
 msgstr "Прикажи пуну путању"
 
-#: filewidgets/kurlnavigator.cpp:873
+#: filewidgets/kurlnavigator.cpp:872
 #, kde-kuit-format
 msgctxt "@info:tooltip for button. 1 is path"
 msgid "Go to any location on the path <filename>%1</filename>"
@@ -3898,7 +3898,7 @@ msgctxt "@action:inmenu"
 msgid "More"
 msgstr "Више"
 
-#: filewidgets/kurlnavigatordropdownbutton.cpp:21
+#: filewidgets/kurlnavigatordropdownbutton.cpp:22
 #, kde-format
 msgctxt "@action:button opening a list of locations"
 msgid "Go to Location on Path"
@@ -3911,19 +3911,19 @@ msgctxt ""
 msgid "Places"
 msgstr "Мјеста"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:155
+#: filewidgets/kurlnavigatorschemecombo.cpp:156
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Devices"
 msgstr "Уређаји"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:159
+#: filewidgets/kurlnavigatorschemecombo.cpp:160
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Subversion"
 msgstr "Субверзија"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:163
+#: filewidgets/kurlnavigatorschemecombo.cpp:164
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Other"
@@ -3944,18 +3944,18 @@ msgstr "Кликните за кретање кроз локације"
 msgid "Click to Edit Location"
 msgstr "Кликните за уређивање локације"
 
-#: gui/applicationlauncherjob.cpp:125 gui/kprocessrunner.cpp:256
+#: gui/applicationlauncherjob.cpp:124 gui/kprocessrunner.cpp:253
 #, kde-format
 msgid "You are not authorized to execute this file."
 msgstr "Нисте овлашћени да извршите овај фајл."
 
-#: gui/applicationlauncherjob.cpp:141 gui/commandlauncherjob.cpp:116
+#: gui/applicationlauncherjob.cpp:140 gui/commandlauncherjob.cpp:116
 #, kde-format
 msgctxt "Launching application"
 msgid "Launching %1"
 msgstr "Покрећем %1"
 
-#: gui/applicationlauncherjob.cpp:178
+#: gui/applicationlauncherjob.cpp:177
 #, kde-format
 msgid ""
 "Unable to make the service %1 executable, aborting execution.\n"
@@ -3964,12 +3964,12 @@ msgstr ""
 "Не могу да учиним сервис %1 извршним, обустављам извршавање.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
+#: gui/applicationlauncherjob.cpp:301 gui/openurljob.cpp:769
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "Нисте овлашћени да изаберете програм за отварање овог фајла."
 
-#: gui/applicationlauncherjob.cpp:310
+#: gui/applicationlauncherjob.cpp:309
 #, kde-format
 msgid ""
 "Internal error: could not prompt the user for which application to start"
@@ -3981,17 +3981,17 @@ msgctxt "An error message"
 msgid "Empty command provided"
 msgstr "Задата је празна наредба"
 
-#: gui/faviconrequestjob.cpp:108
+#: gui/faviconrequestjob.cpp:105
 #, kde-format
 msgid "No favicon found for %1"
 msgstr "Нема фавиконице за %1"
 
-#: gui/faviconrequestjob.cpp:156
+#: gui/faviconrequestjob.cpp:153
 #, kde-format
 msgid "Error saving image to %1"
 msgstr "Грешка при уписивању слике у %1"
 
-#: gui/faviconrequestjob.cpp:166
+#: gui/faviconrequestjob.cpp:163
 #, kde-format
 msgid "Icon file too big, download aborted"
 msgstr "Фајл иконице превелик, преузимање обустављено"
@@ -4003,18 +4003,18 @@ msgid "FilePreviewJob: skipping an empty file, might be a broken symlink: %1"
 msgstr ""
 "FilePreviewJob: прескачем празан фајл, можда је покварена симболичка веза: %1"
 
-#: gui/kemailclientlauncherjob.cpp:119
+#: gui/kemailclientlauncherjob.cpp:114
 #, kde-format
 msgctxt "@info"
 msgid "Failed to open email client"
 msgstr "Не могу да отворим клијент е‑поште"
 
-#: gui/kemailclientlauncherjob.cpp:127
+#: gui/kemailclientlauncherjob.cpp:122
 #, kde-format
 msgid "No mail client found"
 msgstr "Није нађен ниједан клијент е‑поште"
 
-#: gui/kprocessrunner.cpp:127
+#: gui/kprocessrunner.cpp:124
 #, kde-format
 msgid ""
 "The desktop entry file\n"
@@ -4025,12 +4025,12 @@ msgstr ""
 "%1\n"
 "није добар."
 
-#: gui/kprocessrunner.cpp:303
+#: gui/kprocessrunner.cpp:300
 #, kde-format
 msgid "Launching %1"
 msgstr "Покрећем %1"
 
-#: gui/kprocessrunner.cpp:497
+#: gui/kprocessrunner.cpp:494
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The command <command>%1</command> could not be found."
@@ -4041,13 +4041,13 @@ msgstr "Не могу да нађем наредбу <command>%1</command>."
 msgid "No terminal emulator found"
 msgstr "Није нађен ниједан емулатор терминала"
 
-#: gui/openurljob.cpp:184
+#: gui/openurljob.cpp:182
 #, kde-format
 msgid "Failed to open %1"
 msgstr "Не могу да отворим %1"
 
 # literal-segment: URL=
-#: gui/openurljob.cpp:321
+#: gui/openurljob.cpp:319
 #, kde-format
 msgid ""
 "The desktop entry file\n"
@@ -4058,7 +4058,7 @@ msgstr ""
 "%1\n"
 "типа је везе, али нема унос „URL=...“."
 
-#: gui/openurljob.cpp:484
+#: gui/openurljob.cpp:482
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
@@ -4067,7 +4067,7 @@ msgstr ""
 "Извршни фајл „%1“ налази се на удаљеном фајл систему. Неће бити покренут из "
 "безбједносних разлога."
 
-#: gui/openurljob.cpp:528
+#: gui/openurljob.cpp:526
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
@@ -4075,14 +4075,14 @@ msgstr ""
 "Из безбједносних разлога, покретање извршних фајлова није дозвољено у овом "
 "контексту."
 
-#: gui/openurljob.cpp:558
+#: gui/openurljob.cpp:556
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr "Програм „%1“ мора имати дозволу за извршавање да би се покренуо."
 
-#: gui/openurljob.cpp:569
+#: gui/openurljob.cpp:567
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -4091,12 +4091,12 @@ msgstr ""
 "Не могу да учиним фајл „%1“ извршним.\n"
 "%2."
 
-#: gui/openurljob.cpp:655
+#: gui/openurljob.cpp:653
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "Фајл уноса површи ‘%1’ нема унос „Type=...“."
 
-#: gui/openurljob.cpp:757
+#: gui/openurljob.cpp:755
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4107,12 +4107,12 @@ msgstr ""
 "Провјерите отворене програме и системску касету да ли има задатака или "
 "преузимања у току."
 
-#: gui/openurljob.cpp:783
+#: gui/openurljob.cpp:781
 #, kde-format
 msgid "Failed to open the file."
 msgstr "Не могу да отворим фајл."
 
-#: gui/openurljob.cpp:817
+#: gui/openurljob.cpp:815
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "Не могу да покренем програм „%1“."
@@ -4122,7 +4122,7 @@ msgstr "Не могу да покренем програм „%1“."
 msgid "Failed to launch process (status code: %1)"
 msgstr "Не могу да покренем процес (кôд стања: %1)"
 
-#: kioexec/kioexecd.cpp:86
+#: kioexec/kioexecd.cpp:85
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4132,17 +4132,17 @@ msgstr ""
 "Фајл <filename>%1</filename><nl/>измијењен је. Желите ли да отпремите "
 "измјене?"
 
-#: kioexec/kioexecd.cpp:87 kioexec/main.cpp:240 kioexec/main.cpp:250
+#: kioexec/kioexecd.cpp:86 kioexec/main.cpp:240 kioexec/main.cpp:250
 #, kde-format
 msgid "File Changed"
 msgstr "Фајл је измијењен"
 
-#: kioexec/kioexecd.cpp:88 kioexec/main.cpp:251
+#: kioexec/kioexecd.cpp:87 kioexec/main.cpp:251
 #, kde-format
 msgid "Upload"
 msgstr "Отпреми"
 
-#: kioexec/kioexecd.cpp:89 kioexec/main.cpp:252
+#: kioexec/kioexecd.cpp:88 kioexec/main.cpp:252
 #, kde-format
 msgid "Do Not Upload"
 msgstr "Не отпремај"
@@ -4269,7 +4269,7 @@ msgstr "Наредба за извршавање"
 msgid "URL(s) or local file(s) used for 'command'"
 msgstr "УРЛ‑ови или локални фајлови употријебљени за „command“"
 
-#: kioworkers/file/file.cpp:761 kioworkers/file/file.cpp:827
+#: kioworkers/file/file.cpp:758 kioworkers/file/file.cpp:824
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4279,7 +4279,7 @@ msgstr ""
 "Не могу да промијеним власника и групу за\n"
 "%1"
 
-#: kioworkers/file/file.cpp:818
+#: kioworkers/file/file.cpp:815
 #, kde-format
 msgid ""
 "Could not change permissions for\n"
@@ -4288,17 +4288,17 @@ msgstr ""
 "Не могу да измијеним дозволе за\n"
 "‘%1’"
 
-#: kioworkers/file/file.cpp:922 kioworkers/file/file.cpp:1014
+#: kioworkers/file/file.cpp:919 kioworkers/file/file.cpp:1011
 #, kde-format
 msgid "Could not open temporary file"
 msgstr "Не могу да отворим привремени фајл"
 
-#: kioworkers/file/file.cpp:946
+#: kioworkers/file/file.cpp:943
 #, kde-format
 msgid "Could not find program \"mount\""
 msgstr "Не могу да нађем наредбу mount"
 
-#: kioworkers/file/file.cpp:1023
+#: kioworkers/file/file.cpp:1020
 #, kde-format
 msgid "Could not find program \"umount\""
 msgstr "Не могу да нађем наредбу umount"
@@ -4325,37 +4325,37 @@ msgstr "Не могу да добавим кориснички ИД за дат�
 msgid "Could not get group id for given group name %1"
 msgstr "Не могу да добавим групни ИД за дато име групе %1"
 
-#: kioworkers/file/file_unix_copy.cpp:1156
+#: kioworkers/file/file_unix_copy.cpp:1154
 #, kde-format
 msgid "Writing the copied data to the device..."
 msgstr "Уписујем копиране податке на уређај..."
 
-#: kioworkers/file/file_unix_copy.cpp:1481
+#: kioworkers/file/file_unix_copy.cpp:1479
 #, kde-format
 msgid "Malformed batch copy request"
 msgstr "Лоше формиран захтјев за пакетно копирање"
 
-#: kioworkers/ftp/ftp.cpp:374
+#: kioworkers/ftp/ftp.cpp:372
 #, kde-format
 msgid "Opening connection to host %1"
 msgstr "Отварам везу са домаћином %1"
 
-#: kioworkers/ftp/ftp.cpp:389
+#: kioworkers/ftp/ftp.cpp:387
 #, kde-format
 msgid "Connected to host %1"
 msgstr "Повезан са домаћином %1"
 
-#: kioworkers/ftp/ftp.cpp:497
+#: kioworkers/ftp/ftp.cpp:495
 #, kde-format
 msgid "%1 (Error %2)"
 msgstr "%1 (грешка %2)"
 
-#: kioworkers/ftp/ftp.cpp:527
+#: kioworkers/ftp/ftp.cpp:525
 #, kde-format
 msgid "Sending login information"
 msgstr "Шаљем податке за пријаву"
 
-#: kioworkers/ftp/ftp.cpp:577
+#: kioworkers/ftp/ftp.cpp:575
 #, kde-format
 msgid ""
 "Message sent:\n"
@@ -4372,32 +4372,32 @@ msgstr ""
 "%2\n"
 "\n"
 
-#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:229
+#: kioworkers/ftp/ftp.cpp:586 kioworkers/http/http.cpp:229
 #, kde-format
 msgid "You need to supply a username and a password to access this site."
 msgstr "Морате навести корисничко име и лозинку за приступ овом сајту."
 
-#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:231
+#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:231
 #, kde-format
 msgid "Site:"
 msgstr "Сајт:"
 
-#: kioworkers/ftp/ftp.cpp:591 kioworkers/ftp/ftp.cpp:2748
+#: kioworkers/ftp/ftp.cpp:589 kioworkers/ftp/ftp.cpp:2746
 #, kde-format
 msgid "<b>%1</b>"
 msgstr "<b>%1</b>"
 
-#: kioworkers/ftp/ftp.cpp:684
+#: kioworkers/ftp/ftp.cpp:682
 #, kde-format
 msgid "Login OK"
 msgstr "Пријава у реду"
 
-#: kioworkers/ftp/ftp.cpp:712
+#: kioworkers/ftp/ftp.cpp:710
 #, kde-format
 msgid "Could not login to %1."
 msgstr "Не могу да се пријавим на %1."
 
-#: kioworkers/ftp/ftp.cpp:1097
+#: kioworkers/ftp/ftp.cpp:1095
 #, kde-format
 msgid ""
 "\n"
@@ -4406,7 +4406,7 @@ msgstr ""
 "\n"
 "Сервер одговара: „%1“"
 
-#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:253
+#: kioworkers/ftp/ftp.cpp:2741 kioworkers/http/http.cpp:253
 #, kde-format
 msgid ""
 "You need to supply a username and a password for the proxy server listed "
@@ -4415,12 +4415,12 @@ msgstr ""
 "Морате навести корисничко име и лозинку за прокси сервер наведен испод прије "
 "него што вам се дозволи приступ било ком сајту."
 
-#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:257
+#: kioworkers/ftp/ftp.cpp:2745 kioworkers/http/http.cpp:257
 #, kde-format
 msgid "Proxy:"
 msgstr "Прокси:"
 
-#: kioworkers/ftp/ftp.cpp:2750
+#: kioworkers/ftp/ftp.cpp:2748
 #, kde-format
 msgid "Proxy Authentication Failed."
 msgstr "Аутентификација проксија није успјела."
@@ -4479,7 +4479,7 @@ msgid ""
 msgstr "Желите ли да прихватите овај сертификат заувијек, без питања убудуће?"
 
 #: kioworkers/http/http.cpp:349 widgets/sslui.cpp:60 widgets/sslui.cpp:96
-#: widgets/widgetsaskuseractionhandler.cpp:526
+#: widgets/widgetsaskuseractionhandler.cpp:525
 #, kde-format
 msgid "Server Authentication"
 msgstr "Аутентификација сервера"
@@ -4787,29 +4787,29 @@ msgstr "Испразни садржај смећа"
 msgid "Restore a trashed file to its original location"
 msgstr "Врати фајл из смећа на његову изворну локацију"
 
-#: kioworkers/trash/trashimpl.cpp:1341
+#: kioworkers/trash/trashimpl.cpp:1337
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr "Смеће је пуно. Испразните га или ручно уклоните ставке."
 
-#: kpasswdserver/kpasswdserver.cpp:614
+#: kpasswdserver/kpasswdserver.cpp:613
 #, kde-format
 msgid "Do you want to retry?"
 msgstr "Желите ли да покушате поново?"
 
 # >> @title:window
-#: kpasswdserver/kpasswdserver.cpp:618
+#: kpasswdserver/kpasswdserver.cpp:617
 #, kde-format
 msgid "Retry Authentication"
 msgstr "Понављање аутентификације"
 
-#: kpasswdserver/kpasswdserver.cpp:621
+#: kpasswdserver/kpasswdserver.cpp:620
 #, kde-format
 msgctxt "@action:button filter-continue"
 msgid "Retry"
 msgstr "Покушај поново"
 
-#: kpasswdserver/kpasswdserver.cpp:901
+#: kpasswdserver/kpasswdserver.cpp:900
 #, kde-format
 msgid "Authentication Dialog"
 msgstr "Дијалог за аутентификацију"
@@ -5006,28 +5006,28 @@ msgstr "Кликните да копирате контролну суму у к
 msgid "Copy"
 msgstr "Копирај"
 
-#: widgets/dropjob.cpp:204
+#: widgets/dropjob.cpp:203
 #, kde-format
 msgid "C&ancel"
 msgstr "&Одустани"
 
-#: widgets/dropjob.cpp:318
+#: widgets/dropjob.cpp:317
 #, kde-format
 msgid "&Move Here"
 msgstr "&Премјести овдје"
 
-#: widgets/dropjob.cpp:324
+#: widgets/dropjob.cpp:323
 #, kde-format
 msgctxt "@action:inmenu Download contents of URL here"
 msgid "&Download Here"
 msgstr "Пре&узми овдје"
 
-#: widgets/dropjob.cpp:324
+#: widgets/dropjob.cpp:323
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Копирај овдје"
 
-#: widgets/dropjob.cpp:331
+#: widgets/dropjob.cpp:330
 #, kde-format
 msgid "&Link Here"
 msgstr "По&вежи овдје"
@@ -5072,12 +5072,12 @@ msgstr "Правим фасциклу"
 msgid "Copying"
 msgstr "Копирање"
 
-#: widgets/fileundomanager.cpp:133 widgets/renamedialog.cpp:429
+#: widgets/fileundomanager.cpp:133 widgets/renamedialog.cpp:424
 #, kde-format
 msgid "Source"
 msgstr "Извор"
 
-#: widgets/fileundomanager.cpp:134 widgets/renamedialog.cpp:431
+#: widgets/fileundomanager.cpp:134 widgets/renamedialog.cpp:426
 #, kde-format
 msgid "Destination"
 msgstr "Одредиште"
@@ -5223,7 +5223,7 @@ msgstr ""
 msgid "Undo File Copy Confirmation"
 msgstr "Потврда опозива копирања фајлова"
 
-#: widgets/jobuidelegate.cpp:231
+#: widgets/jobuidelegate.cpp:225
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5235,22 +5235,22 @@ msgstr ""
 "filename><nl/><nl/><emphasis strong='true'>Ова радња се не може опозвати.</"
 "emphasis>"
 
-#: widgets/jobuidelegate.cpp:234 widgets/jobuidelegate.cpp:248
-#: widgets/jobuidelegate.cpp:260 widgets/widgetsaskuseractionhandler.cpp:205
+#: widgets/jobuidelegate.cpp:228 widgets/jobuidelegate.cpp:242
+#: widgets/jobuidelegate.cpp:254 widgets/widgetsaskuseractionhandler.cpp:204
 #, kde-format
 msgid "Delete Permanently"
 msgstr "Трајно обриши"
 
-#: widgets/jobuidelegate.cpp:235 widgets/jobuidelegate.cpp:249
-#: widgets/widgetsaskuseractionhandler.cpp:248
-#: widgets/widgetsaskuseractionhandler.cpp:270
-#: widgets/widgetsaskuseractionhandler.cpp:292
+#: widgets/jobuidelegate.cpp:229 widgets/jobuidelegate.cpp:243
+#: widgets/widgetsaskuseractionhandler.cpp:247
+#: widgets/widgetsaskuseractionhandler.cpp:269
+#: widgets/widgetsaskuseractionhandler.cpp:291
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete Permanently"
 msgstr "Трајно обриши"
 
-#: widgets/jobuidelegate.cpp:244
+#: widgets/jobuidelegate.cpp:238
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5272,7 +5272,7 @@ msgstr[3] ""
 "Желите ли заиста трајно да обришете ову ставку?<nl/><nl/><emphasis "
 "strong='true'>Ова радња се не може опозвати.</emphasis>"
 
-#: widgets/jobuidelegate.cpp:259 widgets/widgetsaskuseractionhandler.cpp:299
+#: widgets/jobuidelegate.cpp:253 widgets/widgetsaskuseractionhandler.cpp:298
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5282,13 +5282,13 @@ msgstr ""
 "Желите ли да трајно обришете све ставке у смећу?<nl/><nl/><emphasis "
 "strong='true'>Ова радња се не може опозвати.</emphasis>"
 
-#: widgets/jobuidelegate.cpp:261 widgets/widgetsaskuseractionhandler.cpp:301
+#: widgets/jobuidelegate.cpp:255 widgets/widgetsaskuseractionhandler.cpp:300
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Trash"
 msgstr "Испразни смеће"
 
-#: widgets/jobuidelegate.cpp:271 widgets/widgetsaskuseractionhandler.cpp:307
+#: widgets/jobuidelegate.cpp:265 widgets/widgetsaskuseractionhandler.cpp:306
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5297,7 +5297,7 @@ msgid ""
 msgstr ""
 "Желите ли заиста да баците ову ставку у смеће?<nl/><filename>%1</filename>"
 
-#: widgets/jobuidelegate.cpp:280
+#: widgets/jobuidelegate.cpp:274
 #, kde-format
 msgid "Do you really want to move this item to the Trash?"
 msgid_plural "Do you really want to move these %1 items to the Trash?"
@@ -5306,143 +5306,143 @@ msgstr[1] "Желите ли заиста да баците ове %1 ставк
 msgstr[2] "Желите ли заиста да баците ових %1 ставки у смеће?"
 msgstr[3] "Желите ли заиста да баците ову ставку у смеће?"
 
-#: widgets/kacleditwidget.cpp:71
+#: widgets/kacleditwidget.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
 msgstr "Додај…"
 
-#: widgets/kacleditwidget.cpp:75
+#: widgets/kacleditwidget.cpp:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
 msgstr "Уреди…"
 
-#: widgets/kacleditwidget.cpp:79
+#: widgets/kacleditwidget.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Обриши"
 
-#: widgets/kacleditwidget.cpp:226
+#: widgets/kacleditwidget.cpp:221
 #, kde-format
 msgctxt "Unix permissions"
 msgid "Owner"
 msgstr "Власник"
 
-#: widgets/kacleditwidget.cpp:230
+#: widgets/kacleditwidget.cpp:225
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Owning Group"
 msgstr "Власничка група"
 
-#: widgets/kacleditwidget.cpp:234 widgets/kacleditwidget.cpp:246
+#: widgets/kacleditwidget.cpp:229 widgets/kacleditwidget.cpp:241
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Others"
 msgstr "Остали"
 
-#: widgets/kacleditwidget.cpp:238
+#: widgets/kacleditwidget.cpp:233
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Mask"
 msgstr "Маска"
 
-#: widgets/kacleditwidget.cpp:242
+#: widgets/kacleditwidget.cpp:237
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Named User"
 msgstr "Именовани корисник"
 
-#: widgets/kacleditwidget.cpp:253
+#: widgets/kacleditwidget.cpp:248
 #, kde-format
 msgid "Owner (Default)"
 msgstr "Власник (подразумијевано)"
 
-#: widgets/kacleditwidget.cpp:383
+#: widgets/kacleditwidget.cpp:378
 #, kde-format
 msgid "Edit ACL Entry"
 msgstr "Уреди АЦЛ ставку"
 
-#: widgets/kacleditwidget.cpp:386
+#: widgets/kacleditwidget.cpp:381
 #, kde-format
 msgid "Entry Type"
 msgstr "Тип ставке"
 
-#: widgets/kacleditwidget.cpp:393
+#: widgets/kacleditwidget.cpp:388
 #, kde-format
 msgid "Default for new files in this folder"
 msgstr "Подразумијевано за нове фајлове у овој фасцикли"
 
-#: widgets/kacleditwidget.cpp:400
+#: widgets/kacleditwidget.cpp:395
 #, kde-format
 msgid "Owner"
 msgstr "Власник"
 
-#: widgets/kacleditwidget.cpp:405
+#: widgets/kacleditwidget.cpp:400
 #, kde-format
 msgid "Owning Group"
 msgstr "Власничка група"
 
-#: widgets/kacleditwidget.cpp:410 widgets/kpropertiesdialogbuiltin_p.cpp:1504
+#: widgets/kacleditwidget.cpp:405 widgets/kpropertiesdialogbuiltin_p.cpp:1495
 #, kde-format
 msgid "Others"
 msgstr "Остали"
 
-#: widgets/kacleditwidget.cpp:415
+#: widgets/kacleditwidget.cpp:410
 #, kde-format
 msgid "Mask"
 msgstr "Маска"
 
-#: widgets/kacleditwidget.cpp:420
+#: widgets/kacleditwidget.cpp:415
 #, kde-format
 msgid "Named user"
 msgstr "Именовани корисник"
 
-#: widgets/kacleditwidget.cpp:425
+#: widgets/kacleditwidget.cpp:420
 #, kde-format
 msgid "Named group"
 msgstr "Именована група"
 
-#: widgets/kacleditwidget.cpp:443
+#: widgets/kacleditwidget.cpp:438
 #, kde-format
 msgid "User: "
 msgstr "Корисник: "
 
-#: widgets/kacleditwidget.cpp:457
+#: widgets/kacleditwidget.cpp:452
 #, kde-format
 msgid "Group: "
 msgstr "Група: "
 
-#: widgets/kacleditwidget.cpp:595
+#: widgets/kacleditwidget.cpp:590
 #, kde-format
 msgid "Type"
 msgstr "Тип"
 
-#: widgets/kacleditwidget.cpp:596
+#: widgets/kacleditwidget.cpp:591
 #, kde-format
 msgid "Name"
 msgstr "Име"
 
-#: widgets/kacleditwidget.cpp:597
+#: widgets/kacleditwidget.cpp:592
 #, kde-format
 msgctxt "read permission"
 msgid "r"
 msgstr "ч"
 
-#: widgets/kacleditwidget.cpp:598
+#: widgets/kacleditwidget.cpp:593
 #, kde-format
 msgctxt "write permission"
 msgid "w"
 msgstr "п"
 
-#: widgets/kacleditwidget.cpp:599
+#: widgets/kacleditwidget.cpp:594
 #, kde-format
 msgctxt "execute permission"
 msgid "x"
 msgstr "и"
 
-#: widgets/kacleditwidget.cpp:600
+#: widgets/kacleditwidget.cpp:595
 #, kde-format
 msgid "Effective"
 msgstr "Ефективни"
@@ -5501,24 +5501,24 @@ msgctxt "@title:column"
 msgid "Type"
 msgstr "тип"
 
-#: widgets/kfileitemactions.cpp:251
+#: widgets/kfileitemactions.cpp:248
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Actions"
 msgstr "&Радње"
 
-#: widgets/kfileitemactions.cpp:600
+#: widgets/kfileitemactions.cpp:597
 #, kde-format
 msgid "Open &with %1"
 msgstr "Отвори &помоћу %1|/|Отвори $[инс-п %1]"
 
-#: widgets/kfileitemactions.cpp:602
+#: widgets/kfileitemactions.cpp:599
 #, kde-format
 msgctxt "@item:inmenu Open With, %1 is application name"
 msgid "%1"
 msgstr "%1|/|$[ген %1]"
 
-#: widgets/kfileitemactions.cpp:777
+#: widgets/kfileitemactions.cpp:774
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open Folder With…"
@@ -5528,19 +5528,19 @@ msgstr[1] "&Отвори фасцикле помоћу…"
 msgstr[2] "&Отвори фасцикле помоћу…"
 msgstr[3] "&Отвори фасциклу помоћу…"
 
-#: widgets/kfileitemactions.cpp:777
+#: widgets/kfileitemactions.cpp:774
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open With…"
 msgstr "&Отвори помоћу…"
 
-#: widgets/kfileitemactions.cpp:835
+#: widgets/kfileitemactions.cpp:832
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Run Executable"
 msgstr "Покрени &извршни фајл"
 
-#: widgets/kfileitemactions.cpp:857
+#: widgets/kfileitemactions.cpp:854
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open folder with %2"
@@ -5550,12 +5550,12 @@ msgstr[1] "&Отвори фасцикле помоћу %2|/|&Отвори фас
 msgstr[2] "&Отвори фасцикле помоћу %2|/|&Отвори фасцикле $[инс-п %2]"
 msgstr[3] "&Отвори фасциклу помоћу %2|/|&Отвори фасциклу $[инс-п %2]"
 
-#: widgets/kfileitemactions.cpp:858
+#: widgets/kfileitemactions.cpp:855
 #, kde-format
 msgid "&Open with %1"
 msgstr "&Отвори помоћу %1|/|&Отвори $[инс-п %1]"
 
-#: widgets/kfileitemactions.cpp:891
+#: widgets/kfileitemactions.cpp:888
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Open Folder With"
@@ -5565,19 +5565,19 @@ msgstr[1] "&Отвори фасцикле помоћу"
 msgstr[2] "&Отвори фасцикле помоћу"
 msgstr[3] "&Отвори фасциклу помоћу"
 
-#: widgets/kfileitemactions.cpp:891
+#: widgets/kfileitemactions.cpp:888
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Open With"
 msgstr "&Отвори помоћу"
 
-#: widgets/kfileitemactions.cpp:902
+#: widgets/kfileitemactions.cpp:899
 #, kde-format
 msgctxt "@action:inmenu Open With"
 msgid "&Other Application…"
 msgstr "&Други програм…"
 
-#: widgets/kfileitemdelegate.cpp:211
+#: widgets/kfileitemdelegate.cpp:210
 #, kde-format
 msgctxt "Items in a folder"
 msgid "1 item"
@@ -5587,7 +5587,7 @@ msgstr[1] "%1 ставке"
 msgstr[2] "%1 ставки"
 msgstr[3] "1 ставка"
 
-#: widgets/kfileitemdelegate.cpp:266 widgets/kfileitemdelegate.cpp:270
+#: widgets/kfileitemdelegate.cpp:265 widgets/kfileitemdelegate.cpp:269
 #, kde-format
 msgctxt "@info mimetype"
 msgid "Unknown"
@@ -5618,7 +5618,7 @@ msgid "Change..."
 msgstr "Измијени..."
 
 #. i18n: ectx: property (text), widget (QLabel, locationLabel_Left)
-#: widgets/kfilepropspluginwidget.ui:204 widgets/kurlrequesterdialog.cpp:44
+#: widgets/kfilepropspluginwidget.ui:204 widgets/kurlrequesterdialog.cpp:42
 #, kde-format
 msgid "Location:"
 msgstr "Локација:"
@@ -5719,17 +5719,17 @@ msgstr "Слободан простор:"
 msgid "Unknown size"
 msgstr "непозната величина"
 
-#: widgets/kopenwithdialog.cpp:301
+#: widgets/kopenwithdialog.cpp:296
 #, kde-format
 msgid "Known Applications"
 msgstr "Познати програми"
 
-#: widgets/kopenwithdialog.cpp:565
+#: widgets/kopenwithdialog.cpp:560
 #, kde-format
 msgid "Open With"
 msgstr "Отвори помоћу"
 
-#: widgets/kopenwithdialog.cpp:570
+#: widgets/kopenwithdialog.cpp:565
 #, kde-format
 msgid ""
 "<qt>Select the program that should be used to open <b>%1</b>. If the program "
@@ -5738,17 +5738,17 @@ msgstr ""
 "<qt>Изаберите програм којим ће се отворити <b>%1</b>. Ако програм није на "
 "списку, унесите његово име или кликните на дугме за прегледање.</qt>"
 
-#: widgets/kopenwithdialog.cpp:577
+#: widgets/kopenwithdialog.cpp:572
 #, kde-format
 msgid "Choose the name of the program with which to open the selected files."
 msgstr "Изаберите име програма којим ће се отворити изабрани фајлови."
 
-#: widgets/kopenwithdialog.cpp:598
+#: widgets/kopenwithdialog.cpp:593
 #, kde-format
 msgid "<qt>Select the program you want to use to open the file<br/>%1</qt>"
 msgstr "<qt>Изаберите програм којим желите да отворите фајл<br/>%1</qt>"
 
-#: widgets/kopenwithdialog.cpp:600
+#: widgets/kopenwithdialog.cpp:595
 #, kde-format
 msgid "<qt>Select the program you want to use to open the file.</qt>"
 msgid_plural ""
@@ -5759,17 +5759,17 @@ msgstr[2] "<qt>Изаберите програм којим желите да о
 msgstr[3] "<qt>Изаберите програм којим желите да отворите фајл.</qt>"
 
 # >> @title:window
-#: widgets/kopenwithdialog.cpp:605 widgets/kopenwithdialog.cpp:638
+#: widgets/kopenwithdialog.cpp:600 widgets/kopenwithdialog.cpp:633
 #, kde-format
 msgid "Choose Application"
 msgstr "Избор програма"
 
-#: widgets/kopenwithdialog.cpp:622
+#: widgets/kopenwithdialog.cpp:617
 #, kde-format
 msgid "Choose Application for %1"
 msgstr "Изаберите програм за %1"
 
-#: widgets/kopenwithdialog.cpp:624
+#: widgets/kopenwithdialog.cpp:619
 #, kde-format
 msgid ""
 "<qt>Select the program for the file type: <b>%1</b>. If the program is not "
@@ -5778,7 +5778,7 @@ msgstr ""
 "<qt>Изаберите програм за тип фајла: <b>%1</b>. Ако програм није на списку, "
 "унесите његово име или кликните на дугме за прегледање.</qt>"
 
-#: widgets/kopenwithdialog.cpp:640
+#: widgets/kopenwithdialog.cpp:635
 #, kde-format
 msgid ""
 "<qt>Select a program. If the program is not listed, enter the name or click "
@@ -5787,7 +5787,7 @@ msgstr ""
 "<qt>Изаберите програм. Ако програм није на списку, унесите његово име или "
 "кликните на дугме за прегледање.</qt>"
 
-#: widgets/kopenwithdialog.cpp:698
+#: widgets/kopenwithdialog.cpp:693
 #, kde-format
 msgid ""
 "Type to filter the applications below, or specify the name of a command.\n"
@@ -5796,7 +5796,7 @@ msgstr ""
 "Куцајте да филтрирате програме испод, или задајте име наредбе.\n"
 "Притисните стрелицу надоље за кретање кроз резултате."
 
-#: widgets/kopenwithdialog.cpp:721
+#: widgets/kopenwithdialog.cpp:716
 #, kde-format
 msgid ""
 "Following the command, you can have several place holders which will be "
@@ -5825,7 +5825,7 @@ msgstr ""
 "%m — мини‑иконица\n"
 "%c — коментар"
 
-#: widgets/kopenwithdialog.cpp:765
+#: widgets/kopenwithdialog.cpp:760
 #, kde-format
 msgid ""
 "&Remember application association for all files of type\n"
@@ -5834,7 +5834,7 @@ msgstr ""
 "Запамти &програм који отвара све фајлове типа\n"
 "„%1“ (%2)"
 
-#: widgets/kopenwithdialog.cpp:767
+#: widgets/kopenwithdialog.cpp:762
 #, kde-format
 msgid ""
 "&Remember application association for all files of type\n"
@@ -5843,28 +5843,28 @@ msgstr ""
 "Запамти &програм који отвара све фајлове типа\n"
 "„%1“"
 
-#: widgets/kopenwithdialog.cpp:773
+#: widgets/kopenwithdialog.cpp:768
 #, kde-format
 msgctxt "@option:check %1 is a file name extension"
 msgid "&Remember application association for all \"*.%1\" files"
 msgstr "Запамти &програм који отвара све фајлове „*.%1“"
 
-#: widgets/kopenwithdialog.cpp:781
+#: widgets/kopenwithdialog.cpp:776
 #, kde-format
 msgid "Terminal options"
 msgstr "Опције терминала"
 
-#: widgets/kopenwithdialog.cpp:786
+#: widgets/kopenwithdialog.cpp:781
 #, kde-format
 msgid "Run in &terminal"
 msgstr "Покрени у &терминалу"
 
-#: widgets/kopenwithdialog.cpp:804
+#: widgets/kopenwithdialog.cpp:799
 #, kde-format
 msgid "&Do not close when command exits"
 msgstr "Не &затварај кад се наредба заврши"
 
-#: widgets/kopenwithdialog.cpp:823
+#: widgets/kopenwithdialog.cpp:818
 #, kde-format
 msgid "Get more Apps from Discover"
 msgstr "Добави још програма из Откривача"
@@ -6232,14 +6232,14 @@ msgstr ""
 msgid "Ad&vanced Options"
 msgstr "&Напредне опције"
 
-#: widgets/kpropertiesdialog.cpp:145 widgets/kpropertiesdialog.cpp:160
-#: widgets/kpropertiesdialog.cpp:172 widgets/kpropertiesdialog.cpp:190
-#: widgets/kpropertiesdialog.cpp:208 widgets/kpropertiesdialog.cpp:232
+#: widgets/kpropertiesdialog.cpp:137 widgets/kpropertiesdialog.cpp:152
+#: widgets/kpropertiesdialog.cpp:164 widgets/kpropertiesdialog.cpp:182
+#: widgets/kpropertiesdialog.cpp:200 widgets/kpropertiesdialog.cpp:224
 #, kde-format
 msgid "Properties for %1"
 msgstr "Својства за %1"
 
-#: widgets/kpropertiesdialog.cpp:170 widgets/kpropertiesdialog.cpp:206
+#: widgets/kpropertiesdialog.cpp:162 widgets/kpropertiesdialog.cpp:198
 #, kde-format
 msgid "Properties for 1 item"
 msgid_plural "Properties for %1 Selected Items"
@@ -6248,13 +6248,13 @@ msgstr[1] "Својства за %1 изабране ставке"
 msgstr[2] "Својства за %1 изабраних ставки"
 msgstr[3] "Својства изабране ставке"
 
-#: widgets/kpropertiesdialog.cpp:350
+#: widgets/kpropertiesdialog.cpp:342
 #, kde-format
 msgctxt "@title:tab"
 msgid "Share"
 msgstr "Дијељење"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:114
+#: widgets/kpropertiesdialogbuiltin_p.cpp:105
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -6264,14 +6264,14 @@ msgstr ""
 "Не могу да сачувам својства због недовољних дозвола за упис у:<nl/><filename>"
 "%1</filename>."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:167
+#: widgets/kpropertiesdialogbuiltin_p.cpp:158
 #, kde-format
 msgctxt ""
 "@label the size of a file or folder, first rounded and then to the byte"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:169
+#: widgets/kpropertiesdialogbuiltin_p.cpp:160
 #, kde-format
 msgctxt "@item the exact size of a file or folder"
 msgid "%1 byte"
@@ -6281,55 +6281,55 @@ msgstr[1] "%1 бајта"
 msgstr[2] "%1 бајтова"
 msgstr[3] "%1 бајт"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:271
+#: widgets/kpropertiesdialogbuiltin_p.cpp:262
 #, kde-format
 msgctxt "@title:tab File properties"
 msgid "&General"
 msgstr "&Опште"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:405
+#: widgets/kpropertiesdialogbuiltin_p.cpp:396
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter file name"
 msgstr "Унесите име фајла"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:482
+#: widgets/kpropertiesdialogbuiltin_p.cpp:473
 #, kde-format
 msgctxt "@action:button"
 msgid "Explore in %1"
 msgstr "Истражи у %1|/|Истражи у $[лок %1]"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:493
-#: widgets/kpropertiesdialogbuiltin_p.cpp:770
+#: widgets/kpropertiesdialogbuiltin_p.cpp:484
+#: widgets/kpropertiesdialogbuiltin_p.cpp:761
 #, kde-format
 msgid "Refresh"
 msgstr "Освјежи"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:502
+#: widgets/kpropertiesdialogbuiltin_p.cpp:493
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter target location"
 msgstr "Унесите одредишну локацију"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:506
-#: widgets/kpropertiesdialogbuiltin_p.cpp:509
+#: widgets/kpropertiesdialogbuiltin_p.cpp:497
+#: widgets/kpropertiesdialogbuiltin_p.cpp:500
 #, kde-kuit-format
 msgctxt "@info:tooltip Go to path %1"
 msgid "Show <filename>%1</filename>"
 msgstr "Прикажи <filename>%1</filename>"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:615
+#: widgets/kpropertiesdialogbuiltin_p.cpp:606
 #, kde-format
 msgid "%1:"
 msgstr "%1:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:737
+#: widgets/kpropertiesdialogbuiltin_p.cpp:728
 #, kde-format
 msgctxt "@info:status"
 msgid "Unknown size"
 msgstr "Непозната величина"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:747
+#: widgets/kpropertiesdialogbuiltin_p.cpp:738
 #, kde-format
 msgid ""
 "Calculating... %1\n"
@@ -6338,8 +6338,8 @@ msgstr ""
 "Рачунам... %1\n"
 "%2, %3"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:749
-#: widgets/kpropertiesdialogbuiltin_p.cpp:764
+#: widgets/kpropertiesdialogbuiltin_p.cpp:740
+#: widgets/kpropertiesdialogbuiltin_p.cpp:755
 #, kde-format
 msgid "1 file"
 msgid_plural "%1 files"
@@ -6348,8 +6348,8 @@ msgstr[1] "%1 фајла"
 msgstr[2] "%1 фајлова"
 msgstr[3] "1 фајл"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:750
-#: widgets/kpropertiesdialogbuiltin_p.cpp:765
+#: widgets/kpropertiesdialogbuiltin_p.cpp:741
+#: widgets/kpropertiesdialogbuiltin_p.cpp:756
 #, kde-format
 msgid "1 sub-folder"
 msgid_plural "%1 sub-folders"
@@ -6358,97 +6358,97 @@ msgstr[1] "%1 потфасцикле"
 msgstr[2] "%1 потфасцикли"
 msgstr[3] "1 потфасцикла"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:779
+#: widgets/kpropertiesdialogbuiltin_p.cpp:770
 #, kde-format
 msgid "Calculating...\n"
 msgstr "Рачунам...\n"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:802
+#: widgets/kpropertiesdialogbuiltin_p.cpp:793
 #, kde-format
 msgid "At least %1\n"
 msgstr "Барем %1\n"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:848
+#: widgets/kpropertiesdialogbuiltin_p.cpp:839
 #, kde-format
 msgid "The new file name is empty."
 msgstr "Ново име фајла је празно."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1046
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1037
 #, kde-format
 msgid "No registered file type"
 msgstr "Нема регистрованог типа фајла"
 
 # >> @title:window
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1048
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1039
 #, kde-format
 msgid "No associated application"
 msgstr "Нема придруженог програма"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1054
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1045
 #, kde-format
 msgctxt "@action:button Create new file type"
 msgid "Create…"
 msgstr "Направи…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1058
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1049
 #, kde-format
 msgctxt "@action:button"
 msgid "Change…"
 msgstr "Измијени…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1060
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1051
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the default application for opening files of type “%1”."
 msgstr "Промијени подразумијевани програм за отварање фајлова типа „%1“."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 msgid "No Access"
 msgstr "без приступа"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
 msgid "Can Only View"
 msgstr "само приказ"
 
 # >> @item:inlistbox Permissions
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
 msgid "Can View & Modify"
 msgstr "приказ и измјена"
 
 # >> @item:inlistbox Permissions
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
 msgid "Can Only View Content"
 msgstr "само приказ садржаја"
 
 # >> @item:inlistbox Permissions
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
 msgid "Can View & Modify Content"
 msgstr "приказ и измјена садржаја"
 
 # >> @item:inlistbox Permissions
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 msgid "Can Only View/Read Content"
 msgstr "само приказ/читање садржаја"
 
 # >> @item:inlistbox Permissions
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 msgid "Can View/Read & Modify/Write"
 msgstr "приказ/читање и измјена/писање"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1232
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1223
 #, kde-format
 msgid "&Permissions"
 msgstr "&Дозволе"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1243
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1431
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1234
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1422
 #, kde-format
 msgid "Access Permissions"
 msgstr "Дозволе приступа"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1253
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1244
 #, kde-format
 msgid "This file is a link and does not have permissions."
 msgid_plural "All files are links and do not have permissions."
@@ -6457,37 +6457,37 @@ msgstr[1] "Сви фајлови су везе и немају дозволе."
 msgstr[2] "Сви фајлови су везе и немају дозволе."
 msgstr[3] "Овај фајл је веза и нема дозволе."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1255
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1246
 #, kde-format
 msgid "Only the owner can change permissions."
 msgstr "Само власник може да мијења дозволе."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1262
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1253
 #, kde-format
 msgid "O&wner:"
 msgstr "&Власник:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1264
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1255
 #, kde-format
 msgid "Specifies the actions that the owner is allowed to do."
 msgstr "Одређује радње које су дозвољене власнику."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1267
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1258
 #, kde-format
 msgid "Gro&up:"
 msgstr "&Група:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1269
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1260
 #, kde-format
 msgid "Specifies the actions that the members of the group are allowed to do."
 msgstr "Одређује радње које су дозвољене члановима групе."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1263
 #, kde-format
 msgid "O&thers:"
 msgstr "&Остали:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1275
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1266
 #, kde-format
 msgid ""
 "Specifies the actions that all users, who are neither owner nor in the "
@@ -6497,27 +6497,27 @@ msgstr ""
 "власник ни чланови групе."
 
 # Јасно из контекста да је у питању фасцикла
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1279
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1270
 #, kde-format
 msgid "Only own&er can delete or rename contents"
 msgstr "Само в&ласник може да брише или преименује садржај"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1279
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1270
 #, kde-format
 msgid "Allow &executing file as program"
 msgstr "Дозволи &извршавање фајла као програма"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
 #, kde-format
 msgid "Delete or rename:"
 msgstr "Брисање или преименовање:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
 #, kde-format
 msgid "Execute:"
 msgstr "Извршавање:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1282
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1273
 #, kde-format
 msgid ""
 "Enable this option to allow only the folder's owner to delete or rename the "
@@ -6528,7 +6528,7 @@ msgstr ""
 "садржане фајлове и фасцикле. Остали корисници могу само да додају нове "
 "фајлове, ако је дата дозвола за измјену садржаја."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1286
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1277
 #, kde-format
 msgid ""
 "Enable this option to mark the file as executable. This only makes sense for "
@@ -6537,75 +6537,75 @@ msgstr ""
 "Укључите ову опцију да означите фајл као извршан. Ово има смисла само за "
 "програме и скрипте, и неопходно је ако желите да их извршавате."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1290
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
 #, kde-format
 msgid "A&dvanced Permissions"
 msgstr "&Напредне дозволе"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1298
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1289
 #, kde-format
 msgid "Ownership"
 msgstr "Власништво"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1306
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1297
 #, kde-format
 msgid "User:"
 msgstr "Корисник:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1344
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1335
 #, kde-format
 msgid "Group:"
 msgstr "Група:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1378
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1369
 #, kde-format
 msgid "Apply changes to all subfolders and their contents"
 msgstr "Примијени измјене на све потфасцикле и њихов садржај"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1421
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1412
 #, kde-format
 msgid "Advanced Permissions"
 msgstr "Напредне дозволе"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1441
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1432
 #, kde-format
 msgid "Class"
 msgstr "класа"
 
 # >> @title:column
 # „...ставки“ јасно из контекста, ружно овако преломљено
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1448
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1439
 #, kde-format
 msgid ""
 "Show\n"
 "Entries"
 msgstr "приказ"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1449
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1440
 #, kde-format
 msgid "This flag allows viewing the content of the folder."
 msgstr "Ова заставица омогућава приказивање садржаја фасцикле."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1451
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1442
 #, kde-format
 msgid "Read"
 msgstr "читање"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1452
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1443
 #, kde-format
 msgid "The Read flag allows viewing the content of the file."
 msgstr "Заставица читања омогућава приказивање садржаја фајла."
 
 # >> @title:column
 # „...ставки“ јасно из контекста, ружно овако преломљено
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1458
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1449
 #, kde-format
 msgid ""
 "Write\n"
 "Entries"
 msgstr "упис"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1460
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1451
 #, kde-format
 msgid ""
 "This flag allows adding, renaming and deleting of files. Note that deleting "
@@ -6614,43 +6614,43 @@ msgstr ""
 "Ова заставица омогућава додавање, преименовање и брисање фајлова. Брисање и "
 "преименовање могу бити ограничени љепљивом заставицом."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1463
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1454
 #, kde-format
 msgid "Write"
 msgstr "упис"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1464
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1455
 #, kde-format
 msgid "The Write flag allows modifying the content of the file."
 msgstr "Заставица за писање омогућава измјену садржаја фајла."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1470
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1461
 #, kde-format
 msgctxt "Enter folder"
 msgid "Enter"
 msgstr "улаз"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1471
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1462
 #, kde-format
 msgid "Enable this flag to allow entering the folder."
 msgstr "Поставите ову заставицу да дозволите улазак у фасциклу."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1473
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1464
 #, kde-format
 msgid "Exec"
 msgstr "извршна"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1474
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1465
 #, kde-format
 msgid "Enable this flag to allow executing the file as a program."
 msgstr "Поставите ову заставицу да дозволите извршавање фајла као програма."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1482
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1473
 #, kde-format
 msgid "Special"
 msgstr "посебно"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1487
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1478
 #, kde-format
 msgid ""
 "Special flag. Valid for the whole folder, the exact meaning of the flag can "
@@ -6659,24 +6659,24 @@ msgstr ""
 "Посебна заставица. Важи за цијелу фасциклу, тачно значење можете видјети у "
 "десној колони."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1491
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1482
 #, kde-format
 msgid ""
 "Special flag. The exact meaning of the flag can be seen in the right hand "
 "column."
 msgstr "Посебна заставица. Тачно значење можете видјети у десној колони."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1496
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1487
 #, kde-format
 msgid "User"
 msgstr "Корисник"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1500
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1491
 #, kde-format
 msgid "Group"
 msgstr "Група"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1511
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1502
 #, kde-format
 msgid ""
 "If this flag is set, the owner of this folder will be the owner of all new "
@@ -6684,7 +6684,7 @@ msgid ""
 msgstr ""
 "Са овом заставицом власник фасцикле ће бити власник свих нових фајлова."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1515
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1506
 #, kde-format
 msgid ""
 "If this file is an executable and the flag is set, it will be executed with "
@@ -6693,14 +6693,14 @@ msgstr ""
 "Ако је фајл извршни, уз ову заставицу ће бити извршаван са дозволама "
 "власника."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1522
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1513
 #, kde-format
 msgid ""
 "If this flag is set, the group of this folder will be set for all new files."
 msgstr ""
 "Са овом заставицом група фасцикле ће бити коришћена за све нове фајлове."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1526
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1517
 #, kde-format
 msgid ""
 "If this file is an executable and the flag is set, it will be executed with "
@@ -6708,7 +6708,7 @@ msgid ""
 msgstr ""
 "Ако је фајл извршни, уз ову заставица ће бити извршаван са дозволама групе."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1533
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1524
 #, kde-format
 msgid ""
 "If the Sticky flag is set on a folder, only the owner and root can delete or "
@@ -6718,7 +6718,7 @@ msgstr ""
 "брисати и преименовати фајлове. Иначе, сви са дозволом писања могу то да "
 "раде."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1538
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1529
 #, kde-format
 msgid ""
 "The Sticky flag on a file is ignored on Linux, but may be used on some "
@@ -6727,33 +6727,33 @@ msgstr ""
 "Љепљива заставица на фајлу се игнорише под Линуксом, али се може користити "
 "на другим системима"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1599
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1590
 #, kde-format
 msgid "Set UID"
 msgstr "стави УИД"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1603
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1594
 #, kde-format
 msgid "Set GID"
 msgstr "стави ГИД"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1607
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1598
 #, kde-format
 msgctxt "File permission"
 msgid "Sticky"
 msgstr "љепљива"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1733
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1724
 #, kde-format
 msgid "Link"
 msgstr "Веза"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1753
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1744
 #, kde-format
 msgid "Varying (No Change)"
 msgstr "Промјенљиво (без измјене)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1864
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1855
 #, kde-format
 msgid "This file uses advanced permissions"
 msgid_plural "These files use advanced permissions."
@@ -6762,7 +6762,7 @@ msgstr[1] "Ови фајлови користе напредне дозволе.
 msgstr[2] "Ови фајлови користе напредне дозволе."
 msgstr[3] "Овај фајл користи напредне дозволе"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1886
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1877
 #, kde-format
 msgid "This folder uses advanced permissions."
 msgid_plural "These folders use advanced permissions."
@@ -6771,53 +6771,53 @@ msgstr[1] "Ове фасцикле користе напредне дозвол�
 msgstr[2] "Ове фасцикле користе напредне дозволе."
 msgstr[3] "Ова фасцикла користи напредне дозволе."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1900
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1891
 #, kde-format
 msgid "These files use advanced permissions."
 msgstr "Ови фајлови користе напредне дозволе."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2151
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2142
 #, kde-format
 msgctxt "@title:tab"
 msgid "C&hecksums"
 msgstr "&Контролне суме"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2316
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2307
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum… (%1%)"
 msgstr "Овјеравам контролну суму… (%1%)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2424
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2654
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2415
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2645
 #, kde-format
 msgctxt "@info:progress Calculating hash for multiple files"
 msgid "Calculating… (%1/%2)"
 msgstr "Рачунам… (%1/%2)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2519
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2510
 #, kde-format
 msgid "Invalid checksum."
 msgstr "Неправилна контролна сума."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2522
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2513
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The given input is not a valid MD5, SHA1 or SHA256 checksum."
 msgstr "Дати унос није исправна МД5, СХА‑1 или СХА‑256 контролна сума."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2533
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2524
 #, kde-format
 msgid "Checksums match."
 msgstr "Контролне суме се поклапају."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2536
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2527
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum match."
 msgstr "Израчуната контролна сума поклапа се са очекиваном."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2548
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2539
 #, kde-format
 msgid ""
 "<p>Checksums do not match.</p>This may be due to a faulty download. Try re-"
@@ -6828,52 +6828,52 @@ msgstr ""
 "преузимање. Покушајте поново да преузмете фајл.<br/>Ако овјера и послије "
 "тога не пролази, обратите се некоме на извору фајла."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2554
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2545
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum differ."
 msgstr "Израчуната контролна сума разликује се од очекиване."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2562
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2553
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum…"
 msgstr "Овјеравам контролну суму…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2630
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2621
 #, kde-format
 msgid "The checksums of all files are identical."
 msgstr "Контролне суме свих фајлова су истовјетне."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2635
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2626
 #, kde-format
 msgid "The selected files have different checksums."
 msgstr "Изабрани фајлови имају различите контролне суме."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2641
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2632
 #, kde-format
 msgctxt "@info:progress"
 msgid "Calculating…"
 msgstr "Рачунам…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2656
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2647
 #, kde-format
 msgctxt "@info:progress Calculating hash"
 msgid "Calculating… (%1%)"
 msgstr "Рачунам… (%1%)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2772
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2763
 #, kde-format
 msgid "U&RL"
 msgstr "&УРЛ"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2778
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2769
 #, kde-format
 msgid "URL:"
 msgstr "УРЛ:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2847
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3118
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2838
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3109
 #, kde-format
 msgid ""
 "Could not save properties. Only entries on local file systems are supported."
@@ -6881,27 +6881,27 @@ msgstr ""
 "Не могу да сачувам својства. Подржане су само ставке на локалним фајл "
 "системима."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2918
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2909
 #, kde-format
 msgid "&Application"
 msgstr "&Програм"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3058
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3049
 #, kde-format
 msgid "Add File Type for %1"
 msgstr "Додај тип фајла за %1"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3059
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3050
 #, kde-format
 msgid "Select one or more file types to add:"
 msgstr "Одаберите један или више типова за додавање:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3197
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3188
 #, kde-format
 msgid "Only executables on local file systems are supported."
 msgstr "Извршни фајлови су подржани само на локалном фајл систему."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3212
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3203
 #, kde-format
 msgid "Advanced Options for %1"
 msgstr "Напредне опције за %1"
@@ -7010,19 +7010,19 @@ msgstr "Подеси веб пречице…"
 msgid "Open file dialog"
 msgstr "Дијалог за отварање фајла"
 
-#: widgets/paste.cpp:70
+#: widgets/paste.cpp:67
 #, kde-format
 msgctxt "A default file name excluding extension for some pasted content"
 msgid "pasted file"
 msgstr "налијепљени фајл"
 
-#: widgets/paste.cpp:80 widgets/paste.cpp:114
+#: widgets/paste.cpp:77 widgets/paste.cpp:111
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Paste Clipboard Content"
 msgstr "Наљепљивање садржаја клипборда"
 
-#: widgets/paste.cpp:134
+#: widgets/paste.cpp:131
 #, kde-format
 msgid ""
 "The clipboard has changed since you used 'paste': the chosen data format is "
@@ -7032,19 +7032,19 @@ msgstr ""
 "формат података више није примјењив. Копирајте поново то што желите да "
 "налијепите."
 
-#: widgets/paste.cpp:257
+#: widgets/paste.cpp:254
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste One Folder"
 msgstr "Налијепи једну фасциклу"
 
-#: widgets/paste.cpp:257
+#: widgets/paste.cpp:254
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste One File"
 msgstr "Налијепи један фајл"
 
-#: widgets/paste.cpp:259
+#: widgets/paste.cpp:256
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste One Item"
@@ -7054,25 +7054,25 @@ msgstr[1] "Налијепи %1 ставке"
 msgstr[2] "Налијепи %1 ставки"
 msgstr[3] "Налијепи једну ставку"
 
-#: widgets/paste.cpp:261
+#: widgets/paste.cpp:258
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste Clipboard Contents…"
 msgstr "Налијепи садржај клипборда…"
 
-#: widgets/paste.cpp:265
+#: widgets/paste.cpp:262
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"
 msgstr "Налијепи"
 
-#: widgets/pastedialog.cpp:58
+#: widgets/pastedialog.cpp:56
 #, kde-format
 msgctxt "@label"
 msgid "Data format:"
 msgstr "Формат података:"
 
-#: widgets/pastedialog.cpp:76
+#: widgets/pastedialog.cpp:74
 #, kde-format
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
@@ -7093,23 +7093,23 @@ msgstr "Име фајла за садржај клипборда:"
 msgid "Filename for dropped contents:"
 msgstr "Име фајла за превучен садржај:"
 
-#: widgets/renamedialog.cpp:73
+#: widgets/renamedialog.cpp:68
 #, kde-format
 msgid "Date: %1"
 msgstr "Датум: %1"
 
-#: widgets/renamedialog.cpp:86
+#: widgets/renamedialog.cpp:81
 #, kde-format
 msgid "Size: %1"
 msgstr "Величина: %1"
 
-#: widgets/renamedialog.cpp:279
+#: widgets/renamedialog.cpp:274
 #, kde-format
 msgid "Appl&y to All"
 msgstr "При&мијени на све"
 
 # >> rewrite-msgid: /press/click/
-#: widgets/renamedialog.cpp:280
+#: widgets/renamedialog.cpp:275
 #, kde-format
 msgid ""
 "When this is checked, the button pressed will be applied to all subsequent "
@@ -7123,7 +7123,7 @@ msgstr ""
 "са постојећим фајлом у овој фасцикли."
 
 # >> rewrite-msgid: /press/click/
-#: widgets/renamedialog.cpp:284
+#: widgets/renamedialog.cpp:279
 #, kde-format
 msgid ""
 "When this is checked, the button pressed will be applied to all subsequent "
@@ -7132,38 +7132,38 @@ msgstr ""
 "Ако је ово попуњено, избор начињен кликом на дугме биће примијењен и на све "
 "наредне сукобе у оквиру текућег посла."
 
-#: widgets/renamedialog.cpp:290
+#: widgets/renamedialog.cpp:285
 #, kde-format
 msgid "&Rename"
 msgstr "&Преименуј"
 
-#: widgets/renamedialog.cpp:292
+#: widgets/renamedialog.cpp:287
 #, kde-format
 msgid "Suggest New &Name"
 msgstr "Предложи &ново име"
 
-#: widgets/renamedialog.cpp:298
+#: widgets/renamedialog.cpp:293
 #, kde-format
 msgid "&Skip"
 msgstr "Пре&скочи"
 
-#: widgets/renamedialog.cpp:299
+#: widgets/renamedialog.cpp:294
 #, kde-format
 msgid "Do not copy or move this folder, skip to the next item instead"
 msgstr "Не копирај нити премијештај ову фасциклу, пријеђи на сљедећу ставку"
 
-#: widgets/renamedialog.cpp:300
+#: widgets/renamedialog.cpp:295
 #, kde-format
 msgid "Do not copy or move this file, skip to the next item instead"
 msgstr "Не копирај нити премијештај овај фајл, пријеђи на сљедећу ставку"
 
-#: widgets/renamedialog.cpp:311
+#: widgets/renamedialog.cpp:306
 #, kde-format
 msgctxt "Write files into an existing folder"
 msgid "&Write Into"
 msgstr "&Упиши унутра"
 
-#: widgets/renamedialog.cpp:314
+#: widgets/renamedialog.cpp:309
 #, kde-format
 msgid ""
 "Files and folders will be copied into the existing directory, alongside its "
@@ -7176,13 +7176,13 @@ msgstr ""
 "Поново ћете бити упитани у случају сукоба са постојећим фајлом у тој "
 "фасцикли."
 
-#: widgets/renamedialog.cpp:319
+#: widgets/renamedialog.cpp:314
 #, kde-format
 msgctxt "Overwrite files into an existing folder when files are older"
 msgid "&Overwrite older files"
 msgstr "Пребриши старије &фајлове"
 
-#: widgets/renamedialog.cpp:323
+#: widgets/renamedialog.cpp:318
 #, kde-format
 msgid ""
 "Destination files which have older modification times will be overwritten by "
@@ -7191,12 +7191,12 @@ msgstr ""
 "Одредишни фајлови са старијим временом измјене биће пребрисани извором, "
 "иначе прескочени."
 
-#: widgets/renamedialog.cpp:335
+#: widgets/renamedialog.cpp:330
 #, kde-format
 msgid "&Resume"
 msgstr "Нас&тави"
 
-#: widgets/renamedialog.cpp:344
+#: widgets/renamedialog.cpp:339
 #, kde-format
 msgid ""
 "This action would overwrite '%1' with itself.\n"
@@ -7205,57 +7205,57 @@ msgstr ""
 "Ова радња би пребрисала ‘%1’ самим собом.\n"
 "Унесите ново име фајла:"
 
-#: widgets/renamedialog.cpp:350
+#: widgets/renamedialog.cpp:345
 #, kde-format
 msgid "C&ontinue"
 msgstr "Нас&тави"
 
-#: widgets/renamedialog.cpp:418
+#: widgets/renamedialog.cpp:413
 #, kde-format
 msgid "Would you like to overwrite the destination?"
 msgstr "Желите ли да пребришете одредиште?"
 
-#: widgets/renamedialog.cpp:420
+#: widgets/renamedialog.cpp:415
 #, kde-format
 msgid "Would you like to merge the contents of '%1' into '%2'?"
 msgstr "Желите ли да садржај „%1“ стопите у „%2“?"
 
-#: widgets/renamedialog.cpp:463
+#: widgets/renamedialog.cpp:458
 #, kde-format
 msgid "The source is <b>more recent</b>."
 msgstr "Извор је <b>новији</b>."
 
-#: widgets/renamedialog.cpp:465
+#: widgets/renamedialog.cpp:460
 #, kde-format
 msgid "The source is <b>older</b>."
 msgstr "Извор је <b>старији</b>."
 
-#: widgets/renamedialog.cpp:474
+#: widgets/renamedialog.cpp:469
 #, kde-format
 msgid "The source is <b>smaller by %1</b>."
 msgstr "Извор је <b>мањи за %1</b>."
 
-#: widgets/renamedialog.cpp:477
+#: widgets/renamedialog.cpp:472
 #, kde-format
 msgid "The source is <b>bigger by %1</b>."
 msgstr "Извор је <b>већи за %1</b>."
 
-#: widgets/renamedialog.cpp:491
+#: widgets/renamedialog.cpp:486
 #, kde-format
 msgid "The files are <b>identical</b>."
 msgstr "Фајлови су <b>истовјетни</b>."
 
-#: widgets/renamedialog.cpp:494
+#: widgets/renamedialog.cpp:489
 #, kde-format
 msgid "The files <b>seem identical</b>."
 msgstr "Фајлови <b>дјелују истовјетно</b>."
 
-#: widgets/renamedialog.cpp:498
+#: widgets/renamedialog.cpp:493
 #, kde-format
 msgid "The files are <b>different</b>."
 msgstr "Фајлови су <b>различити</b>."
 
-#: widgets/renamedialog.cpp:506
+#: widgets/renamedialog.cpp:501
 #, kde-format
 msgid ""
 "The files are likely to be identical: they have the same size and their "
@@ -7265,65 +7265,65 @@ msgstr ""
 "на почетку, средини и крају."
 
 # >> @title:window
-#: widgets/renamedialog.cpp:520
+#: widgets/renamedialog.cpp:515
 #, kde-format
 msgctxt "@action:button"
 msgid "Compare Files"
 msgstr "Упореди фајлове"
 
-#: widgets/renamedialog.cpp:533
+#: widgets/renamedialog.cpp:528
 #, kde-format
 msgid "An older item named '%1' already exists."
 msgstr "Старија ставка по имену ‘%1’ већ постоји."
 
-#: widgets/renamedialog.cpp:535
+#: widgets/renamedialog.cpp:530
 #, kde-format
 msgid "A similar file named '%1' already exists."
 msgstr "Сличан фајл по имену ‘%1’ већ постоји."
 
-#: widgets/renamedialog.cpp:537
+#: widgets/renamedialog.cpp:532
 #, kde-format
 msgid "A more recent item named '%1' already exists."
 msgstr "Новија ставка по имену ‘%1’ већ постоји."
 
-#: widgets/renamedialog.cpp:550
+#: widgets/renamedialog.cpp:545
 #, kde-format
 msgid "Rename:"
 msgstr "Преименуј:"
 
-#: widgets/renamefiledialog.cpp:174
+#: widgets/renamefiledialog.cpp:173
 #, kde-kuit-format
 msgctxt "@label:textbox"
 msgid "Rename the item <filename>%1</filename> to:"
 msgstr "Преименуј ставку <filename>%1</filename> у:"
 
-#: widgets/renamefiledialog.cpp:224 widgets/renamefiledialog.cpp:615
+#: widgets/renamefiledialog.cpp:223 widgets/renamefiledialog.cpp:614
 #, kde-kuit-format
 msgctxt "@info error a file already exists"
 msgid "A file named <filename>%1</filename> already exists."
 msgstr "Фајл по имену <filename>%1</filename> већ постоји."
 
-#: widgets/renamefiledialog.cpp:227
+#: widgets/renamefiledialog.cpp:226
 #, kde-kuit-format
 msgctxt "@info %1 is an invalid filename"
 msgid "<filename>%1</filename> is not a valid file name."
 msgstr "<filename>%1</filename> није исправно име фајла."
 
-#: widgets/renamefiledialog.cpp:235
+#: widgets/renamefiledialog.cpp:234
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this folder's name will hide it from view."
 msgstr "Тачка на почетку имена фасцикле сакриће је из приказа."
 
-#: widgets/renamefiledialog.cpp:236
+#: widgets/renamefiledialog.cpp:235
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this file's name will hide it from view."
 msgstr "Тачка на почетку имена фајла сакриће га из приказа."
 
-#: widgets/renamefiledialog.cpp:244
+#: widgets/renamefiledialog.cpp:243
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -7332,7 +7332,7 @@ msgstr ""
 "Тип фајла би могао да се промијени, што може да спријечи да се исправно "
 "отвори."
 
-#: widgets/renamefiledialog.cpp:265
+#: widgets/renamefiledialog.cpp:264
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Rename the %1 selected item to:"
@@ -7342,31 +7342,31 @@ msgstr[1] "Преименуј %1 изабране ставке у:"
 msgstr[2] "Преименуј %1 изабраних ставки у:"
 msgstr[3] "Преименуј изабрану ставку у:"
 
-#: widgets/renamefiledialog.cpp:268
+#: widgets/renamefiledialog.cpp:267
 #, kde-format
 msgctxt "@info"
 msgid "# will be replaced by ascending numbers starting with:"
 msgstr "# ће бити замијењено растућим бројевима почев од:"
 
-#: widgets/renamefiledialog.cpp:283
+#: widgets/renamefiledialog.cpp:282
 #, kde-format
 msgctxt "@item:inlistbox the new name is the whole file name"
 msgid "Replace filename"
 msgstr "умјесто имена фајла"
 
-#: widgets/renamefiledialog.cpp:284
+#: widgets/renamefiledialog.cpp:283
 #, kde-format
 msgctxt "@item:inlistbox as in insert the new name before the filename"
 msgid "Before filename"
 msgstr "прије имена фајла"
 
-#: widgets/renamefiledialog.cpp:285
+#: widgets/renamefiledialog.cpp:284
 #, kde-format
 msgctxt "@item:inlistbox as in insert the new name after the filename"
 msgid "After filename"
 msgstr "послије имена фајла"
 
-#: widgets/renamefiledialog.cpp:338
+#: widgets/renamefiledialog.cpp:337
 #, kde-format
 msgctxt ""
 "Template putting the number before the old file name, # is replaced by a "
@@ -7374,7 +7374,7 @@ msgctxt ""
 msgid "#_"
 msgstr "#_"
 
-#: widgets/renamefiledialog.cpp:340
+#: widgets/renamefiledialog.cpp:339
 #, kde-format
 msgctxt ""
 "Template putting the number after the old file name, # is replaced by a "
@@ -7383,7 +7383,7 @@ msgid "_#"
 msgstr "_#"
 
 # >> @title:window
-#: widgets/renamefiledialog.cpp:342
+#: widgets/renamefiledialog.cpp:341
 #, kde-format
 msgctxt ""
 "This a template for new filenames, # is replaced by a number later, must be "
@@ -7391,7 +7391,7 @@ msgctxt ""
 msgid "New name #"
 msgstr "Ново име #"
 
-#: widgets/renamefiledialog.cpp:418
+#: widgets/renamefiledialog.cpp:417
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -7401,7 +7401,7 @@ msgstr ""
 "Лоше име фајла: ново име треба да садржи један низ знакова #, осим ако сви "
 "фајлови имају различите наставке."
 
-#: widgets/renamefiledialog.cpp:447
+#: widgets/renamefiledialog.cpp:446
 #, kde-format
 msgctxt "@label:textbox by: [Replacing: xx] [With: yy]"
 msgid "Rename the %1 selected item by:"
@@ -7411,37 +7411,37 @@ msgstr[1] "Преименуј %1 изабране ставке замјеном:
 msgstr[2] "Преименуј %1 изабраних ставки замјеном:"
 msgstr[3] "Преименуј изабрану ставку замјеном:"
 
-#: widgets/renamefiledialog.cpp:451
+#: widgets/renamefiledialog.cpp:450
 #, kde-format
 msgctxt "@info replace as in replacing [value] with [value]"
 msgid "Replacing:"
 msgstr "Замијени:"
 
-#: widgets/renamefiledialog.cpp:453
+#: widgets/renamefiledialog.cpp:452
 #, kde-format
 msgctxt "@info placeholder text"
 msgid "Pattern"
 msgstr "Образац"
 
-#: widgets/renamefiledialog.cpp:457
+#: widgets/renamefiledialog.cpp:456
 #, kde-format
 msgctxt "@info with as in replacing [value] with [value]"
 msgid "With:"
 msgstr "Са:"
 
-#: widgets/renamefiledialog.cpp:459
+#: widgets/renamefiledialog.cpp:458
 #, kde-format
 msgctxt "@info placeholder text"
 msgid "Replacement"
 msgstr "Замјена"
 
-#: widgets/renamefiledialog.cpp:506
+#: widgets/renamefiledialog.cpp:505
 #, kde-format
 msgctxt "@info pattern as in text replacement pattern"
 msgid "No file name contains the pattern."
 msgstr "Ниједно име фајла не садржи образац."
 
-#: widgets/renamefiledialog.cpp:515
+#: widgets/renamefiledialog.cpp:514
 #, kde-kuit-format
 msgctxt "@info pattern as in text replacement pattern"
 msgid ""
@@ -7451,7 +7451,7 @@ msgstr ""
 "Замјена „%1“ празним текстом довела би до тога да <filename>%2</filename> "
 "има празно име фајла."
 
-#: widgets/renamefiledialog.cpp:541
+#: widgets/renamefiledialog.cpp:540
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Rename the %1 selected item:"
@@ -7461,81 +7461,81 @@ msgstr[1] "Преименуј %1 изабране ставке:"
 msgstr[2] "Преименуј %1 изабраних ставки:"
 msgstr[3] "Преименуј изабрану ставку:"
 
-#: widgets/renamefiledialog.cpp:544
+#: widgets/renamefiledialog.cpp:543
 #, kde-format
 msgctxt "@label:textbox add text to a filename"
 msgid "Add Text:"
 msgstr "Додај текст:"
 
-#: widgets/renamefiledialog.cpp:546
+#: widgets/renamefiledialog.cpp:545
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Text to add"
 msgstr "Текст за додавање"
 
-#: widgets/renamefiledialog.cpp:551
+#: widgets/renamefiledialog.cpp:550
 #, kde-format
 msgctxt "@item:inlistbox as in insert text before filename"
 msgid "Before filename"
 msgstr "прије имена фајла"
 
-#: widgets/renamefiledialog.cpp:552
+#: widgets/renamefiledialog.cpp:551
 #, kde-format
 msgctxt "@item:inlistbox as in insert text after filename"
 msgid "After filename"
 msgstr "послије имена фајла"
 
 # >> @title:window
-#: widgets/renamefiledialog.cpp:664
+#: widgets/renamefiledialog.cpp:663
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Item"
 msgstr "Преименовање ставке"
 
 # >> @title:window
-#: widgets/renamefiledialog.cpp:664
+#: widgets/renamefiledialog.cpp:663
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Items"
 msgstr "Преименовање ставки"
 
-#: widgets/renamefiledialog.cpp:675
+#: widgets/renamefiledialog.cpp:674
 #, kde-format
 msgctxt "@action:button"
 msgid "&Rename"
 msgstr "&Преименуј"
 
-#: widgets/renamefiledialog.cpp:684
+#: widgets/renamefiledialog.cpp:683
 #, kde-format
 msgctxt "@info"
 msgid "How to rename:"
 msgstr "Начин преименовања:"
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Enumerate"
 msgstr "Нумериши"
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Replace text"
 msgstr "Замијени текст"
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Add text"
 msgstr "Додај текст"
 
-#: widgets/renamefiledialog.cpp:705
+#: widgets/renamefiledialog.cpp:704
 #, kde-format
 msgctxt "@info As in filename renaming preview"
 msgid "Preview:"
 msgstr "Преглед:"
 
-#: widgets/renamefiledialog.cpp:844
+#: widgets/renamefiledialog.cpp:843
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename> cannot be renamed to an empty file name."
@@ -7581,7 +7581,7 @@ msgstr "Сакрити овај фајл?"
 
 #: widgets/renamefilewarningdialog.cpp:68
 #: widgets/renamefilewarningdialog.cpp:118
-#: widgets/widgetsaskuseractionhandler.cpp:417
+#: widgets/widgetsaskuseractionhandler.cpp:416
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
@@ -7627,32 +7627,32 @@ msgctxt "@title:window"
 msgid "Change File Type"
 msgstr "Промјена типа фајла"
 
-#: widgets/skipdialog.cpp:28
+#: widgets/skipdialog.cpp:26
 #, kde-format
 msgid "Information"
 msgstr "Информација"
 
-#: widgets/skipdialog.cpp:47
+#: widgets/skipdialog.cpp:45
 #, kde-format
 msgid "Replace"
 msgstr "Замијени"
 
-#: widgets/skipdialog.cpp:53
+#: widgets/skipdialog.cpp:51
 #, kde-format
 msgid "Retry"
 msgstr "Покушај поново"
 
-#: widgets/skipdialog.cpp:60
+#: widgets/skipdialog.cpp:58
 #, kde-format
 msgid "Replace All"
 msgstr "Замијени све"
 
-#: widgets/skipdialog.cpp:67
+#: widgets/skipdialog.cpp:65
 #, kde-format
 msgid "Skip"
 msgstr "Прескочи"
 
-#: widgets/skipdialog.cpp:71
+#: widgets/skipdialog.cpp:69
 #, kde-format
 msgid "Skip All"
 msgstr "Прескочи све"
@@ -7739,7 +7739,7 @@ msgstr ""
 "Удаљени домаћин није послао ниједан ССЛ сертификат.\n"
 "Обустављам јер се идентитет домаћина не може утврдити."
 
-#: widgets/sslui.cpp:50 widgets/widgetsaskuseractionhandler.cpp:519
+#: widgets/sslui.cpp:50 widgets/widgetsaskuseractionhandler.cpp:518
 #, kde-format
 msgid ""
 "The server failed the authenticity check (%1).\n"
@@ -7748,7 +7748,7 @@ msgstr ""
 "Сервер није прошао аутентификацију (%1).\n"
 "\n"
 
-#: widgets/widgetsaskuseractionhandler.cpp:236
+#: widgets/widgetsaskuseractionhandler.cpp:235
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7760,7 +7760,7 @@ msgstr ""
 "filename><nl/><nl/><emphasis strong='true'>Ова радња се не може опозвати.</"
 "emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:242
+#: widgets/widgetsaskuseractionhandler.cpp:241
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7782,7 +7782,7 @@ msgstr[3] ""
 "Желите ли заиста трајно да обришете ову ставку?<nl/><nl/><emphasis "
 "strong='true'>Ова радња се не може опозвати.</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:255
+#: widgets/widgetsaskuseractionhandler.cpp:254
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7794,7 +7794,7 @@ msgstr ""
 "трајно обришете?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis "
 "strong='true'>Ова радња се не може опозвати.</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:262
+#: widgets/widgetsaskuseractionhandler.cpp:261
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7821,7 +7821,7 @@ msgstr[3] ""
 "трајно обришете?<nl/><emphasis strong='true'>Ова радња се не може опозвати.</"
 "emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:277
+#: widgets/widgetsaskuseractionhandler.cpp:276
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7833,7 +7833,7 @@ msgstr ""
 "трајно обришете?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis "
 "strong='true'>Ова радња се не може опозвати.</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:284
+#: widgets/widgetsaskuseractionhandler.cpp:283
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7861,7 +7861,7 @@ msgstr[3] ""
 "трајно обришете?<nl/><emphasis strong='true'>Ова радња се не може опозвати.</"
 "emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:312
+#: widgets/widgetsaskuseractionhandler.cpp:311
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Do you really want to move this %1 item to the Trash?"
@@ -7871,24 +7871,24 @@ msgstr[1] "Желите ли заиста да баците ове %1 ставк
 msgstr[2] "Желите ли заиста да баците ових %1 ставки у смеће?"
 msgstr[3] "Желите ли заиста да баците ову ставку у смеће?"
 
-#: widgets/widgetsaskuseractionhandler.cpp:369
+#: widgets/widgetsaskuseractionhandler.cpp:368
 #, kde-format
 msgctxt "@option:checkbox"
 msgid "Do not ask again"
 msgstr "Не питај више"
 
-#: widgets/widgetsaskuseractionhandler.cpp:443
+#: widgets/widgetsaskuseractionhandler.cpp:442
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not show this message again"
 msgstr "Не приказуј више ову поруку"
 
-#: widgets/widgetsaskuseractionhandler.cpp:585
+#: widgets/widgetsaskuseractionhandler.cpp:584
 #, kde-format
 msgid "The peer SSL certificate chain appears to be corrupt."
 msgstr "Ланац ССЛ сертификата парњака дјелује искварено."
 
-#: widgets/widgetsaskuseractionhandler.cpp:588
+#: widgets/widgetsaskuseractionhandler.cpp:587
 #, kde-format
 msgid "SSL"
 msgstr "ССЛ"

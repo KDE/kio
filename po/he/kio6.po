@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2027-01-01 00:56+0000\n"
+"POT-Creation-Date: 2027-01-02 00:55+0000\n"
 "PO-Revision-Date: 2026-12-29 12:01+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -41,12 +41,12 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "kde-l10n-he@kde.org"
 
-#: core/chmodjob.cpp:197
+#: core/chmodjob.cpp:196
 #, kde-format
 msgid "Could not modify the ownership of file %1"
 msgstr "אי אפשר לשנות את הבעלות על הקובץ %1"
 
-#: core/chmodjob.cpp:231
+#: core/chmodjob.cpp:230
 #, kde-kuit-format
 msgid ""
 "Could not modify the ownership of file <filename>%1</filename>. You have "
@@ -55,7 +55,7 @@ msgstr ""
 "לא ניתן להחליף את הבעלות על הקובץ <filename>%1</filename>. רמת הגישה שלך "
 "לקובץ לא מספיקה לביצוע השינוי."
 
-#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:720
+#: core/copyjob.cpp:184 kioworkers/file/file_unix.cpp:720
 #, kde-format
 msgctxt ""
 "The first arg is the path to the symlink that couldn't be created, the "
@@ -67,7 +67,7 @@ msgstr ""
 "אי אפשר ליצור את הקישור הסמלי „%1”.\n"
 "מערכת הקבצים ביעד (%2) לא תומכת בקישורים סמליים."
 
-#: core/copyjob.cpp:201
+#: core/copyjob.cpp:196
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -80,7 +80,7 @@ msgstr ""
 "מערכת הקבצים שביעד (%2) לא מרשה להשתמש בתווים הבאים בשמות תיקיות: %3\n"
 "בחירה בהחלפה תחליף את התווים השגויים (בשמות תיקיות היעד) בקו תחתי „_”."
 
-#: core/copyjob.cpp:209
+#: core/copyjob.cpp:204
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -93,69 +93,69 @@ msgstr ""
 "מערכת הקבצים שביעד (%2) לא מרשה להשתמש בתווים הבאים בשמות קבצים: %3\n"
 "בחירה בהחלפה תחליף את התווים השגויים (בשמות קובצי היעד) בקו תחתי „_”."
 
-#: core/copyjob.cpp:1649 core/job_error.cpp:588
+#: core/copyjob.cpp:1644 core/job_error.cpp:591
 #, kde-format
 msgid "Folder Already Exists"
 msgstr "התיקייה כבר קיימת"
 
-#: core/copyjob.cpp:1984 core/copyjob.cpp:3219 core/filecopyjob.cpp:394
-#: core/job_error.cpp:577 widgets/paste.cpp:50
+#: core/copyjob.cpp:1979 core/copyjob.cpp:3214 core/filecopyjob.cpp:396
+#: core/job_error.cpp:580 widgets/paste.cpp:47
 #, kde-format
 msgid "File Already Exists"
 msgstr "הקובץ כבר קיים"
 
-#: core/copyjob.cpp:1984 core/copyjob.cpp:3219
+#: core/copyjob.cpp:1979 core/copyjob.cpp:3214
 #, kde-format
 msgid "Already Exists as Folder"
 msgstr "כבר קיים בתור תיקייה"
 
-#: core/copyjob.cpp:2142 kioworkers/trash/kio_trash.cpp:294
+#: core/copyjob.cpp:2137 kioworkers/trash/kio_trash.cpp:294
 #, kde-format
 msgid "Trash"
 msgstr "אשפה"
 
-#: core/copyjob.cpp:2939
+#: core/copyjob.cpp:2934
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
 msgstr "%1 השתנה לאחר שהועתק, לכן לא נמחק."
 
-#: core/desktopexecparser.cpp:335
+#: core/desktopexecparser.cpp:334
 #, kde-format
 msgid "No Exec field in %1"
 msgstr "אין שדה Exec תחת %1"
 
-#: core/desktopexecparser.cpp:360
+#: core/desktopexecparser.cpp:359
 #, kde-format
 msgid "Could not find the program '%1'"
 msgstr "לא ניתן למצוא את התוכנית „%1”"
 
-#: core/desktopexecparser.cpp:363
+#: core/desktopexecparser.cpp:362
 #, kde-format
 msgid ""
 "The program '%1' was found at '%2' but it is missing executable permissions."
 msgstr "התוכנית ‚%1’ נמצאה תחת ‚%2’ אך אין לה הרשאות להרצה."
 
-#: core/desktopexecparser.cpp:365
+#: core/desktopexecparser.cpp:364
 #, kde-format
 msgid "The program '%1' is missing executable permissions."
 msgstr "לתוכנית ‚%1’ חסרות הרשאות להרצה."
 
-#: core/desktopexecparser.cpp:379
+#: core/desktopexecparser.cpp:378
 #, kde-format
 msgid "Syntax error in command %1 coming from %2"
 msgstr "שגיאת תחביר בפקודה %1 נובעת מתוך %2"
 
-#: core/desktopexecparser.cpp:450
+#: core/desktopexecparser.cpp:449
 #, kde-format
 msgid "Mounting the network location was interrupted."
 msgstr "עיגון נקודת הרשת נקטע."
 
-#: core/desktopexecparser.cpp:524
+#: core/desktopexecparser.cpp:523
 #, kde-format
 msgid "Terminal %1 not found while trying to run %2"
 msgstr "המסוף %1 לא נמצא בעת הניסיון להריץ את %2"
 
-#: core/desktopexecparser.cpp:541
+#: core/desktopexecparser.cpp:540
 #, kde-format
 msgid "Syntax error in command %1 while trying to run %2"
 msgstr "שגיאת תחביר בפקודה %1 תוך ניסיון להריץ את %2"
@@ -171,7 +171,7 @@ msgid ""
 "Accessing %1 through a local path requires kio-fuse, which is not available."
 msgstr "גישה ל־%1 דרך נתיב מקומי דורשת את kio-fuse, שאינו זמין."
 
-#: core/global.cpp:79
+#: core/global.cpp:78
 #, kde-format
 msgid "1 day %2"
 msgid_plural "%1 days %2"
@@ -180,7 +180,7 @@ msgstr[1] "יומיים %2"
 msgstr[2] "%1 ימים %2"
 msgstr[3] "%1 ימים %2"
 
-#: core/global.cpp:88 core/global.cpp:104
+#: core/global.cpp:87 core/global.cpp:103
 #, kde-format
 msgid "%1 Item"
 msgid_plural "%1 Items"
@@ -189,7 +189,7 @@ msgstr[1] "שני פריטים"
 msgstr[2] "%1 פריטים"
 msgstr[3] "%1 פריטים"
 
-#: core/global.cpp:92
+#: core/global.cpp:91
 #, kde-format
 msgid "1 Folder"
 msgid_plural "%1 Folders"
@@ -198,7 +198,7 @@ msgstr[1] "שתי תיקיות"
 msgstr[2] "%1 תיקיות"
 msgstr[3] "%1 תיקיות"
 
-#: core/global.cpp:93
+#: core/global.cpp:92
 #, kde-format
 msgid "1 File"
 msgid_plural "%1 Files"
@@ -207,25 +207,25 @@ msgstr[1] "שני קבצים"
 msgstr[2] "%1 קבצים"
 msgstr[3] "%1 קבצים"
 
-#: core/global.cpp:95
+#: core/global.cpp:94
 #, kde-format
 msgctxt "folders, files (size)"
 msgid "%1, %2 (%3)"
 msgstr "%1, %2 (%3)"
 
-#: core/global.cpp:96
+#: core/global.cpp:95
 #, kde-format
 msgctxt "folders, files"
 msgid "%1, %2"
 msgstr "%1, %2"
 
-#: core/global.cpp:98
+#: core/global.cpp:97
 #, kde-format
 msgctxt "files (size)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: core/global.cpp:105
+#: core/global.cpp:104
 #, kde-format
 msgctxt "items: folders, files (size)"
 msgid "%1: %2"
@@ -321,22 +321,22 @@ msgctxt "@title job"
 msgid "Unmounting"
 msgstr "ניתוק"
 
-#: core/job_error.cpp:37
+#: core/job_error.cpp:40
 #, kde-format
 msgid "Could not read %1."
 msgstr "אי אפשר לקרוא את %1."
 
-#: core/job_error.cpp:40
+#: core/job_error.cpp:43
 #, kde-format
 msgid "Could not write to %1."
 msgstr "אי אפשר לכתוב אל %1."
 
-#: core/job_error.cpp:43
+#: core/job_error.cpp:46
 #, kde-format
 msgid "Could not start process %1."
 msgstr "אי אפשר להפעיל את התהליך %1."
 
-#: core/job_error.cpp:46
+#: core/job_error.cpp:49
 #, kde-format
 msgid ""
 "Internal Error\n"
@@ -347,62 +347,62 @@ msgstr ""
 "נא לשלוח תיעוד תקלה מלא ב־https://bugs.kde.org\n"
 "%1"
 
-#: core/job_error.cpp:49
+#: core/job_error.cpp:52
 #, kde-format
 msgid "Malformed URL %1."
 msgstr "הכתובת %1 שגויה."
 
-#: core/job_error.cpp:52
+#: core/job_error.cpp:55
 #, kde-format
 msgid "The protocol %1 is not supported."
 msgstr "הפרוטוקול %1 אינו נתמך."
 
-#: core/job_error.cpp:55
+#: core/job_error.cpp:58
 #, kde-format
 msgid "The protocol %1 is only a filter protocol."
 msgstr "הפרוטוקול %1 הוא פרוטוקול סינון בלבד."
 
-#: core/job_error.cpp:62
+#: core/job_error.cpp:65
 #, kde-format
 msgid "%1 is a folder, but a file was expected."
 msgstr "%1 היא תיקייה, אך אמור היה להיות קובץ."
 
-#: core/job_error.cpp:65
+#: core/job_error.cpp:68
 #, kde-format
 msgid "%1 is a file, but a folder was expected."
 msgstr "%1 הוא קובץ, אך אך אמורה הייתה להיות לתיקייה."
 
-#: core/job_error.cpp:68
+#: core/job_error.cpp:71
 #, kde-format
 msgid "The file or folder %1 does not exist."
 msgstr "הקובץ או התיקייה %1 אינם קיימים."
 
-#: core/job_error.cpp:71
+#: core/job_error.cpp:74
 #, kde-format
 msgid "A file named %1 already exists."
 msgstr "כבר קיים קובץ בשם %1."
 
-#: core/job_error.cpp:74
+#: core/job_error.cpp:77
 #, kde-format
 msgid "A folder named %1 already exists."
 msgstr "כבר קיימת תיקייה בשם %1."
 
-#: core/job_error.cpp:77
+#: core/job_error.cpp:80
 #, kde-format
 msgid "No hostname specified."
 msgstr "לא הוגדר שם מארח."
 
-#: core/job_error.cpp:77
+#: core/job_error.cpp:80
 #, kde-format
 msgid "Unknown host %1"
 msgstr "שם המארח %1 לא מוכר"
 
-#: core/job_error.cpp:80
+#: core/job_error.cpp:83
 #, kde-format
 msgid "Access denied to %1."
 msgstr "הגישה אל %1 נדחית."
 
-#: core/job_error.cpp:83
+#: core/job_error.cpp:86
 #, kde-format
 msgid ""
 "Access denied.\n"
@@ -411,47 +411,47 @@ msgstr ""
 "הגישה נדחתה.\n"
 "אי אפשר לכתוב אל %1."
 
-#: core/job_error.cpp:86
+#: core/job_error.cpp:89
 #, kde-format
 msgid "Could not enter folder %1."
 msgstr "אי אפשר להיכנס לתיקייה %1."
 
-#: core/job_error.cpp:89
+#: core/job_error.cpp:92
 #, kde-format
 msgid "The protocol %1 does not implement a folder service."
 msgstr "הפרוטוקול %1 לא מממש שירות תיקיות."
 
-#: core/job_error.cpp:92
+#: core/job_error.cpp:95
 #, kde-format
 msgid "Found a cyclic link in %1."
 msgstr "נמצא קישור מעגלי ב־%1."
 
-#: core/job_error.cpp:95
+#: core/job_error.cpp:98
 #, kde-format
 msgid "Found a cyclic link while copying %1."
 msgstr "נמצא קישור מעגלי במהלך העתקת %1."
 
-#: core/job_error.cpp:98
+#: core/job_error.cpp:101
 #, kde-format
 msgid "Could not create socket for accessing %1."
 msgstr "אין אפשרות ליצור שקע לגישה אל %1."
 
-#: core/job_error.cpp:101
+#: core/job_error.cpp:104
 #, kde-format
 msgid "Could not connect to host %1."
 msgstr "אי אפשר להתחבר למארח %1."
 
-#: core/job_error.cpp:104
+#: core/job_error.cpp:107
 #, kde-format
 msgid "Connection to host %1 is broken."
 msgstr "החיבור למארח %1 פגום."
 
-#: core/job_error.cpp:107
+#: core/job_error.cpp:110
 #, kde-format
 msgid "The protocol %1 is not a filter protocol."
 msgstr "הפרוטוקול %1 אינו פרוטוקול סינון."
 
-#: core/job_error.cpp:110
+#: core/job_error.cpp:113
 #, kde-format
 msgid ""
 "Could not mount device.\n"
@@ -462,7 +462,7 @@ msgstr ""
 "השגיאה שדווחה היא:\n"
 "%1"
 
-#: core/job_error.cpp:113
+#: core/job_error.cpp:116
 #, kde-format
 msgid ""
 "Could not unmount device.\n"
@@ -473,82 +473,82 @@ msgstr ""
 "השגיאה שדווחה היא:\n"
 "%1"
 
-#: core/job_error.cpp:116
+#: core/job_error.cpp:119
 #, kde-format
 msgid "Could not read file %1."
 msgstr "אי אפשר לקרוא את הקובץ %1."
 
-#: core/job_error.cpp:119
+#: core/job_error.cpp:122
 #, kde-format
 msgid "Could not write to file %1."
 msgstr "אי אפשר לכתוב לקובץ %1."
 
-#: core/job_error.cpp:122
+#: core/job_error.cpp:125
 #, kde-format
 msgid "Could not bind %1."
 msgstr "אי אפשר לקשר את %1."
 
-#: core/job_error.cpp:125
+#: core/job_error.cpp:128
 #, kde-format
 msgid "Could not listen %1."
 msgstr "אי אפשר להאזין אל %1."
 
-#: core/job_error.cpp:128
+#: core/job_error.cpp:131
 #, kde-format
 msgid "Could not accept %1."
 msgstr "אי אפשר לקבל את %1."
 
-#: core/job_error.cpp:134
+#: core/job_error.cpp:137
 #, kde-format
 msgid "Could not access %1."
 msgstr "אי אפשר לגשת אל %1."
 
-#: core/job_error.cpp:137
+#: core/job_error.cpp:140
 #, kde-format
 msgid "Could not terminate listing %1."
 msgstr "אי אפשר לסיים את ההצגה של %1."
 
-#: core/job_error.cpp:140
+#: core/job_error.cpp:143
 #, kde-format
 msgid "Could not make folder %1."
 msgstr "אי אפשר ליצור את התיקייה %1."
 
-#: core/job_error.cpp:143
+#: core/job_error.cpp:146
 #, kde-format
 msgid "Could not remove folder %1."
 msgstr "אי אפשר להסיר את התיקייה %1."
 
-#: core/job_error.cpp:146
+#: core/job_error.cpp:149
 #, kde-format
 msgid "Could not resume file %1."
 msgstr "אי אפשר לחדש את העברת הקובץ %1."
 
-#: core/job_error.cpp:149
+#: core/job_error.cpp:152
 #, kde-format
 msgid "Could not rename file %1."
 msgstr "אי אפשר לשנות את שם הקובץ %1."
 
-#: core/job_error.cpp:152
+#: core/job_error.cpp:155
 #, kde-format
 msgid "Could not change permissions for %1."
 msgstr "אי אפשר לשנות את ההרשאות של %1."
 
-#: core/job_error.cpp:155
+#: core/job_error.cpp:158
 #, kde-format
 msgid "Could not change ownership for %1."
 msgstr "אי אפשר לשנות את הבעלות על %1."
 
-#: core/job_error.cpp:158
+#: core/job_error.cpp:161
 #, kde-format
 msgid "Could not delete file %1."
 msgstr "אי אפשר למחוק את הקובץ %1."
 
-#: core/job_error.cpp:161
+#: core/job_error.cpp:164
 #, kde-format
 msgid "The process for the %1 protocol died unexpectedly."
 msgstr "התהליך של הפרוטוקול %1 הסתיים במפתיע."
 
-#: core/job_error.cpp:164
+#: core/job_error.cpp:167
 #, kde-format
 msgid ""
 "Error. Out of memory.\n"
@@ -557,7 +557,7 @@ msgstr ""
 "שגיאה. אין די זיכרון.\n"
 "%1"
 
-#: core/job_error.cpp:167
+#: core/job_error.cpp:170
 #, kde-format
 msgid ""
 "Unknown proxy host\n"
@@ -566,12 +566,12 @@ msgstr ""
 "שרת מתווך לא מוכר\n"
 "%1"
 
-#: core/job_error.cpp:170
+#: core/job_error.cpp:173
 #, kde-format
 msgid "Authorization failed, %1 authentication not supported"
 msgstr "האישור נכשל, אין תמיכה באימות %1"
 
-#: core/job_error.cpp:176
+#: core/job_error.cpp:179
 #, kde-format
 msgid ""
 "User canceled action\n"
@@ -580,7 +580,7 @@ msgstr ""
 "המשתמש ביטל את הפעולה\n"
 "%1"
 
-#: core/job_error.cpp:179
+#: core/job_error.cpp:182
 #, kde-format
 msgid ""
 "Internal error in server\n"
@@ -589,7 +589,7 @@ msgstr ""
 "שגיאה פנימית בשרת\n"
 "%1"
 
-#: core/job_error.cpp:182
+#: core/job_error.cpp:185
 #, kde-format
 msgid ""
 "Timeout on server\n"
@@ -598,7 +598,7 @@ msgstr ""
 "תם הזמן המוקצב בשרת\n"
 "%1"
 
-#: core/job_error.cpp:185
+#: core/job_error.cpp:188
 #, kde-format
 msgid ""
 "Unknown error\n"
@@ -607,7 +607,7 @@ msgstr ""
 "שגיאה לא מוכרת\n"
 "%1"
 
-#: core/job_error.cpp:188
+#: core/job_error.cpp:191
 #, kde-format
 msgid ""
 "Unknown interrupt\n"
@@ -616,7 +616,7 @@ msgstr ""
 "פסיקה לא מוכרת\n"
 "%1"
 
-#: core/job_error.cpp:199
+#: core/job_error.cpp:202
 #, kde-format
 msgid ""
 "Could not delete original file %1.\n"
@@ -625,7 +625,7 @@ msgstr ""
 "אי אפשר למחוק את הקובץ המקורי %1.\n"
 "נא לבדוק את ההרשאות."
 
-#: core/job_error.cpp:202
+#: core/job_error.cpp:205
 #, kde-format
 msgid ""
 "Could not delete partial file %1.\n"
@@ -634,7 +634,7 @@ msgstr ""
 "אי אפשר למחוק את הקובץ החלקי %1.\n"
 "נא לבדוק את ההרשאות."
 
-#: core/job_error.cpp:205
+#: core/job_error.cpp:208
 #, kde-format
 msgid ""
 "Could not rename original file %1.\n"
@@ -643,7 +643,7 @@ msgstr ""
 "אי אפשר לשנות את שם הקובץ המקורי %1.\n"
 "נא לבדוק את ההרשאות."
 
-#: core/job_error.cpp:208
+#: core/job_error.cpp:211
 #, kde-format
 msgid ""
 "Could not rename partial file %1.\n"
@@ -652,7 +652,7 @@ msgstr ""
 "אי אפשר לשנות את שם הקובץ החלקי %1.\n"
 "נא לבדוק את ההרשאות."
 
-#: core/job_error.cpp:211
+#: core/job_error.cpp:214
 #, kde-format
 msgid ""
 "Could not create symlink %1.\n"
@@ -661,7 +661,7 @@ msgstr ""
 "אי אפשר ליצור את הקישור הסמלי %1.\n"
 "נא לבדוק את ההרשאות."
 
-#: core/job_error.cpp:214
+#: core/job_error.cpp:217
 #, kde-format
 msgid ""
 "Cannot create symlinks at %1.\n"
@@ -670,12 +670,12 @@ msgstr ""
 "אי אפשר ליצור קישורים סמליים תחת %1.\n"
 "מערכת הקבצים ביעד לא תומכת בקישורים סמליים."
 
-#: core/job_error.cpp:220
+#: core/job_error.cpp:223
 #, kde-format
 msgid "There is not enough space on the disk to write %1."
 msgstr "אין מספיק מקום בכונן כדי לכתוב את %1."
 
-#: core/job_error.cpp:223
+#: core/job_error.cpp:226
 #, kde-format
 msgid ""
 "The source and destination are the same file.\n"
@@ -684,43 +684,43 @@ msgstr ""
 "המקור והיעד הם אותו קובץ.\n"
 "%1"
 
-#: core/job_error.cpp:231
+#: core/job_error.cpp:234
 #, kde-format
 msgid "%1 is required by the server, but is not available."
 msgstr "%1 נדרש על ידי השרת, אך אינו זמין."
 
-#: core/job_error.cpp:234
+#: core/job_error.cpp:237
 #, kde-format
 msgid "Access to restricted port in POST denied."
 msgstr "הגישה לפתחה מוגבלת ב־POST נדחתה."
 
-#: core/job_error.cpp:237
+#: core/job_error.cpp:240
 #, kde-format
 msgid ""
 "The required content size information was not provided for a POST operation."
 msgstr "מידע על גודל התוכן הנדרש לא סופק בפעולת POST."
 
-#: core/job_error.cpp:240
+#: core/job_error.cpp:243
 #, kde-format
 msgid "A file or folder cannot be dropped onto itself"
 msgstr "אי אפשר לשים קובץ או תיקייה בתוך עצמם"
 
-#: core/job_error.cpp:243
+#: core/job_error.cpp:246
 #, kde-format
 msgid "A folder cannot be moved into itself"
 msgstr "אי אפשר לשים תיקייה בתוך עצמה"
 
-#: core/job_error.cpp:246
+#: core/job_error.cpp:249
 #, kde-format
 msgid "Communication with the local password server failed"
 msgstr "התקשורת עם שרת הסיסמאות המקומי נכשלה"
 
-#: core/job_error.cpp:249
+#: core/job_error.cpp:252
 #, kde-format
 msgid "Unable to create KIO worker. %1"
 msgstr "לא ניתן ליצור סוכן הפעלה של KIO.‏ %1"
 
-#: core/job_error.cpp:253
+#: core/job_error.cpp:256
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -730,7 +730,7 @@ msgstr ""
 "אי אפשר להעביר את <filename>%1</filename> כיוון שהוא גדול מדי. מערכת הקבצים "
 "שביעד תומכת בקבצים עד 4GiB"
 
-#: core/job_error.cpp:258
+#: core/job_error.cpp:261
 #, kde-format
 msgid ""
 "Privilege escalation is not necessary because \n"
@@ -741,17 +741,17 @@ msgstr ""
 "שהבעלות על ‚%1’ היא של המשתמש הנוכחי.\n"
 "נא לנסות שוב לאחר שינוי ההרשאות."
 
-#: core/job_error.cpp:261
+#: core/job_error.cpp:264
 #, kde-format
 msgid "File is too large to be trashed."
 msgstr "הקובץ גדול מכדי שיועבר לאשפה."
 
-#: core/job_error.cpp:264
+#: core/job_error.cpp:267
 #, kde-format
 msgid "A trash folder could not be found or created for this location."
 msgstr "לא ניתן למצוא את תיקיית האשפה או שלא ניתן ליצור אותה למקום הזה."
 
-#: core/job_error.cpp:267
+#: core/job_error.cpp:270
 #, kde-format
 msgid ""
 "Unknown error code %1\n"
@@ -762,65 +762,65 @@ msgstr ""
 "%2\n"
 "נא לשלוח תיעוד תקלה מלא דרך https://bugs.kde.org."
 
-#: core/job_error.cpp:298
+#: core/job_error.cpp:301
 #, kde-format
 msgctxt "@info url"
 msgid "(unknown)"
 msgstr "(לא ידוע)"
 
-#: core/job_error.cpp:304
+#: core/job_error.cpp:307
 #, kde-format
 msgctxt "@info %1 error name, %2 description"
 msgid "<qt><p><b>%1</b></p><p>%2</p></qt>"
 msgstr "<qt><p><b>%1</b></p><p>%2</p></qt>"
 
-#: core/job_error.cpp:308
+#: core/job_error.cpp:311
 #, kde-format
 msgid "<b>Technical reason</b>: "
 msgstr "<b>הסיבה הטכנית</b>: "
 
-#: core/job_error.cpp:310
+#: core/job_error.cpp:313
 #, kde-format
 msgid "<b>Details of the request</b>:"
 msgstr "<b>פרטי הבקשה</b>:"
 
-#: core/job_error.cpp:310
+#: core/job_error.cpp:313
 #, kde-format
 msgid "<li>URL: %1</li>"
 msgstr "<li>כתובת: %1</li>"
 
-#: core/job_error.cpp:312
+#: core/job_error.cpp:315
 #, kde-format
 msgid "<li>Protocol: %1</li>"
 msgstr "<li>פרוטוקול: %1</li>"
 
-#: core/job_error.cpp:314
+#: core/job_error.cpp:317
 #, kde-format
 msgid "<li>Date and time: %1</li>"
 msgstr "<li>תאריך ושעה: %1</li>"
 
-#: core/job_error.cpp:314
+#: core/job_error.cpp:317
 #, kde-format
 msgid "<li>Additional information: %1</li>"
 msgstr "<li>מידע נוסף: %1</li>"
 
-#: core/job_error.cpp:316
+#: core/job_error.cpp:319
 #, kde-format
 msgid "<b>Possible causes</b>:"
 msgstr "<b>גורמים אפשריים</b>:"
 
-#: core/job_error.cpp:320
+#: core/job_error.cpp:323
 #, kde-format
 msgid "<b>Possible solutions</b>:"
 msgstr "<b>פתרונות אפשריים</b>:"
 
-#: core/job_error.cpp:364
+#: core/job_error.cpp:367
 #, kde-format
 msgctxt "@info protocol"
 msgid "(unknown)"
 msgstr "(לא ידוע)"
 
-#: core/job_error.cpp:377
+#: core/job_error.cpp:380
 #, kde-format
 msgid ""
 "Contact your appropriate computer support system, whether the system "
@@ -829,17 +829,17 @@ msgstr ""
 "נא ליצור קשר עם מערך התמיכה הממוחשבת המתאים, בין אם הנהלת מערכת או קבצת "
 "תמיכה טכנית לקבל סיוע נוסף."
 
-#: core/job_error.cpp:381
+#: core/job_error.cpp:384
 #, kde-format
 msgid "Contact the administrator of the server for further assistance."
 msgstr "נא ליצור קשר עם הנהלת השרת לסיוע נוסף."
 
-#: core/job_error.cpp:384
+#: core/job_error.cpp:387
 #, kde-format
 msgid "Check your access permissions on this resource."
 msgstr "נא לבדוק את הרשאות הגישה שלך למשאב זה."
 
-#: core/job_error.cpp:386
+#: core/job_error.cpp:389
 #, kde-format
 msgid ""
 "Your access permissions may be inadequate to perform the requested operation "
@@ -847,31 +847,31 @@ msgid ""
 msgstr ""
 "יכול להיות שהרשאות הגישה שלך אינן מספיקות לביצוע הפעולה המבוקשת על משאב זה."
 
-#: core/job_error.cpp:389
+#: core/job_error.cpp:392
 #, kde-format
 msgid ""
 "The file may be in use (and thus locked) by another user or application."
 msgstr ""
 "יכול להיות שהקובץ נמצא בשימוש (ועל כן נעול) על ידי משתמש אחר או תוכנית אחרת."
 
-#: core/job_error.cpp:392
+#: core/job_error.cpp:395
 #, kde-format
 msgid ""
 "Check to make sure that no other application or user is using the file or "
 "has locked the file."
 msgstr "כדאי לוודא שאף תוכנית או משתמש אחרים לא משתמשים בקובץ ולא נעלו אותו."
 
-#: core/job_error.cpp:395
+#: core/job_error.cpp:398
 #, kde-format
 msgid "Although unlikely, a hardware error may have occurred."
 msgstr "למרות שהדבר אינו סביר, יכול להיות שאירעה שגיאת חומרה."
 
-#: core/job_error.cpp:397
+#: core/job_error.cpp:400
 #, kde-format
 msgid "You may have encountered a bug in the program."
 msgstr "יכול להיות שנתקלת בתקלה בתוכנית."
 
-#: core/job_error.cpp:399
+#: core/job_error.cpp:402
 #, kde-format
 msgid ""
 "This is most likely to be caused by a bug in the program. Please consider "
@@ -880,7 +880,7 @@ msgstr ""
 "יכול להיות שזה נגרם עקב תקלה בתוכנית. כדאי לשקול לשלוח דיווח מלא על התקלה "
 "כמפורט להלן."
 
-#: core/job_error.cpp:402
+#: core/job_error.cpp:405
 #, kde-format
 msgid ""
 "Update your software to the latest version. Your distribution should provide "
@@ -889,7 +889,7 @@ msgstr ""
 "יש לעדכן את התוכנה שלך לגרסתה העדכנית ביותר. ההפצה שלך אמורה לספק כלים "
 "לעדכון התוכנה שלך."
 
-#: core/job_error.cpp:405
+#: core/job_error.cpp:408
 #, kde-format
 msgid ""
 "When all else fails, please consider helping the KDE team or the third party "
@@ -907,12 +907,12 @@ msgstr ""
 "דיווח התקלות של KDE</a>. אם לא, יש לשמור את הפרטים שלהלן, ולכלול אותם בתיעוד "
 "התקלה לצד פרטים רבים נוספים שלדעתך יסייעו לדיווח."
 
-#: core/job_error.cpp:414
+#: core/job_error.cpp:417
 #, kde-format
 msgid "There may have been a problem with your network connection."
 msgstr "יכול להיות שיש בעיה עם החיבור שלך לרשת."
 
-#: core/job_error.cpp:418
+#: core/job_error.cpp:421
 #, kde-format
 msgid ""
 "There may have been a problem with your network configuration. If you have "
@@ -921,7 +921,7 @@ msgstr ""
 "יכול להיות שיש בעיה עם הגדרות הרשת שלך. אם ניגשת לאינטרנט לאחרונה ללא כל "
 "בעיה, הסבירות נמוכה."
 
-#: core/job_error.cpp:422
+#: core/job_error.cpp:425
 #, kde-format
 msgid ""
 "There may have been a problem at some point along the network path between "
@@ -929,42 +929,42 @@ msgid ""
 msgstr ""
 "יכול להיות שהייתה בעיה בנקודה כלשהי לאורך מסלול הרשת שבין השרת למחשב זה."
 
-#: core/job_error.cpp:424
+#: core/job_error.cpp:427
 #, kde-format
 msgid "Try again, either now or at a later time."
 msgstr "כדאי לנסות שנית, עכשיו או מאוחר יותר."
 
-#: core/job_error.cpp:425
+#: core/job_error.cpp:428
 #, kde-format
 msgid "A protocol error or incompatibility may have occurred."
 msgstr "ייתכן שאירעה שגיאת פרוטוקול או אי־תאימות."
 
-#: core/job_error.cpp:426
+#: core/job_error.cpp:429
 #, kde-format
 msgid "Ensure that the resource exists, and try again."
 msgstr "נא לוודא שהמשאב קיים ולנסות שנית."
 
-#: core/job_error.cpp:427
+#: core/job_error.cpp:430
 #, kde-format
 msgid "The specified resource may not exist."
 msgstr "ייתכן שהמשאב שצוין לא קיים."
 
-#: core/job_error.cpp:429
+#: core/job_error.cpp:432
 #, kde-format
 msgid "Double-check that you have entered the correct location and try again."
 msgstr "נא לוודא שמילאת את המקום הנכון ולנסות שנית."
 
-#: core/job_error.cpp:431
+#: core/job_error.cpp:434
 #, kde-format
 msgid "Check your network connection status."
 msgstr "נא לבדוק את מצב החיבור שלך לרשת."
 
-#: core/job_error.cpp:435
+#: core/job_error.cpp:438
 #, kde-format
 msgid "Cannot Open Resource For Reading"
 msgstr "אי אפשר לפתוח את המשאב לקריאה"
 
-#: core/job_error.cpp:437
+#: core/job_error.cpp:440
 #, kde-format
 msgid ""
 "This means that the contents of the requested file or folder <strong>%1</"
@@ -973,17 +973,17 @@ msgstr ""
 "משמעות הדבר היא שאי אפשר לאחזר את תוכן הקובץ או התיקייה המבוקשים <strong>%1</"
 "strong>, וזאת מכיוון שאין אפשרות להשיג גישת קריאה."
 
-#: core/job_error.cpp:442
+#: core/job_error.cpp:445
 #, kde-format
 msgid "You may not have permissions to read the file or open the folder."
 msgstr "כנראה שאין לך הרשאות לקרוא את הקובץ או לפתוח את התיקייה."
 
-#: core/job_error.cpp:449
+#: core/job_error.cpp:452
 #, kde-format
 msgid "Cannot Open Resource For Writing"
 msgstr "אי אפשר לפתוח את המשאב לכתיבה"
 
-#: core/job_error.cpp:451
+#: core/job_error.cpp:454
 #, kde-format
 msgid ""
 "This means that the file, <strong>%1</strong>, could not be written to as "
@@ -992,17 +992,17 @@ msgstr ""
 "משמעות הדבר היא שאי אפשר לכתוב לקובץ <strong>%1</strong> כמבוקש, וזאת מכיוון "
 "שאי אפשר לקבל הרשת לגישת כתיבה."
 
-#: core/job_error.cpp:460
+#: core/job_error.cpp:463
 #, kde-format
 msgid "Cannot Launch Process required by the %1 Protocol"
 msgstr "לא ניתן להפעיל תהליך שנדרש על ידי הפרוטוקול %1"
 
-#: core/job_error.cpp:461
+#: core/job_error.cpp:464
 #, kde-format
 msgid "Unable to Launch Process"
 msgstr "אי אפשר להפעיל את התהליך"
 
-#: core/job_error.cpp:463
+#: core/job_error.cpp:466
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1012,7 +1012,7 @@ msgstr ""
 "לא ניתן למצוא או להפעיל את התוכנית במחשב שלך שמספקת גישה לפרוטוקול <strong>"
 "%1</strong>. בדרך כלל עקב סיבות טכניות."
 
-#: core/job_error.cpp:468
+#: core/job_error.cpp:471
 #, kde-format
 msgid ""
 "The program which provides compatibility with this protocol may not have "
@@ -1022,12 +1022,12 @@ msgstr ""
 "כנראה שהתוכנית שמספקת תאימות לפרוטוקול הזה לא עודכנה בעדכון האחרון של KDE. "
 "מצב כזה יכול לגרום לאי־תאימות בין התוכנית לגרסה הנוכחית ולכן היא לא תפעל."
 
-#: core/job_error.cpp:477
+#: core/job_error.cpp:480
 #, kde-format
 msgid "Internal Error"
 msgstr "שגיאה פנימית"
 
-#: core/job_error.cpp:479
+#: core/job_error.cpp:482
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1036,12 +1036,12 @@ msgstr ""
 "התוכנית במחשב שלך המספקת גישה לפרוטוקול <strong>%1</strong> דיווחה על שגיאה "
 "פנימית."
 
-#: core/job_error.cpp:487
+#: core/job_error.cpp:490
 #, kde-format
 msgid "Improperly Formatted URL"
 msgstr "תבנית הכתובת שגויה"
 
-#: core/job_error.cpp:489
+#: core/job_error.cpp:492
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
@@ -1054,12 +1054,12 @@ msgstr ""
 "<blockquote><strong>protocol://user:password@www.example.org:port/directory/"
 "filename.extension?query=value</strong></blockquote>"
 
-#: core/job_error.cpp:498
+#: core/job_error.cpp:501
 #, kde-format
 msgid "Unsupported Protocol %1"
 msgstr "פרוטוקול לא נתמך %1"
 
-#: core/job_error.cpp:500
+#: core/job_error.cpp:503
 #, kde-format
 msgid ""
 "The protocol <strong>%1</strong> is not supported by the KDE programs "
@@ -1068,12 +1068,12 @@ msgstr ""
 "הפרוטוקול <strong>%1</strong> אינו נתמך על ידי התוכניות של KDE המותקנות כרגע "
 "במחשב זה."
 
-#: core/job_error.cpp:503
+#: core/job_error.cpp:506
 #, kde-format
 msgid "The requested protocol may not be supported."
 msgstr "יכול להיות שהפרוטוקול המבוקש אינו נתמך."
 
-#: core/job_error.cpp:505
+#: core/job_error.cpp:508
 #, kde-format
 msgid ""
 "The versions of the %1 protocol supported by this computer and the server "
@@ -1082,7 +1082,7 @@ msgstr ""
 "כנראה שגרסת הפרוטוקול %1 הנתמכת על ידי מחשב זה והגרסה הנתמכת על ידי השרת "
 "אינן תואמות."
 
-#: core/job_error.cpp:509
+#: core/job_error.cpp:512
 #, kde-format
 msgid ""
 "You may perform a search on the Internet for a software plugin (called a "
@@ -1093,24 +1093,24 @@ msgstr ""
 "בפרוטוקול הזה. כדאי גם לחפש ב־<a href=\"https://store.kde.org/\">https://"
 "store.kde.org</a>."
 
-#: core/job_error.cpp:517
+#: core/job_error.cpp:520
 #, kde-format
 msgid "URL Does Not Refer to a Resource."
 msgstr "הכתובת לא מתייחסת למשאב."
 
-#: core/job_error.cpp:518
+#: core/job_error.cpp:521
 #, kde-format
 msgid "Protocol is a Filter Protocol"
 msgstr "הפרוטוקול הוא פרוטוקול סינון"
 
-#: core/job_error.cpp:520
+#: core/job_error.cpp:523
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
 "strong>ocator (URL) that you entered did not refer to a specific resource."
 msgstr "הכתובת (URL) שמילאת לא מתייחסת למשאב מסוים."
 
-#: core/job_error.cpp:524
+#: core/job_error.cpp:527
 #, kde-format
 msgid ""
 "KDE is able to communicate through a protocol within a protocol; the "
@@ -1122,12 +1122,12 @@ msgstr ""
 "לשימוש במצבים כאלה בלבד, אולם המצב הנוכחי אינו אחד מהמצבים האלה. זה אירוע "
 "נדיר, וסביר להניח שהוא מעיד על שגיאת תכנות."
 
-#: core/job_error.cpp:532
+#: core/job_error.cpp:535
 #, kde-format
 msgid "Unsupported Action: %1"
 msgstr "פעולה לא נתמכת: %1"
 
-#: core/job_error.cpp:534
+#: core/job_error.cpp:537
 #, kde-format
 msgid ""
 "The requested action is not supported by the KDE program which is "
@@ -1136,7 +1136,7 @@ msgstr ""
 "הפעולה המבוקשת אינה נתמכת על ידי התוכנית של KDE המיישמת את הפרוטוקול <strong>"
 "%1</strong>."
 
-#: core/job_error.cpp:538
+#: core/job_error.cpp:541
 #, kde-format
 msgid ""
 "This error is very much dependent on the KDE program. The additional "
@@ -1146,100 +1146,100 @@ msgstr ""
 "שגיאה זו תלויה במידה רבה בתוכנית של KDE עצמה. המידע הנוסף אמור לתת לך פרטים "
 "מעבר לפרטים הזמינים לארכיטקטורת הקלט/פלט של KDE."
 
-#: core/job_error.cpp:542
+#: core/job_error.cpp:545
 #, kde-format
 msgid "Attempt to find another way to accomplish the same outcome."
 msgstr "ניסיון למצוא דרך אחרת להשיג את אותה תוצאה."
 
-#: core/job_error.cpp:547
+#: core/job_error.cpp:550
 #, kde-format
 msgid "File Expected"
 msgstr "אמור היה להיות קובץ"
 
-#: core/job_error.cpp:549
+#: core/job_error.cpp:552
 #, kde-format
 msgid ""
 "The request expected a file, however the folder <strong>%1</strong> was "
 "found instead."
 msgstr "הבקשה ציפתה לקובץ, אך במקום זאת נמצאה התיקייה <strong>%1</strong>."
 
-#: core/job_error.cpp:552
+#: core/job_error.cpp:555
 #, kde-format
 msgid "This may be an error on the server side."
 msgstr "יכול להיות שזו שגיאה בצד של השרת."
 
-#: core/job_error.cpp:557
+#: core/job_error.cpp:560
 #, kde-format
 msgid "Folder Expected"
 msgstr "אמורה הייתה להיות תיקייה"
 
-#: core/job_error.cpp:559
+#: core/job_error.cpp:562
 #, kde-format
 msgid ""
 "The request expected a folder, however the file <strong>%1</strong> was "
 "found instead."
 msgstr "הבקשה ציפתה לתיקייה, אך במקום זאת נמצא הקובץ <strong>%1</strong>."
 
-#: core/job_error.cpp:567
+#: core/job_error.cpp:570
 #, kde-format
 msgid "File or Folder Does Not Exist"
 msgstr "הקובץ או התיקייה אינם קיימים"
 
-#: core/job_error.cpp:569
+#: core/job_error.cpp:572
 #, kde-format
 msgid "The specified file or folder <strong>%1</strong> does not exist."
 msgstr "הקובץ או התיקייה שצוינו <strong>%1</strong> אינם קיימים."
 
-#: core/job_error.cpp:579
+#: core/job_error.cpp:582
 #, kde-format
 msgid ""
 "The requested file could not be created because a file with the same name "
 "already exists."
 msgstr "אי אפשר ליצור את הקובץ המבוקש מכיוון שכבר קיים קובץ באותו השם."
 
-#: core/job_error.cpp:582
+#: core/job_error.cpp:585
 #, kde-format
 msgid "Try moving the current file out of the way first, and then try again."
 msgstr "כדאי לנסות תחילה להעביר את הקובץ הקיים ואז לנסות שנית."
 
-#: core/job_error.cpp:584
+#: core/job_error.cpp:587
 #, kde-format
 msgid "Delete the current file and try again."
 msgstr "נא למחוק את הקובץ הקיים ולנסות שנית."
 
-#: core/job_error.cpp:584
+#: core/job_error.cpp:587
 #, kde-format
 msgid "Choose an alternate filename for the new file."
 msgstr "נא לבחור שם חלופי לקובץ החדש."
 
-#: core/job_error.cpp:590
+#: core/job_error.cpp:593
 #, kde-format
 msgid ""
 "The requested folder could not be created because a folder with the same "
 "name already exists."
 msgstr "אי אפשר ליצור את התיקייה המבוקשת מכיוון שכבר קיימת תיקייה באותו השם."
 
-#: core/job_error.cpp:593
+#: core/job_error.cpp:596
 #, kde-format
 msgid "Try moving the current folder out of the way first, and then try again."
 msgstr "נא לנסות תחילה להעביר את התיקייה הקיימת ואז לנסות שנית."
 
-#: core/job_error.cpp:595
+#: core/job_error.cpp:598
 #, kde-format
 msgid "Delete the current folder and try again."
 msgstr "נא למחוק את התיקייה הקיימת ולנסות שנית."
 
-#: core/job_error.cpp:595
+#: core/job_error.cpp:598
 #, kde-format
 msgid "Choose an alternate name for the new folder."
 msgstr "נא לבחור שם חלופי לתיקייה החדשה."
 
-#: core/job_error.cpp:599
+#: core/job_error.cpp:602
 #, kde-format
 msgid "Unknown Host"
 msgstr "מארח לא מוכר"
 
-#: core/job_error.cpp:601
+#: core/job_error.cpp:604
 #, kde-format
 msgid ""
 "An unknown host error indicates that the server with the requested name, "
@@ -1248,57 +1248,57 @@ msgstr ""
 "שגיאת מארח לא מוכר מעידה על כך שלא ניתן למצוא באינטרנט את השרת עם השם "
 "המבוקש, <strong>%1</strong>."
 
-#: core/job_error.cpp:606
+#: core/job_error.cpp:609
 #, kde-format
 msgid ""
 "The name that you typed, %1, may not exist: it may be incorrectly typed."
 msgstr "כנראה שהשם שהזנת, %1, לא קיים: יכול להיות שהזנת שם שגוי."
 
-#: core/job_error.cpp:614
+#: core/job_error.cpp:617
 #, kde-format
 msgid "Access Denied"
 msgstr "הגישה נדחית"
 
-#: core/job_error.cpp:616
+#: core/job_error.cpp:619
 #, kde-format
 msgid "Access was denied to the specified resource, <strong>%1</strong>."
 msgstr "הגישה למשאב המסוים, <strong>%1</strong>, נדחתה."
 
-#: core/job_error.cpp:620 core/job_error.cpp:896
+#: core/job_error.cpp:623 core/job_error.cpp:899
 #, kde-format
 msgid "You may have supplied incorrect authentication details or none at all."
 msgstr "כנראה שסיפקת פרטי אימות שגויים או שלא ציינת אותם כלל."
 
-#: core/job_error.cpp:623 core/job_error.cpp:899
+#: core/job_error.cpp:626 core/job_error.cpp:902
 #, kde-format
 msgid "Your account may not have permission to access the specified resource."
 msgstr "כנראה שאין לחשבון שלך הרשאה לגשת למשאב שצוין."
 
-#: core/job_error.cpp:626 core/job_error.cpp:903 core/job_error.cpp:921
+#: core/job_error.cpp:629 core/job_error.cpp:906 core/job_error.cpp:924
 #, kde-format
 msgid ""
 "Retry the request and ensure your authentication details are entered "
 "correctly."
 msgstr "נא לנסות לחזור על הבקשה ולוודא שפרטי האימות שלך מולאו כראוי."
 
-#: core/job_error.cpp:635
+#: core/job_error.cpp:638
 #, kde-format
 msgid "Write Access Denied"
 msgstr "גישת הכתיבה נדחית"
 
-#: core/job_error.cpp:637
+#: core/job_error.cpp:640
 #, kde-format
 msgid ""
 "This means that an attempt to write to the file <strong>%1</strong> was "
 "rejected."
 msgstr "דבר זה אומר שהניסיון לכתוב לקובץ <strong>%1</strong> נדחה."
 
-#: core/job_error.cpp:645
+#: core/job_error.cpp:648
 #, kde-format
 msgid "Unable to Enter Folder"
 msgstr "אי אפשר להיכנס לתיקייה"
 
-#: core/job_error.cpp:647
+#: core/job_error.cpp:650
 #, kde-format
 msgid ""
 "This means that an attempt to enter (in other words, to open) the requested "
@@ -1307,17 +1307,17 @@ msgstr ""
 "משמעות הדבר היא שניסיון הכניסה (או פתיחה) לתיקייה המבוקשת, <strong>%1</"
 "strong>, נדחה."
 
-#: core/job_error.cpp:655
+#: core/job_error.cpp:658
 #, kde-format
 msgid "Folder Listing Unavailable"
 msgstr "תוכן התיקייה אינו זמין"
 
-#: core/job_error.cpp:656
+#: core/job_error.cpp:659
 #, kde-format
 msgid "Protocol %1 is not a Filesystem"
 msgstr "הפרוטוקול %1 אינו מערכת קבצים"
 
-#: core/job_error.cpp:658
+#: core/job_error.cpp:661
 #, kde-format
 msgid ""
 "This means that a request was made which requires determining the contents "
@@ -1327,12 +1327,12 @@ msgstr ""
 "משמעות הדבר היא שהתקבלה בקשה לדעת מה תוכן התיקייה, אך התוכנית של KDE התומכת "
 "בפרוטוקול זה לא מצליחה לעשות זאת."
 
-#: core/job_error.cpp:666
+#: core/job_error.cpp:669
 #, kde-format
 msgid "Cyclic Link Detected"
 msgstr "התגלה קישור מעגלי"
 
-#: core/job_error.cpp:668
+#: core/job_error.cpp:671
 #, kde-format
 msgid ""
 "UNIX environments are commonly able to link a file or folder to a separate "
@@ -1344,34 +1344,34 @@ msgstr ""
 "זיהה קישור או שורת קישורים שמובילים ללולאה אינסופית, מה שאומר שהקובץ קושר "
 "לעצמו (ייתכן שבצורה עקיפה)."
 
-#: core/job_error.cpp:673 core/job_error.cpp:699
+#: core/job_error.cpp:676 core/job_error.cpp:702
 #, kde-format
 msgid ""
 "Delete one part of the loop in order that it does not cause an infinite "
 "loop, and try again."
 msgstr "נא למחוק חלק מהלולאה כך שלא תהיה אינסופית, ולנסות שנית."
 
-#: core/job_error.cpp:683
+#: core/job_error.cpp:686
 #, kde-format
 msgid "Request Aborted By User"
 msgstr "הבקשה בוטלה על ידי המשתמש"
 
-#: core/job_error.cpp:685 core/job_error.cpp:1074
+#: core/job_error.cpp:688 core/job_error.cpp:1077
 #, kde-format
 msgid "The request was not completed because it was aborted."
 msgstr "הבקשה לא הושלמה מאחר שהיא בוטלה."
 
-#: core/job_error.cpp:687 core/job_error.cpp:942 core/job_error.cpp:1076
+#: core/job_error.cpp:690 core/job_error.cpp:945 core/job_error.cpp:1079
 #, kde-format
 msgid "Retry the request."
 msgstr "לנסות את הבקשה שוב."
 
-#: core/job_error.cpp:691
+#: core/job_error.cpp:694
 #, kde-format
 msgid "Cyclic Link Detected During Copy"
 msgstr "התגלה קישור מעגלי במהלך ההעתקה"
 
-#: core/job_error.cpp:693
+#: core/job_error.cpp:696
 #, kde-format
 msgid ""
 "UNIX environments are commonly able to link a file or folder to a separate "
@@ -1383,51 +1383,51 @@ msgstr ""
 "פעולת ההעתקה המבוקשת קישור או שורת קישורים שמובילים ללולאה אינסופית, מה "
 "שאומר שהקובץ קושר לעצמו (סביר להניח שבצורה עקיפה)."
 
-#: core/job_error.cpp:705
+#: core/job_error.cpp:708
 #, kde-format
 msgid "Could Not Create Network Connection"
 msgstr "אי אפשר ליצור חיבור לרשת"
 
-#: core/job_error.cpp:706
+#: core/job_error.cpp:709
 #, kde-format
 msgid "Could Not Create Socket"
 msgstr "אי אפשר ליצור שקע"
 
-#: core/job_error.cpp:708
+#: core/job_error.cpp:711
 #, kde-format
 msgid ""
 "This is a fairly technical error in which a required device for network "
 "communications (a socket) could not be created."
 msgstr "זו שגיאה טכנית למדי בה אי אפשר ליצור התקן הדרוש לתקשורת רשת (שקע)."
 
-#: core/job_error.cpp:711 core/job_error.cpp:860 core/job_error.cpp:873
-#: core/job_error.cpp:884
+#: core/job_error.cpp:714 core/job_error.cpp:863 core/job_error.cpp:876
+#: core/job_error.cpp:887
 #, kde-format
 msgid ""
 "The network connection may be incorrectly configured, or the network "
 "interface may not be enabled."
 msgstr "כנראה שהחיבור לרשת אינו מוגדר כראוי או שממשק הרשת אינו זמין."
 
-#: core/job_error.cpp:717
+#: core/job_error.cpp:720
 #, kde-format
 msgid "Connection to Server Refused"
 msgstr "החיבור לשרת נדחה"
 
-#: core/job_error.cpp:719
+#: core/job_error.cpp:722
 #, kde-format
 msgid ""
 "The server <strong>%1</strong> refused to allow this computer to make a "
 "connection."
 msgstr "השרת <strong>%1</strong> סירב לאפשר למחשב זה להתחבר."
 
-#: core/job_error.cpp:723
+#: core/job_error.cpp:726
 #, kde-format
 msgid ""
 "The server, while currently connected to the Internet, may not be configured "
 "to allow requests."
 msgstr "כנראה שלמרות שהשרת מחובר כרגע לאינטרנט, הוא לא מוגדר לאשר בקשות."
 
-#: core/job_error.cpp:726
+#: core/job_error.cpp:729
 #, kde-format
 msgid ""
 "The server, while currently connected to the Internet, may not be running "
@@ -1435,7 +1435,7 @@ msgid ""
 msgstr ""
 "כנראה שלמרות שהשרת מחובר כרגע לאינטרנט, הוא לא מפעיל את השירות המבוקש (%1)."
 
-#: core/job_error.cpp:730
+#: core/job_error.cpp:733
 #, kde-format
 msgid ""
 "A network firewall (a device which restricts Internet requests), either "
@@ -1445,12 +1445,12 @@ msgstr ""
 "כנראה שחומת אש (התקן המגביל בקשות באינטרנט) שמגנה על הרשת שלך או על הרשת של "
 "השרת התערבה ומנעה בקשה זו."
 
-#: core/job_error.cpp:737
+#: core/job_error.cpp:740
 #, kde-format
 msgid "Connection to Server Closed Unexpectedly"
 msgstr "החיבור לשרת נסגר במפתיע"
 
-#: core/job_error.cpp:739
+#: core/job_error.cpp:742
 #, kde-format
 msgid ""
 "Although a connection was established to <strong>%1</strong>, the connection "
@@ -1459,24 +1459,24 @@ msgstr ""
 "למרות שנוצר חיבור אל <strong>%1</strong>, החיבור נסגר בשלב פתאומי במהלך "
 "ההתקשרות."
 
-#: core/job_error.cpp:745
+#: core/job_error.cpp:748
 #, kde-format
 msgid ""
 "A protocol error may have occurred, causing the server to close the "
 "connection as a response to the error."
 msgstr "כנראה שאירעה שגיאת פרוטוקול שגרמה לשרת לסגור בתגובה את החיבור."
 
-#: core/job_error.cpp:751
+#: core/job_error.cpp:754
 #, kde-format
 msgid "URL Resource Invalid"
 msgstr "משאב הכתובת שגוי"
 
-#: core/job_error.cpp:752
+#: core/job_error.cpp:755
 #, kde-format
 msgid "Protocol %1 is not a Filter Protocol"
 msgstr "הפרוטוקול %1 אינו פרוטוקול סינון"
 
-#: core/job_error.cpp:754
+#: core/job_error.cpp:757
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
@@ -1486,7 +1486,7 @@ msgstr ""
 "הכתובת (<strong>URL</strong>) שמילאת לא מתייחסת למנגנון תקף לגישה למשאב "
 "המסוים <strong>%1%2</strong>."
 
-#: core/job_error.cpp:761
+#: core/job_error.cpp:764
 #, kde-format
 msgid ""
 "KDE is able to communicate through a protocol within a protocol. This "
@@ -1498,17 +1498,17 @@ msgstr ""
 "להשתמש בו בצורה כזו, אולם פרוטוקול זה אינו מסוגל לבצע זאת. זהו אירוע נדיר, "
 "וסביר להניח שהוא מעיד של שגיאת תכנות."
 
-#: core/job_error.cpp:769
+#: core/job_error.cpp:772
 #, kde-format
 msgid "Unable to Initialize Input/Output Device"
 msgstr "אי אפשר לאתחל את התקן הקלט/פלט"
 
-#: core/job_error.cpp:770
+#: core/job_error.cpp:773
 #, kde-format
 msgid "Could Not Mount Device"
 msgstr "אי אפשר לעגן את ההתקן"
 
-#: core/job_error.cpp:772
+#: core/job_error.cpp:775
 #, kde-format
 msgid ""
 "The requested device could not be initialized (\"mounted\"). The reported "
@@ -1516,7 +1516,7 @@ msgid ""
 msgstr ""
 "אי אפשר לאתחל („לעגן\") את ההתקן המבוקש. השגיאה שהתקבלה: <strong>%1</strong>"
 
-#: core/job_error.cpp:776
+#: core/job_error.cpp:779
 #, kde-format
 msgid ""
 "The device may not be ready, for example there may be no media in a "
@@ -1527,7 +1527,7 @@ msgstr ""
 "(למשל, אין תקליטור בכונן התקליטורים), או שבמקרה של התקן היקפי/נייד, יכול "
 "להיות שההתקן אינו מחובר כראוי."
 
-#: core/job_error.cpp:781
+#: core/job_error.cpp:784
 #, kde-format
 msgid ""
 "You may not have permissions to initialize (\"mount\") the device. On UNIX "
@@ -1537,7 +1537,7 @@ msgstr ""
 "כנראה שאין לך הרשאות לאתחל („לעגן”) את ההתקן. במערכות יוניקס צריך לעתים "
 "הרשאות הנהלת מערכת כדי לאתחל התקן."
 
-#: core/job_error.cpp:786
+#: core/job_error.cpp:789
 #, kde-format
 msgid ""
 "Check that the device is ready; removable drives must contain media, and "
@@ -1546,17 +1546,17 @@ msgstr ""
 "נא לבדוק שההתקן מוכן ולנסות שנית. כוננים נתיקים חייבים להכיל מדיה, התקנים "
 "ניידים חייבים להיות מחוברים ופעילים."
 
-#: core/job_error.cpp:793
+#: core/job_error.cpp:796
 #, kde-format
 msgid "Unable to Uninitialize Input/Output Device"
 msgstr "אי אפשר לסגור את התקן הקלט/פלט"
 
-#: core/job_error.cpp:794
+#: core/job_error.cpp:797
 #, kde-format
 msgid "Could Not Unmount Device"
 msgstr "אי אפשר לנתק את ההתקן"
 
-#: core/job_error.cpp:796
+#: core/job_error.cpp:799
 #, kde-format
 msgid ""
 "The requested device could not be uninitialized (\"unmounted\"). The "
@@ -1564,7 +1564,7 @@ msgid ""
 msgstr ""
 "אי אפשר לסגור („לנתק”) את ההתקן המבוקש. השגיאה שהתקבלה: <strong>%1</strong>"
 
-#: core/job_error.cpp:800
+#: core/job_error.cpp:803
 #, kde-format
 msgid ""
 "The device may be busy, that is, still in use by another application or "
@@ -1575,7 +1575,7 @@ msgstr ""
 "מקרים כמו חלון דפדפן שפתוח במיקום כלשהו בהתקן זה עשויים לגרום להתקן להישאר "
 "בשימוש."
 
-#: core/job_error.cpp:805
+#: core/job_error.cpp:808
 #, kde-format
 msgid ""
 "You may not have permissions to uninitialize (\"unmount\") the device. On "
@@ -1585,17 +1585,17 @@ msgstr ""
 "כנראה שאין לך הרשאות לסגור („לנתק”) את ההתקן. במערכות יוניקס צריך לעיתים "
 "הרשאות של מנהל המערכת כדי לסגור התקן."
 
-#: core/job_error.cpp:810
+#: core/job_error.cpp:813
 #, kde-format
 msgid "Check that no applications are accessing the device, and try again."
 msgstr "בדוק שאין תוכניות שעדיין ניגשות להתקן ונסה שנית."
 
-#: core/job_error.cpp:816
+#: core/job_error.cpp:819
 #, kde-format
 msgid "Cannot Read From Resource"
 msgstr "אין אפשרות לקרוא מהמשאב"
 
-#: core/job_error.cpp:818
+#: core/job_error.cpp:821
 #, kde-format
 msgid ""
 "This means that although the resource, <strong>%1</strong>, was able to be "
@@ -1604,17 +1604,17 @@ msgstr ""
 "פירוש הדבר הוא שלמרות שאפשר היה לפתוח את המשאב, <strong>%1</strong>, אירעה "
 "שגיאה במהלך קריאת תוכנו."
 
-#: core/job_error.cpp:822
+#: core/job_error.cpp:825
 #, kde-format
 msgid "You may not have permissions to read from the resource."
 msgstr "יכול להיות שאין לך הרשאות לקרוא מהמשאב."
 
-#: core/job_error.cpp:835
+#: core/job_error.cpp:838
 #, kde-format
 msgid "Cannot Write to Resource"
 msgstr "אין אפשרות לכתוב אל המשאב"
 
-#: core/job_error.cpp:837
+#: core/job_error.cpp:840
 #, kde-format
 msgid ""
 "This means that although the resource, <strong>%1</strong>, was able to be "
@@ -1623,22 +1623,22 @@ msgstr ""
 "פירוש הדבר הוא שלמרות שהייתה אפשרות לפתוח את המשאב, <strong>%1</strong>, "
 "אירעה שגיאה במהלך הכתיבה אליו."
 
-#: core/job_error.cpp:840
+#: core/job_error.cpp:843
 #, kde-format
 msgid "You may not have permissions to write to the resource."
 msgstr "יכול להיות שאין לך הרשאות לכתוב אל המשאב."
 
-#: core/job_error.cpp:853 core/job_error.cpp:866
+#: core/job_error.cpp:856 core/job_error.cpp:869
 #, kde-format
 msgid "Could Not Listen for Network Connections"
 msgstr "אין אפשרות להאזין לחיבורי רשת"
 
-#: core/job_error.cpp:854
+#: core/job_error.cpp:857
 #, kde-format
 msgid "Could Not Bind"
 msgstr "אין אפשרות לקשר"
 
-#: core/job_error.cpp:856 core/job_error.cpp:869
+#: core/job_error.cpp:859 core/job_error.cpp:872
 #, kde-format
 msgid ""
 "This is a fairly technical error in which a required device for network "
@@ -1648,17 +1648,17 @@ msgstr ""
 "זוהי שגיאה טכנית למדי, בה אין אפשרות ליצור התקן הדרוש לתקשורת ברשת (שקע) "
 "לצורך האזנה לחיבורים נכנסים ברשת."
 
-#: core/job_error.cpp:867
+#: core/job_error.cpp:870
 #, kde-format
 msgid "Could Not Listen"
 msgstr "אין אפשרות להאזין"
 
-#: core/job_error.cpp:879
+#: core/job_error.cpp:882
 #, kde-format
 msgid "Could Not Accept Network Connection"
 msgstr "אין אפשרות לקבל חיבור ברשת"
 
-#: core/job_error.cpp:881
+#: core/job_error.cpp:884
 #, kde-format
 msgid ""
 "This is a fairly technical error in which an error occurred while attempting "
@@ -1666,33 +1666,33 @@ msgid ""
 msgstr ""
 "זוהי שגיאה טכנית למדי, בה מתרחשת שגיאה במהלך ניסיון לקבל חיבור נכנס ברשת."
 
-#: core/job_error.cpp:886
+#: core/job_error.cpp:889
 #, kde-format
 msgid "You may not have permissions to accept the connection."
 msgstr "יכול להיות שאין לך הרשאות לקבל את החיבור."
 
-#: core/job_error.cpp:891
+#: core/job_error.cpp:894
 #, kde-format
 msgid "Could Not Login: %1"
 msgstr "אי אפשר להיכנס: %1"
 
-#: core/job_error.cpp:893
+#: core/job_error.cpp:896
 #, kde-format
 msgid ""
 "An attempt to login to perform the requested operation was unsuccessful."
 msgstr "הניסיון להיכנס למערכת לצורך ביצוע הפעולה המבוקשת לא הצליח."
 
-#: core/job_error.cpp:909
+#: core/job_error.cpp:912
 #, kde-format
 msgid "Could Not Determine Resource Status"
 msgstr "אי אפשר לקבוע את מצב המשאב"
 
-#: core/job_error.cpp:910
+#: core/job_error.cpp:913
 #, kde-format
 msgid "Could Not Stat Resource"
 msgstr "אי אפשר לברר פרטים לגבי מצב המשאב"
 
-#: core/job_error.cpp:912
+#: core/job_error.cpp:915
 #, kde-format
 msgid ""
 "An attempt to determine information about the status of the resource <strong>"
@@ -1701,68 +1701,68 @@ msgstr ""
 "הניסיון לברר מידע על מצב המשאב <strong>%1</strong>, כגון שם המשאב, הסוג שלו, "
 "הגודל שלו וכן הלאה - לא הצליח."
 
-#: core/job_error.cpp:917
+#: core/job_error.cpp:920
 #, kde-format
 msgid "The specified resource may not have existed or may not be accessible."
 msgstr "כנראה שהמשאב שצוין לא היה קיים או שאינו נגיש."
 
 #. i18n( "Could not terminate listing %1" ).arg( errorText );
-#: core/job_error.cpp:928
+#: core/job_error.cpp:931
 #, kde-format
 msgid "Could Not Cancel Listing"
 msgstr "אי אפשר לבטל את ההאזנה"
 
-#: core/job_error.cpp:929
+#: core/job_error.cpp:932
 #, kde-format
 msgid "FIXME: Document this"
 msgstr "לתיקון: יש לתעד זאת"
 
-#: core/job_error.cpp:933
+#: core/job_error.cpp:936
 #, kde-format
 msgid "Could Not Create Folder"
 msgstr "אי אפשר ליצור תיקייה"
 
-#: core/job_error.cpp:934
+#: core/job_error.cpp:937
 #, kde-format
 msgid "An attempt to create the requested folder failed."
 msgstr "הניסיון ליצור את התיקייה המבוקשת נכשל."
 
-#: core/job_error.cpp:937
+#: core/job_error.cpp:940
 #, kde-format
 msgid "The location where the folder was to be created may not exist."
 msgstr "כנראה שהמקום שיועד לתיקייה לא קיים."
 
-#: core/job_error.cpp:946
+#: core/job_error.cpp:949
 #, kde-format
 msgid "Could Not Remove Folder"
 msgstr "אי אפשר להסיר את התיקייה"
 
-#: core/job_error.cpp:948
+#: core/job_error.cpp:951
 #, kde-format
 msgid "An attempt to remove the specified folder, <strong>%1</strong>, failed."
 msgstr "הניסיון להסיר את התיקייה שצוינה, <strong>%1</strong>, נכשל."
 
-#: core/job_error.cpp:951
+#: core/job_error.cpp:954
 #, kde-format
 msgid "The specified folder may not exist."
 msgstr "כנראה שהתיקייה שצוינה לא קיימת."
 
-#: core/job_error.cpp:951
+#: core/job_error.cpp:954
 #, kde-format
 msgid "The specified folder may not be empty."
 msgstr "כנראה שהתיקייה שצוינה אינה ריקה."
 
-#: core/job_error.cpp:956
+#: core/job_error.cpp:959
 #, kde-format
 msgid "Ensure that the folder exists and is empty, and try again."
 msgstr "רצוי לוודא שהתיקייה קיימת וריקה, ולנסות שנית."
 
-#: core/job_error.cpp:962
+#: core/job_error.cpp:965
 #, kde-format
 msgid "Could Not Resume File Transfer"
 msgstr "אי אפשר לחדש את העברת הקובץ"
 
-#: core/job_error.cpp:964
+#: core/job_error.cpp:967
 #, kde-format
 msgid ""
 "The specified request asked that the transfer of file <strong>%1</strong> be "
@@ -1771,66 +1771,66 @@ msgstr ""
 "התקבלה בקשה לחדש את העברת הקובץ <strong>%1</strong> מנקודה מסוימת במהלך "
 "ההעברה. מילוי הבקשה אינו אפשרי."
 
-#: core/job_error.cpp:969
+#: core/job_error.cpp:972
 #, kde-format
 msgid "The protocol, or the server, may not support file resuming."
 msgstr "כנראה שהפרוטוקול או השרת אינם תומכים בחידוש העברת קבצים."
 
-#: core/job_error.cpp:972
+#: core/job_error.cpp:975
 #, kde-format
 msgid "Retry the request without attempting to resume transfer."
 msgstr "נא לנסות שוב את הבקשה מבלי לנסות לחדש את ההעברה."
 
-#: core/job_error.cpp:977
+#: core/job_error.cpp:980
 #, kde-format
 msgid "Could Not Rename Resource"
 msgstr "אי אפשר לשנות את שם המשאב"
 
-#: core/job_error.cpp:979
+#: core/job_error.cpp:982
 #, kde-format
 msgid "An attempt to rename the specified resource <strong>%1</strong> failed."
 msgstr "הניסיון לשנות את שם המשאב שצוין <strong>%1</strong> נכשל."
 
-#: core/job_error.cpp:990
+#: core/job_error.cpp:993
 #, kde-format
 msgid "Could Not Alter Permissions of Resource"
 msgstr "אי אפשר לשנות את הרשאות המשאב"
 
-#: core/job_error.cpp:992
+#: core/job_error.cpp:995
 #, kde-format
 msgid ""
 "An attempt to alter the permissions on the specified resource <strong>%1</"
 "strong> failed."
 msgstr "הניסיון לשנות את ההרשאות של המשאב שצוין <strong>%1</strong> נכשל."
 
-#: core/job_error.cpp:1000
+#: core/job_error.cpp:1003
 #, kde-format
 msgid "Could Not Change Ownership of Resource"
 msgstr "אי אפשר לשנות את הבעלות על המשאב"
 
-#: core/job_error.cpp:1002
+#: core/job_error.cpp:1005
 #, kde-format
 msgid ""
 "An attempt to change the ownership of the specified resource <strong>%1</"
 "strong> failed."
 msgstr "הניסיון לשנות את הבעלות על המשאב שצוין <strong>%1</strong> נכשל."
 
-#: core/job_error.cpp:1010
+#: core/job_error.cpp:1013
 #, kde-format
 msgid "Could Not Delete Resource"
 msgstr "אי אפשר למחוק את המשאב"
 
-#: core/job_error.cpp:1012
+#: core/job_error.cpp:1015
 #, kde-format
 msgid "An attempt to delete the specified resource <strong>%1</strong> failed."
 msgstr "הניסיון למחוק את המשאב שצוין <strong>%1</strong> נכשל."
 
-#: core/job_error.cpp:1020
+#: core/job_error.cpp:1023
 #, kde-format
 msgid "Unexpected Program Termination"
 msgstr "התוכנית הסתיימה במפתיע"
 
-#: core/job_error.cpp:1022
+#: core/job_error.cpp:1025
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1838,12 +1838,12 @@ msgid ""
 msgstr ""
 "התוכנית במחשב שלך שמספקת גישה לפרוטוקול <strong>%1</strong> הסתיימה במפתיע."
 
-#: core/job_error.cpp:1030
+#: core/job_error.cpp:1033
 #, kde-format
 msgid "Out of Memory"
 msgstr "אין די זיכרון"
 
-#: core/job_error.cpp:1032
+#: core/job_error.cpp:1035
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1852,12 +1852,12 @@ msgstr ""
 "התוכנית במחשב שלך שמספקת גישה לפרוטוקול %1 לא הצליחה לקבל את הזיכרון שהיה "
 "דרוש לה כדי להמשיך."
 
-#: core/job_error.cpp:1041
+#: core/job_error.cpp:1044
 #, kde-format
 msgid "Unknown Proxy Host"
 msgstr "שרת מתווך לא מוכר"
 
-#: core/job_error.cpp:1043
+#: core/job_error.cpp:1046
 #, kde-format
 msgid ""
 "While retrieving information about the specified proxy host, <strong>%1</"
@@ -1867,7 +1867,7 @@ msgstr ""
 "בעת משיכת מידע על מארח מתווך מסוים, <strong>%1</strong>, אירעה שגיאת מארח לא "
 "מוכר. שגיאה כזאת מציינת שלא ניתן למצוא את השם המבוקש באינטרנט."
 
-#: core/job_error.cpp:1049
+#: core/job_error.cpp:1052
 #, kde-format
 msgid ""
 "There may have been a problem with your network configuration, specifically "
@@ -1877,17 +1877,17 @@ msgstr ""
 "יכול להיות שיש בעיה עם הגדרות הרשת שלך, ובפרט עם שם המארח של המתווך שלך. אם "
 "הצלחת לגשת לאחרונה לאינטרנט ללא כל בעיה, הסבירות נמוכה."
 
-#: core/job_error.cpp:1053
+#: core/job_error.cpp:1056
 #, kde-format
 msgid "Double-check your proxy settings and try again."
 msgstr "נא לבדוק שוב את הגדרות המתווכים שלך ולנסות שנית."
 
-#: core/job_error.cpp:1057
+#: core/job_error.cpp:1060
 #, kde-format
 msgid "Authentication Failed: Method %1 Not Supported"
 msgstr "האימות נכשל: אין תמיכה בשיטה %1"
 
-#: core/job_error.cpp:1059
+#: core/job_error.cpp:1062
 #, kde-format
 msgid ""
 "Although you may have supplied the correct authentication details, the "
@@ -1897,7 +1897,7 @@ msgstr ""
 "למרות שיכול להיות שסיפקת את פרטי האימות הנכונים, האימות נכשל כיוון שהשיטה בה "
 "משתמש השרת אינה נתמכת על ידי התוכנית של KDE המיישמת את הפרוטוקול %1."
 
-#: core/job_error.cpp:1065
+#: core/job_error.cpp:1068
 #, kde-format
 msgid ""
 "Please file a bug at <a href=\"https://bugs.kde.org/\">https://bugs.kde.org/"
@@ -1906,17 +1906,17 @@ msgstr ""
 "נא לדווח על תקלה דרך <a href=\"https://bugs.kde.org/\">https://bugs.kde.org/"
 "</a> כדי ליידע את צוות KDE על שיטת האימות שלא נתמכת."
 
-#: core/job_error.cpp:1072
+#: core/job_error.cpp:1075
 #, kde-format
 msgid "Request Aborted"
 msgstr "הבקשה בוטלה"
 
-#: core/job_error.cpp:1080
+#: core/job_error.cpp:1083
 #, kde-format
 msgid "Internal Error in Server"
 msgstr "שגיאה פנימית בשרת"
 
-#: core/job_error.cpp:1082
+#: core/job_error.cpp:1085
 #, kde-format
 msgid ""
 "The program on the server which provides access to the <strong>%1</strong> "
@@ -1925,7 +1925,7 @@ msgstr ""
 "התוכנית בשרת שמספקת גישה לפרוטוקול <strong>%1</strong> דיווחה על שגיאה "
 "פנימית: %2."
 
-#: core/job_error.cpp:1088
+#: core/job_error.cpp:1091
 #, kde-format
 msgid ""
 "This is most likely to be caused by a bug in the server program. Please "
@@ -1934,41 +1934,41 @@ msgstr ""
 "סביר להניח שזה נגרם עקב תקלה בתוכנית השרת. רצוי לשקול לשלוח דיווח תקלה מלא "
 "כמפורט להלן."
 
-#: core/job_error.cpp:1092
+#: core/job_error.cpp:1095
 #, kde-format
 msgid "Contact the administrator of the server to advise them of the problem."
 msgstr "כדאי ליצור קשר עם הנהלת השרת כדי ליידע אותם על הבעיה."
 
-#: core/job_error.cpp:1095
+#: core/job_error.cpp:1098
 #, kde-format
 msgid ""
 "If you know who the authors of the server software are, submit the bug "
 "report directly to them."
 msgstr "אם יש לך קשר עם יוצרי התוכנה מצד השרת, אפשר להגיש להם דוח תקלה ישירות."
 
-#: core/job_error.cpp:1100
+#: core/job_error.cpp:1103
 #, kde-format
 msgid "Timeout Error"
 msgstr "שגיאת זמן מוקצב"
 
-#: core/job_error.cpp:1102
+#: core/job_error.cpp:1105
 #, kde-format
 msgid ""
 "Although contact was made with the server, a response was not received "
 "within the amount of time allocated for the request."
 msgstr "למרות שאיש הקשר נוצר עם השרת, לא התקבלה בקשה בכמות הזמן שהוקצתה לבקשה."
 
-#: core/job_error.cpp:1107
+#: core/job_error.cpp:1110
 #, kde-format
 msgid "The server was too busy responding to other requests to respond."
 msgstr "השרת היה עסוק מדי במענה לבקשות אחרות מכדי להגיב."
 
-#: core/job_error.cpp:1113
+#: core/job_error.cpp:1116
 #, kde-format
 msgid "Unknown Error"
 msgstr "שגיאה לא מוכרת"
 
-#: core/job_error.cpp:1115
+#: core/job_error.cpp:1118
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1977,12 +1977,12 @@ msgstr ""
 "התוכנית במחשב שלך שמספקת גישה לפרוטוקול <strong>%1</strong> דיווחה על שגיאה "
 "לא מוכרת: %2."
 
-#: core/job_error.cpp:1125
+#: core/job_error.cpp:1128
 #, kde-format
 msgid "Unknown Interruption"
 msgstr "הפרעה לא מוכרת"
 
-#: core/job_error.cpp:1127
+#: core/job_error.cpp:1130
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1991,12 +1991,12 @@ msgstr ""
 "התוכנית במחשב שלך שמספקת גישה לפרוטוקול <strong>%1</strong> דיווחה על הפרעה "
 "מסוג לא מוכר: %2."
 
-#: core/job_error.cpp:1137
+#: core/job_error.cpp:1140
 #, kde-format
 msgid "Could Not Delete Original File"
 msgstr "אי אפשר למחוק את הקובץ המקורי"
 
-#: core/job_error.cpp:1139
+#: core/job_error.cpp:1142
 #, kde-format
 msgid ""
 "The requested operation required the deleting of the original file, most "
@@ -2006,12 +2006,12 @@ msgstr ""
 "כדי להשלים את הפעולה המבוקשת צריך למחוק את הקובץ המקורי, <strong>%1</"
 "strong>, ככל הנראה בסוף פעולת העברה של קבצים, אך אי אפשר למחוק קובץ זה."
 
-#: core/job_error.cpp:1148
+#: core/job_error.cpp:1151
 #, kde-format
 msgid "Could Not Delete Temporary File"
 msgstr "אי אפשר למחוק את הקובץ הזמני"
 
-#: core/job_error.cpp:1150
+#: core/job_error.cpp:1153
 #, kde-format
 msgid ""
 "The requested operation required the creation of a temporary file in which "
@@ -2021,12 +2021,12 @@ msgstr ""
 "כדי להשלים את הפעולה המבוקשת צריך ליצור קובץ זמני, <strong>%1</strong>, בו "
 "יישמר הקובץ החדש במהלך ההורדה. אי אפשר למחוק קובץ זמני זה."
 
-#: core/job_error.cpp:1160
+#: core/job_error.cpp:1163
 #, kde-format
 msgid "Could Not Rename Original File"
 msgstr "אי אפשר לשנות את שם הקובץ המקורי"
 
-#: core/job_error.cpp:1162
+#: core/job_error.cpp:1165
 #, kde-format
 msgid ""
 "The requested operation required the renaming of the original file <strong>"
@@ -2035,12 +2035,12 @@ msgstr ""
 "כדי להשלים את הפעולה המבוקשת צריך לשנות את שם הקובץ המקורי <strong>%1</"
 "strong>, אך אי אפשר לשנות את שמו."
 
-#: core/job_error.cpp:1171
+#: core/job_error.cpp:1174
 #, kde-format
 msgid "Could Not Rename Temporary File"
 msgstr "אי אפשר לשנות את שם הקובץ הזמני"
 
-#: core/job_error.cpp:1173
+#: core/job_error.cpp:1176
 #, kde-format
 msgid ""
 "The requested operation required the creation of a temporary file <strong>"
@@ -2049,32 +2049,32 @@ msgstr ""
 "כדי להשלים את הפעולה המבוקשת צריך ליצור את הקובץ הזמני <strong>%1</strong>, "
 "אך אי אפשר ליצור אותו."
 
-#: core/job_error.cpp:1182
+#: core/job_error.cpp:1185
 #, kde-format
 msgid "Could Not Create Link"
 msgstr "אי אפשר ליצור את הקישור"
 
-#: core/job_error.cpp:1183
+#: core/job_error.cpp:1186
 #, kde-format
 msgid "Could Not Create Symbolic Link"
 msgstr "אי אפשר ליצור את הקישור הסמלי"
 
-#: core/job_error.cpp:1184
+#: core/job_error.cpp:1187
 #, kde-format
 msgid "The requested symbolic link %1 could not be created."
 msgstr "אין אפשרות ליצור את הקישור הסמלי המבוקש %1."
 
-#: core/job_error.cpp:1190
+#: core/job_error.cpp:1193
 #, kde-format
 msgid "No Content"
 msgstr "אין תוכן"
 
-#: core/job_error.cpp:1195
+#: core/job_error.cpp:1198
 #, kde-format
 msgid "Disk Full"
 msgstr "הכונן מלא"
 
-#: core/job_error.cpp:1197
+#: core/job_error.cpp:1200
 #, kde-format
 msgid ""
 "The requested file <strong>%1</strong> could not be written to as there is "
@@ -2082,7 +2082,7 @@ msgid ""
 msgstr ""
 "אי אפשר לכתוב את הקובץ המבוקש <strong>%1</strong> כי אין מספיק מקום בכונן."
 
-#: core/job_error.cpp:1201
+#: core/job_error.cpp:1204
 #, kde-format
 msgid ""
 "Free up enough disk space by 1) deleting unwanted and temporary files; 2) "
@@ -2093,29 +2093,29 @@ msgstr ""
 "רצוים, 2) אחסון קבצים במדיה נשלפת כגון תקליטורים לצריבה, 3) הוספת קיבולת "
 "אחסון נוספת."
 
-#: core/job_error.cpp:1208
+#: core/job_error.cpp:1211
 #, kde-format
 msgid "Source and Destination Files Identical"
 msgstr "קובץ המקור וקובץ היעד זהים"
 
-#: core/job_error.cpp:1210
+#: core/job_error.cpp:1213
 #, kde-format
 msgid ""
 "The operation could not be completed because the source and destination "
 "files are the same file."
 msgstr "אי אפשר להשלים את הפעולה מכיוון שקובץ המקור וקובץ היעד הם אותו קובץ."
 
-#: core/job_error.cpp:1212
+#: core/job_error.cpp:1215
 #, kde-format
 msgid "Choose a different filename for the destination file."
 msgstr "נא לבחור שם קובץ אחר לקובץ היעד."
 
-#: core/job_error.cpp:1216
+#: core/job_error.cpp:1219
 #, kde-format
 msgid "File or Folder dropped onto itself"
 msgstr "קובץ או תיקייה אל עצמם"
 
-#: core/job_error.cpp:1218
+#: core/job_error.cpp:1221
 #, kde-format
 msgid ""
 "The operation could not be completed because the source and destination file "
@@ -2123,34 +2123,34 @@ msgid ""
 msgstr ""
 "אי אפשר להשלים את הפעולה מכיוון שקובץ או תיקיית המקור והיעד הם אותו הדבר."
 
-#: core/job_error.cpp:1220
+#: core/job_error.cpp:1223
 #, kde-format
 msgid "Drop the item into a different file or folder."
 msgstr "יש לגרור את הפריט לקובץ או תיקייה אחרים."
 
-#: core/job_error.cpp:1230
+#: core/job_error.cpp:1233
 #, kde-format
 msgid "Folder moved into itself"
 msgstr "התיקייה הועברה לעצמה"
 
-#: core/job_error.cpp:1232
+#: core/job_error.cpp:1235
 #, kde-format
 msgid ""
 "The operation could not be completed because the source can not be moved "
 "into itself."
 msgstr "אי אפשר להשלים את הפעולה כי אי אפשר להעביר את המקור לעצמו."
 
-#: core/job_error.cpp:1234
+#: core/job_error.cpp:1237
 #, kde-format
 msgid "Move the item into a different folder."
 msgstr "העברת הפריט לתיקייה אחרת."
 
-#: core/job_error.cpp:1238
+#: core/job_error.cpp:1241
 #, kde-format
 msgid "Could not communicate with password server"
 msgstr "לא ניתן לתקשר עם שרת הסיסמאות"
 
-#: core/job_error.cpp:1240
+#: core/job_error.cpp:1243
 #, kde-format
 msgid ""
 "The operation could not be completed because the service for requesting "
@@ -2159,23 +2159,23 @@ msgstr ""
 "אי אפשר להשלים את הפעולה כיוון שהשירות שלא ניתן ליצור קשר עם השירות שמקבל "
 "סיסמאות (kpasswdserver)"
 
-#: core/job_error.cpp:1242
+#: core/job_error.cpp:1245
 #, kde-format
 msgid "Try restarting your session, or look in the logs for errors from kiod."
 msgstr ""
 "כדאי לנסות להעלות את ההפעלה שלך מחדש או לחפש ביומנים שלך שגיאות מ־kiod."
 
-#: core/job_error.cpp:1246
+#: core/job_error.cpp:1249
 #, kde-format
 msgid "Cannot Initiate the %1 Protocol"
 msgstr "אי אפשר לאתחל את הפרוטוקול %1"
 
-#: core/job_error.cpp:1247
+#: core/job_error.cpp:1250
 #, kde-format
 msgid "Unable to Create KIO Worker"
 msgstr "לא ניתן ליצור סוכן הפעלה של KIO"
 
-#: core/job_error.cpp:1249
+#: core/job_error.cpp:1252
 #, kde-format
 msgid ""
 "The KIO worker which provides access to the <strong>%1</strong> protocol "
@@ -2184,7 +2184,7 @@ msgstr ""
 "אי אפשר להפעיל את סוכן ההפעלה של KIO שמספק גישה לפרוטוקול <strong>%1</"
 "strong>. בדרך כלל קורה עקב סיבות טכניות."
 
-#: core/job_error.cpp:1254
+#: core/job_error.cpp:1257
 #, kde-format
 msgid ""
 "klauncher could not find or start the plugin which provides the protocol. "
@@ -2193,13 +2193,13 @@ msgstr ""
 "klauncher לא הצליח למצוא או להפעיל את התוסף שמספק את הפרוטוקול. משמעות הדבר "
 "היא שיש לך גרסה מיושנת של התוסף."
 
-#: core/job_error.cpp:1260
+#: core/job_error.cpp:1263
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot transfer <filename>%1</filename>"
 msgstr "אי אפשר להעביר את <filename>%1</filename>"
 
-#: core/job_error.cpp:1262
+#: core/job_error.cpp:1265
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2209,14 +2209,14 @@ msgstr ""
 "אי אפשר להעביר את הקובץ <filename>%1</filename> כיוון שמערכת הקבצים שביעד לא "
 "תומכת בקבצים גדולים כל כך"
 
-#: core/job_error.cpp:1265
+#: core/job_error.cpp:1268
 #, kde-format
 msgid ""
 "Reformat the destination drive to use a filesystem that supports files that "
 "large."
 msgstr "נא לפרמט את כונן היעד כך שישתמש במערכת קבצים שתומכת בקבצים בכזה גודל."
 
-#: core/job_error.cpp:1270
+#: core/job_error.cpp:1273
 #, kde-format
 msgid "Undocumented Error"
 msgstr "שגיאה לא מתועדת"
@@ -2236,8 +2236,8 @@ msgstr "(%1, קישור אל %2)"
 msgid " (Points to %1)"
 msgstr " (מצביע אל %1)"
 
-#: core/mimetypefinderjob.cpp:57 gui/openurljob.cpp:171
-#: widgets/renamedialog.cpp:679
+#: core/mimetypefinderjob.cpp:57 gui/openurljob.cpp:169
+#: widgets/renamedialog.cpp:674
 #, kde-format
 msgid ""
 "Malformed URL\n"
@@ -2251,44 +2251,44 @@ msgstr ""
 msgid "Unable to determine the type of file for %1"
 msgstr "לא ניתן לאתר את סוג הקובץ של %1"
 
-#: core/openwith.cpp:85
+#: core/openwith.cpp:84
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "No file type can be defined for the extension \"%1\"."
 msgstr "אי אפשר להגדיר סוג קובץ לסיומת „%1”."
 
-#: core/openwith.cpp:96
+#: core/openwith.cpp:95
 #, kde-format
 msgctxt "@info %1 is a folder path"
 msgid "Could not create the folder %1."
 msgstr "לא ניתן ליצור את התיקייה %1."
 
-#: core/openwith.cpp:100 core/openwith.cpp:113
+#: core/openwith.cpp:99 core/openwith.cpp:112
 #, kde-format
 msgctxt "@info %1 is a file path, %2 the error"
 msgid "Could not write the file type definition %1: %2"
 msgstr "לא ניתן לכתוב את הגדרת סוג הקובץ %1: %2"
 
-#: core/openwith.cpp:120
+#: core/openwith.cpp:119
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "Could not update the file type database with the extension \"%1\"."
 msgstr "לא ניתן לעדכן את מסד נתוני סוגי הקבצים עם הסיומת „%1”."
 
-#: core/openwith.cpp:149
+#: core/openwith.cpp:148
 #, kde-format
 msgid ""
 "Could not extract executable name from '%1', please type a valid program "
 "name."
 msgstr "אי אפשר לחלץ את שם קובץ ההפעלה מתוך ‚%1’, נא לוודא ששם התוכנית נכון."
 
-#: core/openwith.cpp:201
+#: core/openwith.cpp:200
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename> does not appear to be an executable program."
 msgstr "<filename>%1</filename> לא נראה כמו קובץ שאפשר להפעיל."
 
-#: core/openwith.cpp:202
+#: core/openwith.cpp:201
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2296,87 +2296,87 @@ msgid ""
 "executable program."
 msgstr "<filename>%1</filename> לא נמצא, נא למלא נתיב תקני לקובץ שניתן להפעיל."
 
-#: core/slavebase.cpp:796
+#: core/slavebase.cpp:795
 #, kde-format
 msgid "Opening connections is not supported with the protocol %1."
 msgstr "אין תמיכה בפתיחת חיבורים בפרוטוקול %1."
 
-#: core/slavebase.cpp:798
+#: core/slavebase.cpp:797
 #, kde-format
 msgid "Closing connections is not supported with the protocol %1."
 msgstr "אין תמיכה בסגירת חיבורים בפרוטוקול %1."
 
-#: core/slavebase.cpp:800
+#: core/slavebase.cpp:799
 #, kde-format
 msgid "Accessing files is not supported with the protocol %1."
 msgstr "אין תמיכה בגישה לקבצים בפרוטוקול %1."
 
-#: core/slavebase.cpp:802
+#: core/slavebase.cpp:801
 #, kde-format
 msgid "Writing to %1 is not supported."
 msgstr "אין תמיכה בכתיבה אל %1."
 
-#: core/slavebase.cpp:804
+#: core/slavebase.cpp:803
 #, kde-format
 msgid "There are no special actions available for protocol %1."
 msgstr "אין פעולות מיוחדות שזמינות עבור הפרוטוקול %1."
 
-#: core/slavebase.cpp:806
+#: core/slavebase.cpp:805
 #, kde-format
 msgid "Listing folders is not supported for protocol %1."
 msgstr "אין תמיכה בהצגת תיקיות בפרוטוקול %1."
 
-#: core/slavebase.cpp:808
+#: core/slavebase.cpp:807
 #, kde-format
 msgid "Retrieving data from %1 is not supported."
 msgstr "אין תמיכה במשיכת נתונים מ־%1."
 
-#: core/slavebase.cpp:810
+#: core/slavebase.cpp:809
 #, kde-format
 msgid "Retrieving mime type information from %1 is not supported."
 msgstr "אין תמיכה במשיכת מידע על טיפוסי Mime מ־%1."
 
-#: core/slavebase.cpp:812
+#: core/slavebase.cpp:811
 #, kde-format
 msgid "Renaming or moving files within %1 is not supported."
 msgstr "אין תמיכה בשינוי שמות קבצים או העברתם ב־%1."
 
-#: core/slavebase.cpp:814
+#: core/slavebase.cpp:813
 #, kde-format
 msgid "Creating symlinks is not supported with protocol %1."
 msgstr "אין תמיכה ביצירת קישורים סמליים עם הפרוטוקול %1."
 
-#: core/slavebase.cpp:816
+#: core/slavebase.cpp:815
 #, kde-format
 msgid "Copying files within %1 is not supported."
 msgstr "אין תמיכה בהעתקת קבצים ב־%1."
 
-#: core/slavebase.cpp:818
+#: core/slavebase.cpp:817
 #, kde-format
 msgid "Deleting files from %1 is not supported."
 msgstr "אין תמיכה במחיקת קבצים מ־%1."
 
-#: core/slavebase.cpp:820
+#: core/slavebase.cpp:819
 #, kde-format
 msgid "Creating folders is not supported with protocol %1."
 msgstr "אין תמיכה ביצירת תיקיות בפרוטוקול %1."
 
-#: core/slavebase.cpp:822
+#: core/slavebase.cpp:821
 #, kde-format
 msgid "Changing the attributes of files is not supported with protocol %1."
 msgstr "אין תמיכה בשינוי מאפייני קבצים בפרוטוקול %1."
 
-#: core/slavebase.cpp:824
+#: core/slavebase.cpp:823
 #, kde-format
 msgid "Changing the ownership of files is not supported with protocol %1."
 msgstr "אין תמיכה בשינוי בעלות על קבצים בפרוטוקול %1."
 
-#: core/slavebase.cpp:826
+#: core/slavebase.cpp:825
 #, kde-format
 msgid "Opening files is not supported with protocol %1."
 msgstr "אין תמיכה בפתיחת קבצים בפרוטוקול %1."
 
-#: core/slavebase.cpp:828
+#: core/slavebase.cpp:827
 #, kde-format
 msgid "Protocol %1 does not support action %2."
 msgstr "הפרוטוקול %1 לא תומך בפעולה %2."
@@ -2386,7 +2386,7 @@ msgstr "הפרוטוקול %1 לא תומך בפעולה %2."
 msgid "Unable to create KIO worker: %1"
 msgstr "לא ניתן ליצור סוכן הפעלה של KIO:‏ %1"
 
-#: core/worker.cpp:403
+#: core/worker.cpp:401
 #, kde-format
 msgctxt "@info %2 is a path"
 msgid ""
@@ -2397,17 +2397,17 @@ msgstr ""
 "האבטחה של סוכן ההפעלה KIO לפרוטוקול ‚%1’, שבדרך כלל מבקש הרשאות מורחבות, "
 "אינה מובטחת כיוון שמשתמשים שאינם root יש הרשאות לשנות אותה דרך %2."
 
-#: core/worker.cpp:440
+#: core/worker.cpp:438
 #, kde-format
 msgid "Unknown protocol '%1'."
 msgstr "הפרוטוקול „%1” לא ידוע."
 
-#: core/worker.cpp:451
+#: core/worker.cpp:449
 #, kde-format
 msgid "Can not find a KIO worker for protocol '%1'."
 msgstr "אי אפשר למצוא סוכן הפעלה של KIO לפרוטוקול ‚%1’."
 
-#: core/worker.cpp:458
+#: core/worker.cpp:456
 #, kde-format
 msgctxt "@info %2 and %3 are paths"
 msgid ""
@@ -2418,18 +2418,18 @@ msgstr ""
 "סוכן ההפעלה של KIO לפרוטוקול „%1” תחת %2 לא נטען כיוון שכל סוכני ההפעלה של "
 "KIO שממוקמים מחוץ ל־%3 ומבקשים הרשאות גבוהות נחשבים מפוקפקים."
 
-#: core/worker.cpp:498
+#: core/worker.cpp:496
 #, kde-format
 msgid "Can not create a socket for launching a KIO worker for protocol '%1'."
 msgstr "אי אפשר ליצור שקע להפעלת סוכן הפעלה של KIO לפרוטוקול ‚%1’."
 
-#: core/worker.cpp:518
+#: core/worker.cpp:516
 #, kde-format
 msgid "Can not find 'kioworker' executable at '%1'"
 msgstr "אי אפשר למצוא את קובץ ההפעלה ‚kioworker’ תחת ‚%1’"
 
 #: core/workerinterface.cpp:333 widgets/sslui.cpp:61
-#: widgets/widgetsaskuseractionhandler.cpp:528
+#: widgets/widgetsaskuseractionhandler.cpp:527
 #, kde-format
 msgid "&Details"
 msgstr "&פרטים"
@@ -2463,248 +2463,248 @@ msgctxt "@title:window"
 msgid "Create New Folder for These Items"
 msgstr "יצירת תיקייה חדשה לפריטים האלה"
 
-#: filewidgets/kdiroperator.cpp:314
+#: filewidgets/kdiroperator.cpp:312
 #, kde-format
 msgctxt "Loading bar percent value"
 msgid "%p%"
 msgstr "%p%"
 
-#: filewidgets/kdiroperator.cpp:728 filewidgets/kdiroperator.cpp:761
+#: filewidgets/kdiroperator.cpp:726 filewidgets/kdiroperator.cpp:759
 #, kde-format
 msgid "You did not select a file to delete."
 msgstr "לא בחרת קובץ למחיקה."
 
-#: filewidgets/kdiroperator.cpp:728 filewidgets/kdiroperator.cpp:761
+#: filewidgets/kdiroperator.cpp:726 filewidgets/kdiroperator.cpp:759
 #, kde-format
 msgid "Nothing to Delete"
 msgstr "אין מה למחוק"
 
-#: filewidgets/kdiroperator.cpp:774 filewidgets/kdiroperator.cpp:862
+#: filewidgets/kdiroperator.cpp:772 filewidgets/kdiroperator.cpp:860
 #, kde-format
 msgid "You did not select a file to trash."
 msgstr "לא בחרת קובץ להעברה לאשפה."
 
-#: filewidgets/kdiroperator.cpp:774 filewidgets/kdiroperator.cpp:862
+#: filewidgets/kdiroperator.cpp:772 filewidgets/kdiroperator.cpp:860
 #, kde-format
 msgid "Nothing to Trash"
 msgstr "אין מה להעביר לאשפה"
 
-#: filewidgets/kdiroperator.cpp:934 filewidgets/kdiroperator.cpp:1057
+#: filewidgets/kdiroperator.cpp:932 filewidgets/kdiroperator.cpp:1055
 #, kde-format
 msgid "The specified folder does not exist or was not readable."
 msgstr "התיקייה שצוינה לא קיימת או שאי אפשר לקרוא אותה."
 
-#: filewidgets/kdiroperator.cpp:2045
+#: filewidgets/kdiroperator.cpp:2043
 #, kde-format
 msgid "Menu"
 msgstr "תפריט"
 
-#: filewidgets/kdiroperator.cpp:2050
+#: filewidgets/kdiroperator.cpp:2048
 #, kde-format
 msgid "Parent Folder"
 msgstr "תיקיית ההורה"
 
-#: filewidgets/kdiroperator.cpp:2057
+#: filewidgets/kdiroperator.cpp:2055
 #, kde-format
 msgctxt "@info"
 msgid "Go back"
 msgstr "חזרה"
 
-#: filewidgets/kdiroperator.cpp:2061
+#: filewidgets/kdiroperator.cpp:2059
 #, kde-format
 msgctxt "@info"
 msgid "Go forward"
 msgstr "התקדמות"
 
-#: filewidgets/kdiroperator.cpp:2065
+#: filewidgets/kdiroperator.cpp:2063
 #, kde-format
 msgid "Home Folder"
 msgstr "תיקיית הבית"
 
-#: filewidgets/kdiroperator.cpp:2069
+#: filewidgets/kdiroperator.cpp:2067
 #, kde-format
 msgid "Reload"
 msgstr "טעינה מחדש"
 
-#: filewidgets/kdiroperator.cpp:2072
+#: filewidgets/kdiroperator.cpp:2070
 #, kde-format
 msgctxt "@action"
 msgid "New Folder…"
 msgstr "תיקייה חדשה…"
 
-#: filewidgets/kdiroperator.cpp:2082 widgets/jobuidelegate.cpp:272
-#: widgets/jobuidelegate.cpp:273 widgets/jobuidelegate.cpp:282
-#: widgets/jobuidelegate.cpp:283 widgets/widgetsaskuseractionhandler.cpp:314
+#: filewidgets/kdiroperator.cpp:2080 widgets/jobuidelegate.cpp:266
+#: widgets/jobuidelegate.cpp:267 widgets/jobuidelegate.cpp:276
+#: widgets/jobuidelegate.cpp:277 widgets/widgetsaskuseractionhandler.cpp:313
 #, kde-format
 msgid "Move to Trash"
 msgstr "העברה לאשפה"
 
-#: filewidgets/kdiroperator.cpp:2088
+#: filewidgets/kdiroperator.cpp:2086
 #, kde-format
 msgid "Delete"
 msgstr "מחיקה"
 
-#: filewidgets/kdiroperator.cpp:2095
+#: filewidgets/kdiroperator.cpp:2093
 #, kde-format
 msgid "Sorting"
 msgstr "מיון"
 
-#: filewidgets/kdiroperator.cpp:2100
+#: filewidgets/kdiroperator.cpp:2098
 #, kde-format
 msgid "Sort by Name"
 msgstr "סידור לפי שם"
 
-#: filewidgets/kdiroperator.cpp:2106
+#: filewidgets/kdiroperator.cpp:2104
 #, kde-format
 msgid "Sort by Size"
 msgstr "סידור לפי גודל"
 
-#: filewidgets/kdiroperator.cpp:2112
+#: filewidgets/kdiroperator.cpp:2110
 #, kde-format
 msgid "Sort by Date"
 msgstr "סידור לפי תאריך"
 
-#: filewidgets/kdiroperator.cpp:2118
+#: filewidgets/kdiroperator.cpp:2116
 #, kde-format
 msgid "Sort by Type"
 msgstr "סידור לפי סוג"
 
-#: filewidgets/kdiroperator.cpp:2127
+#: filewidgets/kdiroperator.cpp:2125
 #, kde-format
 msgid "Ascending"
 msgstr "סדר עולה"
 
-#: filewidgets/kdiroperator.cpp:2134
+#: filewidgets/kdiroperator.cpp:2132
 #, kde-format
 msgid "Descending"
 msgstr "סדר יורד"
 
-#: filewidgets/kdiroperator.cpp:2141
+#: filewidgets/kdiroperator.cpp:2139
 #, kde-format
 msgid "Folders First"
 msgstr "תיקיות ראשונות"
 
-#: filewidgets/kdiroperator.cpp:2147
+#: filewidgets/kdiroperator.cpp:2145
 #, kde-format
 msgid "Hidden Files Last"
 msgstr "קבצים מוסתרים בסוף"
 
-#: filewidgets/kdiroperator.cpp:2154
+#: filewidgets/kdiroperator.cpp:2152
 #, kde-format
 msgid "Icons View"
 msgstr "תצוגת סמלים"
 
-#: filewidgets/kdiroperator.cpp:2161
+#: filewidgets/kdiroperator.cpp:2159
 #, kde-format
 msgid "Compact View"
 msgstr "תצוגה מצומצמת"
 
-#: filewidgets/kdiroperator.cpp:2168
+#: filewidgets/kdiroperator.cpp:2166
 #, kde-format
 msgid "Details View"
 msgstr "תצוגה מפורטת"
 
-#: filewidgets/kdiroperator.cpp:2187
+#: filewidgets/kdiroperator.cpp:2185
 #, kde-format
 msgid "Icon Position"
 msgstr "מיקום הסמל"
 
-#: filewidgets/kdiroperator.cpp:2190
+#: filewidgets/kdiroperator.cpp:2188
 #, kde-format
 msgid "Next to File Name"
 msgstr "ליד שם הקובץ"
 
-#: filewidgets/kdiroperator.cpp:2196
+#: filewidgets/kdiroperator.cpp:2194
 #, kde-format
 msgid "Above File Name"
 msgstr "מעל שם הקובץ"
 
-#: filewidgets/kdiroperator.cpp:2210
+#: filewidgets/kdiroperator.cpp:2208
 #, kde-format
 msgid "Short View"
 msgstr "תצוגה מקוצרת"
 
-#: filewidgets/kdiroperator.cpp:2217
+#: filewidgets/kdiroperator.cpp:2215
 #, kde-format
 msgid "Detailed View"
 msgstr "תצוגה מפורטת"
 
-#: filewidgets/kdiroperator.cpp:2224
+#: filewidgets/kdiroperator.cpp:2222
 #, kde-format
 msgid "Tree View"
 msgstr "תצוגת עץ"
 
-#: filewidgets/kdiroperator.cpp:2231
+#: filewidgets/kdiroperator.cpp:2229
 #, kde-format
 msgid "Detailed Tree View"
 msgstr "תצוגת עץ מפורטת"
 
-#: filewidgets/kdiroperator.cpp:2244
+#: filewidgets/kdiroperator.cpp:2242
 #, kde-format
 msgid "Allow Expansion in Details View"
 msgstr "לאפשר הרחבת פרטים בתצוגת הפירוט"
 
-#: filewidgets/kdiroperator.cpp:2250
+#: filewidgets/kdiroperator.cpp:2248
 #, kde-format
 msgid "Show Hidden Files"
 msgstr "הצגת קבצים מוסתרים"
 
-#: filewidgets/kdiroperator.cpp:2257
+#: filewidgets/kdiroperator.cpp:2255
 #, kde-format
 msgid "Show Preview Panel"
 msgstr "הצגת לוח תצוגה מקדימה"
 
-#: filewidgets/kdiroperator.cpp:2264
+#: filewidgets/kdiroperator.cpp:2262
 #, kde-format
 msgid "Show Preview"
 msgstr "הצגת תצוגה מקדימה"
 
-#: filewidgets/kdiroperator.cpp:2271
+#: filewidgets/kdiroperator.cpp:2269
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "פתיחת התיקייה המכיל"
 
-#: filewidgets/kdiroperator.cpp:2278 filewidgets/kfileplacesview.cpp:1272
+#: filewidgets/kdiroperator.cpp:2276 filewidgets/kfileplacesview.cpp:1266
 #, kde-format
 msgid "Properties"
 msgstr "מאפיינים"
 
-#: filewidgets/kdiroperator.cpp:2287
+#: filewidgets/kdiroperator.cpp:2285
 #, kde-format
 msgid "&View Mode"
 msgstr "מצב ת&צוגה"
 
-#: filewidgets/kdiroperator.cpp:2390 filewidgets/kdiroperator.cpp:2402
+#: filewidgets/kdiroperator.cpp:2388 filewidgets/kdiroperator.cpp:2400
 #, kde-format
 msgctxt "Sort descending"
 msgid "Z-A"
 msgstr "ת-א"
 
-#: filewidgets/kdiroperator.cpp:2391 filewidgets/kdiroperator.cpp:2403
+#: filewidgets/kdiroperator.cpp:2389 filewidgets/kdiroperator.cpp:2401
 #, kde-format
 msgctxt "Sort ascending"
 msgid "A-Z"
 msgstr "א-ת"
 
-#: filewidgets/kdiroperator.cpp:2394
+#: filewidgets/kdiroperator.cpp:2392
 #, kde-format
 msgctxt "Sort ascending"
 msgid "Oldest First"
 msgstr "ישנים בהתחלה"
 
-#: filewidgets/kdiroperator.cpp:2395
+#: filewidgets/kdiroperator.cpp:2393
 #, kde-format
 msgctxt "Sort descending"
 msgid "Newest First"
 msgstr "חדשים בהתחלה"
 
-#: filewidgets/kdiroperator.cpp:2398
+#: filewidgets/kdiroperator.cpp:2396
 #, kde-format
 msgctxt "Sort descending"
 msgid "Largest First"
 msgstr "גדולים בהתחלה"
 
-#: filewidgets/kdiroperator.cpp:2399
+#: filewidgets/kdiroperator.cpp:2397
 #, kde-format
 msgctxt "Sort ascending"
 msgid "Smallest First"
@@ -2718,7 +2718,7 @@ msgstr "קידוד תווים:"
 #: filewidgets/kencodingfiledialog.cpp:123
 #: filewidgets/kencodingfiledialog.cpp:137
 #: filewidgets/kencodingfiledialog.cpp:150
-#: filewidgets/kencodingfiledialog.cpp:164 widgets/kurlrequesterdialog.cpp:105
+#: filewidgets/kencodingfiledialog.cpp:164 widgets/kurlrequesterdialog.cpp:103
 #, kde-format
 msgid "Open"
 msgstr "פתיחה"
@@ -2789,22 +2789,22 @@ msgid "All Supported Files"
 msgstr "כל הקבצים הנתמכים"
 
 #: filewidgets/kfilefiltercombo.cpp:169 filewidgets/kfilefiltercombo.cpp:171
-#: filewidgets/kfilewidget.cpp:2054
+#: filewidgets/kfilewidget.cpp:2051
 #, kde-format
 msgid "All Files"
 msgstr "כל הקבצים"
 
-#: filewidgets/kfileplaceeditdialog.cpp:65
+#: filewidgets/kfileplaceeditdialog.cpp:62
 #, kde-format
 msgid "Add Places Entry"
 msgstr "הוספת רשומת מקומות"
 
-#: filewidgets/kfileplaceeditdialog.cpp:67
+#: filewidgets/kfileplaceeditdialog.cpp:64
 #, kde-format
 msgid "Edit Places Entry"
 msgstr "עריכת רשומת מקומות"
 
-#: filewidgets/kfileplaceeditdialog.cpp:77
+#: filewidgets/kfileplaceeditdialog.cpp:74
 #, kde-format
 msgid ""
 "<qt>This is the text that will appear in the Places panel.<br /><br />The "
@@ -2816,17 +2816,17 @@ msgstr ""
 "או שתיים שמסייעות לזכור לאן מפנה הרשומה הזאת. אם לא ייבחר שם לתווית, הוא "
 "ייגזר מכתובת המקום.</qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:83
+#: filewidgets/kfileplaceeditdialog.cpp:80
 #, kde-format
 msgid "L&abel:"
 msgstr "&תווית:"
 
-#: filewidgets/kfileplaceeditdialog.cpp:85
+#: filewidgets/kfileplaceeditdialog.cpp:82
 #, kde-format
 msgid "Enter descriptive label here"
 msgstr "נא למלא כאן תווית מפורטת"
 
-#: filewidgets/kfileplaceeditdialog.cpp:90
+#: filewidgets/kfileplaceeditdialog.cpp:87
 #, kde-format
 msgid ""
 "<qt>This is the location associated with the entry. Any valid URL may be "
@@ -2839,12 +2839,12 @@ msgstr ""
 ">לחיצה על הכפתור שליד תיבת עריכת הטקסט תאפשר לך לעיין לאיתור כתובת מתאימה.</"
 "qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:97
+#: filewidgets/kfileplaceeditdialog.cpp:94
 #, kde-format
 msgid "&Location:"
 msgstr "מ&קום:"
 
-#: filewidgets/kfileplaceeditdialog.cpp:104
+#: filewidgets/kfileplaceeditdialog.cpp:101
 #, kde-format
 msgid ""
 "<qt>This is the icon that will appear in the Places panel.<br /><br />Click "
@@ -2853,17 +2853,17 @@ msgstr ""
 "<qt>זה הסמל שיופיע בלוח המקומות.<br /><br />לחיצה על הכפתור תאפשר לבחור סמל "
 "אחר.</qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:125
+#: filewidgets/kfileplaceeditdialog.cpp:122
 #, kde-format
 msgid "Choose an &icon:"
 msgstr "בחירת &סמל:"
 
-#: filewidgets/kfileplaceeditdialog.cpp:135
+#: filewidgets/kfileplaceeditdialog.cpp:132
 #, kde-format
 msgid "&Only show when using this application (%1)"
 msgstr "לה&ציג רק בעת השימוש בתוכנית זו (%1)"
 
-#: filewidgets/kfileplaceeditdialog.cpp:138
+#: filewidgets/kfileplaceeditdialog.cpp:135
 #, kde-format
 msgid ""
 "<qt>Select this setting if you want this entry to show only when using the "
@@ -2921,158 +2921,158 @@ msgctxt "@info:tooltip path (mounted from)"
 msgid "%1 (from %2)"
 msgstr "%1 (מתוך %2)"
 
-#: filewidgets/kfileplacesmodel.cpp:162
+#: filewidgets/kfileplacesmodel.cpp:161
 msgctxt "KFile System Bookmarks"
 msgid "All tags"
 msgstr "כל התגיות"
 
 #. i18nc calls has to be "KFile System Bookmarks".
 #. The real i18nc call is made later, with this context, so the two must match.
-#: filewidgets/kfileplacesmodel.cpp:258
+#: filewidgets/kfileplacesmodel.cpp:257
 msgctxt "KFile System Bookmarks"
 msgid "Home"
 msgstr "תיקיית הבית"
 
-#: filewidgets/kfileplacesmodel.cpp:267
+#: filewidgets/kfileplacesmodel.cpp:266
 msgctxt "KFile System Bookmarks"
 msgid "Desktop"
 msgstr "שולחן עבודה"
 
-#: filewidgets/kfileplacesmodel.cpp:274
+#: filewidgets/kfileplacesmodel.cpp:273
 msgctxt "KFile System Bookmarks"
 msgid "Documents"
 msgstr "מסמכים"
 
-#: filewidgets/kfileplacesmodel.cpp:281
+#: filewidgets/kfileplacesmodel.cpp:280
 msgctxt "KFile System Bookmarks"
 msgid "Downloads"
 msgstr "הורדות"
 
-#: filewidgets/kfileplacesmodel.cpp:286
+#: filewidgets/kfileplacesmodel.cpp:285
 msgctxt "KFile System Bookmarks"
 msgid "Network"
 msgstr "רשת"
 
-#: filewidgets/kfileplacesmodel.cpp:291
+#: filewidgets/kfileplacesmodel.cpp:290
 msgctxt "KFile System Bookmarks"
 msgid "Trash"
 msgstr "אשפה"
 
-#: filewidgets/kfileplacesmodel.cpp:352
+#: filewidgets/kfileplacesmodel.cpp:351
 msgctxt "KFile System Bookmarks"
 msgid "Music"
 msgstr "מוזיקה"
 
-#: filewidgets/kfileplacesmodel.cpp:359
+#: filewidgets/kfileplacesmodel.cpp:358
 msgctxt "KFile System Bookmarks"
 msgid "Pictures"
 msgstr "תמונות"
 
-#: filewidgets/kfileplacesmodel.cpp:368
+#: filewidgets/kfileplacesmodel.cpp:367
 msgctxt "KFile System Bookmarks"
 msgid "Videos"
 msgstr "סרטונים"
 
-#: filewidgets/kfileplacesmodel.cpp:395
+#: filewidgets/kfileplacesmodel.cpp:394
 msgctxt "KFile System Bookmarks"
 msgid "Recent Files"
 msgstr "קבצים אחרונים"
 
-#: filewidgets/kfileplacesmodel.cpp:400
+#: filewidgets/kfileplacesmodel.cpp:399
 msgctxt "KFile System Bookmarks"
 msgid "Recent Locations"
 msgstr "מקומות אחרונים"
 
-#: filewidgets/kfileplacesmodel.cpp:423
+#: filewidgets/kfileplacesmodel.cpp:422
 msgctxt "KFile System Bookmarks"
 msgid "Modified Today"
 msgstr "השתנו היום"
 
-#: filewidgets/kfileplacesmodel.cpp:427
+#: filewidgets/kfileplacesmodel.cpp:426
 msgctxt "KFile System Bookmarks"
 msgid "Modified Yesterday"
 msgstr "השתנו אתמול"
 
-#: filewidgets/kfileplacesmodel.cpp:1141
+#: filewidgets/kfileplacesmodel.cpp:1140
 #, kde-format
 msgctxt "Placeholder is error message"
 msgid "Could not add to the Places panel: %1"
 msgstr "לא ניתן להוסיף ללוח המקומות: %1"
 
-#: filewidgets/kfileplacesmodel.cpp:1148
+#: filewidgets/kfileplacesmodel.cpp:1147
 #, kde-format
 msgid "Only folders can be added to the Places panel."
 msgstr "אפשר להוסיף רק תיקיות ללוח המקומות."
 
-#: filewidgets/kfileplacesmodel.cpp:1391
+#: filewidgets/kfileplacesmodel.cpp:1390
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure…"
 msgstr "הגדרה…"
 
-#: filewidgets/kfileplacesmodel.cpp:1427
+#: filewidgets/kfileplacesmodel.cpp:1426
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Releasing…"
 msgstr "שחרור…"
 
-#: filewidgets/kfileplacesmodel.cpp:1429
+#: filewidgets/kfileplacesmodel.cpp:1428
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Release"
 msgstr "&שחרור"
 
-#: filewidgets/kfileplacesmodel.cpp:1433
+#: filewidgets/kfileplacesmodel.cpp:1432
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Safely Removing…"
 msgstr "שליפה בטוחה…"
 
-#: filewidgets/kfileplacesmodel.cpp:1435
+#: filewidgets/kfileplacesmodel.cpp:1434
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Safely Remove"
 msgstr "&שליפה בטוחה"
 
-#: filewidgets/kfileplacesmodel.cpp:1440
+#: filewidgets/kfileplacesmodel.cpp:1439
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmounting…"
 msgstr "ניתוק…"
 
-#: filewidgets/kfileplacesmodel.cpp:1442
+#: filewidgets/kfileplacesmodel.cpp:1441
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Unmount"
 msgstr "&ניתוק"
 
-#: filewidgets/kfileplacesmodel.cpp:1466
+#: filewidgets/kfileplacesmodel.cpp:1465
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Eject"
 msgstr "&שליפה"
 
-#: filewidgets/kfileplacesmodel.cpp:1513
+#: filewidgets/kfileplacesmodel.cpp:1512
 #, kde-format
 msgid "The device '%1' is not a disk and cannot be ejected."
 msgstr "ההתקן ‚%1’ אינו כונן ולכן אי אפשר לשלוף אותו."
 
-#: filewidgets/kfileplacesmodel.cpp:1549
+#: filewidgets/kfileplacesmodel.cpp:1548
 #, kde-format
 msgid "An error occurred while accessing '%1', the system responded: %2"
 msgstr "אירעה שגיאה תוך ניסיון לגשת אל ‚%1’. תגובת המערכת: %2"
 
-#: filewidgets/kfileplacesmodel.cpp:1551
+#: filewidgets/kfileplacesmodel.cpp:1550
 #, kde-format
 msgid "An error occurred while accessing '%1'"
 msgstr "אירעה שגיאה עקב הגישה אל „%1”"
 
-#: filewidgets/kfileplacesmodel.cpp:1578
+#: filewidgets/kfileplacesmodel.cpp:1577
 #, kde-format
 msgid "One or more files on this device are open within an application."
 msgstr "קובץ אחד או יותר בהתקן הזה פתוחים ביישום."
 
-#: filewidgets/kfileplacesmodel.cpp:1581
+#: filewidgets/kfileplacesmodel.cpp:1580
 #, kde-kuit-format
 msgid ""
 "One or more files on this device are opened in application <application>"
@@ -3089,108 +3089,108 @@ msgstr[2] ""
 msgstr[3] ""
 "קובץ או יותר מהמכשיר הזה פתוחים ביישומים: <application>%2</application>."
 
-#: filewidgets/kfileplacesmodel.cpp:1584
+#: filewidgets/kfileplacesmodel.cpp:1583
 #, kde-format
 msgctxt "separator in list of apps blocking device unmount"
 msgid ", "
 msgstr ", "
 
-#: filewidgets/kfileplacesmodel.cpp:1631
+#: filewidgets/kfileplacesmodel.cpp:1630
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reformat or Edit with Partition Manager"
 msgstr "פרמוט מחדש או עריכה עם מנהל מחיצות"
 
-#: filewidgets/kfileplacesview.cpp:333
+#: filewidgets/kfileplacesview.cpp:327
 #, kde-format
 msgctxt "@info:tooltip full display text since it is elided: original tooltip"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: filewidgets/kfileplacesview.cpp:350
-#: widgets/kpropertiesdialogbuiltin_p.cpp:730
+#: filewidgets/kfileplacesview.cpp:344
+#: widgets/kpropertiesdialogbuiltin_p.cpp:721
 #, kde-format
 msgctxt "Available space out of total partition size (percent used)"
 msgid "%1 free of %2 (%3% used)"
 msgstr "%1 פנויים מתוך %2 (%3% בשימוש)"
 
-#: filewidgets/kfileplacesview.cpp:676
+#: filewidgets/kfileplacesview.cpp:670
 #, kde-format
 msgid "%1 (hidden)"
 msgstr "%1 (מוסתר)"
 
-#: filewidgets/kfileplacesview.cpp:1230
+#: filewidgets/kfileplacesview.cpp:1224
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Empty Trash"
 msgstr "פינוי אשפה"
 
-#: filewidgets/kfileplacesview.cpp:1255
+#: filewidgets/kfileplacesview.cpp:1249
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Mount"
 msgstr "עיגון"
 
-#: filewidgets/kfileplacesview.cpp:1265
+#: filewidgets/kfileplacesview.cpp:1259
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open in New Tab"
 msgstr "פתיחה בלשונית חדשה"
 
-#: filewidgets/kfileplacesview.cpp:1268
+#: filewidgets/kfileplacesview.cpp:1262
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open in New Window"
 msgstr "פתיחה בחלון חדש"
 
-#: filewidgets/kfileplacesview.cpp:1277
+#: filewidgets/kfileplacesview.cpp:1271
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Entry…"
 msgstr "הוספת רשומה…"
 
-#: filewidgets/kfileplacesview.cpp:1283
+#: filewidgets/kfileplacesview.cpp:1277
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "ע&ריכה…"
 
-#: filewidgets/kfileplacesview.cpp:1288
+#: filewidgets/kfileplacesview.cpp:1282
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove from Places"
 msgstr "הסרה ממקומות"
 
-#: filewidgets/kfileplacesview.cpp:1292
+#: filewidgets/kfileplacesview.cpp:1286
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Hide"
 msgstr "ה&סתרה"
 
-#: filewidgets/kfileplacesview.cpp:1300
+#: filewidgets/kfileplacesview.cpp:1294
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Hide Section '%1'"
 msgstr "הסתרת האזור ‚%1’"
 
-#: filewidgets/kfileplacesview.cpp:1300
+#: filewidgets/kfileplacesview.cpp:1294
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Hide Section"
 msgstr "הסתרת אזור"
 
-#: filewidgets/kfileplacesview.cpp:1308
+#: filewidgets/kfileplacesview.cpp:1302
 #, kde-format
 msgid "&Show All Entries"
 msgstr "ה&צגת כל הרשומות"
 
-#: filewidgets/kfileplacesview.cpp:1313
+#: filewidgets/kfileplacesview.cpp:1307
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Icon Size"
 msgstr "גודל סמלים"
 
-#: filewidgets/kfileplacesview.cpp:1434
+#: filewidgets/kfileplacesview.cpp:1428
 #, kde-format
 msgctxt ""
 "@item:inmenu Auto set icon size based on available space inthe Places side-"
@@ -3198,51 +3198,51 @@ msgctxt ""
 msgid "Auto Resize"
 msgstr "שינוי גודל אוטומטי"
 
-#: filewidgets/kfileplacesview.cpp:1454
+#: filewidgets/kfileplacesview.cpp:1448
 #, kde-format
 msgctxt "Small icon size"
 msgid "Small (%1x%1)"
 msgstr "קטן (%1✕%1)"
 
-#: filewidgets/kfileplacesview.cpp:1457
+#: filewidgets/kfileplacesview.cpp:1451
 #, kde-format
 msgctxt "Medium icon size"
 msgid "Medium (%1x%1)"
 msgstr "בינוני (%1✕%1)"
 
-#: filewidgets/kfileplacesview.cpp:1460
+#: filewidgets/kfileplacesview.cpp:1454
 #, kde-format
 msgctxt "Large icon size"
 msgid "Large (%1x%1)"
 msgstr "גדול (%1x%1)"
 
-#: filewidgets/kfileplacesview.cpp:1463
+#: filewidgets/kfileplacesview.cpp:1457
 #, kde-format
 msgctxt "Huge icon size"
 msgid "Huge (%1x%1)"
 msgstr "ענק (%1✕%1)"
 
-#: filewidgets/kfilewidget.cpp:638
+#: filewidgets/kfilewidget.cpp:635
 #, kde-format
 msgid "You can only select one file"
 msgstr "אפשר לבחור רק קובץ אחד"
 
-#: filewidgets/kfilewidget.cpp:638
+#: filewidgets/kfilewidget.cpp:635
 #, kde-format
 msgid "More than one file provided"
 msgstr "נבחר יותר מקובץ אחד"
 
-#: filewidgets/kfilewidget.cpp:814
+#: filewidgets/kfilewidget.cpp:811
 #, kde-format
 msgid "You can only select local files"
 msgstr "אפשר לבחור רק קבצים מקומיים"
 
-#: filewidgets/kfilewidget.cpp:814
+#: filewidgets/kfilewidget.cpp:811
 #, kde-format
 msgid "Remote files not accepted"
 msgstr "אי אפשר לקבל קבצים מרחוק"
 
-#: filewidgets/kfilewidget.cpp:821
+#: filewidgets/kfilewidget.cpp:818
 #, kde-format
 msgid ""
 "The selected URL uses an unsupported scheme. Please use the following "
@@ -3258,22 +3258,22 @@ msgstr[2] ""
 msgstr[3] ""
 "הכתובת הנבחרת משתמשת במבנה שאינו נתמך. נא להשתמש באחד מהמבנים הבאים: %2"
 
-#: filewidgets/kfilewidget.cpp:827
+#: filewidgets/kfilewidget.cpp:824
 #, kde-format
 msgid "Unsupported URL scheme"
 msgstr "מבנה הכתובת לא נתמך"
 
-#: filewidgets/kfilewidget.cpp:848
+#: filewidgets/kfilewidget.cpp:845
 #, kde-format
 msgid "The file \"%1\" could not be found"
 msgstr "אי אפשר למצוא את הקובץ „%1”."
 
-#: filewidgets/kfilewidget.cpp:848
+#: filewidgets/kfilewidget.cpp:845
 #, kde-format
 msgid "Cannot open file"
 msgstr "אי אפשר לפתוח את הקובץ"
 
-#: filewidgets/kfilewidget.cpp:1213
+#: filewidgets/kfilewidget.cpp:1210
 #, kde-format
 msgid ""
 "<qt>Click this button to enter the parent folder.<br /><br />For instance, "
@@ -3283,42 +3283,42 @@ msgstr ""
 "<qt>לחיצה על כפתור זה תכניס אותך לתיקיית ההורה.<br /><br />למשל, אם המקום "
 "הנוכחי הוא file:/home/konqi לחיצה על כפתור זה תעביר אותך אל file:/home.</qt>"
 
-#: filewidgets/kfilewidget.cpp:1217
+#: filewidgets/kfilewidget.cpp:1214
 #, kde-format
 msgid "Click this button to move backwards one step in the browsing history."
 msgstr "לחיצה על כפתור זה תחזור צעד אחד אחורה בהיסטוריית העיון."
 
-#: filewidgets/kfilewidget.cpp:1218
+#: filewidgets/kfilewidget.cpp:1215
 #, kde-format
 msgid "Click this button to move forward one step in the browsing history."
 msgstr "לחיצה על כפתור זה תדלג צעד קדימה בהיסטוריית העיון."
 
-#: filewidgets/kfilewidget.cpp:1220
+#: filewidgets/kfilewidget.cpp:1217
 #, kde-format
 msgid "Click this button to reload the contents of the current location."
 msgstr "לחיצה על כפתור זה תטען את תוכן המקום הנוכחי מחדש."
 
-#: filewidgets/kfilewidget.cpp:1222
+#: filewidgets/kfilewidget.cpp:1219
 #, kde-format
 msgid "Click this button to create a new folder."
 msgstr "לחיצה על כפתור זה תיצור תיקייה חדשה."
 
-#: filewidgets/kfilewidget.cpp:1224
+#: filewidgets/kfilewidget.cpp:1221
 #, kde-format
 msgid "Show Places Panel"
 msgstr "הצגת לוח מקומות"
 
-#: filewidgets/kfilewidget.cpp:1231
+#: filewidgets/kfilewidget.cpp:1228
 #, kde-format
 msgid "Show Quick Filter"
 msgstr "הצגת מסנן מהיר"
 
-#: filewidgets/kfilewidget.cpp:1239
+#: filewidgets/kfilewidget.cpp:1236
 #, kde-format
 msgid "Options"
 msgstr "אפשרויות"
 
-#: filewidgets/kfilewidget.cpp:1242
+#: filewidgets/kfilewidget.cpp:1239
 #, kde-format
 msgid ""
 "<qt>This is the preferences menu for the file dialog. Various options can be "
@@ -3332,12 +3332,12 @@ msgstr ""
 "ורשימה</li><li>הצגת קבצים מוסתרים</li><li>לוח מקומות</li><li>תצוגות מקדימות "
 "של קבצים</li><li>הפרדת תיקיות מקבצים</li></ul></qt>"
 
-#: filewidgets/kfilewidget.cpp:1261
+#: filewidgets/kfilewidget.cpp:1258
 #, kde-format
 msgid "Bookmarks"
 msgstr "סימניות"
 
-#: filewidgets/kfilewidget.cpp:1265
+#: filewidgets/kfilewidget.cpp:1262
 #, kde-format
 msgid ""
 "<qt>This button allows you to bookmark specific locations. Click on this "
@@ -3351,35 +3351,35 @@ msgstr ""
 "מקום אחר ב־KDE. </qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
-#: filewidgets/kfilewidget.cpp:1310 widgets/kpropertiesdesktopbase.ui:22
+#: filewidgets/kfilewidget.cpp:1307 widgets/kpropertiesdesktopbase.ui:22
 #, kde-format
 msgid "&Name:"
 msgstr "&שם:"
 
-#: filewidgets/kfilewidget.cpp:1335
+#: filewidgets/kfilewidget.cpp:1332
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo filename change"
 msgstr "הסגת שינוי שם קובץ"
 
-#: filewidgets/kfilewidget.cpp:1390
+#: filewidgets/kfilewidget.cpp:1387
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Filter When Changing Folders"
 msgstr "השארת המסנן בעת החלפת תיקיות"
 
-#: filewidgets/kfilewidget.cpp:1394
+#: filewidgets/kfilewidget.cpp:1391
 #, kde-format
 msgid "Filter by name…"
 msgstr "סינון לפי שם…"
 
-#: filewidgets/kfilewidget.cpp:1402
+#: filewidgets/kfilewidget.cpp:1399
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Filter Bar"
 msgstr "הסתרת סרגל הסינון"
 
-#: filewidgets/kfilewidget.cpp:1451
+#: filewidgets/kfilewidget.cpp:1448
 #, kde-format
 msgid ""
 "<qt>While typing in the text area, you may be presented with possible "
@@ -3391,12 +3391,12 @@ msgstr ""
 "ביכולת הזאת בלחיצה ימנית עם העכבר ובחירה במצב המועדף מהתפריט <b>השלמת טקסט</"
 "b>. </qt>"
 
-#: filewidgets/kfilewidget.cpp:1458
+#: filewidgets/kfilewidget.cpp:1455
 #, kde-format
 msgid "This is the name to save the file as."
 msgstr "זה השם בו יש לשמור את הקובץ."
 
-#: filewidgets/kfilewidget.cpp:1461
+#: filewidgets/kfilewidget.cpp:1458
 #, kde-format
 msgid ""
 "This is the list of files to open. More than one file can be specified by "
@@ -3405,78 +3405,78 @@ msgstr ""
 "זו רשימת הקבצים לפתיחה. ניתן לציין יותר מקובץ אחד על ידי מילוי שמות של מספר "
 "קבצים, מופרדים ברווחים."
 
-#: filewidgets/kfilewidget.cpp:1466
+#: filewidgets/kfilewidget.cpp:1463
 #, kde-format
 msgid "This is the name of the file to open."
 msgstr "זה שם הקובץ לפתיחה."
 
-#: filewidgets/kfilewidget.cpp:1479
+#: filewidgets/kfilewidget.cpp:1476
 #, kde-format
 msgctxt "@title:window"
 msgid "Places"
 msgstr "מקומות"
 
-#: filewidgets/kfilewidget.cpp:1760
+#: filewidgets/kfilewidget.cpp:1757
 #, kde-format
 msgid "The file \"%1\" already exists. Do you wish to overwrite it?"
 msgstr "הקובץ „%1” כבר קיים. למחוק אותו?"
 
-#: filewidgets/kfilewidget.cpp:1761
+#: filewidgets/kfilewidget.cpp:1758
 #, kde-format
 msgid "Overwrite File?"
 msgstr "לשכתב את הקובץ?"
 
-#: filewidgets/kfilewidget.cpp:1958
+#: filewidgets/kfilewidget.cpp:1955
 #, kde-format
 msgid "You can only select local files."
 msgstr "אפשר לבחור רק קבצים מקומיים."
 
-#: filewidgets/kfilewidget.cpp:1958
+#: filewidgets/kfilewidget.cpp:1955
 #, kde-format
 msgid "Remote Files Not Accepted"
 msgstr "אי אפשר לקבל קבצים מרחוק"
 
-#: filewidgets/kfilewidget.cpp:2052
+#: filewidgets/kfilewidget.cpp:2049
 #, kde-format
 msgid "All Folders"
 msgstr "כל התיקיות"
 
-#: filewidgets/kfilewidget.cpp:2077
+#: filewidgets/kfilewidget.cpp:2074
 #, kde-format
 msgid "Current Directory: %1"
 msgstr "תיקייה נוכחית: %1"
 
-#: filewidgets/kfilewidget.cpp:2206 widgets/kfileitemactions.cpp:869
+#: filewidgets/kfilewidget.cpp:2203 widgets/kfileitemactions.cpp:866
 #, kde-format
 msgid "&Open"
 msgstr "&פתיחה"
 
-#: filewidgets/kfilewidget.cpp:2320
+#: filewidgets/kfilewidget.cpp:2317
 #, kde-format
 msgid "Icon size: %1 pixels"
 msgstr "גודל הסמל: %1 פיקסלים"
 
-#: filewidgets/kfilewidget.cpp:2487
+#: filewidgets/kfilewidget.cpp:2484
 #, kde-format
 msgid "Automatically select filename e&xtension (%1)"
 msgstr "לבחור &סיומת קובץ אוטומטית (%1)"
 
-#: filewidgets/kfilewidget.cpp:2488
+#: filewidgets/kfilewidget.cpp:2485
 #, kde-format
 msgid "the extension <b>%1</b>"
 msgstr "הסיומת <b>%1</b>"
 
-#: filewidgets/kfilewidget.cpp:2494
+#: filewidgets/kfilewidget.cpp:2491
 #, kde-format
 msgid "Automatically select filename e&xtension"
 msgstr "בחירת &סיומת קובץ אוטומטית"
 
-#: filewidgets/kfilewidget.cpp:2495
+#: filewidgets/kfilewidget.cpp:2492
 #, kde-format
 msgid "a suitable extension"
 msgstr "סיומת מתאימה"
 
-#: filewidgets/kfilewidget.cpp:2503
+#: filewidgets/kfilewidget.cpp:2500
 #, kde-format
 msgid ""
 "This option enables some convenient features for saving files with "
@@ -3500,19 +3500,19 @@ msgstr ""
 "הקובץ (הנקודה תוסר אוטומטית).</li></ol>במקרה של ספק, עדיף להשאיר את האפשרות "
 "הזאת פעילה מאחר שהיא מקלה על ניהול הקבצים שלך."
 
-#: filewidgets/kfilewidget.cpp:2981
+#: filewidgets/kfilewidget.cpp:2978
 #, kde-format
 msgid "&File type:"
 msgstr "&סוג קובץ:"
 
-#: filewidgets/kfilewidget.cpp:2985
+#: filewidgets/kfilewidget.cpp:2982
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format that the "
 "file will be saved as.</qt>"
 msgstr "<qt>זה בורר סוג הקובץ. הוא משמש לבחירת סוג הקובץ שיישמר.</qt>"
 
-#: filewidgets/kfilewidget.cpp:2987
+#: filewidgets/kfilewidget.cpp:2984
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format of the "
@@ -3677,7 +3677,7 @@ msgctxt "@label"
 msgid "Create new folder in <filename>%1</filename>:"
 msgstr "יצירת תיקייה חדשה בתוך <filename>%1</filename>:"
 
-#: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:405
+#: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:396
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter folder name"
@@ -3720,45 +3720,45 @@ msgstr "בחירת סמל אחר…"
 msgid "You can change the icon later in folder properties."
 msgstr "אפשר לשנות את הסמל לאחר מכן במאפייני התיקייה."
 
-#: filewidgets/kurlnavigator.cpp:637
+#: filewidgets/kurlnavigator.cpp:636
 #, kde-format
 msgid "Copy Location"
 msgstr "העתקת המקום"
 
 #. i18n: ectx: property (text), widget (QPushButton, pasteButton)
-#: filewidgets/kurlnavigator.cpp:641 widgets/checksumswidget.ui:42
+#: filewidgets/kurlnavigator.cpp:640 widgets/checksumswidget.ui:42
 #, kde-format
 msgid "Paste"
 msgstr "הדבקה"
 
-#: filewidgets/kurlnavigator.cpp:661
+#: filewidgets/kurlnavigator.cpp:660
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Tab"
 msgstr "פתיחת „%1” בלשונית חדשה"
 
-#: filewidgets/kurlnavigator.cpp:669
+#: filewidgets/kurlnavigator.cpp:668
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Window"
 msgstr "פתיחת „%1” בחלון חדש"
 
-#: filewidgets/kurlnavigator.cpp:678
+#: filewidgets/kurlnavigator.cpp:677
 #, kde-format
 msgid "Edit"
 msgstr "עריכה"
 
-#: filewidgets/kurlnavigator.cpp:681
+#: filewidgets/kurlnavigator.cpp:680
 #, kde-format
 msgid "Navigate"
 msgstr "ניווט"
 
-#: filewidgets/kurlnavigator.cpp:696
+#: filewidgets/kurlnavigator.cpp:695
 #, kde-format
 msgid "Show Full Path"
 msgstr "הצגת נתיב מלא"
 
-#: filewidgets/kurlnavigator.cpp:873
+#: filewidgets/kurlnavigator.cpp:872
 #, kde-kuit-format
 msgctxt "@info:tooltip for button. 1 is path"
 msgid "Go to any location on the path <filename>%1</filename>"
@@ -3770,7 +3770,7 @@ msgctxt "@action:inmenu"
 msgid "More"
 msgstr "עוד"
 
-#: filewidgets/kurlnavigatordropdownbutton.cpp:21
+#: filewidgets/kurlnavigatordropdownbutton.cpp:22
 #, kde-format
 msgctxt "@action:button opening a list of locations"
 msgid "Go to Location on Path"
@@ -3783,19 +3783,19 @@ msgctxt ""
 msgid "Places"
 msgstr "מקומות"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:155
+#: filewidgets/kurlnavigatorschemecombo.cpp:156
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Devices"
 msgstr "התקנים"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:159
+#: filewidgets/kurlnavigatorschemecombo.cpp:160
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Subversion"
 msgstr "Subversion"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:163
+#: filewidgets/kurlnavigatorschemecombo.cpp:164
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Other"
@@ -3816,18 +3816,18 @@ msgstr "לחיצה לניווט בין מקומות"
 msgid "Click to Edit Location"
 msgstr "לחיצה לעריכת המקום"
 
-#: gui/applicationlauncherjob.cpp:125 gui/kprocessrunner.cpp:256
+#: gui/applicationlauncherjob.cpp:124 gui/kprocessrunner.cpp:253
 #, kde-format
 msgid "You are not authorized to execute this file."
 msgstr "אין לך הרשאה להפעיל קובץ זה."
 
-#: gui/applicationlauncherjob.cpp:141 gui/commandlauncherjob.cpp:116
+#: gui/applicationlauncherjob.cpp:140 gui/commandlauncherjob.cpp:116
 #, kde-format
 msgctxt "Launching application"
 msgid "Launching %1"
 msgstr "%1 מופעל"
 
-#: gui/applicationlauncherjob.cpp:178
+#: gui/applicationlauncherjob.cpp:177
 #, kde-format
 msgid ""
 "Unable to make the service %1 executable, aborting execution.\n"
@@ -3836,12 +3836,12 @@ msgstr ""
 "לא ניתן להפוך את השירות %1 לזמין להפעלה, ההפעלה מבוטלת.\n"
 "%2."
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
+#: gui/applicationlauncherjob.cpp:301 gui/openurljob.cpp:769
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "אין לך הרשאה לבחור תוכנית לפתיחת קובץ זה."
 
-#: gui/applicationlauncherjob.cpp:310
+#: gui/applicationlauncherjob.cpp:309
 #, kde-format
 msgid ""
 "Internal error: could not prompt the user for which application to start"
@@ -3853,17 +3853,17 @@ msgctxt "An error message"
 msgid "Empty command provided"
 msgstr "סופקה פקודה ריקה"
 
-#: gui/faviconrequestjob.cpp:108
+#: gui/faviconrequestjob.cpp:105
 #, kde-format
 msgid "No favicon found for %1"
 msgstr "לא נמצא סמל מועדפים ל־%1"
 
-#: gui/faviconrequestjob.cpp:156
+#: gui/faviconrequestjob.cpp:153
 #, kde-format
 msgid "Error saving image to %1"
 msgstr "שגיאה בשמירת התמונה אל %1"
 
-#: gui/faviconrequestjob.cpp:166
+#: gui/faviconrequestjob.cpp:163
 #, kde-format
 msgid "Icon file too big, download aborted"
 msgstr "קובץ הסמל גדול מדי, ההורדה בוטלה"
@@ -3874,18 +3874,18 @@ msgctxt "%1 is a file url"
 msgid "FilePreviewJob: skipping an empty file, might be a broken symlink: %1"
 msgstr "FilePreviewJob: מדלג על קובץ ריק, כנראה קישור סמלי פגום: %1"
 
-#: gui/kemailclientlauncherjob.cpp:119
+#: gui/kemailclientlauncherjob.cpp:114
 #, kde-format
 msgctxt "@info"
 msgid "Failed to open email client"
 msgstr "פתיחת לקוח הדוא״ל נכשלה"
 
-#: gui/kemailclientlauncherjob.cpp:127
+#: gui/kemailclientlauncherjob.cpp:122
 #, kde-format
 msgid "No mail client found"
 msgstr "לא נמצאה תוכנית לקוח דוא״ל"
 
-#: gui/kprocessrunner.cpp:127
+#: gui/kprocessrunner.cpp:124
 #, kde-format
 msgid ""
 "The desktop entry file\n"
@@ -3896,12 +3896,12 @@ msgstr ""
 "%1\n"
 "פגומה."
 
-#: gui/kprocessrunner.cpp:303
+#: gui/kprocessrunner.cpp:300
 #, kde-format
 msgid "Launching %1"
 msgstr "%1 מופעל"
 
-#: gui/kprocessrunner.cpp:497
+#: gui/kprocessrunner.cpp:494
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The command <command>%1</command> could not be found."
@@ -3912,12 +3912,12 @@ msgstr "לא ניתן למצוא את הפקודה <command>%1</command>."
 msgid "No terminal emulator found"
 msgstr "לא נמצא מדמה מסוף"
 
-#: gui/openurljob.cpp:184
+#: gui/openurljob.cpp:182
 #, kde-format
 msgid "Failed to open %1"
 msgstr "הפתיחה של %1 נכשלה"
 
-#: gui/openurljob.cpp:321
+#: gui/openurljob.cpp:319
 #, kde-format
 msgid ""
 "The desktop entry file\n"
@@ -3928,27 +3928,27 @@ msgstr ""
 "%1\n"
 "הוא מסוג קישור אבל אין בו רשומת URL=…‎."
 
-#: gui/openurljob.cpp:484
+#: gui/openurljob.cpp:482
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
 "reasons it will not be started."
 msgstr "קובץ ההפעלה „%1” נמצא במערכת קבצים מרוחקת. מטעמי אבטחה הוא לא יופעל."
 
-#: gui/openurljob.cpp:528
+#: gui/openurljob.cpp:526
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
 msgstr "מטעמי אבטחה, הפעלת יישומים אסורה בהקשר הזה."
 
-#: gui/openurljob.cpp:558
+#: gui/openurljob.cpp:556
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr "לתוכנית „%1” צריכות להיות הרשאות הרצה לפני שניתן להריץ אותה."
 
-#: gui/openurljob.cpp:569
+#: gui/openurljob.cpp:567
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -3957,12 +3957,12 @@ msgstr ""
 "לא ניתן לגרום לקובץ „%1” להיות זמין להפעלה.\n"
 "%2."
 
-#: gui/openurljob.cpp:655
+#: gui/openurljob.cpp:653
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "לקובץ רשומת שולחן העבודה %1 אין רשומת Type=…‎."
 
-#: gui/openurljob.cpp:757
+#: gui/openurljob.cpp:755
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -3973,12 +3973,12 @@ msgstr ""
 "נא לבדוק בין היישומים הפתוחים ואזור ההתראות שלך אם יש משימות או הורדות "
 "ממתינות."
 
-#: gui/openurljob.cpp:783
+#: gui/openurljob.cpp:781
 #, kde-format
 msgid "Failed to open the file."
 msgstr "פתיחת הקובץ נכשלה."
 
-#: gui/openurljob.cpp:817
+#: gui/openurljob.cpp:815
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "אי אפשר להפעיל את התוכנית „%1”."
@@ -3988,7 +3988,7 @@ msgstr "אי אפשר להפעיל את התוכנית „%1”."
 msgid "Failed to launch process (status code: %1)"
 msgstr "הפעלת התהליך נכשלה (קוד מצב: %1)"
 
-#: kioexec/kioexecd.cpp:86
+#: kioexec/kioexecd.cpp:85
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3996,17 +3996,17 @@ msgid ""
 "upload the changes?"
 msgstr "הקובץ <filename>%1</filename><nl/>השתנה. להעלות את השינויים?"
 
-#: kioexec/kioexecd.cpp:87 kioexec/main.cpp:240 kioexec/main.cpp:250
+#: kioexec/kioexecd.cpp:86 kioexec/main.cpp:240 kioexec/main.cpp:250
 #, kde-format
 msgid "File Changed"
 msgstr "הקובץ השתנה"
 
-#: kioexec/kioexecd.cpp:88 kioexec/main.cpp:251
+#: kioexec/kioexecd.cpp:87 kioexec/main.cpp:251
 #, kde-format
 msgid "Upload"
 msgstr "להעלות"
 
-#: kioexec/kioexecd.cpp:89 kioexec/main.cpp:252
+#: kioexec/kioexecd.cpp:88 kioexec/main.cpp:252
 #, kde-format
 msgid "Do Not Upload"
 msgstr "לא להעלות"
@@ -4130,7 +4130,7 @@ msgstr "פקודה להרצה"
 msgid "URL(s) or local file(s) used for 'command'"
 msgstr "כתובות או קבצים מקומיים שמשמשים לטובת ‚command’ (פקודה)"
 
-#: kioworkers/file/file.cpp:761 kioworkers/file/file.cpp:827
+#: kioworkers/file/file.cpp:758 kioworkers/file/file.cpp:824
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4140,7 +4140,7 @@ msgstr ""
 "לא ניתן לשנות את הבעלים והקבוצה של\n"
 "%1"
 
-#: kioworkers/file/file.cpp:818
+#: kioworkers/file/file.cpp:815
 #, kde-format
 msgid ""
 "Could not change permissions for\n"
@@ -4149,17 +4149,17 @@ msgstr ""
 "אי אפשר לשנות את ההרשאות של\n"
 "%1"
 
-#: kioworkers/file/file.cpp:922 kioworkers/file/file.cpp:1014
+#: kioworkers/file/file.cpp:919 kioworkers/file/file.cpp:1011
 #, kde-format
 msgid "Could not open temporary file"
 msgstr "לא ניתן לפתוח קובץ זמני"
 
-#: kioworkers/file/file.cpp:946
+#: kioworkers/file/file.cpp:943
 #, kde-format
 msgid "Could not find program \"mount\""
 msgstr "אי אפשר למצוא את התוכנית „mount”"
 
-#: kioworkers/file/file.cpp:1023
+#: kioworkers/file/file.cpp:1020
 #, kde-format
 msgid "Could not find program \"umount\""
 msgstr "אי אפשר למצוא את התוכנית „umount”"
@@ -4186,37 +4186,37 @@ msgstr "אי אפשר לאתר את מזהה המשתמש של שם המשתמש
 msgid "Could not get group id for given group name %1"
 msgstr "אי אפשר לאתר את מזהה הקבוצה של שם הקבוצה שסופק %1"
 
-#: kioworkers/file/file_unix_copy.cpp:1156
+#: kioworkers/file/file_unix_copy.cpp:1154
 #, kde-format
 msgid "Writing the copied data to the device..."
 msgstr "הנתונים המועתקים נכתבים למכשיר…"
 
-#: kioworkers/file/file_unix_copy.cpp:1481
+#: kioworkers/file/file_unix_copy.cpp:1479
 #, kde-format
 msgid "Malformed batch copy request"
 msgstr "בקשה שגויה להעתקה במרוכז"
 
-#: kioworkers/ftp/ftp.cpp:374
+#: kioworkers/ftp/ftp.cpp:372
 #, kde-format
 msgid "Opening connection to host %1"
 msgstr "נפתח חיבור למארח %1"
 
-#: kioworkers/ftp/ftp.cpp:389
+#: kioworkers/ftp/ftp.cpp:387
 #, kde-format
 msgid "Connected to host %1"
 msgstr "יש חיבור למארח %1"
 
-#: kioworkers/ftp/ftp.cpp:497
+#: kioworkers/ftp/ftp.cpp:495
 #, kde-format
 msgid "%1 (Error %2)"
 msgstr "%1 (שגיאה %2)"
 
-#: kioworkers/ftp/ftp.cpp:527
+#: kioworkers/ftp/ftp.cpp:525
 #, kde-format
 msgid "Sending login information"
 msgstr "נשלחים פרטי כניסה למערכת"
 
-#: kioworkers/ftp/ftp.cpp:577
+#: kioworkers/ftp/ftp.cpp:575
 #, kde-format
 msgid ""
 "Message sent:\n"
@@ -4233,32 +4233,32 @@ msgstr ""
 "%2\n"
 "\n"
 
-#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:229
+#: kioworkers/ftp/ftp.cpp:586 kioworkers/http/http.cpp:229
 #, kde-format
 msgid "You need to supply a username and a password to access this site."
 msgstr "יש לספק שם משתמש וסיסמה כדי לגשת לאתר זה."
 
-#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:231
+#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:231
 #, kde-format
 msgid "Site:"
 msgstr "אתר:"
 
-#: kioworkers/ftp/ftp.cpp:591 kioworkers/ftp/ftp.cpp:2748
+#: kioworkers/ftp/ftp.cpp:589 kioworkers/ftp/ftp.cpp:2746
 #, kde-format
 msgid "<b>%1</b>"
 msgstr "<b>%1</b>"
 
-#: kioworkers/ftp/ftp.cpp:684
+#: kioworkers/ftp/ftp.cpp:682
 #, kde-format
 msgid "Login OK"
 msgstr "הכניסה למערכת אושרה"
 
-#: kioworkers/ftp/ftp.cpp:712
+#: kioworkers/ftp/ftp.cpp:710
 #, kde-format
 msgid "Could not login to %1."
 msgstr "אי אפשר להיכנס אל %1."
 
-#: kioworkers/ftp/ftp.cpp:1097
+#: kioworkers/ftp/ftp.cpp:1095
 #, kde-format
 msgid ""
 "\n"
@@ -4267,7 +4267,7 @@ msgstr ""
 "\n"
 "השרת מסר: „%1”"
 
-#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:253
+#: kioworkers/ftp/ftp.cpp:2741 kioworkers/http/http.cpp:253
 #, kde-format
 msgid ""
 "You need to supply a username and a password for the proxy server listed "
@@ -4276,12 +4276,12 @@ msgstr ""
 "יש לספק שם משתמש וסיסמה לשרת המתווך שמופיע להלן בטרם תתאפשר גישה לאתרים "
 "כלשהם."
 
-#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:257
+#: kioworkers/ftp/ftp.cpp:2745 kioworkers/http/http.cpp:257
 #, kde-format
 msgid "Proxy:"
 msgstr "מתווך:"
 
-#: kioworkers/ftp/ftp.cpp:2750
+#: kioworkers/ftp/ftp.cpp:2748
 #, kde-format
 msgid "Proxy Authentication Failed."
 msgstr "אישור המתווך נכשל."
@@ -4338,7 +4338,7 @@ msgid ""
 msgstr "לקבל אישור זה לעד ללא בקשות אישור?"
 
 #: kioworkers/http/http.cpp:349 widgets/sslui.cpp:60 widgets/sslui.cpp:96
-#: widgets/widgetsaskuseractionhandler.cpp:526
+#: widgets/widgetsaskuseractionhandler.cpp:525
 #, kde-format
 msgid "Server Authentication"
 msgstr "אימות שרת"
@@ -4597,28 +4597,28 @@ msgstr "לפנות את תוכן האשפה"
 msgid "Restore a trashed file to its original location"
 msgstr "שחזור קובץ מהאשפה למקומו המקורי"
 
-#: kioworkers/trash/trashimpl.cpp:1341
+#: kioworkers/trash/trashimpl.cpp:1337
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr "האשפה מלאה. יש לפנות אותה או להסיר את הפריטים ידנית."
 
-#: kpasswdserver/kpasswdserver.cpp:614
+#: kpasswdserver/kpasswdserver.cpp:613
 #, kde-format
 msgid "Do you want to retry?"
 msgstr "לנסות שוב?"
 
-#: kpasswdserver/kpasswdserver.cpp:618
+#: kpasswdserver/kpasswdserver.cpp:617
 #, kde-format
 msgid "Retry Authentication"
 msgstr "נסה לאמת שוב"
 
-#: kpasswdserver/kpasswdserver.cpp:621
+#: kpasswdserver/kpasswdserver.cpp:620
 #, kde-format
 msgctxt "@action:button filter-continue"
 msgid "Retry"
 msgstr "לנסות שוב"
 
-#: kpasswdserver/kpasswdserver.cpp:901
+#: kpasswdserver/kpasswdserver.cpp:900
 #, kde-format
 msgid "Authentication Dialog"
 msgstr "חלונית אימות"
@@ -4808,28 +4808,28 @@ msgstr "לחיצה תעתיק את סיכום הביקורת ללוח הגזיר
 msgid "Copy"
 msgstr "העתקה"
 
-#: widgets/dropjob.cpp:204
+#: widgets/dropjob.cpp:203
 #, kde-format
 msgid "C&ancel"
 msgstr "&ביטול"
 
-#: widgets/dropjob.cpp:318
+#: widgets/dropjob.cpp:317
 #, kde-format
 msgid "&Move Here"
 msgstr "להעביר ל&כאן"
 
-#: widgets/dropjob.cpp:324
+#: widgets/dropjob.cpp:323
 #, kde-format
 msgctxt "@action:inmenu Download contents of URL here"
 msgid "&Download Here"
 msgstr "הורדה מ&כאן"
 
-#: widgets/dropjob.cpp:324
+#: widgets/dropjob.cpp:323
 #, kde-format
 msgid "&Copy Here"
 msgstr "ה&עתקה לכאן"
 
-#: widgets/dropjob.cpp:331
+#: widgets/dropjob.cpp:330
 #, kde-format
 msgid "&Link Here"
 msgstr "&קישור לכאן"
@@ -4873,12 +4873,12 @@ msgstr "נוצרת תיקייה"
 msgid "Copying"
 msgstr "העתקה"
 
-#: widgets/fileundomanager.cpp:133 widgets/renamedialog.cpp:429
+#: widgets/fileundomanager.cpp:133 widgets/renamedialog.cpp:424
 #, kde-format
 msgid "Source"
 msgstr "מקור"
 
-#: widgets/fileundomanager.cpp:134 widgets/renamedialog.cpp:431
+#: widgets/fileundomanager.cpp:134 widgets/renamedialog.cpp:426
 #, kde-format
 msgid "Destination"
 msgstr "יעד"
@@ -5020,7 +5020,7 @@ msgstr ""
 msgid "Undo File Copy Confirmation"
 msgstr "אישור ביטול העתקת קובץ"
 
-#: widgets/jobuidelegate.cpp:231
+#: widgets/jobuidelegate.cpp:225
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5031,22 +5031,22 @@ msgstr ""
 "למחוק את הפריט הזה לצמיתות?<nl/><filename>%1</filename><nl/><nl/><emphasis "
 "strong='true'>זו פעולה בלתי הפיכה.</emphasis>"
 
-#: widgets/jobuidelegate.cpp:234 widgets/jobuidelegate.cpp:248
-#: widgets/jobuidelegate.cpp:260 widgets/widgetsaskuseractionhandler.cpp:205
+#: widgets/jobuidelegate.cpp:228 widgets/jobuidelegate.cpp:242
+#: widgets/jobuidelegate.cpp:254 widgets/widgetsaskuseractionhandler.cpp:204
 #, kde-format
 msgid "Delete Permanently"
 msgstr "מחיקה לצמיתות"
 
-#: widgets/jobuidelegate.cpp:235 widgets/jobuidelegate.cpp:249
-#: widgets/widgetsaskuseractionhandler.cpp:248
-#: widgets/widgetsaskuseractionhandler.cpp:270
-#: widgets/widgetsaskuseractionhandler.cpp:292
+#: widgets/jobuidelegate.cpp:229 widgets/jobuidelegate.cpp:243
+#: widgets/widgetsaskuseractionhandler.cpp:247
+#: widgets/widgetsaskuseractionhandler.cpp:269
+#: widgets/widgetsaskuseractionhandler.cpp:291
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete Permanently"
 msgstr "מחיקה לצמיתות"
 
-#: widgets/jobuidelegate.cpp:244
+#: widgets/jobuidelegate.cpp:238
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5068,7 +5068,7 @@ msgstr[3] ""
 "למחוק את %1 הפריטים האלה לצמיתות?<nl/><nl/><emphasis strong='true'>זו פעולה "
 "בלתי הפיכה.</emphasis>"
 
-#: widgets/jobuidelegate.cpp:259 widgets/widgetsaskuseractionhandler.cpp:299
+#: widgets/jobuidelegate.cpp:253 widgets/widgetsaskuseractionhandler.cpp:298
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5078,13 +5078,13 @@ msgstr ""
 "למחוק לצמיתות את כל הפריטים מהאשפה?<nl/><nl/><emphasis strong='true'>זו "
 "פעולה בלתי הפיכה.</emphasis>"
 
-#: widgets/jobuidelegate.cpp:261 widgets/widgetsaskuseractionhandler.cpp:301
+#: widgets/jobuidelegate.cpp:255 widgets/widgetsaskuseractionhandler.cpp:300
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Trash"
 msgstr "פינוי אשפה"
 
-#: widgets/jobuidelegate.cpp:271 widgets/widgetsaskuseractionhandler.cpp:307
+#: widgets/jobuidelegate.cpp:265 widgets/widgetsaskuseractionhandler.cpp:306
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5092,7 +5092,7 @@ msgid ""
 "filename>"
 msgstr "להעביר את הפריט הזה לאשפה?<nl/><filename>%1</filename>"
 
-#: widgets/jobuidelegate.cpp:280
+#: widgets/jobuidelegate.cpp:274
 #, kde-format
 msgid "Do you really want to move this item to the Trash?"
 msgid_plural "Do you really want to move these %1 items to the Trash?"
@@ -5101,143 +5101,143 @@ msgstr[1] "להעביר את שני הפריטים האלה לאשפה?"
 msgstr[2] "להעביר את %1 הפריטים האלה לאשפה?"
 msgstr[3] "להעביר את %1 הפריטים האלה לאשפה?"
 
-#: widgets/kacleditwidget.cpp:71
+#: widgets/kacleditwidget.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
 msgstr "הוספה…"
 
-#: widgets/kacleditwidget.cpp:75
+#: widgets/kacleditwidget.cpp:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
 msgstr "ע&ריכה…"
 
-#: widgets/kacleditwidget.cpp:79
+#: widgets/kacleditwidget.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "מחיקה"
 
-#: widgets/kacleditwidget.cpp:226
+#: widgets/kacleditwidget.cpp:221
 #, kde-format
 msgctxt "Unix permissions"
 msgid "Owner"
 msgstr "בעלים"
 
-#: widgets/kacleditwidget.cpp:230
+#: widgets/kacleditwidget.cpp:225
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Owning Group"
 msgstr "קבוצת בעלים"
 
-#: widgets/kacleditwidget.cpp:234 widgets/kacleditwidget.cpp:246
+#: widgets/kacleditwidget.cpp:229 widgets/kacleditwidget.cpp:241
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Others"
 msgstr "אחרים"
 
-#: widgets/kacleditwidget.cpp:238
+#: widgets/kacleditwidget.cpp:233
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Mask"
 msgstr "מסכה"
 
-#: widgets/kacleditwidget.cpp:242
+#: widgets/kacleditwidget.cpp:237
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Named User"
 msgstr "משתמש עם שם"
 
-#: widgets/kacleditwidget.cpp:253
+#: widgets/kacleditwidget.cpp:248
 #, kde-format
 msgid "Owner (Default)"
 msgstr "בעלים (ברירת מחדל)"
 
-#: widgets/kacleditwidget.cpp:383
+#: widgets/kacleditwidget.cpp:378
 #, kde-format
 msgid "Edit ACL Entry"
 msgstr "עריכת רשומת בקרת גישה"
 
-#: widgets/kacleditwidget.cpp:386
+#: widgets/kacleditwidget.cpp:381
 #, kde-format
 msgid "Entry Type"
 msgstr "סוג רשומה"
 
-#: widgets/kacleditwidget.cpp:393
+#: widgets/kacleditwidget.cpp:388
 #, kde-format
 msgid "Default for new files in this folder"
 msgstr "ברירת המחדל לקבצים חדשים בתיקייה זו"
 
-#: widgets/kacleditwidget.cpp:400
+#: widgets/kacleditwidget.cpp:395
 #, kde-format
 msgid "Owner"
 msgstr "בעלים"
 
-#: widgets/kacleditwidget.cpp:405
+#: widgets/kacleditwidget.cpp:400
 #, kde-format
 msgid "Owning Group"
 msgstr "קבוצת בעלים"
 
-#: widgets/kacleditwidget.cpp:410 widgets/kpropertiesdialogbuiltin_p.cpp:1504
+#: widgets/kacleditwidget.cpp:405 widgets/kpropertiesdialogbuiltin_p.cpp:1495
 #, kde-format
 msgid "Others"
 msgstr "אחרים"
 
-#: widgets/kacleditwidget.cpp:415
+#: widgets/kacleditwidget.cpp:410
 #, kde-format
 msgid "Mask"
 msgstr "מסכה"
 
-#: widgets/kacleditwidget.cpp:420
+#: widgets/kacleditwidget.cpp:415
 #, kde-format
 msgid "Named user"
 msgstr "שם משתמש"
 
-#: widgets/kacleditwidget.cpp:425
+#: widgets/kacleditwidget.cpp:420
 #, kde-format
 msgid "Named group"
 msgstr "שם קבוצה"
 
-#: widgets/kacleditwidget.cpp:443
+#: widgets/kacleditwidget.cpp:438
 #, kde-format
 msgid "User: "
 msgstr "משתמש: "
 
-#: widgets/kacleditwidget.cpp:457
+#: widgets/kacleditwidget.cpp:452
 #, kde-format
 msgid "Group: "
 msgstr "קבוצה: "
 
-#: widgets/kacleditwidget.cpp:595
+#: widgets/kacleditwidget.cpp:590
 #, kde-format
 msgid "Type"
 msgstr "סוג"
 
-#: widgets/kacleditwidget.cpp:596
+#: widgets/kacleditwidget.cpp:591
 #, kde-format
 msgid "Name"
 msgstr "שם"
 
-#: widgets/kacleditwidget.cpp:597
+#: widgets/kacleditwidget.cpp:592
 #, kde-format
 msgctxt "read permission"
 msgid "r"
 msgstr "ק"
 
-#: widgets/kacleditwidget.cpp:598
+#: widgets/kacleditwidget.cpp:593
 #, kde-format
 msgctxt "write permission"
 msgid "w"
 msgstr "כ"
 
-#: widgets/kacleditwidget.cpp:599
+#: widgets/kacleditwidget.cpp:594
 #, kde-format
 msgctxt "execute permission"
 msgid "x"
 msgstr "ה"
 
-#: widgets/kacleditwidget.cpp:600
+#: widgets/kacleditwidget.cpp:595
 #, kde-format
 msgid "Effective"
 msgstr "יעיל"
@@ -5294,24 +5294,24 @@ msgctxt "@title:column"
 msgid "Type"
 msgstr "סוג"
 
-#: widgets/kfileitemactions.cpp:251
+#: widgets/kfileitemactions.cpp:248
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Actions"
 msgstr "&פעולות"
 
-#: widgets/kfileitemactions.cpp:600
+#: widgets/kfileitemactions.cpp:597
 #, kde-format
 msgid "Open &with %1"
 msgstr "פתיחה &עם %1"
 
-#: widgets/kfileitemactions.cpp:602
+#: widgets/kfileitemactions.cpp:599
 #, kde-format
 msgctxt "@item:inmenu Open With, %1 is application name"
 msgid "%1"
 msgstr "%1"
 
-#: widgets/kfileitemactions.cpp:777
+#: widgets/kfileitemactions.cpp:774
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open Folder With…"
@@ -5321,19 +5321,19 @@ msgstr[1] "פתיחת &תיקיות עם…"
 msgstr[2] "פתיחת &תיקיות עם…"
 msgstr[3] "פתיחת &תיקיות עם…"
 
-#: widgets/kfileitemactions.cpp:777
+#: widgets/kfileitemactions.cpp:774
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open With…"
 msgstr "&פתיחה עם…"
 
-#: widgets/kfileitemactions.cpp:835
+#: widgets/kfileitemactions.cpp:832
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Run Executable"
 msgstr "ה&רצת קובץ הפעלה"
 
-#: widgets/kfileitemactions.cpp:857
+#: widgets/kfileitemactions.cpp:854
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open folder with %2"
@@ -5343,12 +5343,12 @@ msgstr[1] "פתיחת &תיקיות עם %2"
 msgstr[2] "פתיחת &תיקיות עם %2"
 msgstr[3] "פתיחת &תיקיות עם %2"
 
-#: widgets/kfileitemactions.cpp:858
+#: widgets/kfileitemactions.cpp:855
 #, kde-format
 msgid "&Open with %1"
 msgstr "&פתיחה עם %1"
 
-#: widgets/kfileitemactions.cpp:891
+#: widgets/kfileitemactions.cpp:888
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Open Folder With"
@@ -5358,19 +5358,19 @@ msgstr[1] "&פתיחת תיקיות עם"
 msgstr[2] "&פתיחת תיקיות עם"
 msgstr[3] "&פתיחת תיקיות עם"
 
-#: widgets/kfileitemactions.cpp:891
+#: widgets/kfileitemactions.cpp:888
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Open With"
 msgstr "&פתיחה עם"
 
-#: widgets/kfileitemactions.cpp:902
+#: widgets/kfileitemactions.cpp:899
 #, kde-format
 msgctxt "@action:inmenu Open With"
 msgid "&Other Application…"
 msgstr "יישום &אחר…"
 
-#: widgets/kfileitemdelegate.cpp:211
+#: widgets/kfileitemdelegate.cpp:210
 #, kde-format
 msgctxt "Items in a folder"
 msgid "1 item"
@@ -5380,7 +5380,7 @@ msgstr[1] "שני פריטים"
 msgstr[2] "%1 פריטים"
 msgstr[3] "%1 פריטים"
 
-#: widgets/kfileitemdelegate.cpp:266 widgets/kfileitemdelegate.cpp:270
+#: widgets/kfileitemdelegate.cpp:265 widgets/kfileitemdelegate.cpp:269
 #, kde-format
 msgctxt "@info mimetype"
 msgid "Unknown"
@@ -5411,7 +5411,7 @@ msgid "Change..."
 msgstr "החלפה…"
 
 #. i18n: ectx: property (text), widget (QLabel, locationLabel_Left)
-#: widgets/kfilepropspluginwidget.ui:204 widgets/kurlrequesterdialog.cpp:44
+#: widgets/kfilepropspluginwidget.ui:204 widgets/kurlrequesterdialog.cpp:42
 #, kde-format
 msgid "Location:"
 msgstr "מקום:"
@@ -5512,17 +5512,17 @@ msgstr "מקום פנוי:"
 msgid "Unknown size"
 msgstr "גודל לא ידוע"
 
-#: widgets/kopenwithdialog.cpp:301
+#: widgets/kopenwithdialog.cpp:296
 #, kde-format
 msgid "Known Applications"
 msgstr "יישומים מוכרים"
 
-#: widgets/kopenwithdialog.cpp:565
+#: widgets/kopenwithdialog.cpp:560
 #, kde-format
 msgid "Open With"
 msgstr "פתיחה באמצעות"
 
-#: widgets/kopenwithdialog.cpp:570
+#: widgets/kopenwithdialog.cpp:565
 #, kde-format
 msgid ""
 "<qt>Select the program that should be used to open <b>%1</b>. If the program "
@@ -5531,17 +5531,17 @@ msgstr ""
 "<qt>נא לבחור את התוכנית שתשמש לפתיחת <b>%1</b>. אם התוכנית לא ברשימה, נא "
 "למלא את שמה או ללחוץ על כפתור העיון.</qt>"
 
-#: widgets/kopenwithdialog.cpp:577
+#: widgets/kopenwithdialog.cpp:572
 #, kde-format
 msgid "Choose the name of the program with which to open the selected files."
 msgstr "נא לבחור את שם התוכנית לפתיחת הקבצים הנבחרים."
 
-#: widgets/kopenwithdialog.cpp:598
+#: widgets/kopenwithdialog.cpp:593
 #, kde-format
 msgid "<qt>Select the program you want to use to open the file<br/>%1</qt>"
 msgstr "<qt>נא לבחור את התוכנית לשימוש לפתיחת הקובץ <br/>%1</qt>"
 
-#: widgets/kopenwithdialog.cpp:600
+#: widgets/kopenwithdialog.cpp:595
 #, kde-format
 msgid "<qt>Select the program you want to use to open the file.</qt>"
 msgid_plural ""
@@ -5551,17 +5551,17 @@ msgstr[1] "<qt>נא לבחור את התוכנית לפתיחת קובצי %1.</
 msgstr[2] "<qt>נא לבחור את התוכנית לפתיחת קובצי %1.</qt>"
 msgstr[3] "<qt>נא לבחור את התוכנית לפתיחת קובצי %1.</qt>"
 
-#: widgets/kopenwithdialog.cpp:605 widgets/kopenwithdialog.cpp:638
+#: widgets/kopenwithdialog.cpp:600 widgets/kopenwithdialog.cpp:633
 #, kde-format
 msgid "Choose Application"
 msgstr "בחירת יישום"
 
-#: widgets/kopenwithdialog.cpp:622
+#: widgets/kopenwithdialog.cpp:617
 #, kde-format
 msgid "Choose Application for %1"
 msgstr "בחירת יישום עבור %1"
 
-#: widgets/kopenwithdialog.cpp:624
+#: widgets/kopenwithdialog.cpp:619
 #, kde-format
 msgid ""
 "<qt>Select the program for the file type: <b>%1</b>. If the program is not "
@@ -5570,7 +5570,7 @@ msgstr ""
 "<qt>נא לבחור תוכנית עבור סוג הקובץ: <b>%1</b>. אם התוכנית לא ברשימה, יש למלא "
 "את שמה או ללחוץ על כפתור העיון.</qt>"
 
-#: widgets/kopenwithdialog.cpp:640
+#: widgets/kopenwithdialog.cpp:635
 #, kde-format
 msgid ""
 "<qt>Select a program. If the program is not listed, enter the name or click "
@@ -5579,7 +5579,7 @@ msgstr ""
 "<qt>נא לבחור תוכנית. אם אינה מופיעה ברשימה, יש למלא את שמה או ללחוץ על כפתור "
 "העיון.</qt>"
 
-#: widgets/kopenwithdialog.cpp:698
+#: widgets/kopenwithdialog.cpp:693
 #, kde-format
 msgid ""
 "Type to filter the applications below, or specify the name of a command.\n"
@@ -5588,7 +5588,7 @@ msgstr ""
 "יש להקליד כדי לסנן את היישומים להלן או לציין את שם הפקודה.\n"
 "לחיצה על החץ למטה תנווט בין התוצאות."
 
-#: widgets/kopenwithdialog.cpp:721
+#: widgets/kopenwithdialog.cpp:716
 #, kde-format
 msgid ""
 "Following the command, you can have several place holders which will be "
@@ -5617,7 +5617,7 @@ msgstr ""
 "‏‎%m - הסמל המוקטן\n"
 "‏‎%c - ההערה"
 
-#: widgets/kopenwithdialog.cpp:765
+#: widgets/kopenwithdialog.cpp:760
 #, kde-format
 msgid ""
 "&Remember application association for all files of type\n"
@@ -5626,7 +5626,7 @@ msgstr ""
 "ל&שמור את שיוך היישום לכל הקבצים מסוג\n"
 "„%1” (%2)"
 
-#: widgets/kopenwithdialog.cpp:767
+#: widgets/kopenwithdialog.cpp:762
 #, kde-format
 msgid ""
 "&Remember application association for all files of type\n"
@@ -5635,28 +5635,28 @@ msgstr ""
 "ל&שמור את שיוך היישום לכל הקבצים מסוג\n"
 "„%1”"
 
-#: widgets/kopenwithdialog.cpp:773
+#: widgets/kopenwithdialog.cpp:768
 #, kde-format
 msgctxt "@option:check %1 is a file name extension"
 msgid "&Remember application association for all \"*.%1\" files"
 msgstr "ל&שמור את שיוך היישום לכל קובצי „‎*.%1”"
 
-#: widgets/kopenwithdialog.cpp:781
+#: widgets/kopenwithdialog.cpp:776
 #, kde-format
 msgid "Terminal options"
 msgstr "אפשרויות מסוף"
 
-#: widgets/kopenwithdialog.cpp:786
+#: widgets/kopenwithdialog.cpp:781
 #, kde-format
 msgid "Run in &terminal"
 msgstr "ה&פעלה במסוף"
 
-#: widgets/kopenwithdialog.cpp:804
+#: widgets/kopenwithdialog.cpp:799
 #, kde-format
 msgid "&Do not close when command exits"
 msgstr "&לא לסגור כאשר הפקודה מסתיימת"
 
-#: widgets/kopenwithdialog.cpp:823
+#: widgets/kopenwithdialog.cpp:818
 #, kde-format
 msgid "Get more Apps from Discover"
 msgstr "הורדת יישומים נוספים מ־Discover"
@@ -6017,14 +6017,14 @@ msgstr ""
 msgid "Ad&vanced Options"
 msgstr "אפשרויות מ&תקדמות"
 
-#: widgets/kpropertiesdialog.cpp:145 widgets/kpropertiesdialog.cpp:160
-#: widgets/kpropertiesdialog.cpp:172 widgets/kpropertiesdialog.cpp:190
-#: widgets/kpropertiesdialog.cpp:208 widgets/kpropertiesdialog.cpp:232
+#: widgets/kpropertiesdialog.cpp:137 widgets/kpropertiesdialog.cpp:152
+#: widgets/kpropertiesdialog.cpp:164 widgets/kpropertiesdialog.cpp:182
+#: widgets/kpropertiesdialog.cpp:200 widgets/kpropertiesdialog.cpp:224
 #, kde-format
 msgid "Properties for %1"
 msgstr "מאפייני %1"
 
-#: widgets/kpropertiesdialog.cpp:170 widgets/kpropertiesdialog.cpp:206
+#: widgets/kpropertiesdialog.cpp:162 widgets/kpropertiesdialog.cpp:198
 #, kde-format
 msgid "Properties for 1 item"
 msgid_plural "Properties for %1 Selected Items"
@@ -6033,13 +6033,13 @@ msgstr[1] "מאפיינים לשני הפריטים הנבחרים"
 msgstr[2] "מאפיינים ל־%1 הפריטים הנבחרים"
 msgstr[3] "מאפיינים ל־%1 הפריטים הנבחרים"
 
-#: widgets/kpropertiesdialog.cpp:350
+#: widgets/kpropertiesdialog.cpp:342
 #, kde-format
 msgctxt "@title:tab"
 msgid "Share"
 msgstr "שיתוף"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:114
+#: widgets/kpropertiesdialogbuiltin_p.cpp:105
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -6049,14 +6049,14 @@ msgstr ""
 "לא ניתן לשמור מאפיינים עקב גישה לא מספקת לכתיבה אל:<nl/><filename>%1</"
 "filename>."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:167
+#: widgets/kpropertiesdialogbuiltin_p.cpp:158
 #, kde-format
 msgctxt ""
 "@label the size of a file or folder, first rounded and then to the byte"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:169
+#: widgets/kpropertiesdialogbuiltin_p.cpp:160
 #, kde-format
 msgctxt "@item the exact size of a file or folder"
 msgid "%1 byte"
@@ -6066,55 +6066,55 @@ msgstr[1] "שני בתים"
 msgstr[2] "%1 בתים"
 msgstr[3] "%1 בתים"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:271
+#: widgets/kpropertiesdialogbuiltin_p.cpp:262
 #, kde-format
 msgctxt "@title:tab File properties"
 msgid "&General"
 msgstr "&כללי"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:405
+#: widgets/kpropertiesdialogbuiltin_p.cpp:396
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter file name"
 msgstr "נא למלא שם קובץ"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:482
+#: widgets/kpropertiesdialogbuiltin_p.cpp:473
 #, kde-format
 msgctxt "@action:button"
 msgid "Explore in %1"
 msgstr "עיון ב־%1"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:493
-#: widgets/kpropertiesdialogbuiltin_p.cpp:770
+#: widgets/kpropertiesdialogbuiltin_p.cpp:484
+#: widgets/kpropertiesdialogbuiltin_p.cpp:761
 #, kde-format
 msgid "Refresh"
 msgstr "ריענון"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:502
+#: widgets/kpropertiesdialogbuiltin_p.cpp:493
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter target location"
 msgstr "נא למלא מקום יעד"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:506
-#: widgets/kpropertiesdialogbuiltin_p.cpp:509
+#: widgets/kpropertiesdialogbuiltin_p.cpp:497
+#: widgets/kpropertiesdialogbuiltin_p.cpp:500
 #, kde-kuit-format
 msgctxt "@info:tooltip Go to path %1"
 msgid "Show <filename>%1</filename>"
 msgstr "הצגת <filename>%1</filename>"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:615
+#: widgets/kpropertiesdialogbuiltin_p.cpp:606
 #, kde-format
 msgid "%1:"
 msgstr "%1:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:737
+#: widgets/kpropertiesdialogbuiltin_p.cpp:728
 #, kde-format
 msgctxt "@info:status"
 msgid "Unknown size"
 msgstr "גודל לא ידוע"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:747
+#: widgets/kpropertiesdialogbuiltin_p.cpp:738
 #, kde-format
 msgid ""
 "Calculating... %1\n"
@@ -6123,8 +6123,8 @@ msgstr ""
 "מחושב… %1\n"
 "%2, %3"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:749
-#: widgets/kpropertiesdialogbuiltin_p.cpp:764
+#: widgets/kpropertiesdialogbuiltin_p.cpp:740
+#: widgets/kpropertiesdialogbuiltin_p.cpp:755
 #, kde-format
 msgid "1 file"
 msgid_plural "%1 files"
@@ -6133,8 +6133,8 @@ msgstr[1] "שני קבצים"
 msgstr[2] "%1 קבצים"
 msgstr[3] "%1 קבצים"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:750
-#: widgets/kpropertiesdialogbuiltin_p.cpp:765
+#: widgets/kpropertiesdialogbuiltin_p.cpp:741
+#: widgets/kpropertiesdialogbuiltin_p.cpp:756
 #, kde-format
 msgid "1 sub-folder"
 msgid_plural "%1 sub-folders"
@@ -6143,91 +6143,91 @@ msgstr[1] "שתי תת־תיקיות"
 msgstr[2] "%1 תת־תיקיות"
 msgstr[3] "%1 תת־תיקיות"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:779
+#: widgets/kpropertiesdialogbuiltin_p.cpp:770
 #, kde-format
 msgid "Calculating...\n"
 msgstr "מתבצע חישוב…\n"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:802
+#: widgets/kpropertiesdialogbuiltin_p.cpp:793
 #, kde-format
 msgid "At least %1\n"
 msgstr "לפחות %1\n"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:848
+#: widgets/kpropertiesdialogbuiltin_p.cpp:839
 #, kde-format
 msgid "The new file name is empty."
 msgstr "שם הקובץ החדש ריק."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1046
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1037
 #, kde-format
 msgid "No registered file type"
 msgstr "אין סוג קובץ רשום"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1048
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1039
 #, kde-format
 msgid "No associated application"
 msgstr "אין יישום משויך"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1054
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1045
 #, kde-format
 msgctxt "@action:button Create new file type"
 msgid "Create…"
 msgstr "יצירה…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1058
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1049
 #, kde-format
 msgctxt "@action:button"
 msgid "Change…"
 msgstr "החלפה…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1060
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1051
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the default application for opening files of type “%1”."
 msgstr "החלפת יישום ברירת המחדל לפתיחת קבצים מסוג „%1”."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 msgid "No Access"
 msgstr "אין גישה"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
 msgid "Can Only View"
 msgstr "אפשר רק לצפות"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
 msgid "Can View & Modify"
 msgstr "אפשר לצפות ולערוך"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
 msgid "Can Only View Content"
 msgstr "אפשר רק לצפות בתוכן"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
 msgid "Can View & Modify Content"
 msgstr "אפשר להציג את התוכן ולשנותו"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 msgid "Can Only View/Read Content"
 msgstr "אפשר רק לצפות/לקרוא את התוכן"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 msgid "Can View/Read & Modify/Write"
 msgstr "אפשר להציג/לקרוא ולשנות/לכתוב"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1232
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1223
 #, kde-format
 msgid "&Permissions"
 msgstr "ה&רשאות"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1243
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1431
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1234
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1422
 #, kde-format
 msgid "Access Permissions"
 msgstr "הרשאות גישה"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1253
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1244
 #, kde-format
 msgid "This file is a link and does not have permissions."
 msgid_plural "All files are links and do not have permissions."
@@ -6236,64 +6236,64 @@ msgstr[1] "כל הקבצים הם קישורים ואין להם הרשאות."
 msgstr[2] "כל הקבצים הם קישורים ואין להם הרשאות."
 msgstr[3] "כל הקבצים הם קישורים ואין להם הרשאות."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1255
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1246
 #, kde-format
 msgid "Only the owner can change permissions."
 msgstr "רק הבעלים יכולים לשנות הרשאות."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1262
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1253
 #, kde-format
 msgid "O&wner:"
 msgstr "בע&לים:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1264
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1255
 #, kde-format
 msgid "Specifies the actions that the owner is allowed to do."
 msgstr "ציון הפעולות שהבעלים רשאים לבצע."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1267
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1258
 #, kde-format
 msgid "Gro&up:"
 msgstr "&קבוצה:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1269
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1260
 #, kde-format
 msgid "Specifies the actions that the members of the group are allowed to do."
 msgstr "ציון הפעולות שחברים בקבוצה רשאים לבצע."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1263
 #, kde-format
 msgid "O&thers:"
 msgstr "א&חרים:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1275
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1266
 #, kde-format
 msgid ""
 "Specifies the actions that all users, who are neither owner nor in the "
 "group, are allowed to do."
 msgstr "ציון הפעולות שרשאים לבצע כל המשתמשים שאינם הבעלים ואינם חברים בקבוצה."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1279
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1270
 #, kde-format
 msgid "Only own&er can delete or rename contents"
 msgstr "רק הבעלים יכולים לש&נות שמות או למחוק את התוכן"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1279
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1270
 #, kde-format
 msgid "Allow &executing file as program"
 msgstr "לאפשר ה&פעלת הקובץ כתוכנית"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
 #, kde-format
 msgid "Delete or rename:"
 msgstr "מחיקה או שינוי שם:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
 #, kde-format
 msgid "Execute:"
 msgstr "הרצה:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1282
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1273
 #, kde-format
 msgid ""
 "Enable this option to allow only the folder's owner to delete or rename the "
@@ -6304,7 +6304,7 @@ msgstr ""
 "והתיקיות שבה. משתמשים אחרים יוכלו רק להוסיף קבצים חדשים, מה שדורש את ההרשאה "
 "ל‚שינוי תוכן’."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1286
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1277
 #, kde-format
 msgid ""
 "Enable this option to mark the file as executable. This only makes sense for "
@@ -6313,42 +6313,42 @@ msgstr ""
 "בחירה באפשרות זו תסמן את הקובץ כניתן להפעלה. אפשרות זו הגיונית רק עבור "
 "תוכניות וסקריפטים, והיא נחוצה להפעלתם."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1290
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
 #, kde-format
 msgid "A&dvanced Permissions"
 msgstr "הרשאות מת&קדמות"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1298
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1289
 #, kde-format
 msgid "Ownership"
 msgstr "בעלות"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1306
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1297
 #, kde-format
 msgid "User:"
 msgstr "משתמש:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1344
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1335
 #, kde-format
 msgid "Group:"
 msgstr "קבוצה:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1378
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1369
 #, kde-format
 msgid "Apply changes to all subfolders and their contents"
 msgstr "החלת השינויים על כל תיקיות המשנה ותכולתן"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1421
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1412
 #, kde-format
 msgid "Advanced Permissions"
 msgstr "הרשאות מתקדמות"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1441
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1432
 #, kde-format
 msgid "Class"
 msgstr "מחלקה"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1448
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1439
 #, kde-format
 msgid ""
 "Show\n"
@@ -6357,22 +6357,22 @@ msgstr ""
 "הצגת\n"
 "רשומות"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1449
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1440
 #, kde-format
 msgid "This flag allows viewing the content of the folder."
 msgstr "דגל זה מאפשר להציג את תוכן התיקייה."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1451
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1442
 #, kde-format
 msgid "Read"
 msgstr "קריאה"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1452
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1443
 #, kde-format
 msgid "The Read flag allows viewing the content of the file."
 msgstr "דגל הקריאה מאפשר להציג את תוכן הקובץ."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1458
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1449
 #, kde-format
 msgid ""
 "Write\n"
@@ -6381,7 +6381,7 @@ msgstr ""
 "כתיבת\n"
 "רשומות"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1460
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1451
 #, kde-format
 msgid ""
 "This flag allows adding, renaming and deleting of files. Note that deleting "
@@ -6390,43 +6390,43 @@ msgstr ""
 "דגל זה מאפשר להוסיף, לשנות שמות ולמחוק קבצים. ראוי לשים לב שניתן להגביל "
 "מחיקות ושינויי שמות באמצעות הדגל „דביק”."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1463
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1454
 #, kde-format
 msgid "Write"
 msgstr "כתיבה"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1464
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1455
 #, kde-format
 msgid "The Write flag allows modifying the content of the file."
 msgstr "דגל הכתיבה מאפשר לשנות את תוכן הקובץ."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1470
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1461
 #, kde-format
 msgctxt "Enter folder"
 msgid "Enter"
 msgstr "כניסה"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1471
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1462
 #, kde-format
 msgid "Enable this flag to allow entering the folder."
 msgstr "הפעלת דגל זה תאפשר כניסה לתיקייה."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1473
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1464
 #, kde-format
 msgid "Exec"
 msgstr "הפעלה"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1474
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1465
 #, kde-format
 msgid "Enable this flag to allow executing the file as a program."
 msgstr "יש להפעיל דגל זה כדי לאפשר הפעלת קובץ כתוכנית."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1482
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1473
 #, kde-format
 msgid "Special"
 msgstr "מיוחד"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1487
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1478
 #, kde-format
 msgid ""
 "Special flag. Valid for the whole folder, the exact meaning of the flag can "
@@ -6435,24 +6435,24 @@ msgstr ""
 "דגל מיוחד. דגל זה חל על התיקייה כולה. ניתן לברר את המשמעות המדויקת של הדגל "
 "בעמודה השמאלית."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1491
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1482
 #, kde-format
 msgid ""
 "Special flag. The exact meaning of the flag can be seen in the right hand "
 "column."
 msgstr "דגל מיוחד. ניתן לברר את המשמעות המדויקת של הדגל בעמודה השמאלית."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1496
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1487
 #, kde-format
 msgid "User"
 msgstr "משתמש"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1500
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1491
 #, kde-format
 msgid "Group"
 msgstr "קבוצה"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1511
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1502
 #, kde-format
 msgid ""
 "If this flag is set, the owner of this folder will be the owner of all new "
@@ -6460,27 +6460,27 @@ msgid ""
 msgstr ""
 "אם דגל זה נבחר, הבעלים של תיקייה זו יהיו הבעלים של כל הקבצים החדשים שייווצרו."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1515
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1506
 #, kde-format
 msgid ""
 "If this file is an executable and the flag is set, it will be executed with "
 "the permissions of the owner."
 msgstr "אם קובץ זה ניתן להפעלה ודגל זה נבחר, הוא יופעל עם ההרשאות של הבעלים."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1522
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1513
 #, kde-format
 msgid ""
 "If this flag is set, the group of this folder will be set for all new files."
 msgstr "אם דגל זה נבחר, הקבוצה של תיקייה זו תוגדר עבור כל הקבצים חדשים."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1526
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1517
 #, kde-format
 msgid ""
 "If this file is an executable and the flag is set, it will be executed with "
 "the permissions of the group."
 msgstr "אם קובץ זה ניתן להפעלה ודגל זה נבחר, הוא יופעל עם ההרשאות של הקבוצה."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1533
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1524
 #, kde-format
 msgid ""
 "If the Sticky flag is set on a folder, only the owner and root can delete or "
@@ -6489,7 +6489,7 @@ msgstr ""
 "אם הדגל „דביק” הוגדר על תיקייה, רק הבעלים ומשתמש העל יכולים למחוק או לשנות "
 "שמות של קבצים. אחרת כל בעלי הרשאות הכתיבה יכולים לעשות זאת."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1538
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1529
 #, kde-format
 msgid ""
 "The Sticky flag on a file is ignored on Linux, but may be used on some "
@@ -6498,33 +6498,33 @@ msgstr ""
 "הדגלון „דביק” על קובץ זוכה להתעלמות בלינוקס אך יכול להיות שיש לו שימוש "
 "במערכת כלשהן"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1599
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1590
 #, kde-format
 msgid "Set UID"
 msgstr "הגדרת מזהה משתמש"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1603
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1594
 #, kde-format
 msgid "Set GID"
 msgstr "הגדרת מזהה קבוצה"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1607
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1598
 #, kde-format
 msgctxt "File permission"
 msgid "Sticky"
 msgstr "דביק"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1733
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1724
 #, kde-format
 msgid "Link"
 msgstr "קישור"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1753
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1744
 #, kde-format
 msgid "Varying (No Change)"
 msgstr "משתנה (ללא שינוי)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1864
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1855
 #, kde-format
 msgid "This file uses advanced permissions"
 msgid_plural "These files use advanced permissions."
@@ -6533,7 +6533,7 @@ msgstr[1] "הקבצים האלה משתמשים בהרשאות מתקדמות."
 msgstr[2] "הקבצים האלה משתמשים בהרשאות מתקדמות."
 msgstr[3] "הקבצים האלה משתמשים בהרשאות מתקדמות."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1886
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1877
 #, kde-format
 msgid "This folder uses advanced permissions."
 msgid_plural "These folders use advanced permissions."
@@ -6542,53 +6542,53 @@ msgstr[1] "התיקיות האלו משתמשות בהרשאות מתקדמות.
 msgstr[2] "התיקיות האלו משתמשות בהרשאות מתקדמות."
 msgstr[3] "התיקיות האלו משתמשות בהרשאות מתקדמות."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1900
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1891
 #, kde-format
 msgid "These files use advanced permissions."
 msgstr "קבצים אלה משתמשים בהרשאות מתקדמות."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2151
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2142
 #, kde-format
 msgctxt "@title:tab"
 msgid "C&hecksums"
 msgstr "סיכומי &ביקורת"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2316
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2307
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum… (%1%)"
 msgstr "סיכום הביקורת מאומת… (%1%)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2424
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2654
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2415
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2645
 #, kde-format
 msgctxt "@info:progress Calculating hash for multiple files"
 msgid "Calculating… (%1/%2)"
 msgstr "מחושב… (%1/%2)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2519
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2510
 #, kde-format
 msgid "Invalid checksum."
 msgstr "סיכום ביקורת שגוי."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2522
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2513
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The given input is not a valid MD5, SHA1 or SHA256 checksum."
 msgstr "הקלט אינו סיכום ביקורת תקף מהסוגים MD5,‏ SHA1 או SHA256."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2533
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2524
 #, kde-format
 msgid "Checksums match."
 msgstr "סיכומי הביקורת תואמים."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2536
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2527
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum match."
 msgstr "סיכום הביקורת שחושב וסיכום הביקורת הצפוי תואמים."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2548
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2539
 #, kde-format
 msgid ""
 "<p>Checksums do not match.</p>This may be due to a faulty download. Try re-"
@@ -6598,79 +6598,79 @@ msgstr ""
 "<p>סיכומי הביקורת סותרים.</p>כנראה ההורדה לא תקינה. עדיף לנסות להוריד את "
 "הקובץ שוב.<br/>אם האימות עדיין נכשל, יש ליצור קשר עם המקור שפרסם את הקובץ."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2554
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2545
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum differ."
 msgstr "סיכום הביקורת שחושב וסיכום הביקורת הצפוי שונים זה מזה."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2562
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2553
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum…"
 msgstr "סיכום הביקורת מאומת…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2630
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2621
 #, kde-format
 msgid "The checksums of all files are identical."
 msgstr "סיכום הביקורת של כל הקבצים זהה."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2635
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2626
 #, kde-format
 msgid "The selected files have different checksums."
 msgstr "לקבצים הנבחרים יש סיכומי ביקורת שונים."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2641
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2632
 #, kde-format
 msgctxt "@info:progress"
 msgid "Calculating…"
 msgstr "מחושב…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2656
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2647
 #, kde-format
 msgctxt "@info:progress Calculating hash"
 msgid "Calculating… (%1%)"
 msgstr "מחושב… (%1%)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2772
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2763
 #, kde-format
 msgid "U&RL"
 msgstr "כ&תובת"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2778
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2769
 #, kde-format
 msgid "URL:"
 msgstr "כתובת:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2847
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3118
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2838
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3109
 #, kde-format
 msgid ""
 "Could not save properties. Only entries on local file systems are supported."
 msgstr ""
 "אי אפשר לשמור את המאפיינים. יש תמיכה רק ברשומות במערכות הקבצים המקומיות."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2918
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2909
 #, kde-format
 msgid "&Application"
 msgstr "יי&שום"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3058
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3049
 #, kde-format
 msgid "Add File Type for %1"
 msgstr "הוספת סוג קובץ עבור %1"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3059
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3050
 #, kde-format
 msgid "Select one or more file types to add:"
 msgstr "נא לבחור סוג קובץ אחד או יותר להוספה:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3197
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3188
 #, kde-format
 msgid "Only executables on local file systems are supported."
 msgstr "יש תמיכה רק בקובצי ההפעלה במערכת המקומית."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3212
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3203
 #, kde-format
 msgid "Advanced Options for %1"
 msgstr "אפשרויות מתקדמות עבור %1"
@@ -6779,19 +6779,19 @@ msgstr "הגדרת קיצורי אינטרנט…"
 msgid "Open file dialog"
 msgstr "פתיחת חלונית קבצים"
 
-#: widgets/paste.cpp:70
+#: widgets/paste.cpp:67
 #, kde-format
 msgctxt "A default file name excluding extension for some pasted content"
 msgid "pasted file"
 msgstr "קובץ שהודבק"
 
-#: widgets/paste.cpp:80 widgets/paste.cpp:114
+#: widgets/paste.cpp:77 widgets/paste.cpp:111
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Paste Clipboard Content"
 msgstr "הדבקת תוכן לוח הגזירים"
 
-#: widgets/paste.cpp:134
+#: widgets/paste.cpp:131
 #, kde-format
 msgid ""
 "The clipboard has changed since you used 'paste': the chosen data format is "
@@ -6800,19 +6800,19 @@ msgstr ""
 "תכולת לוח הגזירים השתנתה מאז שהשתמשת ב„הדבקה”: תבנית הנתונים הנבחרת אינה "
 "ישימה עוד. נא להעתיק שוב את התוכן שמיועד להדבקה."
 
-#: widgets/paste.cpp:257
+#: widgets/paste.cpp:254
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste One Folder"
 msgstr "הדבקת תיקייה אחת"
 
-#: widgets/paste.cpp:257
+#: widgets/paste.cpp:254
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste One File"
 msgstr "הדבקת קובץ אחד"
 
-#: widgets/paste.cpp:259
+#: widgets/paste.cpp:256
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste One Item"
@@ -6822,25 +6822,25 @@ msgstr[1] "הדבקת שני פריטים"
 msgstr[2] "הדבקת %1 פריטים"
 msgstr[3] "הדבקת %1 פריטים"
 
-#: widgets/paste.cpp:261
+#: widgets/paste.cpp:258
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste Clipboard Contents…"
 msgstr "ה&דבקת תוכן לוח הגזירים…"
 
-#: widgets/paste.cpp:265
+#: widgets/paste.cpp:262
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"
 msgstr "הדבקה"
 
-#: widgets/pastedialog.cpp:58
+#: widgets/pastedialog.cpp:56
 #, kde-format
 msgctxt "@label"
 msgid "Data format:"
 msgstr "תבנית נתונים:"
 
-#: widgets/pastedialog.cpp:76
+#: widgets/pastedialog.cpp:74
 #, kde-format
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
@@ -6861,22 +6861,22 @@ msgstr "שם קובץ תכולת לוח הגזירים:"
 msgid "Filename for dropped contents:"
 msgstr "שם קובץ לתוכן שנגרר:"
 
-#: widgets/renamedialog.cpp:73
+#: widgets/renamedialog.cpp:68
 #, kde-format
 msgid "Date: %1"
 msgstr "תאריך: %1"
 
-#: widgets/renamedialog.cpp:86
+#: widgets/renamedialog.cpp:81
 #, kde-format
 msgid "Size: %1"
 msgstr "גודל: %1"
 
-#: widgets/renamedialog.cpp:279
+#: widgets/renamedialog.cpp:274
 #, kde-format
 msgid "Appl&y to All"
 msgstr "ה&חלה על הכול"
 
-#: widgets/renamedialog.cpp:280
+#: widgets/renamedialog.cpp:275
 #, kde-format
 msgid ""
 "When this is checked, the button pressed will be applied to all subsequent "
@@ -6888,7 +6888,7 @@ msgstr ""
 "שארית זמן ריצת המשימה.\n"
 "אם לא לחצת על דילוג עדיין תופענה בקשות במקרה של סתירה מול קובץ קיים בתיקייה."
 
-#: widgets/renamedialog.cpp:284
+#: widgets/renamedialog.cpp:279
 #, kde-format
 msgid ""
 "When this is checked, the button pressed will be applied to all subsequent "
@@ -6897,38 +6897,38 @@ msgstr ""
 "כשהאפשרות הזאת מסומנת, לחיצה על הכפתור תחול על כל הסתירות הבאות למשך שארית "
 "ריצת המשימה."
 
-#: widgets/renamedialog.cpp:290
+#: widgets/renamedialog.cpp:285
 #, kde-format
 msgid "&Rename"
 msgstr "&שינוי שם"
 
-#: widgets/renamedialog.cpp:292
+#: widgets/renamedialog.cpp:287
 #, kde-format
 msgid "Suggest New &Name"
 msgstr "הצעת שם &חדש"
 
-#: widgets/renamedialog.cpp:298
+#: widgets/renamedialog.cpp:293
 #, kde-format
 msgid "&Skip"
 msgstr "&דילוג"
 
-#: widgets/renamedialog.cpp:299
+#: widgets/renamedialog.cpp:294
 #, kde-format
 msgid "Do not copy or move this folder, skip to the next item instead"
 msgstr "לא להעביר או להעתיק תיקייה זו, לדלג לפריט הבא במקום"
 
-#: widgets/renamedialog.cpp:300
+#: widgets/renamedialog.cpp:295
 #, kde-format
 msgid "Do not copy or move this file, skip to the next item instead"
 msgstr "לא להעביר או להעתיק קובץ זה, לדלג לפריט הבא במקום"
 
-#: widgets/renamedialog.cpp:311
+#: widgets/renamedialog.cpp:306
 #, kde-format
 msgctxt "Write files into an existing folder"
 msgid "&Write Into"
 msgstr "&כתיבה אל"
 
-#: widgets/renamedialog.cpp:314
+#: widgets/renamedialog.cpp:309
 #, kde-format
 msgid ""
 "Files and folders will be copied into the existing directory, alongside its "
@@ -6939,13 +6939,13 @@ msgstr ""
 "קבצים ותיקיות יועתקו לתיקייה הקיימת לצד התוכן הקיים. \n"
 "המערכת תשאל אותך במקרה של התנגשות עם קובץ קיים במערכת."
 
-#: widgets/renamedialog.cpp:319
+#: widgets/renamedialog.cpp:314
 #, kde-format
 msgctxt "Overwrite files into an existing folder when files are older"
 msgid "&Overwrite older files"
 msgstr "&שכתוב קבצים ישנים"
 
-#: widgets/renamedialog.cpp:323
+#: widgets/renamedialog.cpp:318
 #, kde-format
 msgid ""
 "Destination files which have older modification times will be overwritten by "
@@ -6953,12 +6953,12 @@ msgid ""
 msgstr ""
 "קובצי היעד שיש להם מועדי שינוי ישנים יותר יידרסו על ידי המקור, אחת ידולגו."
 
-#: widgets/renamedialog.cpp:335
+#: widgets/renamedialog.cpp:330
 #, kde-format
 msgid "&Resume"
 msgstr "&חידוש"
 
-#: widgets/renamedialog.cpp:344
+#: widgets/renamedialog.cpp:339
 #, kde-format
 msgid ""
 "This action would overwrite '%1' with itself.\n"
@@ -6967,129 +6967,129 @@ msgstr ""
 "פעולה זו תשכתב את ‚%1’ על גבי עצמו.\n"
 "נא למלא שם חדש לקובץ:"
 
-#: widgets/renamedialog.cpp:350
+#: widgets/renamedialog.cpp:345
 #, kde-format
 msgid "C&ontinue"
 msgstr "המ&שך"
 
-#: widgets/renamedialog.cpp:418
+#: widgets/renamedialog.cpp:413
 #, kde-format
 msgid "Would you like to overwrite the destination?"
 msgstr "לשכתב את היעד?"
 
-#: widgets/renamedialog.cpp:420
+#: widgets/renamedialog.cpp:415
 #, kde-format
 msgid "Would you like to merge the contents of '%1' into '%2'?"
 msgstr "למזג את התוכן של ‚%1’ לתוך ‚%2’?"
 
-#: widgets/renamedialog.cpp:463
+#: widgets/renamedialog.cpp:458
 #, kde-format
 msgid "The source is <b>more recent</b>."
 msgstr "המקור <b>עדכני יותר</b>."
 
-#: widgets/renamedialog.cpp:465
+#: widgets/renamedialog.cpp:460
 #, kde-format
 msgid "The source is <b>older</b>."
 msgstr "המקור <b>ישן יותר</b>."
 
-#: widgets/renamedialog.cpp:474
+#: widgets/renamedialog.cpp:469
 #, kde-format
 msgid "The source is <b>smaller by %1</b>."
 msgstr "המקור <b>קטן ב־%1</b>."
 
-#: widgets/renamedialog.cpp:477
+#: widgets/renamedialog.cpp:472
 #, kde-format
 msgid "The source is <b>bigger by %1</b>."
 msgstr "המקור <b>גדול ב־%1</b>."
 
-#: widgets/renamedialog.cpp:491
+#: widgets/renamedialog.cpp:486
 #, kde-format
 msgid "The files are <b>identical</b>."
 msgstr "הקבצים <b>זהים</b>."
 
-#: widgets/renamedialog.cpp:494
+#: widgets/renamedialog.cpp:489
 #, kde-format
 msgid "The files <b>seem identical</b>."
 msgstr "הקבצים <b>נראים זהים</b>."
 
-#: widgets/renamedialog.cpp:498
+#: widgets/renamedialog.cpp:493
 #, kde-format
 msgid "The files are <b>different</b>."
 msgstr "הקבצים <b>שונים</b>."
 
-#: widgets/renamedialog.cpp:506
+#: widgets/renamedialog.cpp:501
 #, kde-format
 msgid ""
 "The files are likely to be identical: they have the same size and their "
 "contents are the same at the beginning, middle and end."
 msgstr "הקבצים נראים זהים: יש להם אותו הגודל ותחילת, אמצע וסוף התוכן שלהם זהה."
 
-#: widgets/renamedialog.cpp:520
+#: widgets/renamedialog.cpp:515
 #, kde-format
 msgctxt "@action:button"
 msgid "Compare Files"
 msgstr "השוואת קבצים"
 
-#: widgets/renamedialog.cpp:533
+#: widgets/renamedialog.cpp:528
 #, kde-format
 msgid "An older item named '%1' already exists."
 msgstr "כבר קיים פריט קודם בשם ‚%1’."
 
-#: widgets/renamedialog.cpp:535
+#: widgets/renamedialog.cpp:530
 #, kde-format
 msgid "A similar file named '%1' already exists."
 msgstr "כבר קיים קובץ דומה בשם ‚%1’."
 
-#: widgets/renamedialog.cpp:537
+#: widgets/renamedialog.cpp:532
 #, kde-format
 msgid "A more recent item named '%1' already exists."
 msgstr "כבר קיים פריט עדכני יותר בשם ‚%1’."
 
-#: widgets/renamedialog.cpp:550
+#: widgets/renamedialog.cpp:545
 #, kde-format
 msgid "Rename:"
 msgstr "שינוי שם:"
 
-#: widgets/renamefiledialog.cpp:174
+#: widgets/renamefiledialog.cpp:173
 #, kde-kuit-format
 msgctxt "@label:textbox"
 msgid "Rename the item <filename>%1</filename> to:"
 msgstr "שינוי שם הפריט <filename>%1</filename> לשם:"
 
-#: widgets/renamefiledialog.cpp:224 widgets/renamefiledialog.cpp:615
+#: widgets/renamefiledialog.cpp:223 widgets/renamefiledialog.cpp:614
 #, kde-kuit-format
 msgctxt "@info error a file already exists"
 msgid "A file named <filename>%1</filename> already exists."
 msgstr "כבר קיים קובץ בשם <filename>%1</filename>."
 
-#: widgets/renamefiledialog.cpp:227
+#: widgets/renamefiledialog.cpp:226
 #, kde-kuit-format
 msgctxt "@info %1 is an invalid filename"
 msgid "<filename>%1</filename> is not a valid file name."
 msgstr "<filename>%1</filename> אינו שם קובץ תקין."
 
-#: widgets/renamefiledialog.cpp:235
+#: widgets/renamefiledialog.cpp:234
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this folder's name will hide it from view."
 msgstr "הוספת נקודה לתחילת שם התיקייה הזאת תסתיר אותה מהתצוגה."
 
-#: widgets/renamefiledialog.cpp:236
+#: widgets/renamefiledialog.cpp:235
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this file's name will hide it from view."
 msgstr "הוספת נקודה לתחילת שם הקובץ הזה תסתיר אותו מהתצוגה."
 
-#: widgets/renamefiledialog.cpp:244
+#: widgets/renamefiledialog.cpp:243
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The file's type may change, which could prevent it from opening correctly."
 msgstr "סוג הקובץ עשוי להשתנות, מה שיכול למנוע ממנו להיפתח כראוי."
 
-#: widgets/renamefiledialog.cpp:265
+#: widgets/renamefiledialog.cpp:264
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Rename the %1 selected item to:"
@@ -7099,31 +7099,31 @@ msgstr[1] "לשנות את שמות שני הפריטים הנבחרים לכד�
 msgstr[2] "לשנות את שמות %1 הפריטים הנבחרים לכדי:"
 msgstr[3] "לשנות את שמות %1 הפריטים הנבחרים לכדי:"
 
-#: widgets/renamefiledialog.cpp:268
+#: widgets/renamefiledialog.cpp:267
 #, kde-format
 msgctxt "@info"
 msgid "# will be replaced by ascending numbers starting with:"
 msgstr "# יוחלף במספרים עולים החל מ־:"
 
-#: widgets/renamefiledialog.cpp:283
+#: widgets/renamefiledialog.cpp:282
 #, kde-format
 msgctxt "@item:inlistbox the new name is the whole file name"
 msgid "Replace filename"
 msgstr "החלפת שם קובץ"
 
-#: widgets/renamefiledialog.cpp:284
+#: widgets/renamefiledialog.cpp:283
 #, kde-format
 msgctxt "@item:inlistbox as in insert the new name before the filename"
 msgid "Before filename"
 msgstr "לפני שם הקובץ"
 
-#: widgets/renamefiledialog.cpp:285
+#: widgets/renamefiledialog.cpp:284
 #, kde-format
 msgctxt "@item:inlistbox as in insert the new name after the filename"
 msgid "After filename"
 msgstr "אחרי שם הקובץ"
 
-#: widgets/renamefiledialog.cpp:338
+#: widgets/renamefiledialog.cpp:337
 #, kde-format
 msgctxt ""
 "Template putting the number before the old file name, # is replaced by a "
@@ -7131,7 +7131,7 @@ msgctxt ""
 msgid "#_"
 msgstr "#_"
 
-#: widgets/renamefiledialog.cpp:340
+#: widgets/renamefiledialog.cpp:339
 #, kde-format
 msgctxt ""
 "Template putting the number after the old file name, # is replaced by a "
@@ -7139,7 +7139,7 @@ msgctxt ""
 msgid "_#"
 msgstr "_#"
 
-#: widgets/renamefiledialog.cpp:342
+#: widgets/renamefiledialog.cpp:341
 #, kde-format
 msgctxt ""
 "This a template for new filenames, # is replaced by a number later, must be "
@@ -7147,7 +7147,7 @@ msgctxt ""
 msgid "New name #"
 msgstr "שם חדש #"
 
-#: widgets/renamefiledialog.cpp:418
+#: widgets/renamefiledialog.cpp:417
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -7157,7 +7157,7 @@ msgstr ""
 "שם קובץ שגוי: השם החדש אמור להכיל רצף אחד של #, אלא אם כן לכל הקבצים יש "
 "סיומות שונות."
 
-#: widgets/renamefiledialog.cpp:447
+#: widgets/renamefiledialog.cpp:446
 #, kde-format
 msgctxt "@label:textbox by: [Replacing: xx] [With: yy]"
 msgid "Rename the %1 selected item by:"
@@ -7167,37 +7167,37 @@ msgstr[1] "לשנות את שמות שני הפריטים הנבחרים לכד�
 msgstr[2] "לשנות את שמות %1 הפריטים הנבחרים לכדי:"
 msgstr[3] "לשנות את שמות %1 הפריטים הנבחרים לכדי:"
 
-#: widgets/renamefiledialog.cpp:451
+#: widgets/renamefiledialog.cpp:450
 #, kde-format
 msgctxt "@info replace as in replacing [value] with [value]"
 msgid "Replacing:"
 msgstr "יוחלף:"
 
-#: widgets/renamefiledialog.cpp:453
+#: widgets/renamefiledialog.cpp:452
 #, kde-format
 msgctxt "@info placeholder text"
 msgid "Pattern"
 msgstr "תבנית"
 
-#: widgets/renamefiledialog.cpp:457
+#: widgets/renamefiledialog.cpp:456
 #, kde-format
 msgctxt "@info with as in replacing [value] with [value]"
 msgid "With:"
 msgstr "ב־:"
 
-#: widgets/renamefiledialog.cpp:459
+#: widgets/renamefiledialog.cpp:458
 #, kde-format
 msgctxt "@info placeholder text"
 msgid "Replacement"
 msgstr "החלפה"
 
-#: widgets/renamefiledialog.cpp:506
+#: widgets/renamefiledialog.cpp:505
 #, kde-format
 msgctxt "@info pattern as in text replacement pattern"
 msgid "No file name contains the pattern."
 msgstr "אף שם קובץ לא מכיל את התבנית."
 
-#: widgets/renamefiledialog.cpp:515
+#: widgets/renamefiledialog.cpp:514
 #, kde-kuit-format
 msgctxt "@info pattern as in text replacement pattern"
 msgid ""
@@ -7207,7 +7207,7 @@ msgstr ""
 "החלפה של „%1” בחלופה ריקה יגרום לכך ששם הקובץ של <filename>%2</filename> "
 "יהיה ריק."
 
-#: widgets/renamefiledialog.cpp:541
+#: widgets/renamefiledialog.cpp:540
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Rename the %1 selected item:"
@@ -7217,79 +7217,79 @@ msgstr[1] "לשנות את שמות שני הפריטים הנבחרים לכד�
 msgstr[2] "לשנות את שמות %1 הפריטים הנבחרים לכדי:"
 msgstr[3] "לשנות את שמות %1 הפריטים הנבחרים לכדי:"
 
-#: widgets/renamefiledialog.cpp:544
+#: widgets/renamefiledialog.cpp:543
 #, kde-format
 msgctxt "@label:textbox add text to a filename"
 msgid "Add Text:"
 msgstr "הוספת טקסט:"
 
-#: widgets/renamefiledialog.cpp:546
+#: widgets/renamefiledialog.cpp:545
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Text to add"
 msgstr "טקסט להוספה"
 
-#: widgets/renamefiledialog.cpp:551
+#: widgets/renamefiledialog.cpp:550
 #, kde-format
 msgctxt "@item:inlistbox as in insert text before filename"
 msgid "Before filename"
 msgstr "שם קובץ לפני"
 
-#: widgets/renamefiledialog.cpp:552
+#: widgets/renamefiledialog.cpp:551
 #, kde-format
 msgctxt "@item:inlistbox as in insert text after filename"
 msgid "After filename"
 msgstr "שם קובץ אחרי"
 
-#: widgets/renamefiledialog.cpp:664
+#: widgets/renamefiledialog.cpp:663
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Item"
 msgstr "שינוי שם פריט"
 
-#: widgets/renamefiledialog.cpp:664
+#: widgets/renamefiledialog.cpp:663
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Items"
 msgstr "שינוי שמות פריטים"
 
-#: widgets/renamefiledialog.cpp:675
+#: widgets/renamefiledialog.cpp:674
 #, kde-format
 msgctxt "@action:button"
 msgid "&Rename"
 msgstr "&שינוי שם"
 
-#: widgets/renamefiledialog.cpp:684
+#: widgets/renamefiledialog.cpp:683
 #, kde-format
 msgctxt "@info"
 msgid "How to rename:"
 msgstr "איך לשנות שם:"
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Enumerate"
 msgstr "ספירה"
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Replace text"
 msgstr "החלפת טקסט"
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Add text"
 msgstr "הוספת טקסט"
 
-#: widgets/renamefiledialog.cpp:705
+#: widgets/renamefiledialog.cpp:704
 #, kde-format
 msgctxt "@info As in filename renaming preview"
 msgid "Preview:"
 msgstr "תצוגה מקדימה:"
 
-#: widgets/renamefiledialog.cpp:844
+#: widgets/renamefiledialog.cpp:843
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename> cannot be renamed to an empty file name."
@@ -7335,7 +7335,7 @@ msgstr "להסתיר את הקובץ הזה?"
 
 #: widgets/renamefilewarningdialog.cpp:68
 #: widgets/renamefilewarningdialog.cpp:118
-#: widgets/widgetsaskuseractionhandler.cpp:417
+#: widgets/widgetsaskuseractionhandler.cpp:416
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
@@ -7379,32 +7379,32 @@ msgctxt "@title:window"
 msgid "Change File Type"
 msgstr "שינוי סוג קובץ"
 
-#: widgets/skipdialog.cpp:28
+#: widgets/skipdialog.cpp:26
 #, kde-format
 msgid "Information"
 msgstr "מידע"
 
-#: widgets/skipdialog.cpp:47
+#: widgets/skipdialog.cpp:45
 #, kde-format
 msgid "Replace"
 msgstr "החלפה"
 
-#: widgets/skipdialog.cpp:53
+#: widgets/skipdialog.cpp:51
 #, kde-format
 msgid "Retry"
 msgstr "לנסות שוב"
 
-#: widgets/skipdialog.cpp:60
+#: widgets/skipdialog.cpp:58
 #, kde-format
 msgid "Replace All"
 msgstr "להחליף הכול"
 
-#: widgets/skipdialog.cpp:67
+#: widgets/skipdialog.cpp:65
 #, kde-format
 msgid "Skip"
 msgstr "דילוג"
 
-#: widgets/skipdialog.cpp:71
+#: widgets/skipdialog.cpp:69
 #, kde-format
 msgid "Skip All"
 msgstr "לדלג על הכול"
@@ -7491,7 +7491,7 @@ msgstr ""
 "השרת המרוחק לא שלח תעודות SSL.\n"
 "מבוטל כיוון שאי אפשר לאמת את זהות השרת."
 
-#: widgets/sslui.cpp:50 widgets/widgetsaskuseractionhandler.cpp:519
+#: widgets/sslui.cpp:50 widgets/widgetsaskuseractionhandler.cpp:518
 #, kde-format
 msgid ""
 "The server failed the authenticity check (%1).\n"
@@ -7500,7 +7500,7 @@ msgstr ""
 "השרת נכשל בבדיקת האימות (%1).\n"
 "\n"
 
-#: widgets/widgetsaskuseractionhandler.cpp:236
+#: widgets/widgetsaskuseractionhandler.cpp:235
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7511,7 +7511,7 @@ msgstr ""
 "למחוק את הפריט הזה לצמיתות?<nl/><nl/><filename>%1</filename><nl/><nl/"
 "><emphasis strong='true'>זו פעולה בלתי הפיכה.</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:242
+#: widgets/widgetsaskuseractionhandler.cpp:241
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7533,7 +7533,7 @@ msgstr[3] ""
 "למחוק את %1 הפריטים האלה לצמיתות?<nl/><nl/><emphasis strong='true'>זו פעולה "
 "בלתי הפיכה.</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:255
+#: widgets/widgetsaskuseractionhandler.cpp:254
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7545,7 +7545,7 @@ msgstr ""
 "%1</filename><nl/><nl/><emphasis strong='true'>זו פעולה בלתי הפיכה.</"
 "emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:262
+#: widgets/widgetsaskuseractionhandler.cpp:261
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7568,7 +7568,7 @@ msgstr[3] ""
 "האשפה מלאה מכדי לקבל את %1 הקבצים האלה. למחוק אותם לצמיתות במקום?<nl/"
 "><emphasis strong='true'>זו פעולה בלתי הפיכה.</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:277
+#: widgets/widgetsaskuseractionhandler.cpp:276
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7580,7 +7580,7 @@ msgstr ""
 "%1</filename><nl/><nl/><emphasis strong='true'>זו פעולה בלתי הפיכה.</"
 "emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:284
+#: widgets/widgetsaskuseractionhandler.cpp:283
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7604,7 +7604,7 @@ msgstr[3] ""
 "האשפה לא זמינה למקום של %1 הפריטים האלה. למחוק אותו לצמיתות במקום?<nl/"
 "><emphasis strong='true'>זאת פעולה בלתי הפיכה.</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:312
+#: widgets/widgetsaskuseractionhandler.cpp:311
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Do you really want to move this %1 item to the Trash?"
@@ -7614,24 +7614,24 @@ msgstr[1] "להעביר את שני הפריטים האלה לאשפה?"
 msgstr[2] "להעביר את %1 הפריטים האלה לאשפה?"
 msgstr[3] "להעביר את %1 הפריטים האלה לאשפה?"
 
-#: widgets/widgetsaskuseractionhandler.cpp:369
+#: widgets/widgetsaskuseractionhandler.cpp:368
 #, kde-format
 msgctxt "@option:checkbox"
 msgid "Do not ask again"
 msgstr "לא לשאול שוב"
 
-#: widgets/widgetsaskuseractionhandler.cpp:443
+#: widgets/widgetsaskuseractionhandler.cpp:442
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not show this message again"
 msgstr "לא להציג את ההודעה הזאת שוב"
 
-#: widgets/widgetsaskuseractionhandler.cpp:585
+#: widgets/widgetsaskuseractionhandler.cpp:584
 #, kde-format
 msgid "The peer SSL certificate chain appears to be corrupt."
 msgstr "נראה שתעודת ה־SSL המרוחקת פגומה."
 
-#: widgets/widgetsaskuseractionhandler.cpp:588
+#: widgets/widgetsaskuseractionhandler.cpp:587
 #, kde-format
 msgid "SSL"
 msgstr "SSL"

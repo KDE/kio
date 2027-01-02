@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2027-01-01 00:56+0000\n"
+"POT-Creation-Date: 2027-01-02 00:55+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -32,12 +32,12 @@ msgstr ""
 "guoyunhebrave@gmail.com, jxiong@offtopic.org, lilith.ex@gmail.com, "
 "shuizhuyuanluo@126.com, tds00@qq.com, lark@linux.net.cn, wengxt@gmail.com"
 
-#: core/chmodjob.cpp:197
+#: core/chmodjob.cpp:196
 #, kde-format
 msgid "Could not modify the ownership of file %1"
 msgstr "无法修改文件 %1 的所有者"
 
-#: core/chmodjob.cpp:231
+#: core/chmodjob.cpp:230
 #, kde-kuit-format
 msgid ""
 "Could not modify the ownership of file <filename>%1</filename>. You have "
@@ -45,7 +45,7 @@ msgid ""
 msgstr ""
 "无法修改文件 <filename>%1</filename> 的所有者。您没有足够的权限执行此操作。"
 
-#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:720
+#: core/copyjob.cpp:184 kioworkers/file/file_unix.cpp:720
 #, kde-format
 msgctxt ""
 "The first arg is the path to the symlink that couldn't be created, the "
@@ -57,7 +57,7 @@ msgstr ""
 "无法创建符号链接“%1”。\n"
 "目标文件系统 (%2) 不支持符号链接。"
 
-#: core/copyjob.cpp:201
+#: core/copyjob.cpp:196
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -70,7 +70,7 @@ msgstr ""
 "目标文件系统 (%2) 不允许文件夹名称包含以下字符：%3\n"
 "选择“替换”将把目标文件夹名称中的所有无效字符替换为下划线“_”。"
 
-#: core/copyjob.cpp:209
+#: core/copyjob.cpp:204
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -83,69 +83,69 @@ msgstr ""
 "目标文件系统 (%2) 不允许文件名称包含以下字符：%3\n"
 "选择“替换”将把目标文件名称中的所有无效字符替换为下划线“_”。"
 
-#: core/copyjob.cpp:1649 core/job_error.cpp:588
+#: core/copyjob.cpp:1644 core/job_error.cpp:591
 #, kde-format
 msgid "Folder Already Exists"
 msgstr "文件夹已存在"
 
-#: core/copyjob.cpp:1984 core/copyjob.cpp:3219 core/filecopyjob.cpp:394
-#: core/job_error.cpp:577 widgets/paste.cpp:50
+#: core/copyjob.cpp:1979 core/copyjob.cpp:3214 core/filecopyjob.cpp:396
+#: core/job_error.cpp:580 widgets/paste.cpp:47
 #, kde-format
 msgid "File Already Exists"
 msgstr "文件已存在"
 
-#: core/copyjob.cpp:1984 core/copyjob.cpp:3219
+#: core/copyjob.cpp:1979 core/copyjob.cpp:3214
 #, kde-format
 msgid "Already Exists as Folder"
 msgstr "已存在同名文件夹"
 
-#: core/copyjob.cpp:2142 kioworkers/trash/kio_trash.cpp:294
+#: core/copyjob.cpp:2137 kioworkers/trash/kio_trash.cpp:294
 #, kde-format
 msgid "Trash"
 msgstr "回收站"
 
-#: core/copyjob.cpp:2939
+#: core/copyjob.cpp:2934
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
 msgstr "%1 在复制后已被更改，所以它没有被删除。"
 
-#: core/desktopexecparser.cpp:335
+#: core/desktopexecparser.cpp:334
 #, kde-format
 msgid "No Exec field in %1"
 msgstr "%1 没有 Exec 字段"
 
-#: core/desktopexecparser.cpp:360
+#: core/desktopexecparser.cpp:359
 #, kde-format
 msgid "Could not find the program '%1'"
 msgstr "无法找到程序“%1”"
 
-#: core/desktopexecparser.cpp:363
+#: core/desktopexecparser.cpp:362
 #, kde-format
 msgid ""
 "The program '%1' was found at '%2' but it is missing executable permissions."
 msgstr "程序“%1”已在“%2”中找到，但它缺少可执行权限。"
 
-#: core/desktopexecparser.cpp:365
+#: core/desktopexecparser.cpp:364
 #, kde-format
 msgid "The program '%1' is missing executable permissions."
 msgstr "程序“%1”缺少可执行权限。"
 
-#: core/desktopexecparser.cpp:379
+#: core/desktopexecparser.cpp:378
 #, kde-format
 msgid "Syntax error in command %1 coming from %2"
 msgstr "%2 的命令 %1 有语法错误"
 
-#: core/desktopexecparser.cpp:450
+#: core/desktopexecparser.cpp:449
 #, kde-format
 msgid "Mounting the network location was interrupted."
 msgstr "此网络位置的挂载被中断。"
 
-#: core/desktopexecparser.cpp:524
+#: core/desktopexecparser.cpp:523
 #, kde-format
 msgid "Terminal %1 not found while trying to run %2"
 msgstr "尝试运行 %2 时找不到终端 %1"
 
-#: core/desktopexecparser.cpp:541
+#: core/desktopexecparser.cpp:540
 #, kde-format
 msgid "Syntax error in command %1 while trying to run %2"
 msgstr "尝试运行 %2 时在命令 %1 中遇到语法错误"
@@ -161,49 +161,49 @@ msgid ""
 "Accessing %1 through a local path requires kio-fuse, which is not available."
 msgstr "通过本地路径访问 %1 需要 kio-fuse，但它当前不可用。"
 
-#: core/global.cpp:79
+#: core/global.cpp:78
 #, kde-format
 msgid "1 day %2"
 msgid_plural "%1 days %2"
 msgstr[0] "%1 天 %2"
 
-#: core/global.cpp:88 core/global.cpp:104
+#: core/global.cpp:87 core/global.cpp:103
 #, kde-format
 msgid "%1 Item"
 msgid_plural "%1 Items"
 msgstr[0] "%1 个项目"
 
-#: core/global.cpp:92
+#: core/global.cpp:91
 #, kde-format
 msgid "1 Folder"
 msgid_plural "%1 Folders"
 msgstr[0] "%1 个文件夹"
 
-#: core/global.cpp:93
+#: core/global.cpp:92
 #, kde-format
 msgid "1 File"
 msgid_plural "%1 Files"
 msgstr[0] "%1 个文件"
 
-#: core/global.cpp:95
+#: core/global.cpp:94
 #, kde-format
 msgctxt "folders, files (size)"
 msgid "%1, %2 (%3)"
 msgstr "%1，%2 (%3)"
 
-#: core/global.cpp:96
+#: core/global.cpp:95
 #, kde-format
 msgctxt "folders, files"
 msgid "%1, %2"
 msgstr "%1，%2"
 
-#: core/global.cpp:98
+#: core/global.cpp:97
 #, kde-format
 msgctxt "files (size)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: core/global.cpp:105
+#: core/global.cpp:104
 #, kde-format
 msgctxt "items: folders, files (size)"
 msgid "%1: %2"
@@ -299,22 +299,22 @@ msgctxt "@title job"
 msgid "Unmounting"
 msgstr "正在卸载"
 
-#: core/job_error.cpp:37
+#: core/job_error.cpp:40
 #, kde-format
 msgid "Could not read %1."
 msgstr "无法读取 %1。"
 
-#: core/job_error.cpp:40
+#: core/job_error.cpp:43
 #, kde-format
 msgid "Could not write to %1."
 msgstr "无法写入 %1。"
 
-#: core/job_error.cpp:43
+#: core/job_error.cpp:46
 #, kde-format
 msgid "Could not start process %1."
 msgstr "无法启动进程 %1。"
 
-#: core/job_error.cpp:46
+#: core/job_error.cpp:49
 #, kde-format
 msgid ""
 "Internal Error\n"
@@ -325,62 +325,62 @@ msgstr ""
 "请到 https://bugs.kde.org 网站提交一个完整的错误报告\n"
 "%1"
 
-#: core/job_error.cpp:49
+#: core/job_error.cpp:52
 #, kde-format
 msgid "Malformed URL %1."
 msgstr "格式错误的 URL %1。"
 
-#: core/job_error.cpp:52
+#: core/job_error.cpp:55
 #, kde-format
 msgid "The protocol %1 is not supported."
 msgstr "不支持协议 %1。"
 
-#: core/job_error.cpp:55
+#: core/job_error.cpp:58
 #, kde-format
 msgid "The protocol %1 is only a filter protocol."
 msgstr "协议 %1 只是一个过滤协议。"
 
-#: core/job_error.cpp:62
+#: core/job_error.cpp:65
 #, kde-format
 msgid "%1 is a folder, but a file was expected."
 msgstr "%1 是一个文件夹，但程序需要的是一个文件。"
 
-#: core/job_error.cpp:65
+#: core/job_error.cpp:68
 #, kde-format
 msgid "%1 is a file, but a folder was expected."
 msgstr "%1 是一个文件，但程序需要的是一个文件夹。"
 
-#: core/job_error.cpp:68
+#: core/job_error.cpp:71
 #, kde-format
 msgid "The file or folder %1 does not exist."
 msgstr "文件或者文件夹 %1 不存在。"
 
-#: core/job_error.cpp:71
+#: core/job_error.cpp:74
 #, kde-format
 msgid "A file named %1 already exists."
 msgstr "名为 %1 的文件已存在。"
 
-#: core/job_error.cpp:74
+#: core/job_error.cpp:77
 #, kde-format
 msgid "A folder named %1 already exists."
 msgstr "名为 %1 的文件夹已存在。"
 
-#: core/job_error.cpp:77
+#: core/job_error.cpp:80
 #, kde-format
 msgid "No hostname specified."
 msgstr "没有指定主机名。"
 
-#: core/job_error.cpp:77
+#: core/job_error.cpp:80
 #, kde-format
 msgid "Unknown host %1"
 msgstr "未知的主机 %1"
 
-#: core/job_error.cpp:80
+#: core/job_error.cpp:83
 #, kde-format
 msgid "Access denied to %1."
 msgstr "拒绝访问 %1。"
 
-#: core/job_error.cpp:83
+#: core/job_error.cpp:86
 #, kde-format
 msgid ""
 "Access denied.\n"
@@ -389,47 +389,47 @@ msgstr ""
 "拒绝访问。\n"
 "无法写入 %1。"
 
-#: core/job_error.cpp:86
+#: core/job_error.cpp:89
 #, kde-format
 msgid "Could not enter folder %1."
 msgstr "无法进入文件夹 %1。"
 
-#: core/job_error.cpp:89
+#: core/job_error.cpp:92
 #, kde-format
 msgid "The protocol %1 does not implement a folder service."
 msgstr "协议 %1 尚未实现文件夹服务。"
 
-#: core/job_error.cpp:92
+#: core/job_error.cpp:95
 #, kde-format
 msgid "Found a cyclic link in %1."
 msgstr "在 %1 中发现一个循环链接。"
 
-#: core/job_error.cpp:95
+#: core/job_error.cpp:98
 #, kde-format
 msgid "Found a cyclic link while copying %1."
 msgstr "在复制 %1 时发现一个循环链接。"
 
-#: core/job_error.cpp:98
+#: core/job_error.cpp:101
 #, kde-format
 msgid "Could not create socket for accessing %1."
 msgstr "无法为访问 %1 创建套接字。"
 
-#: core/job_error.cpp:101
+#: core/job_error.cpp:104
 #, kde-format
 msgid "Could not connect to host %1."
 msgstr "无法连接到主机 %1。"
 
-#: core/job_error.cpp:104
+#: core/job_error.cpp:107
 #, kde-format
 msgid "Connection to host %1 is broken."
 msgstr "与主机 %1 的连接中断。"
 
-#: core/job_error.cpp:107
+#: core/job_error.cpp:110
 #, kde-format
 msgid "The protocol %1 is not a filter protocol."
 msgstr "协议 %1 不是一个过滤协议。"
 
-#: core/job_error.cpp:110
+#: core/job_error.cpp:113
 #, kde-format
 msgid ""
 "Could not mount device.\n"
@@ -440,7 +440,7 @@ msgstr ""
 "报告的错误为：\n"
 "%1"
 
-#: core/job_error.cpp:113
+#: core/job_error.cpp:116
 #, kde-format
 msgid ""
 "Could not unmount device.\n"
@@ -451,82 +451,82 @@ msgstr ""
 "报告的错误为：\n"
 "%1"
 
-#: core/job_error.cpp:116
+#: core/job_error.cpp:119
 #, kde-format
 msgid "Could not read file %1."
 msgstr "无法读取文件 %1。"
 
-#: core/job_error.cpp:119
+#: core/job_error.cpp:122
 #, kde-format
 msgid "Could not write to file %1."
 msgstr "无法写入文件 %1。"
 
-#: core/job_error.cpp:122
+#: core/job_error.cpp:125
 #, kde-format
 msgid "Could not bind %1."
 msgstr "无法绑定 %1。"
 
-#: core/job_error.cpp:125
+#: core/job_error.cpp:128
 #, kde-format
 msgid "Could not listen %1."
 msgstr "无法监听 %1。"
 
-#: core/job_error.cpp:128
+#: core/job_error.cpp:131
 #, kde-format
 msgid "Could not accept %1."
 msgstr "无法接受 %1。"
 
-#: core/job_error.cpp:134
+#: core/job_error.cpp:137
 #, kde-format
 msgid "Could not access %1."
 msgstr "无法访问 %1。"
 
-#: core/job_error.cpp:137
+#: core/job_error.cpp:140
 #, kde-format
 msgid "Could not terminate listing %1."
 msgstr "无法中止列出 %1 的内容。"
 
-#: core/job_error.cpp:140
+#: core/job_error.cpp:143
 #, kde-format
 msgid "Could not make folder %1."
 msgstr "无法创建文件夹 %1。"
 
-#: core/job_error.cpp:143
+#: core/job_error.cpp:146
 #, kde-format
 msgid "Could not remove folder %1."
 msgstr "无法移除文件夹 %1。"
 
-#: core/job_error.cpp:146
+#: core/job_error.cpp:149
 #, kde-format
 msgid "Could not resume file %1."
 msgstr "无法续传文件 %1。"
 
-#: core/job_error.cpp:149
+#: core/job_error.cpp:152
 #, kde-format
 msgid "Could not rename file %1."
 msgstr "无法重命名文件 %1。"
 
-#: core/job_error.cpp:152
+#: core/job_error.cpp:155
 #, kde-format
 msgid "Could not change permissions for %1."
 msgstr "无法更改 %1 的权限。"
 
-#: core/job_error.cpp:155
+#: core/job_error.cpp:158
 #, kde-format
 msgid "Could not change ownership for %1."
 msgstr "无法更改 %1 的所有者。"
 
-#: core/job_error.cpp:158
+#: core/job_error.cpp:161
 #, kde-format
 msgid "Could not delete file %1."
 msgstr "无法删除文件 %1。"
 
-#: core/job_error.cpp:161
+#: core/job_error.cpp:164
 #, kde-format
 msgid "The process for the %1 protocol died unexpectedly."
 msgstr "%1 协议的程序进程意外退出。"
 
-#: core/job_error.cpp:164
+#: core/job_error.cpp:167
 #, kde-format
 msgid ""
 "Error. Out of memory.\n"
@@ -535,7 +535,7 @@ msgstr ""
 "错误。内存不足。\n"
 "%1"
 
-#: core/job_error.cpp:167
+#: core/job_error.cpp:170
 #, kde-format
 msgid ""
 "Unknown proxy host\n"
@@ -544,12 +544,12 @@ msgstr ""
 "未知的代理服务器主机\n"
 "%1"
 
-#: core/job_error.cpp:170
+#: core/job_error.cpp:173
 #, kde-format
 msgid "Authorization failed, %1 authentication not supported"
 msgstr "授权失败，不支持 %1 身份验证方式"
 
-#: core/job_error.cpp:176
+#: core/job_error.cpp:179
 #, kde-format
 msgid ""
 "User canceled action\n"
@@ -558,7 +558,7 @@ msgstr ""
 "用户取消了操作\n"
 "%1"
 
-#: core/job_error.cpp:179
+#: core/job_error.cpp:182
 #, kde-format
 msgid ""
 "Internal error in server\n"
@@ -567,7 +567,7 @@ msgstr ""
 "服务器内部错误\n"
 "%1"
 
-#: core/job_error.cpp:182
+#: core/job_error.cpp:185
 #, kde-format
 msgid ""
 "Timeout on server\n"
@@ -576,7 +576,7 @@ msgstr ""
 "服务器超时\n"
 "%1"
 
-#: core/job_error.cpp:185
+#: core/job_error.cpp:188
 #, kde-format
 msgid ""
 "Unknown error\n"
@@ -585,7 +585,7 @@ msgstr ""
 "未知错误\n"
 "%1"
 
-#: core/job_error.cpp:188
+#: core/job_error.cpp:191
 #, kde-format
 msgid ""
 "Unknown interrupt\n"
@@ -594,7 +594,7 @@ msgstr ""
 "未知中断\n"
 "%1"
 
-#: core/job_error.cpp:199
+#: core/job_error.cpp:202
 #, kde-format
 msgid ""
 "Could not delete original file %1.\n"
@@ -603,7 +603,7 @@ msgstr ""
 "无法删除原始文件 %1。\n"
 "请检查权限。"
 
-#: core/job_error.cpp:202
+#: core/job_error.cpp:205
 #, kde-format
 msgid ""
 "Could not delete partial file %1.\n"
@@ -612,7 +612,7 @@ msgstr ""
 "无法删除部分传输的文件 %1。\n"
 "请检查权限。"
 
-#: core/job_error.cpp:205
+#: core/job_error.cpp:208
 #, kde-format
 msgid ""
 "Could not rename original file %1.\n"
@@ -621,7 +621,7 @@ msgstr ""
 "无法重命名原始文件 %1。\n"
 "请检查权限。"
 
-#: core/job_error.cpp:208
+#: core/job_error.cpp:211
 #, kde-format
 msgid ""
 "Could not rename partial file %1.\n"
@@ -630,7 +630,7 @@ msgstr ""
 "无法重命名部分传输的文件 %1。\n"
 "请检查权限。"
 
-#: core/job_error.cpp:211
+#: core/job_error.cpp:214
 #, kde-format
 msgid ""
 "Could not create symlink %1.\n"
@@ -639,7 +639,7 @@ msgstr ""
 "无法创建符号链接 %1。\n"
 "请检查权限。"
 
-#: core/job_error.cpp:214
+#: core/job_error.cpp:217
 #, kde-format
 msgid ""
 "Cannot create symlinks at %1.\n"
@@ -648,12 +648,12 @@ msgstr ""
 "无法在 %1 创建符号链接。\n"
 "目标文件系统不支持符号链接。"
 
-#: core/job_error.cpp:220
+#: core/job_error.cpp:223
 #, kde-format
 msgid "There is not enough space on the disk to write %1."
 msgstr "磁盘上没有足够的空间写入 %1。"
 
-#: core/job_error.cpp:223
+#: core/job_error.cpp:226
 #, kde-format
 msgid ""
 "The source and destination are the same file.\n"
@@ -662,43 +662,43 @@ msgstr ""
 "来源文件和目标文件是同一文件。\n"
 "%1"
 
-#: core/job_error.cpp:231
+#: core/job_error.cpp:234
 #, kde-format
 msgid "%1 is required by the server, but is not available."
 msgstr "服务器需要 %1，但是它不可用。"
 
-#: core/job_error.cpp:234
+#: core/job_error.cpp:237
 #, kde-format
 msgid "Access to restricted port in POST denied."
 msgstr "POST 操作中对受限端口的访问已被拒绝。"
 
-#: core/job_error.cpp:237
+#: core/job_error.cpp:240
 #, kde-format
 msgid ""
 "The required content size information was not provided for a POST operation."
 msgstr "未提供 POST 操作所需的内容大小信息。"
 
-#: core/job_error.cpp:240
+#: core/job_error.cpp:243
 #, kde-format
 msgid "A file or folder cannot be dropped onto itself"
 msgstr "文件或者文件夹不能被拖放到自身"
 
-#: core/job_error.cpp:243
+#: core/job_error.cpp:246
 #, kde-format
 msgid "A folder cannot be moved into itself"
 msgstr "文件夹不能被移动到自身"
 
-#: core/job_error.cpp:246
+#: core/job_error.cpp:249
 #, kde-format
 msgid "Communication with the local password server failed"
 msgstr "与本地密码服务器通信失败"
 
-#: core/job_error.cpp:249
+#: core/job_error.cpp:252
 #, kde-format
 msgid "Unable to create KIO worker. %1"
 msgstr "无法创建 KIO 工作程序。%1"
 
-#: core/job_error.cpp:253
+#: core/job_error.cpp:256
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -708,7 +708,7 @@ msgstr ""
 "无法传输文件 <filename>%1</filename>，因为它的体积太大。目标文件系统仅支持不"
 "超过 4GiB 大小的文件。"
 
-#: core/job_error.cpp:258
+#: core/job_error.cpp:261
 #, kde-format
 msgid ""
 "Privilege escalation is not necessary because \n"
@@ -719,17 +719,17 @@ msgstr ""
 "因为“%1”的所有者是当前用户。\n"
 "请在更改权限后重试。"
 
-#: core/job_error.cpp:261
+#: core/job_error.cpp:264
 #, kde-format
 msgid "File is too large to be trashed."
 msgstr "文件太大，无法移动到回收站。"
 
-#: core/job_error.cpp:264
+#: core/job_error.cpp:267
 #, kde-format
 msgid "A trash folder could not be found or created for this location."
 msgstr "无法在此位置找到或创建回收站文件夹"
 
-#: core/job_error.cpp:267
+#: core/job_error.cpp:270
 #, kde-format
 msgid ""
 "Unknown error code %1\n"
@@ -740,65 +740,65 @@ msgstr ""
 "%2\n"
 "请到 https://bugs.kde.org 网站提交一个完整的错误报告"
 
-#: core/job_error.cpp:298
+#: core/job_error.cpp:301
 #, kde-format
 msgctxt "@info url"
 msgid "(unknown)"
 msgstr "(未知)"
 
-#: core/job_error.cpp:304
+#: core/job_error.cpp:307
 #, kde-format
 msgctxt "@info %1 error name, %2 description"
 msgid "<qt><p><b>%1</b></p><p>%2</p></qt>"
 msgstr "<qt><p><b>%1</b></p><p>%2</p></qt>"
 
-#: core/job_error.cpp:308
+#: core/job_error.cpp:311
 #, kde-format
 msgid "<b>Technical reason</b>: "
 msgstr "<b>技术原因</b>："
 
-#: core/job_error.cpp:310
+#: core/job_error.cpp:313
 #, kde-format
 msgid "<b>Details of the request</b>:"
 msgstr "<b>请求详情</b>："
 
-#: core/job_error.cpp:310
+#: core/job_error.cpp:313
 #, kde-format
 msgid "<li>URL: %1</li>"
 msgstr "<li>URL：%1</li>"
 
-#: core/job_error.cpp:312
+#: core/job_error.cpp:315
 #, kde-format
 msgid "<li>Protocol: %1</li>"
 msgstr "<li>协议：%1</li>"
 
-#: core/job_error.cpp:314
+#: core/job_error.cpp:317
 #, kde-format
 msgid "<li>Date and time: %1</li>"
 msgstr "<li>日期和时间：%1</li>"
 
-#: core/job_error.cpp:314
+#: core/job_error.cpp:317
 #, kde-format
 msgid "<li>Additional information: %1</li>"
 msgstr "<li>额外信息：%1</li>"
 
-#: core/job_error.cpp:316
+#: core/job_error.cpp:319
 #, kde-format
 msgid "<b>Possible causes</b>:"
 msgstr "<b>可能的原因</b>："
 
-#: core/job_error.cpp:320
+#: core/job_error.cpp:323
 #, kde-format
 msgid "<b>Possible solutions</b>:"
 msgstr "<b>可能的解决方案</b>："
 
-#: core/job_error.cpp:364
+#: core/job_error.cpp:367
 #, kde-format
 msgctxt "@info protocol"
 msgid "(unknown)"
 msgstr "(未知)"
 
-#: core/job_error.cpp:377
+#: core/job_error.cpp:380
 #, kde-format
 msgid ""
 "Contact your appropriate computer support system, whether the system "
@@ -807,54 +807,54 @@ msgstr ""
 "请联系合适的计算机支持服务来获得更多帮助，例如您的系统管理员或者技术支持小"
 "组。"
 
-#: core/job_error.cpp:381
+#: core/job_error.cpp:384
 #, kde-format
 msgid "Contact the administrator of the server for further assistance."
 msgstr "请联系服务器的管理员以获得更多帮助。"
 
-#: core/job_error.cpp:384
+#: core/job_error.cpp:387
 #, kde-format
 msgid "Check your access permissions on this resource."
 msgstr "请检查您对此资源的访问权限。"
 
-#: core/job_error.cpp:386
+#: core/job_error.cpp:389
 #, kde-format
 msgid ""
 "Your access permissions may be inadequate to perform the requested operation "
 "on this resource."
 msgstr "您可能没有足够权限来对此资源进行请求的操作。"
 
-#: core/job_error.cpp:389
+#: core/job_error.cpp:392
 #, kde-format
 msgid ""
 "The file may be in use (and thus locked) by another user or application."
 msgstr "文件可能正在被其他用户或程序使用 (它因此已被锁定)。"
 
-#: core/job_error.cpp:392
+#: core/job_error.cpp:395
 #, kde-format
 msgid ""
 "Check to make sure that no other application or user is using the file or "
 "has locked the file."
 msgstr "请检查并确保没有其他用户或者程序正在使用或者锁定了该文件。"
 
-#: core/job_error.cpp:395
+#: core/job_error.cpp:398
 #, kde-format
 msgid "Although unlikely, a hardware error may have occurred."
 msgstr "可能发生了硬件故障，尽管这种可能性很低。"
 
-#: core/job_error.cpp:397
+#: core/job_error.cpp:400
 #, kde-format
 msgid "You may have encountered a bug in the program."
 msgstr "您可能触发了程序中的代码缺陷。"
 
-#: core/job_error.cpp:399
+#: core/job_error.cpp:402
 #, kde-format
 msgid ""
 "This is most likely to be caused by a bug in the program. Please consider "
 "submitting a full bug report as detailed below."
 msgstr "这很可能是由程序中的代码缺陷导致。请考虑提交一个详细的程序缺陷报告。"
 
-#: core/job_error.cpp:402
+#: core/job_error.cpp:405
 #, kde-format
 msgid ""
 "Update your software to the latest version. Your distribution should provide "
@@ -862,7 +862,7 @@ msgid ""
 msgstr ""
 "请将您的软件更新至最新版本。您使用的发行版应该包含了更新软件所需的工具程序。"
 
-#: core/job_error.cpp:405
+#: core/job_error.cpp:408
 #, kde-format
 msgid ""
 "When all else fails, please consider helping the KDE team or the third party "
@@ -880,12 +880,12 @@ msgstr ""
 "报告，请复制上面显示的信息并粘贴到程序缺陷报告中，并尽可能提供更多您认为与此"
 "程序缺陷有关的其他详情。"
 
-#: core/job_error.cpp:414
+#: core/job_error.cpp:417
 #, kde-format
 msgid "There may have been a problem with your network connection."
 msgstr "您的网络连接可能存在问题。"
 
-#: core/job_error.cpp:418
+#: core/job_error.cpp:421
 #, kde-format
 msgid ""
 "There may have been a problem with your network configuration. If you have "
@@ -894,49 +894,49 @@ msgstr ""
 "您的网络配置可能存在问题。但如果您在最近访问网络时没有遇到问题，则网络配置导"
 "致问题的可能性很低。"
 
-#: core/job_error.cpp:422
+#: core/job_error.cpp:425
 #, kde-format
 msgid ""
 "There may have been a problem at some point along the network path between "
 "the server and this computer."
 msgstr "本机与服务器之间的路径中的某个环节可能存在问题。"
 
-#: core/job_error.cpp:424
+#: core/job_error.cpp:427
 #, kde-format
 msgid "Try again, either now or at a later time."
 msgstr "您可以立即重试，也可以稍后重试。"
 
-#: core/job_error.cpp:425
+#: core/job_error.cpp:428
 #, kde-format
 msgid "A protocol error or incompatibility may have occurred."
 msgstr "可能发生了协议错误，或者协议不兼容。"
 
-#: core/job_error.cpp:426
+#: core/job_error.cpp:429
 #, kde-format
 msgid "Ensure that the resource exists, and try again."
 msgstr "请确保该资源存在，然后重试。"
 
-#: core/job_error.cpp:427
+#: core/job_error.cpp:430
 #, kde-format
 msgid "The specified resource may not exist."
 msgstr "指定的资源可能不存在。"
 
-#: core/job_error.cpp:429
+#: core/job_error.cpp:432
 #, kde-format
 msgid "Double-check that you have entered the correct location and try again."
 msgstr "请仔细检查并确保您输入的是正确的位置，然后重试。"
 
-#: core/job_error.cpp:431
+#: core/job_error.cpp:434
 #, kde-format
 msgid "Check your network connection status."
 msgstr "检查您的网络连接状态。"
 
-#: core/job_error.cpp:435
+#: core/job_error.cpp:438
 #, kde-format
 msgid "Cannot Open Resource For Reading"
 msgstr "无法打开资源进行读取"
 
-#: core/job_error.cpp:437
+#: core/job_error.cpp:440
 #, kde-format
 msgid ""
 "This means that the contents of the requested file or folder <strong>%1</"
@@ -945,34 +945,34 @@ msgstr ""
 "因为无法获取读权限，所以无法获取请求的文件或者文件夹 <strong>%1</strong> 的内"
 "容。"
 
-#: core/job_error.cpp:442
+#: core/job_error.cpp:445
 #, kde-format
 msgid "You may not have permissions to read the file or open the folder."
 msgstr "您可能没有读取该文件或者打开该文件夹的权限。"
 
-#: core/job_error.cpp:449
+#: core/job_error.cpp:452
 #, kde-format
 msgid "Cannot Open Resource For Writing"
 msgstr "无法打开要写入的资源"
 
-#: core/job_error.cpp:451
+#: core/job_error.cpp:454
 #, kde-format
 msgid ""
 "This means that the file, <strong>%1</strong>, could not be written to as "
 "requested, because access with permission to write could not be obtained."
 msgstr "因为无法获得写入权限，所以无法按照请求写入文件 <strong>%1</strong>。"
 
-#: core/job_error.cpp:460
+#: core/job_error.cpp:463
 #, kde-format
 msgid "Cannot Launch Process required by the %1 Protocol"
 msgstr "无法启动 %1 协议所需的进程"
 
-#: core/job_error.cpp:461
+#: core/job_error.cpp:464
 #, kde-format
 msgid "Unable to Launch Process"
 msgstr "无法启动进程"
 
-#: core/job_error.cpp:463
+#: core/job_error.cpp:466
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -982,7 +982,7 @@ msgstr ""
 "本机系统中用于提供 <strong>%1</strong> 协议访问的程序无法找到或者无法启动。这"
 "通常是技术原因导致的。"
 
-#: core/job_error.cpp:468
+#: core/job_error.cpp:471
 #, kde-format
 msgid ""
 "The program which provides compatibility with this protocol may not have "
@@ -992,12 +992,12 @@ msgstr ""
 "用于为此协议提供兼容功能的程序可能在上次 KDE 系统更新时没有一起更新。这可能会"
 "导致该程序与当前版本的系统不兼容，因此无法启动。"
 
-#: core/job_error.cpp:477
+#: core/job_error.cpp:480
 #, kde-format
 msgid "Internal Error"
 msgstr "内部错误"
 
-#: core/job_error.cpp:479
+#: core/job_error.cpp:482
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1005,12 +1005,12 @@ msgid ""
 msgstr ""
 "本机系统中用于提供 <strong>%1</strong> 协议访问的程序报告了一个内部错误。"
 
-#: core/job_error.cpp:487
+#: core/job_error.cpp:490
 #, kde-format
 msgid "Improperly Formatted URL"
 msgstr "URL 格式错误"
 
-#: core/job_error.cpp:489
+#: core/job_error.cpp:492
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
@@ -1023,31 +1023,31 @@ msgstr ""
 "是：<blockquote><strong>协议://用户名:密码@www.example.org:端口/文件夹/文件"
 "名.扩展名?查询=值</strong></blockquote>"
 
-#: core/job_error.cpp:498
+#: core/job_error.cpp:501
 #, kde-format
 msgid "Unsupported Protocol %1"
 msgstr "不支持的协议 %1"
 
-#: core/job_error.cpp:500
+#: core/job_error.cpp:503
 #, kde-format
 msgid ""
 "The protocol <strong>%1</strong> is not supported by the KDE programs "
 "currently installed on this computer."
 msgstr "本机安装的 KDE 程序不支持协议 <strong>%1</strong>。"
 
-#: core/job_error.cpp:503
+#: core/job_error.cpp:506
 #, kde-format
 msgid "The requested protocol may not be supported."
 msgstr "请求的协议可能不被支持。"
 
-#: core/job_error.cpp:505
+#: core/job_error.cpp:508
 #, kde-format
 msgid ""
 "The versions of the %1 protocol supported by this computer and the server "
 "may be incompatible."
 msgstr "本机和服务器所支持的 %1 协议的版本可能不兼容。"
 
-#: core/job_error.cpp:509
+#: core/job_error.cpp:512
 #, kde-format
 msgid ""
 "You may perform a search on the Internet for a software plugin (called a "
@@ -1058,24 +1058,24 @@ msgstr ""
 "Worker)”)。推荐的搜索网站是 <a href=\"https://store.kde.org/\">https://store."
 "kde.org</a>。"
 
-#: core/job_error.cpp:517
+#: core/job_error.cpp:520
 #, kde-format
 msgid "URL Does Not Refer to a Resource."
 msgstr "URL 没有指向资源。"
 
-#: core/job_error.cpp:518
+#: core/job_error.cpp:521
 #, kde-format
 msgid "Protocol is a Filter Protocol"
 msgstr "协议是一个过滤协议"
 
-#: core/job_error.cpp:520
+#: core/job_error.cpp:523
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
 "strong>ocator (URL) that you entered did not refer to a specific resource."
 msgstr "您输入的统一资源定位符 (<strong>URL</strong>) 没有指向特定的资源。"
 
-#: core/job_error.cpp:524
+#: core/job_error.cpp:527
 #, kde-format
 msgid ""
 "KDE is able to communicate through a protocol within a protocol; the "
@@ -1086,19 +1086,19 @@ msgstr ""
 "KDE 可以通过协议中的协议进行通讯；此处指定的协议只适用于某些场合，但它不适用"
 "于当前场合。这种情况并不常见，意味着程序中可能存在代码缺陷。"
 
-#: core/job_error.cpp:532
+#: core/job_error.cpp:535
 #, kde-format
 msgid "Unsupported Action: %1"
 msgstr "不支持的操作：%1"
 
-#: core/job_error.cpp:534
+#: core/job_error.cpp:537
 #, kde-format
 msgid ""
 "The requested action is not supported by the KDE program which is "
 "implementing the <strong>%1</strong> protocol."
 msgstr "实现 <strong>%1</strong> 协议的 KDE 程序不支持所请求的操作。"
 
-#: core/job_error.cpp:538
+#: core/job_error.cpp:541
 #, kde-format
 msgid ""
 "This error is very much dependent on the KDE program. The additional "
@@ -1108,100 +1108,100 @@ msgstr ""
 "此错误与 KDE 程序密切相关。这些额外信息能够为您提供比 KDE 输入输出程序架构更"
 "多的信息。"
 
-#: core/job_error.cpp:542
+#: core/job_error.cpp:545
 #, kde-format
 msgid "Attempt to find another way to accomplish the same outcome."
 msgstr "试图查找获得相同结果的另一种方式。"
 
-#: core/job_error.cpp:547
+#: core/job_error.cpp:550
 #, kde-format
 msgid "File Expected"
 msgstr "需要文件"
 
-#: core/job_error.cpp:549
+#: core/job_error.cpp:552
 #, kde-format
 msgid ""
 "The request expected a file, however the folder <strong>%1</strong> was "
 "found instead."
 msgstr "此请求需要一个文件，然而找到的 <strong>%1</strong> 是一个文件夹。"
 
-#: core/job_error.cpp:552
+#: core/job_error.cpp:555
 #, kde-format
 msgid "This may be an error on the server side."
 msgstr "这可能是服务器端的错误。"
 
-#: core/job_error.cpp:557
+#: core/job_error.cpp:560
 #, kde-format
 msgid "Folder Expected"
 msgstr "需要文件夹"
 
-#: core/job_error.cpp:559
+#: core/job_error.cpp:562
 #, kde-format
 msgid ""
 "The request expected a folder, however the file <strong>%1</strong> was "
 "found instead."
 msgstr "此请求需要一个文件夹，然而找到的 <strong>%1</strong> 是一个文件。"
 
-#: core/job_error.cpp:567
+#: core/job_error.cpp:570
 #, kde-format
 msgid "File or Folder Does Not Exist"
 msgstr "文件或者文件夹不存在"
 
-#: core/job_error.cpp:569
+#: core/job_error.cpp:572
 #, kde-format
 msgid "The specified file or folder <strong>%1</strong> does not exist."
 msgstr "指定的文件或者文件夹 <strong>%1</strong> 不存在。"
 
-#: core/job_error.cpp:579
+#: core/job_error.cpp:582
 #, kde-format
 msgid ""
 "The requested file could not be created because a file with the same name "
 "already exists."
 msgstr "无法创建请求的文件，因为已存在同名文件。"
 
-#: core/job_error.cpp:582
+#: core/job_error.cpp:585
 #, kde-format
 msgid "Try moving the current file out of the way first, and then try again."
 msgstr "请尝试将当前文件移动到其他位置，然后重试。"
 
-#: core/job_error.cpp:584
+#: core/job_error.cpp:587
 #, kde-format
 msgid "Delete the current file and try again."
 msgstr "请删除当前文件，然后重试。"
 
-#: core/job_error.cpp:584
+#: core/job_error.cpp:587
 #, kde-format
 msgid "Choose an alternate filename for the new file."
 msgstr "请为新文件选择另一个文件名。"
 
-#: core/job_error.cpp:590
+#: core/job_error.cpp:593
 #, kde-format
 msgid ""
 "The requested folder could not be created because a folder with the same "
 "name already exists."
 msgstr "无法创建请求的文件夹，因为已存在同名文件夹。"
 
-#: core/job_error.cpp:593
+#: core/job_error.cpp:596
 #, kde-format
 msgid "Try moving the current folder out of the way first, and then try again."
 msgstr "请尝试将当前文件夹移动到其他位置，然后重试。"
 
-#: core/job_error.cpp:595
+#: core/job_error.cpp:598
 #, kde-format
 msgid "Delete the current folder and try again."
 msgstr "请删除当前文件夹，然后重试。"
 
-#: core/job_error.cpp:595
+#: core/job_error.cpp:598
 #, kde-format
 msgid "Choose an alternate name for the new folder."
 msgstr "请为新文件夹选择另一个名称。"
 
-#: core/job_error.cpp:599
+#: core/job_error.cpp:602
 #, kde-format
 msgid "Unknown Host"
 msgstr "未知主机"
 
-#: core/job_error.cpp:601
+#: core/job_error.cpp:604
 #, kde-format
 msgid ""
 "An unknown host error indicates that the server with the requested name, "
@@ -1210,74 +1210,74 @@ msgstr ""
 "发生未知主机错误。这意味着无法在互联网上找到名为 <strong>%1</strong> 的服务"
 "器。"
 
-#: core/job_error.cpp:606
+#: core/job_error.cpp:609
 #, kde-format
 msgid ""
 "The name that you typed, %1, may not exist: it may be incorrectly typed."
 msgstr "您输入的名称 %1 可能不存在：您的输入可能有误。"
 
-#: core/job_error.cpp:614
+#: core/job_error.cpp:617
 #, kde-format
 msgid "Access Denied"
 msgstr "拒绝访问"
 
-#: core/job_error.cpp:616
+#: core/job_error.cpp:619
 #, kde-format
 msgid "Access was denied to the specified resource, <strong>%1</strong>."
 msgstr "拒绝访问指定的资源，<strong>%1</strong>。"
 
-#: core/job_error.cpp:620 core/job_error.cpp:896
+#: core/job_error.cpp:623 core/job_error.cpp:899
 #, kde-format
 msgid "You may have supplied incorrect authentication details or none at all."
 msgstr "您提供的身份认证信息可能有误，或者没有提供身份验证信息。"
 
-#: core/job_error.cpp:623 core/job_error.cpp:899
+#: core/job_error.cpp:626 core/job_error.cpp:902
 #, kde-format
 msgid "Your account may not have permission to access the specified resource."
 msgstr "您的账户可能没有访问指定资源的权限。"
 
-#: core/job_error.cpp:626 core/job_error.cpp:903 core/job_error.cpp:921
+#: core/job_error.cpp:629 core/job_error.cpp:906 core/job_error.cpp:924
 #, kde-format
 msgid ""
 "Retry the request and ensure your authentication details are entered "
 "correctly."
 msgstr "请重试请求，并确保您输入的是正确的身份验证信息。"
 
-#: core/job_error.cpp:635
+#: core/job_error.cpp:638
 #, kde-format
 msgid "Write Access Denied"
 msgstr "拒绝写入"
 
-#: core/job_error.cpp:637
+#: core/job_error.cpp:640
 #, kde-format
 msgid ""
 "This means that an attempt to write to the file <strong>%1</strong> was "
 "rejected."
 msgstr "这意味着写入文件 <strong>%1</strong> 的尝试已被拒绝。"
 
-#: core/job_error.cpp:645
+#: core/job_error.cpp:648
 #, kde-format
 msgid "Unable to Enter Folder"
 msgstr "无法进入文件夹"
 
-#: core/job_error.cpp:647
+#: core/job_error.cpp:650
 #, kde-format
 msgid ""
 "This means that an attempt to enter (in other words, to open) the requested "
 "folder <strong>%1</strong> was rejected."
 msgstr "这意味着进入 (打开) 请求的文件夹 <strong>%1</strong> 的尝试已被拒绝。"
 
-#: core/job_error.cpp:655
+#: core/job_error.cpp:658
 #, kde-format
 msgid "Folder Listing Unavailable"
 msgstr "文件夹列出操作不可用"
 
-#: core/job_error.cpp:656
+#: core/job_error.cpp:659
 #, kde-format
 msgid "Protocol %1 is not a Filesystem"
 msgstr "协议 %1 不是一个文件系统"
 
-#: core/job_error.cpp:658
+#: core/job_error.cpp:661
 #, kde-format
 msgid ""
 "This means that a request was made which requires determining the contents "
@@ -1287,12 +1287,12 @@ msgstr ""
 "这意味着产生了一个需要确定文件夹内容的请求，但支持此协议的 KDE 程序无法执行此"
 "功能。"
 
-#: core/job_error.cpp:666
+#: core/job_error.cpp:669
 #, kde-format
 msgid "Cyclic Link Detected"
 msgstr "检测到循环链接"
 
-#: core/job_error.cpp:668
+#: core/job_error.cpp:671
 #, kde-format
 msgid ""
 "UNIX environments are commonly able to link a file or folder to a separate "
@@ -1303,34 +1303,34 @@ msgstr ""
 "UNIX 环境通常允许将文件或文件夹链接到其他名称或位置。KDE 检测到有一个或者一系"
 "列链接的结果是无穷循环。例如某个文件 (可能通过间接方式) 链接到了它自己。"
 
-#: core/job_error.cpp:673 core/job_error.cpp:699
+#: core/job_error.cpp:676 core/job_error.cpp:702
 #, kde-format
 msgid ""
 "Delete one part of the loop in order that it does not cause an infinite "
 "loop, and try again."
 msgstr "请删除该循环中的一个环节，使其不再构成无穷循环，然后重试。"
 
-#: core/job_error.cpp:683
+#: core/job_error.cpp:686
 #, kde-format
 msgid "Request Aborted By User"
 msgstr "用户中止了请求"
 
-#: core/job_error.cpp:685 core/job_error.cpp:1074
+#: core/job_error.cpp:688 core/job_error.cpp:1077
 #, kde-format
 msgid "The request was not completed because it was aborted."
 msgstr "请求未完成，因为它已被中止。"
 
-#: core/job_error.cpp:687 core/job_error.cpp:942 core/job_error.cpp:1076
+#: core/job_error.cpp:690 core/job_error.cpp:945 core/job_error.cpp:1079
 #, kde-format
 msgid "Retry the request."
 msgstr "重试请求。"
 
-#: core/job_error.cpp:691
+#: core/job_error.cpp:694
 #, kde-format
 msgid "Cyclic Link Detected During Copy"
 msgstr "复制时检测到了循环链接"
 
-#: core/job_error.cpp:693
+#: core/job_error.cpp:696
 #, kde-format
 msgid ""
 "UNIX environments are commonly able to link a file or folder to a separate "
@@ -1342,51 +1342,51 @@ msgstr ""
 "测到了一个或者一系列链接的结果是无穷循环。例如某个文件 (可能通过间接方式) 链"
 "接到了它自己。"
 
-#: core/job_error.cpp:705
+#: core/job_error.cpp:708
 #, kde-format
 msgid "Could Not Create Network Connection"
 msgstr "无法创建网络连接"
 
-#: core/job_error.cpp:706
+#: core/job_error.cpp:709
 #, kde-format
 msgid "Could Not Create Socket"
 msgstr "无法创建套接字"
 
-#: core/job_error.cpp:708
+#: core/job_error.cpp:711
 #, kde-format
 msgid ""
 "This is a fairly technical error in which a required device for network "
 "communications (a socket) could not be created."
 msgstr "这是一个技术错误。无法创建网络通讯所需的设备 (套接字)。"
 
-#: core/job_error.cpp:711 core/job_error.cpp:860 core/job_error.cpp:873
-#: core/job_error.cpp:884
+#: core/job_error.cpp:714 core/job_error.cpp:863 core/job_error.cpp:876
+#: core/job_error.cpp:887
 #, kde-format
 msgid ""
 "The network connection may be incorrectly configured, or the network "
 "interface may not be enabled."
 msgstr "网络连接可能配置不正确，或者网络接口没有启用。"
 
-#: core/job_error.cpp:717
+#: core/job_error.cpp:720
 #, kde-format
 msgid "Connection to Server Refused"
 msgstr "服务器拒绝了连接"
 
-#: core/job_error.cpp:719
+#: core/job_error.cpp:722
 #, kde-format
 msgid ""
 "The server <strong>%1</strong> refused to allow this computer to make a "
 "connection."
 msgstr "服务器 <strong>%1</strong> 拒绝了与此计算机建立连接。"
 
-#: core/job_error.cpp:723
+#: core/job_error.cpp:726
 #, kde-format
 msgid ""
 "The server, while currently connected to the Internet, may not be configured "
 "to allow requests."
 msgstr "虽然该服务器当前已连接到互联网，但它可能并未被配置为允许连接请求。"
 
-#: core/job_error.cpp:726
+#: core/job_error.cpp:729
 #, kde-format
 msgid ""
 "The server, while currently connected to the Internet, may not be running "
@@ -1394,7 +1394,7 @@ msgid ""
 msgstr ""
 "虽然该服务器当前已连接到互联网，但它可能并没有在运行所请求的服务 (%1)。"
 
-#: core/job_error.cpp:730
+#: core/job_error.cpp:733
 #, kde-format
 msgid ""
 "A network firewall (a device which restricts Internet requests), either "
@@ -1404,12 +1404,12 @@ msgstr ""
 "网络防火墙 (用于限制互联网请求的设备) 为了保护您所在的网络或者服务器所在的网"
 "络，可能介入并阻止了此次请求。"
 
-#: core/job_error.cpp:737
+#: core/job_error.cpp:740
 #, kde-format
 msgid "Connection to Server Closed Unexpectedly"
 msgstr "与服务器的连接意外关闭"
 
-#: core/job_error.cpp:739
+#: core/job_error.cpp:742
 #, kde-format
 msgid ""
 "Although a connection was established to <strong>%1</strong>, the connection "
@@ -1417,24 +1417,24 @@ msgid ""
 msgstr ""
 "虽然与 <strong>%1</strong> 建立了连接，但该连接在通讯的过程中意外关闭。"
 
-#: core/job_error.cpp:745
+#: core/job_error.cpp:748
 #, kde-format
 msgid ""
 "A protocol error may have occurred, causing the server to close the "
 "connection as a response to the error."
 msgstr "可能发生了协议错误，导致服务器为了应对错误而关闭了连接。"
 
-#: core/job_error.cpp:751
+#: core/job_error.cpp:754
 #, kde-format
 msgid "URL Resource Invalid"
 msgstr "URL 资源无效"
 
-#: core/job_error.cpp:752
+#: core/job_error.cpp:755
 #, kde-format
 msgid "Protocol %1 is not a Filter Protocol"
 msgstr "协议 %1 不是一个过滤协议"
 
-#: core/job_error.cpp:754
+#: core/job_error.cpp:757
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
@@ -1444,7 +1444,7 @@ msgstr ""
 "您输入的统一资源定位符 (<strong>URL</strong>) 并未指向用于访问指定资源的有效"
 "机制，<strong>%1%2</strong>。"
 
-#: core/job_error.cpp:761
+#: core/job_error.cpp:764
 #, kde-format
 msgid ""
 "KDE is able to communicate through a protocol within a protocol. This "
@@ -1455,24 +1455,24 @@ msgstr ""
 "KDE 可以通过协议中的协议进行通讯。此请求指定了一个协议来进行这种通讯，但该协"
 "议无法执行这一操作。这种情况并不常见，意味着程序中可能存在代码缺陷。"
 
-#: core/job_error.cpp:769
+#: core/job_error.cpp:772
 #, kde-format
 msgid "Unable to Initialize Input/Output Device"
 msgstr "无法初始化输入/输出设备"
 
-#: core/job_error.cpp:770
+#: core/job_error.cpp:773
 #, kde-format
 msgid "Could Not Mount Device"
 msgstr "无法挂载设备"
 
-#: core/job_error.cpp:772
+#: core/job_error.cpp:775
 #, kde-format
 msgid ""
 "The requested device could not be initialized (\"mounted\"). The reported "
 "error was: <strong>%1</strong>"
 msgstr "请求的设备无法被初始化 (挂载)。程序报告的错误是：<strong>%1</strong>"
 
-#: core/job_error.cpp:776
+#: core/job_error.cpp:779
 #, kde-format
 msgid ""
 "The device may not be ready, for example there may be no media in a "
@@ -1482,7 +1482,7 @@ msgstr ""
 "设备可能没有准备就绪。这可能是因为可移动媒体驱动器中没有放入媒体 (例如光驱中"
 "没有光盘)，或者是便携设备没有正确连接。"
 
-#: core/job_error.cpp:781
+#: core/job_error.cpp:784
 #, kde-format
 msgid ""
 "You may not have permissions to initialize (\"mount\") the device. On UNIX "
@@ -1492,7 +1492,7 @@ msgstr ""
 "您可能没有初始化 (挂载) 该设备的权限。在 UNIX 系统中，初始化设备通常需要系统"
 "管理员权限。"
 
-#: core/job_error.cpp:786
+#: core/job_error.cpp:789
 #, kde-format
 msgid ""
 "Check that the device is ready; removable drives must contain media, and "
@@ -1501,24 +1501,24 @@ msgstr ""
 "请检查设备是否已经准备就绪：可移动驱动器中必须放入了媒体、便携设备必须正确连"
 "接并打开电源，然后重试。"
 
-#: core/job_error.cpp:793
+#: core/job_error.cpp:796
 #, kde-format
 msgid "Unable to Uninitialize Input/Output Device"
 msgstr "无法撤销初始化输入/输出设备"
 
-#: core/job_error.cpp:794
+#: core/job_error.cpp:797
 #, kde-format
 msgid "Could Not Unmount Device"
 msgstr "无法卸载设备"
 
-#: core/job_error.cpp:796
+#: core/job_error.cpp:799
 #, kde-format
 msgid ""
 "The requested device could not be uninitialized (\"unmounted\"). The "
 "reported error was: <strong>%1</strong>"
 msgstr "请求的设备无法撤销初始化 (卸载)。程序报告的错误是：<strong>%1</strong>"
 
-#: core/job_error.cpp:800
+#: core/job_error.cpp:803
 #, kde-format
 msgid ""
 "The device may be busy, that is, still in use by another application or "
@@ -1528,7 +1528,7 @@ msgstr ""
 "该设备可能正忙，意味着它仍在被其他用户或者程序使用。如果打开的文件浏览器窗口"
 "中显示了此设备中的位置，也可能会导致该设备处于被使用状态。"
 
-#: core/job_error.cpp:805
+#: core/job_error.cpp:808
 #, kde-format
 msgid ""
 "You may not have permissions to uninitialize (\"unmount\") the device. On "
@@ -1538,17 +1538,17 @@ msgstr ""
 "您没有撤销初始化 (卸载) 设备的权限。在 UNIX 系统中，撤销初始化设备通常需要系"
 "统管理员权限。"
 
-#: core/job_error.cpp:810
+#: core/job_error.cpp:813
 #, kde-format
 msgid "Check that no applications are accessing the device, and try again."
 msgstr "请检查并确保没有应用程序正在访问该设备，然后重试。"
 
-#: core/job_error.cpp:816
+#: core/job_error.cpp:819
 #, kde-format
 msgid "Cannot Read From Resource"
 msgstr "无法读取资源"
 
-#: core/job_error.cpp:818
+#: core/job_error.cpp:821
 #, kde-format
 msgid ""
 "This means that although the resource, <strong>%1</strong>, was able to be "
@@ -1557,17 +1557,17 @@ msgstr ""
 "这意味着资源 <strong>%1</strong> 虽然可以打开，但是在读取它的内容时发生了错"
 "误。"
 
-#: core/job_error.cpp:822
+#: core/job_error.cpp:825
 #, kde-format
 msgid "You may not have permissions to read from the resource."
 msgstr "您可能没有此资源的读取权限。"
 
-#: core/job_error.cpp:835
+#: core/job_error.cpp:838
 #, kde-format
 msgid "Cannot Write to Resource"
 msgstr "无法写入资源"
 
-#: core/job_error.cpp:837
+#: core/job_error.cpp:840
 #, kde-format
 msgid ""
 "This means that although the resource, <strong>%1</strong>, was able to be "
@@ -1575,22 +1575,22 @@ msgid ""
 msgstr ""
 "这意味着资源 <strong>%1</strong> 虽然可以打开，但是在写入资源时发生了错误。"
 
-#: core/job_error.cpp:840
+#: core/job_error.cpp:843
 #, kde-format
 msgid "You may not have permissions to write to the resource."
 msgstr "您可能没有此资源的写入权限。"
 
-#: core/job_error.cpp:853 core/job_error.cpp:866
+#: core/job_error.cpp:856 core/job_error.cpp:869
 #, kde-format
 msgid "Could Not Listen for Network Connections"
 msgstr "无法监听网络连接"
 
-#: core/job_error.cpp:854
+#: core/job_error.cpp:857
 #, kde-format
 msgid "Could Not Bind"
 msgstr "无法绑定"
 
-#: core/job_error.cpp:856 core/job_error.cpp:869
+#: core/job_error.cpp:859 core/job_error.cpp:872
 #, kde-format
 msgid ""
 "This is a fairly technical error in which a required device for network "
@@ -1599,50 +1599,50 @@ msgid ""
 msgstr ""
 "这是一个技术错误。无法建立网络通讯请求的设备 (套接字) 来监听传入的网络连接。"
 
-#: core/job_error.cpp:867
+#: core/job_error.cpp:870
 #, kde-format
 msgid "Could Not Listen"
 msgstr "无法监听"
 
-#: core/job_error.cpp:879
+#: core/job_error.cpp:882
 #, kde-format
 msgid "Could Not Accept Network Connection"
 msgstr "无法接受网络连接"
 
-#: core/job_error.cpp:881
+#: core/job_error.cpp:884
 #, kde-format
 msgid ""
 "This is a fairly technical error in which an error occurred while attempting "
 "to accept an incoming network connection."
 msgstr "这是一个技术错误。尝试接受一个传入的网络连接时发生了错误。"
 
-#: core/job_error.cpp:886
+#: core/job_error.cpp:889
 #, kde-format
 msgid "You may not have permissions to accept the connection."
 msgstr "您可能没有接受此连接的权限。"
 
-#: core/job_error.cpp:891
+#: core/job_error.cpp:894
 #, kde-format
 msgid "Could Not Login: %1"
 msgstr "无法登录：%1"
 
-#: core/job_error.cpp:893
+#: core/job_error.cpp:896
 #, kde-format
 msgid ""
 "An attempt to login to perform the requested operation was unsuccessful."
 msgstr "尝试登录来执行请求的操作没有成功。"
 
-#: core/job_error.cpp:909
+#: core/job_error.cpp:912
 #, kde-format
 msgid "Could Not Determine Resource Status"
 msgstr "无法确定资源状态"
 
-#: core/job_error.cpp:910
+#: core/job_error.cpp:913
 #, kde-format
 msgid "Could Not Stat Resource"
 msgstr "无法查询资源状态"
 
-#: core/job_error.cpp:912
+#: core/job_error.cpp:915
 #, kde-format
 msgid ""
 "An attempt to determine information about the status of the resource <strong>"
@@ -1651,68 +1651,68 @@ msgstr ""
 "尝试确定资源 <strong>%1</strong> 的状态信息，例如资源名称、类型、大小等信息的"
 "操作没有成功。"
 
-#: core/job_error.cpp:917
+#: core/job_error.cpp:920
 #, kde-format
 msgid "The specified resource may not have existed or may not be accessible."
 msgstr "指定的资源可能不存在或者不可访问。"
 
 #. i18n( "Could not terminate listing %1" ).arg( errorText );
-#: core/job_error.cpp:928
+#: core/job_error.cpp:931
 #, kde-format
 msgid "Could Not Cancel Listing"
 msgstr "无法取消列出内容"
 
-#: core/job_error.cpp:929
+#: core/job_error.cpp:932
 #, kde-format
 msgid "FIXME: Document this"
 msgstr "日后修复：这里要写文档"
 
-#: core/job_error.cpp:933
+#: core/job_error.cpp:936
 #, kde-format
 msgid "Could Not Create Folder"
 msgstr "无法创建文件夹"
 
-#: core/job_error.cpp:934
+#: core/job_error.cpp:937
 #, kde-format
 msgid "An attempt to create the requested folder failed."
 msgstr "尝试创建请求的文件夹失败。"
 
-#: core/job_error.cpp:937
+#: core/job_error.cpp:940
 #, kde-format
 msgid "The location where the folder was to be created may not exist."
 msgstr "要创建文件夹的位置可能不存在。"
 
-#: core/job_error.cpp:946
+#: core/job_error.cpp:949
 #, kde-format
 msgid "Could Not Remove Folder"
 msgstr "无法移除文件夹"
 
-#: core/job_error.cpp:948
+#: core/job_error.cpp:951
 #, kde-format
 msgid "An attempt to remove the specified folder, <strong>%1</strong>, failed."
 msgstr "尝试移除指定的文件夹 <strong>%1</strong> 失败。"
 
-#: core/job_error.cpp:951
+#: core/job_error.cpp:954
 #, kde-format
 msgid "The specified folder may not exist."
 msgstr "指定的文件夹可能不存在。"
 
-#: core/job_error.cpp:951
+#: core/job_error.cpp:954
 #, kde-format
 msgid "The specified folder may not be empty."
 msgstr "指定的文件夹可能包含内容。"
 
-#: core/job_error.cpp:956
+#: core/job_error.cpp:959
 #, kde-format
 msgid "Ensure that the folder exists and is empty, and try again."
 msgstr "请检查并确保文件夹存在且为空，然后重试。"
 
-#: core/job_error.cpp:962
+#: core/job_error.cpp:965
 #, kde-format
 msgid "Could Not Resume File Transfer"
 msgstr "无法继续文件传输"
 
-#: core/job_error.cpp:964
+#: core/job_error.cpp:967
 #, kde-format
 msgid ""
 "The specified request asked that the transfer of file <strong>%1</strong> be "
@@ -1721,78 +1721,78 @@ msgstr ""
 "指定的请求要求文件 <strong>%1</strong> 从某个特定的位置继续传输。此操作不能实"
 "现。"
 
-#: core/job_error.cpp:969
+#: core/job_error.cpp:972
 #, kde-format
 msgid "The protocol, or the server, may not support file resuming."
 msgstr "此协议或者服务器不支持文件续传。"
 
-#: core/job_error.cpp:972
+#: core/job_error.cpp:975
 #, kde-format
 msgid "Retry the request without attempting to resume transfer."
 msgstr "请放弃续传，然后重试请求。"
 
-#: core/job_error.cpp:977
+#: core/job_error.cpp:980
 #, kde-format
 msgid "Could Not Rename Resource"
 msgstr "无法重命名资源"
 
-#: core/job_error.cpp:979
+#: core/job_error.cpp:982
 #, kde-format
 msgid "An attempt to rename the specified resource <strong>%1</strong> failed."
 msgstr "尝试重命名指定资源 <strong>%1</strong> 失败。"
 
-#: core/job_error.cpp:990
+#: core/job_error.cpp:993
 #, kde-format
 msgid "Could Not Alter Permissions of Resource"
 msgstr "无法更改资源的权限"
 
-#: core/job_error.cpp:992
+#: core/job_error.cpp:995
 #, kde-format
 msgid ""
 "An attempt to alter the permissions on the specified resource <strong>%1</"
 "strong> failed."
 msgstr "尝试更改指定资源 <strong>%1</strong> 的权限失败。"
 
-#: core/job_error.cpp:1000
+#: core/job_error.cpp:1003
 #, kde-format
 msgid "Could Not Change Ownership of Resource"
 msgstr "无法更改资源的所有者"
 
-#: core/job_error.cpp:1002
+#: core/job_error.cpp:1005
 #, kde-format
 msgid ""
 "An attempt to change the ownership of the specified resource <strong>%1</"
 "strong> failed."
 msgstr "尝试更改指定资源 <strong>%1</strong> 的所有者失败。"
 
-#: core/job_error.cpp:1010
+#: core/job_error.cpp:1013
 #, kde-format
 msgid "Could Not Delete Resource"
 msgstr "无法删除资源"
 
-#: core/job_error.cpp:1012
+#: core/job_error.cpp:1015
 #, kde-format
 msgid "An attempt to delete the specified resource <strong>%1</strong> failed."
 msgstr "尝试删除指定资源 <strong>%1</strong> 失败。"
 
-#: core/job_error.cpp:1020
+#: core/job_error.cpp:1023
 #, kde-format
 msgid "Unexpected Program Termination"
 msgstr "程序意外终止"
 
-#: core/job_error.cpp:1022
+#: core/job_error.cpp:1025
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
 "strong> protocol has unexpectedly terminated."
 msgstr "本机系统中用于提供 <strong>%1</strong> 协议访问的程序已意外终止。"
 
-#: core/job_error.cpp:1030
+#: core/job_error.cpp:1033
 #, kde-format
 msgid "Out of Memory"
 msgstr "内存不足"
 
-#: core/job_error.cpp:1032
+#: core/job_error.cpp:1035
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1801,12 +1801,12 @@ msgstr ""
 "本机系统中用于提供 <strong>%1</strong> 协议访问的程序无法获得继续运行所需的内"
 "存。"
 
-#: core/job_error.cpp:1041
+#: core/job_error.cpp:1044
 #, kde-format
 msgid "Unknown Proxy Host"
 msgstr "未知代理服务器主机"
 
-#: core/job_error.cpp:1043
+#: core/job_error.cpp:1046
 #, kde-format
 msgid ""
 "While retrieving information about the specified proxy host, <strong>%1</"
@@ -1816,7 +1816,7 @@ msgstr ""
 "在获取关于指定代理服务器主机 <strong>%1</strong> 的信息时发生“未知主机”错误。"
 "未知主机错误意味着在互联网上找不到所请求的主机名称。"
 
-#: core/job_error.cpp:1049
+#: core/job_error.cpp:1052
 #, kde-format
 msgid ""
 "There may have been a problem with your network configuration, specifically "
@@ -1826,17 +1826,17 @@ msgstr ""
 "您的网络配置中的代理服务器主机名可能存在问题。如果您在最近访问互联网时没有遇"
 "到问题，则网络配置导致问题的可能性很低。"
 
-#: core/job_error.cpp:1053
+#: core/job_error.cpp:1056
 #, kde-format
 msgid "Double-check your proxy settings and try again."
 msgstr "请仔细检查您的代理服务器设置，然后重试。"
 
-#: core/job_error.cpp:1057
+#: core/job_error.cpp:1060
 #, kde-format
 msgid "Authentication Failed: Method %1 Not Supported"
 msgstr "身份验证失败：不支持 %1 方式"
 
-#: core/job_error.cpp:1059
+#: core/job_error.cpp:1062
 #, kde-format
 msgid ""
 "Although you may have supplied the correct authentication details, the "
@@ -1846,7 +1846,7 @@ msgstr ""
 "虽然您可能提供了正确的身份验证信息，但是用于实现 %1 协议的 KDE 程序尚不支持该"
 "服务器使用的身份验证方法，因此身份验证失败。"
 
-#: core/job_error.cpp:1065
+#: core/job_error.cpp:1068
 #, kde-format
 msgid ""
 "Please file a bug at <a href=\"https://bugs.kde.org/\">https://bugs.kde.org/"
@@ -1855,17 +1855,17 @@ msgstr ""
 "请在 <a href=\"http://bugs.kde.org/\">http://bugs.kde.org/</a> 网站提交错误报"
 "告，让 KDE 团队知晓这一尚未支持的身份验证方法。"
 
-#: core/job_error.cpp:1072
+#: core/job_error.cpp:1075
 #, kde-format
 msgid "Request Aborted"
 msgstr "请求已中止"
 
-#: core/job_error.cpp:1080
+#: core/job_error.cpp:1083
 #, kde-format
 msgid "Internal Error in Server"
 msgstr "服务器内部错误"
 
-#: core/job_error.cpp:1082
+#: core/job_error.cpp:1085
 #, kde-format
 msgid ""
 "The program on the server which provides access to the <strong>%1</strong> "
@@ -1873,7 +1873,7 @@ msgid ""
 msgstr ""
 "服务器中用于提供 <strong>%1</strong> 协议访问的程序报告了一个内部错误：%2。"
 
-#: core/job_error.cpp:1088
+#: core/job_error.cpp:1091
 #, kde-format
 msgid ""
 "This is most likely to be caused by a bug in the server program. Please "
@@ -1881,41 +1881,41 @@ msgid ""
 msgstr ""
 "这很可能是由服务器程序中的代码缺陷导致。请考虑提交一个详细的程序缺陷报告。"
 
-#: core/job_error.cpp:1092
+#: core/job_error.cpp:1095
 #, kde-format
 msgid "Contact the administrator of the server to advise them of the problem."
 msgstr "请联系服务器的管理员，让他们知晓这一问题。"
 
-#: core/job_error.cpp:1095
+#: core/job_error.cpp:1098
 #, kde-format
 msgid ""
 "If you know who the authors of the server software are, submit the bug "
 "report directly to them."
 msgstr "如果您知道该服务器程序的作者是谁，请直接向他们提交程序缺陷报告。"
 
-#: core/job_error.cpp:1100
+#: core/job_error.cpp:1103
 #, kde-format
 msgid "Timeout Error"
 msgstr "超时错误"
 
-#: core/job_error.cpp:1102
+#: core/job_error.cpp:1105
 #, kde-format
 msgid ""
 "Although contact was made with the server, a response was not received "
 "within the amount of time allocated for the request."
 msgstr "虽然与服务器进行了联系，但在为该请求分配的时间内没有收到回应。"
 
-#: core/job_error.cpp:1107
+#: core/job_error.cpp:1110
 #, kde-format
 msgid "The server was too busy responding to other requests to respond."
 msgstr "服务器正忙于响应其他请求，无法对该请求做出响应。"
 
-#: core/job_error.cpp:1113
+#: core/job_error.cpp:1116
 #, kde-format
 msgid "Unknown Error"
 msgstr "未知错误"
 
-#: core/job_error.cpp:1115
+#: core/job_error.cpp:1118
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1923,12 +1923,12 @@ msgid ""
 msgstr ""
 "本机系统中用于提供 <strong>%1</strong> 协议访问的程序报告了一个未知错误：%2。"
 
-#: core/job_error.cpp:1125
+#: core/job_error.cpp:1128
 #, kde-format
 msgid "Unknown Interruption"
 msgstr "未知中断"
 
-#: core/job_error.cpp:1127
+#: core/job_error.cpp:1130
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1936,12 +1936,12 @@ msgid ""
 msgstr ""
 "本机系统中用于提供 <strong>%1</strong> 协议访问的程序报告了一个未知中断：%2。"
 
-#: core/job_error.cpp:1137
+#: core/job_error.cpp:1140
 #, kde-format
 msgid "Could Not Delete Original File"
 msgstr "无法删除原始文件"
 
-#: core/job_error.cpp:1139
+#: core/job_error.cpp:1142
 #, kde-format
 msgid ""
 "The requested operation required the deleting of the original file, most "
@@ -1951,12 +1951,12 @@ msgstr ""
 "请求的操作需要删除原始文件，这很有可能是文件移动操作的最后步骤。原始文件 "
 "<strong>%1</strong> 无法被删除。"
 
-#: core/job_error.cpp:1148
+#: core/job_error.cpp:1151
 #, kde-format
 msgid "Could Not Delete Temporary File"
 msgstr "无法删除临时文件"
 
-#: core/job_error.cpp:1150
+#: core/job_error.cpp:1153
 #, kde-format
 msgid ""
 "The requested operation required the creation of a temporary file in which "
@@ -1966,63 +1966,63 @@ msgstr ""
 "请求的操作需要创建一个临时文件来保存正在下载的新文件。临时文件 <strong>%1</"
 "strong> 无法被删除。"
 
-#: core/job_error.cpp:1160
+#: core/job_error.cpp:1163
 #, kde-format
 msgid "Could Not Rename Original File"
 msgstr "无法重命名原始文件"
 
-#: core/job_error.cpp:1162
+#: core/job_error.cpp:1165
 #, kde-format
 msgid ""
 "The requested operation required the renaming of the original file <strong>"
 "%1</strong>, however it could not be renamed."
 msgstr "请求的操作需要重命名原始文件 <strong>%1</strong>，但是它无法被重命名。"
 
-#: core/job_error.cpp:1171
+#: core/job_error.cpp:1174
 #, kde-format
 msgid "Could Not Rename Temporary File"
 msgstr "无法重命名临时文件"
 
-#: core/job_error.cpp:1173
+#: core/job_error.cpp:1176
 #, kde-format
 msgid ""
 "The requested operation required the creation of a temporary file <strong>"
 "%1</strong>, however it could not be created."
 msgstr "请求的操作需要创建临时文件 <strong>%1</strong>，但是该文件无法创建。"
 
-#: core/job_error.cpp:1182
+#: core/job_error.cpp:1185
 #, kde-format
 msgid "Could Not Create Link"
 msgstr "无法创建链接"
 
-#: core/job_error.cpp:1183
+#: core/job_error.cpp:1186
 #, kde-format
 msgid "Could Not Create Symbolic Link"
 msgstr "无法创建符号链接"
 
-#: core/job_error.cpp:1184
+#: core/job_error.cpp:1187
 #, kde-format
 msgid "The requested symbolic link %1 could not be created."
 msgstr "请求的符号链接 %1 无法创建。"
 
-#: core/job_error.cpp:1190
+#: core/job_error.cpp:1193
 #, kde-format
 msgid "No Content"
 msgstr "无内容"
 
-#: core/job_error.cpp:1195
+#: core/job_error.cpp:1198
 #, kde-format
 msgid "Disk Full"
 msgstr "磁盘已满"
 
-#: core/job_error.cpp:1197
+#: core/job_error.cpp:1200
 #, kde-format
 msgid ""
 "The requested file <strong>%1</strong> could not be written to as there is "
 "inadequate disk space."
 msgstr "请求的文件 <strong>%1</strong> 无法写入，因为磁盘空间不足。"
 
-#: core/job_error.cpp:1201
+#: core/job_error.cpp:1204
 #, kde-format
 msgid ""
 "Free up enough disk space by 1) deleting unwanted and temporary files; 2) "
@@ -2032,85 +2032,85 @@ msgstr ""
 "请释放足够的磁盘空间，方法包括：1) 删除不需要文件和临时文件；2) 把文件转移到 "
 "CD-R 之类的可移动媒体上；3) 获取更大的存储空间。"
 
-#: core/job_error.cpp:1208
+#: core/job_error.cpp:1211
 #, kde-format
 msgid "Source and Destination Files Identical"
 msgstr "来源文件和目标文件是同一文件"
 
-#: core/job_error.cpp:1210
+#: core/job_error.cpp:1213
 #, kde-format
 msgid ""
 "The operation could not be completed because the source and destination "
 "files are the same file."
 msgstr "由于来源文件和目标文件是同一文件，操作无法完成。"
 
-#: core/job_error.cpp:1212
+#: core/job_error.cpp:1215
 #, kde-format
 msgid "Choose a different filename for the destination file."
 msgstr "请为目标文件选择另一个文件名。"
 
-#: core/job_error.cpp:1216
+#: core/job_error.cpp:1219
 #, kde-format
 msgid "File or Folder dropped onto itself"
 msgstr "文件或者文件夹被拖放到了到自身"
 
-#: core/job_error.cpp:1218
+#: core/job_error.cpp:1221
 #, kde-format
 msgid ""
 "The operation could not be completed because the source and destination file "
 "or folder are the same."
 msgstr "由于来源和目标文件或者文件夹相同，操作无法完成。"
 
-#: core/job_error.cpp:1220
+#: core/job_error.cpp:1223
 #, kde-format
 msgid "Drop the item into a different file or folder."
 msgstr "请将项目拖放到其他文件或者文件夹。"
 
-#: core/job_error.cpp:1230
+#: core/job_error.cpp:1233
 #, kde-format
 msgid "Folder moved into itself"
 msgstr "文件夹被移动到自身"
 
-#: core/job_error.cpp:1232
+#: core/job_error.cpp:1235
 #, kde-format
 msgid ""
 "The operation could not be completed because the source can not be moved "
 "into itself."
 msgstr "由于来源不能被移动到自身，操作无法完成。"
 
-#: core/job_error.cpp:1234
+#: core/job_error.cpp:1237
 #, kde-format
 msgid "Move the item into a different folder."
 msgstr "请将项目项目移动到其他文件夹。"
 
-#: core/job_error.cpp:1238
+#: core/job_error.cpp:1241
 #, kde-format
 msgid "Could not communicate with password server"
 msgstr "无法与密码服务器通信"
 
-#: core/job_error.cpp:1240
+#: core/job_error.cpp:1243
 #, kde-format
 msgid ""
 "The operation could not be completed because the service for requesting "
 "passwords (kpasswdserver) couldn't be contacted"
 msgstr "无法与请求密码服务 (kpasswdserver) 建立联系，操作无法完成。"
 
-#: core/job_error.cpp:1242
+#: core/job_error.cpp:1245
 #, kde-format
 msgid "Try restarting your session, or look in the logs for errors from kiod."
 msgstr "请尝试重新启动当前会话，或者检查 kiod 的日志是否记录了错误。"
 
-#: core/job_error.cpp:1246
+#: core/job_error.cpp:1249
 #, kde-format
 msgid "Cannot Initiate the %1 Protocol"
 msgstr "无法初始化 %1 协议"
 
-#: core/job_error.cpp:1247
+#: core/job_error.cpp:1250
 #, kde-format
 msgid "Unable to Create KIO Worker"
 msgstr "无法创建 KIO 工作程序"
 
-#: core/job_error.cpp:1249
+#: core/job_error.cpp:1252
 #, kde-format
 msgid ""
 "The KIO worker which provides access to the <strong>%1</strong> protocol "
@@ -2119,7 +2119,7 @@ msgstr ""
 "本机系统中用于提供 <strong>%1</strong> 协议访问的 KIO 工作程序无法启动。这通"
 "常是由技术原因导致的。"
 
-#: core/job_error.cpp:1254
+#: core/job_error.cpp:1257
 #, kde-format
 msgid ""
 "klauncher could not find or start the plugin which provides the protocol. "
@@ -2128,13 +2128,13 @@ msgstr ""
 "klauncher 无法找到或者启动提供此协议的插件。您可能正在使用该插件的已过时版"
 "本。"
 
-#: core/job_error.cpp:1260
+#: core/job_error.cpp:1263
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot transfer <filename>%1</filename>"
 msgstr "无法传输文件 <filename>%1</filename>"
 
-#: core/job_error.cpp:1262
+#: core/job_error.cpp:1265
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2143,14 +2143,14 @@ msgid ""
 msgstr ""
 "文件 <filename>%1</filename> 无法传输，因为目标文件系统不支持如此大的文件"
 
-#: core/job_error.cpp:1265
+#: core/job_error.cpp:1268
 #, kde-format
 msgid ""
 "Reformat the destination drive to use a filesystem that supports files that "
 "large."
 msgstr "请将目标驱动器重新格式化为支持此大小文件的文件系统。"
 
-#: core/job_error.cpp:1270
+#: core/job_error.cpp:1273
 #, kde-format
 msgid "Undocumented Error"
 msgstr "程序文档中没有提及的错误"
@@ -2170,8 +2170,8 @@ msgstr "(%1，链接到 %2)"
 msgid " (Points to %1)"
 msgstr " (指向 %1)"
 
-#: core/mimetypefinderjob.cpp:57 gui/openurljob.cpp:171
-#: widgets/renamedialog.cpp:679
+#: core/mimetypefinderjob.cpp:57 gui/openurljob.cpp:169
+#: widgets/renamedialog.cpp:674
 #, kde-format
 msgid ""
 "Malformed URL\n"
@@ -2185,44 +2185,44 @@ msgstr ""
 msgid "Unable to determine the type of file for %1"
 msgstr "无法确定 %1 的文件类型"
 
-#: core/openwith.cpp:85
+#: core/openwith.cpp:84
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "No file type can be defined for the extension \"%1\"."
 msgstr "没有文件类型可以定义扩展名“%1”。"
 
-#: core/openwith.cpp:96
+#: core/openwith.cpp:95
 #, kde-format
 msgctxt "@info %1 is a folder path"
 msgid "Could not create the folder %1."
 msgstr "无法创建文件夹 %1。"
 
-#: core/openwith.cpp:100 core/openwith.cpp:113
+#: core/openwith.cpp:99 core/openwith.cpp:112
 #, kde-format
 msgctxt "@info %1 is a file path, %2 the error"
 msgid "Could not write the file type definition %1: %2"
 msgstr "无法写入文件类型定义 %1：%2"
 
-#: core/openwith.cpp:120
+#: core/openwith.cpp:119
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "Could not update the file type database with the extension \"%1\"."
 msgstr "无法使用扩展名“%1”更新文件类型数据库。"
 
-#: core/openwith.cpp:149
+#: core/openwith.cpp:148
 #, kde-format
 msgid ""
 "Could not extract executable name from '%1', please type a valid program "
 "name."
 msgstr "无法从“%1”提取可执行名称，请输入一个有效的程序名称。"
 
-#: core/openwith.cpp:201
+#: core/openwith.cpp:200
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename> does not appear to be an executable program."
 msgstr "<filename>%1</filename> 不是一个可执行程序。"
 
-#: core/openwith.cpp:202
+#: core/openwith.cpp:201
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2230,87 +2230,87 @@ msgid ""
 "executable program."
 msgstr "找不到 <filename>%1</filename>；请输入一个可执行程序的有效路径。"
 
-#: core/slavebase.cpp:796
+#: core/slavebase.cpp:795
 #, kde-format
 msgid "Opening connections is not supported with the protocol %1."
 msgstr "协议 %1 不支持打开连接。"
 
-#: core/slavebase.cpp:798
+#: core/slavebase.cpp:797
 #, kde-format
 msgid "Closing connections is not supported with the protocol %1."
 msgstr "协议 %1 不支持关闭连接。"
 
-#: core/slavebase.cpp:800
+#: core/slavebase.cpp:799
 #, kde-format
 msgid "Accessing files is not supported with the protocol %1."
 msgstr "协议 %1 不支持访问文件。"
 
-#: core/slavebase.cpp:802
+#: core/slavebase.cpp:801
 #, kde-format
 msgid "Writing to %1 is not supported."
 msgstr "不支持写入 %1。"
 
-#: core/slavebase.cpp:804
+#: core/slavebase.cpp:803
 #, kde-format
 msgid "There are no special actions available for protocol %1."
 msgstr "协议 %1 没有可用的特殊操作。"
 
-#: core/slavebase.cpp:806
+#: core/slavebase.cpp:805
 #, kde-format
 msgid "Listing folders is not supported for protocol %1."
 msgstr "协议 %1 不支持列出文件夹内容。"
 
-#: core/slavebase.cpp:808
+#: core/slavebase.cpp:807
 #, kde-format
 msgid "Retrieving data from %1 is not supported."
 msgstr "不支持从 %1 获取数据。"
 
-#: core/slavebase.cpp:810
+#: core/slavebase.cpp:809
 #, kde-format
 msgid "Retrieving mime type information from %1 is not supported."
 msgstr "对不起，程序不支持从 %1 获取 MIME 类型信息。"
 
-#: core/slavebase.cpp:812
+#: core/slavebase.cpp:811
 #, kde-format
 msgid "Renaming or moving files within %1 is not supported."
 msgstr "不支持在 %1 中重命名或者移动文件。"
 
-#: core/slavebase.cpp:814
+#: core/slavebase.cpp:813
 #, kde-format
 msgid "Creating symlinks is not supported with protocol %1."
 msgstr "协议 %1 不支持创建符号链接。"
 
-#: core/slavebase.cpp:816
+#: core/slavebase.cpp:815
 #, kde-format
 msgid "Copying files within %1 is not supported."
 msgstr "不支持在 %1 中复制文件。"
 
-#: core/slavebase.cpp:818
+#: core/slavebase.cpp:817
 #, kde-format
 msgid "Deleting files from %1 is not supported."
 msgstr "不支持从 %1 删除文件。"
 
-#: core/slavebase.cpp:820
+#: core/slavebase.cpp:819
 #, kde-format
 msgid "Creating folders is not supported with protocol %1."
 msgstr "协议 %1 不支持创建文件夹。"
 
-#: core/slavebase.cpp:822
+#: core/slavebase.cpp:821
 #, kde-format
 msgid "Changing the attributes of files is not supported with protocol %1."
 msgstr "协议 %1 不支持更改文件属性。"
 
-#: core/slavebase.cpp:824
+#: core/slavebase.cpp:823
 #, kde-format
 msgid "Changing the ownership of files is not supported with protocol %1."
 msgstr "协议 %1 不支持更改文件所有者。"
 
-#: core/slavebase.cpp:826
+#: core/slavebase.cpp:825
 #, kde-format
 msgid "Opening files is not supported with protocol %1."
 msgstr "协议 %1 不支持打开文件。"
 
-#: core/slavebase.cpp:828
+#: core/slavebase.cpp:827
 #, kde-format
 msgid "Protocol %1 does not support action %2."
 msgstr "协议 %1 不支持操作 %2。"
@@ -2320,7 +2320,7 @@ msgstr "协议 %1 不支持操作 %2。"
 msgid "Unable to create KIO worker: %1"
 msgstr "无法创建 KIO 工作程序：%1"
 
-#: core/worker.cpp:403
+#: core/worker.cpp:401
 #, kde-format
 msgctxt "@info %2 is a path"
 msgid ""
@@ -2331,17 +2331,17 @@ msgstr ""
 "“%1”协议的 KIO 工作程序的安全性无法得到保证，因为除 root 用户外，其他用户在 "
 "%2 处有权对其进行修改，而该协议通常会要求用户进行提权操作。"
 
-#: core/worker.cpp:440
+#: core/worker.cpp:438
 #, kde-format
 msgid "Unknown protocol '%1'."
 msgstr "未知的协议“%1”。"
 
-#: core/worker.cpp:451
+#: core/worker.cpp:449
 #, kde-format
 msgid "Can not find a KIO worker for protocol '%1'."
 msgstr "无法找到协议“%1”的 KIO 工作程序。"
 
-#: core/worker.cpp:458
+#: core/worker.cpp:456
 #, kde-format
 msgctxt "@info %2 and %3 are paths"
 msgid ""
@@ -2352,18 +2352,18 @@ msgstr ""
 "%2 中的协议“%1”的 KIO 工作程序没有加载，因为位于 %3 之外并请求提权的所有 KIO "
 "工作程序均被视为不安全。"
 
-#: core/worker.cpp:498
+#: core/worker.cpp:496
 #, kde-format
 msgid "Can not create a socket for launching a KIO worker for protocol '%1'."
 msgstr "无法创建用于为协议“%1”启动 KIO 工作程序的套接字。"
 
-#: core/worker.cpp:518
+#: core/worker.cpp:516
 #, kde-format
 msgid "Can not find 'kioworker' executable at '%1'"
 msgstr "无法在“%1”中找到“kioworker”可执行程序"
 
 #: core/workerinterface.cpp:333 widgets/sslui.cpp:61
-#: widgets/widgetsaskuseractionhandler.cpp:528
+#: widgets/widgetsaskuseractionhandler.cpp:527
 #, kde-format
 msgid "&Details"
 msgstr "详情(&D)"
@@ -2397,248 +2397,248 @@ msgctxt "@title:window"
 msgid "Create New Folder for These Items"
 msgstr "创建新文件夹以存放这些项目"
 
-#: filewidgets/kdiroperator.cpp:314
+#: filewidgets/kdiroperator.cpp:312
 #, kde-format
 msgctxt "Loading bar percent value"
 msgid "%p%"
 msgstr "%p%"
 
-#: filewidgets/kdiroperator.cpp:728 filewidgets/kdiroperator.cpp:761
+#: filewidgets/kdiroperator.cpp:726 filewidgets/kdiroperator.cpp:759
 #, kde-format
 msgid "You did not select a file to delete."
 msgstr "您没有选择要删除的文件。"
 
-#: filewidgets/kdiroperator.cpp:728 filewidgets/kdiroperator.cpp:761
+#: filewidgets/kdiroperator.cpp:726 filewidgets/kdiroperator.cpp:759
 #, kde-format
 msgid "Nothing to Delete"
 msgstr "没有要删除的文件"
 
-#: filewidgets/kdiroperator.cpp:774 filewidgets/kdiroperator.cpp:862
+#: filewidgets/kdiroperator.cpp:772 filewidgets/kdiroperator.cpp:860
 #, kde-format
 msgid "You did not select a file to trash."
 msgstr "您没有选择要移动到回收站的文件。"
 
-#: filewidgets/kdiroperator.cpp:774 filewidgets/kdiroperator.cpp:862
+#: filewidgets/kdiroperator.cpp:772 filewidgets/kdiroperator.cpp:860
 #, kde-format
 msgid "Nothing to Trash"
 msgstr "没有要移动到回收站的文件"
 
-#: filewidgets/kdiroperator.cpp:934 filewidgets/kdiroperator.cpp:1057
+#: filewidgets/kdiroperator.cpp:932 filewidgets/kdiroperator.cpp:1055
 #, kde-format
 msgid "The specified folder does not exist or was not readable."
 msgstr "指定的文件夹不存在或者无法读取。"
 
-#: filewidgets/kdiroperator.cpp:2045
+#: filewidgets/kdiroperator.cpp:2043
 #, kde-format
 msgid "Menu"
 msgstr "菜单"
 
-#: filewidgets/kdiroperator.cpp:2050
+#: filewidgets/kdiroperator.cpp:2048
 #, kde-format
 msgid "Parent Folder"
 msgstr "上级文件夹"
 
-#: filewidgets/kdiroperator.cpp:2057
+#: filewidgets/kdiroperator.cpp:2055
 #, kde-format
 msgctxt "@info"
 msgid "Go back"
 msgstr "后退"
 
-#: filewidgets/kdiroperator.cpp:2061
+#: filewidgets/kdiroperator.cpp:2059
 #, kde-format
 msgctxt "@info"
 msgid "Go forward"
 msgstr "前进"
 
-#: filewidgets/kdiroperator.cpp:2065
+#: filewidgets/kdiroperator.cpp:2063
 #, kde-format
 msgid "Home Folder"
 msgstr "主文件夹"
 
-#: filewidgets/kdiroperator.cpp:2069
+#: filewidgets/kdiroperator.cpp:2067
 #, kde-format
 msgid "Reload"
 msgstr "重新加载"
 
-#: filewidgets/kdiroperator.cpp:2072
+#: filewidgets/kdiroperator.cpp:2070
 #, kde-format
 msgctxt "@action"
 msgid "New Folder…"
 msgstr "新建文件夹…"
 
-#: filewidgets/kdiroperator.cpp:2082 widgets/jobuidelegate.cpp:272
-#: widgets/jobuidelegate.cpp:273 widgets/jobuidelegate.cpp:282
-#: widgets/jobuidelegate.cpp:283 widgets/widgetsaskuseractionhandler.cpp:314
+#: filewidgets/kdiroperator.cpp:2080 widgets/jobuidelegate.cpp:266
+#: widgets/jobuidelegate.cpp:267 widgets/jobuidelegate.cpp:276
+#: widgets/jobuidelegate.cpp:277 widgets/widgetsaskuseractionhandler.cpp:313
 #, kde-format
 msgid "Move to Trash"
 msgstr "移动到回收站"
 
-#: filewidgets/kdiroperator.cpp:2088
+#: filewidgets/kdiroperator.cpp:2086
 #, kde-format
 msgid "Delete"
 msgstr "删除"
 
-#: filewidgets/kdiroperator.cpp:2095
+#: filewidgets/kdiroperator.cpp:2093
 #, kde-format
 msgid "Sorting"
 msgstr "排序"
 
-#: filewidgets/kdiroperator.cpp:2100
+#: filewidgets/kdiroperator.cpp:2098
 #, kde-format
 msgid "Sort by Name"
 msgstr "按名称排序"
 
-#: filewidgets/kdiroperator.cpp:2106
+#: filewidgets/kdiroperator.cpp:2104
 #, kde-format
 msgid "Sort by Size"
 msgstr "按大小排序"
 
-#: filewidgets/kdiroperator.cpp:2112
+#: filewidgets/kdiroperator.cpp:2110
 #, kde-format
 msgid "Sort by Date"
 msgstr "按时间排序"
 
-#: filewidgets/kdiroperator.cpp:2118
+#: filewidgets/kdiroperator.cpp:2116
 #, kde-format
 msgid "Sort by Type"
 msgstr "按类型排序"
 
-#: filewidgets/kdiroperator.cpp:2127
+#: filewidgets/kdiroperator.cpp:2125
 #, kde-format
 msgid "Ascending"
 msgstr "升序"
 
-#: filewidgets/kdiroperator.cpp:2134
+#: filewidgets/kdiroperator.cpp:2132
 #, kde-format
 msgid "Descending"
 msgstr "降序"
 
-#: filewidgets/kdiroperator.cpp:2141
+#: filewidgets/kdiroperator.cpp:2139
 #, kde-format
 msgid "Folders First"
 msgstr "文件夹靠前"
 
-#: filewidgets/kdiroperator.cpp:2147
+#: filewidgets/kdiroperator.cpp:2145
 #, kde-format
 msgid "Hidden Files Last"
 msgstr "隐藏文件靠后"
 
-#: filewidgets/kdiroperator.cpp:2154
+#: filewidgets/kdiroperator.cpp:2152
 #, kde-format
 msgid "Icons View"
 msgstr "图标视图"
 
-#: filewidgets/kdiroperator.cpp:2161
+#: filewidgets/kdiroperator.cpp:2159
 #, kde-format
 msgid "Compact View"
 msgstr "紧凑视图"
 
-#: filewidgets/kdiroperator.cpp:2168
+#: filewidgets/kdiroperator.cpp:2166
 #, kde-format
 msgid "Details View"
 msgstr "详情视图"
 
-#: filewidgets/kdiroperator.cpp:2187
+#: filewidgets/kdiroperator.cpp:2185
 #, kde-format
 msgid "Icon Position"
 msgstr "图标位置"
 
-#: filewidgets/kdiroperator.cpp:2190
+#: filewidgets/kdiroperator.cpp:2188
 #, kde-format
 msgid "Next to File Name"
 msgstr "在文件名一侧"
 
-#: filewidgets/kdiroperator.cpp:2196
+#: filewidgets/kdiroperator.cpp:2194
 #, kde-format
 msgid "Above File Name"
 msgstr "在文件名上方"
 
-#: filewidgets/kdiroperator.cpp:2210
+#: filewidgets/kdiroperator.cpp:2208
 #, kde-format
 msgid "Short View"
 msgstr "图标视图"
 
-#: filewidgets/kdiroperator.cpp:2217
+#: filewidgets/kdiroperator.cpp:2215
 #, kde-format
 msgid "Detailed View"
 msgstr "详情视图"
 
-#: filewidgets/kdiroperator.cpp:2224
+#: filewidgets/kdiroperator.cpp:2222
 #, kde-format
 msgid "Tree View"
 msgstr "树状视图"
 
-#: filewidgets/kdiroperator.cpp:2231
+#: filewidgets/kdiroperator.cpp:2229
 #, kde-format
 msgid "Detailed Tree View"
 msgstr "树状详情视图"
 
-#: filewidgets/kdiroperator.cpp:2244
+#: filewidgets/kdiroperator.cpp:2242
 #, kde-format
 msgid "Allow Expansion in Details View"
 msgstr "允许在详情视图中展开"
 
-#: filewidgets/kdiroperator.cpp:2250
+#: filewidgets/kdiroperator.cpp:2248
 #, kde-format
 msgid "Show Hidden Files"
 msgstr "显示隐藏文件"
 
-#: filewidgets/kdiroperator.cpp:2257
+#: filewidgets/kdiroperator.cpp:2255
 #, kde-format
 msgid "Show Preview Panel"
 msgstr "显示预览面板"
 
-#: filewidgets/kdiroperator.cpp:2264
+#: filewidgets/kdiroperator.cpp:2262
 #, kde-format
 msgid "Show Preview"
 msgstr "显示预览"
 
-#: filewidgets/kdiroperator.cpp:2271
+#: filewidgets/kdiroperator.cpp:2269
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "打开所在文件夹"
 
-#: filewidgets/kdiroperator.cpp:2278 filewidgets/kfileplacesview.cpp:1272
+#: filewidgets/kdiroperator.cpp:2276 filewidgets/kfileplacesview.cpp:1266
 #, kde-format
 msgid "Properties"
 msgstr "属性"
 
-#: filewidgets/kdiroperator.cpp:2287
+#: filewidgets/kdiroperator.cpp:2285
 #, kde-format
 msgid "&View Mode"
 msgstr "视图模式(&V)"
 
-#: filewidgets/kdiroperator.cpp:2390 filewidgets/kdiroperator.cpp:2402
+#: filewidgets/kdiroperator.cpp:2388 filewidgets/kdiroperator.cpp:2400
 #, kde-format
 msgctxt "Sort descending"
 msgid "Z-A"
 msgstr "降序排列"
 
-#: filewidgets/kdiroperator.cpp:2391 filewidgets/kdiroperator.cpp:2403
+#: filewidgets/kdiroperator.cpp:2389 filewidgets/kdiroperator.cpp:2401
 #, kde-format
 msgctxt "Sort ascending"
 msgid "A-Z"
 msgstr "升序排列"
 
-#: filewidgets/kdiroperator.cpp:2394
+#: filewidgets/kdiroperator.cpp:2392
 #, kde-format
 msgctxt "Sort ascending"
 msgid "Oldest First"
 msgstr "最旧在前"
 
-#: filewidgets/kdiroperator.cpp:2395
+#: filewidgets/kdiroperator.cpp:2393
 #, kde-format
 msgctxt "Sort descending"
 msgid "Newest First"
 msgstr "最新在前"
 
-#: filewidgets/kdiroperator.cpp:2398
+#: filewidgets/kdiroperator.cpp:2396
 #, kde-format
 msgctxt "Sort descending"
 msgid "Largest First"
 msgstr "最大在前"
 
-#: filewidgets/kdiroperator.cpp:2399
+#: filewidgets/kdiroperator.cpp:2397
 #, kde-format
 msgctxt "Sort ascending"
 msgid "Smallest First"
@@ -2652,7 +2652,7 @@ msgstr "编码："
 #: filewidgets/kencodingfiledialog.cpp:123
 #: filewidgets/kencodingfiledialog.cpp:137
 #: filewidgets/kencodingfiledialog.cpp:150
-#: filewidgets/kencodingfiledialog.cpp:164 widgets/kurlrequesterdialog.cpp:105
+#: filewidgets/kencodingfiledialog.cpp:164 widgets/kurlrequesterdialog.cpp:103
 #, kde-format
 msgid "Open"
 msgstr "打开"
@@ -2723,22 +2723,22 @@ msgid "All Supported Files"
 msgstr "所有支持的文件"
 
 #: filewidgets/kfilefiltercombo.cpp:169 filewidgets/kfilefiltercombo.cpp:171
-#: filewidgets/kfilewidget.cpp:2054
+#: filewidgets/kfilewidget.cpp:2051
 #, kde-format
 msgid "All Files"
 msgstr "所有文件"
 
-#: filewidgets/kfileplaceeditdialog.cpp:65
+#: filewidgets/kfileplaceeditdialog.cpp:62
 #, kde-format
 msgid "Add Places Entry"
 msgstr "添加常用位置项"
 
-#: filewidgets/kfileplaceeditdialog.cpp:67
+#: filewidgets/kfileplaceeditdialog.cpp:64
 #, kde-format
 msgid "Edit Places Entry"
 msgstr "编辑常用位置项"
 
-#: filewidgets/kfileplaceeditdialog.cpp:77
+#: filewidgets/kfileplaceeditdialog.cpp:74
 #, kde-format
 msgid ""
 "<qt>This is the text that will appear in the Places panel.<br /><br />The "
@@ -2749,17 +2749,17 @@ msgstr ""
 "<qt>此段文本将在常用位置面板中显示。<br /><br />请使用言简意赅的文本描述此位"
 "置项的作用。如果没有输入文本标签，程序将从此位置的 URL 自动获取。</qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:83
+#: filewidgets/kfileplaceeditdialog.cpp:80
 #, kde-format
 msgid "L&abel:"
 msgstr "文本标签(&A)："
 
-#: filewidgets/kfileplaceeditdialog.cpp:85
+#: filewidgets/kfileplaceeditdialog.cpp:82
 #, kde-format
 msgid "Enter descriptive label here"
 msgstr "在此输入文本标签"
 
-#: filewidgets/kfileplaceeditdialog.cpp:90
+#: filewidgets/kfileplaceeditdialog.cpp:87
 #, kde-format
 msgid ""
 "<qt>This is the location associated with the entry. Any valid URL may be "
@@ -2771,12 +2771,12 @@ msgstr ""
 "%1<br />http://www.kde.org<br />ftp://ftp.kde.org/pub/kde/stable<br /><br />"
 "点击文本编辑框右侧的按钮可以通过浏览文件夹选取 URL。</qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:97
+#: filewidgets/kfileplaceeditdialog.cpp:94
 #, kde-format
 msgid "&Location:"
 msgstr "位置(&L)："
 
-#: filewidgets/kfileplaceeditdialog.cpp:104
+#: filewidgets/kfileplaceeditdialog.cpp:101
 #, kde-format
 msgid ""
 "<qt>This is the icon that will appear in the Places panel.<br /><br />Click "
@@ -2785,17 +2785,17 @@ msgstr ""
 "<qt>此图标将在常用位置面板中显示。<br /><br />单击按钮可以选择不同的图标。</"
 "qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:125
+#: filewidgets/kfileplaceeditdialog.cpp:122
 #, kde-format
 msgid "Choose an &icon:"
 msgstr "选择图标(&I)："
 
-#: filewidgets/kfileplaceeditdialog.cpp:135
+#: filewidgets/kfileplaceeditdialog.cpp:132
 #, kde-format
 msgid "&Only show when using this application (%1)"
 msgstr "仅在使用此程序 (%1) 时显示(&O)"
 
-#: filewidgets/kfileplaceeditdialog.cpp:138
+#: filewidgets/kfileplaceeditdialog.cpp:135
 #, kde-format
 msgid ""
 "<qt>Select this setting if you want this entry to show only when using the "
@@ -2853,158 +2853,158 @@ msgctxt "@info:tooltip path (mounted from)"
 msgid "%1 (from %2)"
 msgstr "%1 (来自 %2)"
 
-#: filewidgets/kfileplacesmodel.cpp:162
+#: filewidgets/kfileplacesmodel.cpp:161
 msgctxt "KFile System Bookmarks"
 msgid "All tags"
 msgstr "所有标签"
 
 #. i18nc calls has to be "KFile System Bookmarks".
 #. The real i18nc call is made later, with this context, so the two must match.
-#: filewidgets/kfileplacesmodel.cpp:258
+#: filewidgets/kfileplacesmodel.cpp:257
 msgctxt "KFile System Bookmarks"
 msgid "Home"
 msgstr "主文件夹"
 
-#: filewidgets/kfileplacesmodel.cpp:267
+#: filewidgets/kfileplacesmodel.cpp:266
 msgctxt "KFile System Bookmarks"
 msgid "Desktop"
 msgstr "桌面"
 
-#: filewidgets/kfileplacesmodel.cpp:274
+#: filewidgets/kfileplacesmodel.cpp:273
 msgctxt "KFile System Bookmarks"
 msgid "Documents"
 msgstr "文档"
 
-#: filewidgets/kfileplacesmodel.cpp:281
+#: filewidgets/kfileplacesmodel.cpp:280
 msgctxt "KFile System Bookmarks"
 msgid "Downloads"
 msgstr "下载"
 
-#: filewidgets/kfileplacesmodel.cpp:286
+#: filewidgets/kfileplacesmodel.cpp:285
 msgctxt "KFile System Bookmarks"
 msgid "Network"
 msgstr "网络"
 
-#: filewidgets/kfileplacesmodel.cpp:291
+#: filewidgets/kfileplacesmodel.cpp:290
 msgctxt "KFile System Bookmarks"
 msgid "Trash"
 msgstr "回收站"
 
-#: filewidgets/kfileplacesmodel.cpp:352
+#: filewidgets/kfileplacesmodel.cpp:351
 msgctxt "KFile System Bookmarks"
 msgid "Music"
 msgstr "音乐"
 
-#: filewidgets/kfileplacesmodel.cpp:359
+#: filewidgets/kfileplacesmodel.cpp:358
 msgctxt "KFile System Bookmarks"
 msgid "Pictures"
 msgstr "图片"
 
-#: filewidgets/kfileplacesmodel.cpp:368
+#: filewidgets/kfileplacesmodel.cpp:367
 msgctxt "KFile System Bookmarks"
 msgid "Videos"
 msgstr "视频"
 
-#: filewidgets/kfileplacesmodel.cpp:395
+#: filewidgets/kfileplacesmodel.cpp:394
 msgctxt "KFile System Bookmarks"
 msgid "Recent Files"
 msgstr "最近文件"
 
-#: filewidgets/kfileplacesmodel.cpp:400
+#: filewidgets/kfileplacesmodel.cpp:399
 msgctxt "KFile System Bookmarks"
 msgid "Recent Locations"
 msgstr "最近位置"
 
-#: filewidgets/kfileplacesmodel.cpp:423
+#: filewidgets/kfileplacesmodel.cpp:422
 msgctxt "KFile System Bookmarks"
 msgid "Modified Today"
 msgstr "修改于今天"
 
-#: filewidgets/kfileplacesmodel.cpp:427
+#: filewidgets/kfileplacesmodel.cpp:426
 msgctxt "KFile System Bookmarks"
 msgid "Modified Yesterday"
 msgstr "修改于昨天"
 
-#: filewidgets/kfileplacesmodel.cpp:1141
+#: filewidgets/kfileplacesmodel.cpp:1140
 #, kde-format
 msgctxt "Placeholder is error message"
 msgid "Could not add to the Places panel: %1"
 msgstr "无法添加到常用位置面板：%1"
 
-#: filewidgets/kfileplacesmodel.cpp:1148
+#: filewidgets/kfileplacesmodel.cpp:1147
 #, kde-format
 msgid "Only folders can be added to the Places panel."
 msgstr "只能将文件夹添加到常用位置面板。"
 
-#: filewidgets/kfileplacesmodel.cpp:1391
+#: filewidgets/kfileplacesmodel.cpp:1390
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure…"
 msgstr "配置…"
 
-#: filewidgets/kfileplacesmodel.cpp:1427
+#: filewidgets/kfileplacesmodel.cpp:1426
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Releasing…"
 msgstr "正在释放…"
 
-#: filewidgets/kfileplacesmodel.cpp:1429
+#: filewidgets/kfileplacesmodel.cpp:1428
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Release"
 msgstr "释放(&R)"
 
-#: filewidgets/kfileplacesmodel.cpp:1433
+#: filewidgets/kfileplacesmodel.cpp:1432
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Safely Removing…"
 msgstr "正在安全移除…"
 
-#: filewidgets/kfileplacesmodel.cpp:1435
+#: filewidgets/kfileplacesmodel.cpp:1434
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Safely Remove"
 msgstr "安全移除(&S)"
 
-#: filewidgets/kfileplacesmodel.cpp:1440
+#: filewidgets/kfileplacesmodel.cpp:1439
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmounting…"
 msgstr "正在卸载…"
 
-#: filewidgets/kfileplacesmodel.cpp:1442
+#: filewidgets/kfileplacesmodel.cpp:1441
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Unmount"
 msgstr "卸载(&U)"
 
-#: filewidgets/kfileplacesmodel.cpp:1466
+#: filewidgets/kfileplacesmodel.cpp:1465
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Eject"
 msgstr "弹出(&E)"
 
-#: filewidgets/kfileplacesmodel.cpp:1513
+#: filewidgets/kfileplacesmodel.cpp:1512
 #, kde-format
 msgid "The device '%1' is not a disk and cannot be ejected."
 msgstr "设备“%1”不是光盘，无法弹出。"
 
-#: filewidgets/kfileplacesmodel.cpp:1549
+#: filewidgets/kfileplacesmodel.cpp:1548
 #, kde-format
 msgid "An error occurred while accessing '%1', the system responded: %2"
 msgstr "访问“%1”时发生错误，系统返回信息：%2"
 
-#: filewidgets/kfileplacesmodel.cpp:1551
+#: filewidgets/kfileplacesmodel.cpp:1550
 #, kde-format
 msgid "An error occurred while accessing '%1'"
 msgstr "访问“%1”时发生错误"
 
-#: filewidgets/kfileplacesmodel.cpp:1578
+#: filewidgets/kfileplacesmodel.cpp:1577
 #, kde-format
 msgid "One or more files on this device are open within an application."
 msgstr "此设备中有文件正被其他应用程序打开。"
 
-#: filewidgets/kfileplacesmodel.cpp:1581
+#: filewidgets/kfileplacesmodel.cpp:1580
 #, kde-kuit-format
 msgid ""
 "One or more files on this device are opened in application <application>"
@@ -3014,108 +3014,108 @@ msgid_plural ""
 "<application>%2</application>."
 msgstr[0] "此设备中有文件正被以下应用程序打开：<application>%2</application>。"
 
-#: filewidgets/kfileplacesmodel.cpp:1584
+#: filewidgets/kfileplacesmodel.cpp:1583
 #, kde-format
 msgctxt "separator in list of apps blocking device unmount"
 msgid ", "
 msgstr ", "
 
-#: filewidgets/kfileplacesmodel.cpp:1631
+#: filewidgets/kfileplacesmodel.cpp:1630
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reformat or Edit with Partition Manager"
 msgstr "用分区管理器格式化或编辑"
 
-#: filewidgets/kfileplacesview.cpp:333
+#: filewidgets/kfileplacesview.cpp:327
 #, kde-format
 msgctxt "@info:tooltip full display text since it is elided: original tooltip"
 msgid "%1: %2"
 msgstr "%1：%2"
 
-#: filewidgets/kfileplacesview.cpp:350
-#: widgets/kpropertiesdialogbuiltin_p.cpp:730
+#: filewidgets/kfileplacesview.cpp:344
+#: widgets/kpropertiesdialogbuiltin_p.cpp:721
 #, kde-format
 msgctxt "Available space out of total partition size (percent used)"
 msgid "%1 free of %2 (%3% used)"
 msgstr "总共 %2，剩余 %1 (已用 %3%)"
 
-#: filewidgets/kfileplacesview.cpp:676
+#: filewidgets/kfileplacesview.cpp:670
 #, kde-format
 msgid "%1 (hidden)"
 msgstr "%1 (隐藏)"
 
-#: filewidgets/kfileplacesview.cpp:1230
+#: filewidgets/kfileplacesview.cpp:1224
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Empty Trash"
 msgstr "清空回收站"
 
-#: filewidgets/kfileplacesview.cpp:1255
+#: filewidgets/kfileplacesview.cpp:1249
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Mount"
 msgstr "挂载"
 
-#: filewidgets/kfileplacesview.cpp:1265
+#: filewidgets/kfileplacesview.cpp:1259
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open in New Tab"
 msgstr "在新标签页中打开"
 
-#: filewidgets/kfileplacesview.cpp:1268
+#: filewidgets/kfileplacesview.cpp:1262
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open in New Window"
 msgstr "在新窗口中打开"
 
-#: filewidgets/kfileplacesview.cpp:1277
+#: filewidgets/kfileplacesview.cpp:1271
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Entry…"
 msgstr "添加项目…"
 
-#: filewidgets/kfileplacesview.cpp:1283
+#: filewidgets/kfileplacesview.cpp:1277
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "编辑(&E)…"
 
-#: filewidgets/kfileplacesview.cpp:1288
+#: filewidgets/kfileplacesview.cpp:1282
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove from Places"
 msgstr "从常用位置中移除"
 
-#: filewidgets/kfileplacesview.cpp:1292
+#: filewidgets/kfileplacesview.cpp:1286
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Hide"
 msgstr "隐藏(&H)"
 
-#: filewidgets/kfileplacesview.cpp:1300
+#: filewidgets/kfileplacesview.cpp:1294
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Hide Section '%1'"
 msgstr "隐藏“%1”栏目"
 
-#: filewidgets/kfileplacesview.cpp:1300
+#: filewidgets/kfileplacesview.cpp:1294
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Hide Section"
 msgstr "隐藏栏目"
 
-#: filewidgets/kfileplacesview.cpp:1308
+#: filewidgets/kfileplacesview.cpp:1302
 #, kde-format
 msgid "&Show All Entries"
 msgstr "显示所有项目(&S)"
 
-#: filewidgets/kfileplacesview.cpp:1313
+#: filewidgets/kfileplacesview.cpp:1307
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Icon Size"
 msgstr "图标大小"
 
-#: filewidgets/kfileplacesview.cpp:1434
+#: filewidgets/kfileplacesview.cpp:1428
 #, kde-format
 msgctxt ""
 "@item:inmenu Auto set icon size based on available space inthe Places side-"
@@ -3123,51 +3123,51 @@ msgctxt ""
 msgid "Auto Resize"
 msgstr "自动调整大小"
 
-#: filewidgets/kfileplacesview.cpp:1454
+#: filewidgets/kfileplacesview.cpp:1448
 #, kde-format
 msgctxt "Small icon size"
 msgid "Small (%1x%1)"
 msgstr "小 (%1x%1)"
 
-#: filewidgets/kfileplacesview.cpp:1457
+#: filewidgets/kfileplacesview.cpp:1451
 #, kde-format
 msgctxt "Medium icon size"
 msgid "Medium (%1x%1)"
 msgstr "中 (%1x%1)"
 
-#: filewidgets/kfileplacesview.cpp:1460
+#: filewidgets/kfileplacesview.cpp:1454
 #, kde-format
 msgctxt "Large icon size"
 msgid "Large (%1x%1)"
 msgstr "大 (%1x%1)"
 
-#: filewidgets/kfileplacesview.cpp:1463
+#: filewidgets/kfileplacesview.cpp:1457
 #, kde-format
 msgctxt "Huge icon size"
 msgid "Huge (%1x%1)"
 msgstr "超大 (%1x%1)"
 
-#: filewidgets/kfilewidget.cpp:638
+#: filewidgets/kfilewidget.cpp:635
 #, kde-format
 msgid "You can only select one file"
 msgstr "您只能选择一个文件"
 
-#: filewidgets/kfilewidget.cpp:638
+#: filewidgets/kfilewidget.cpp:635
 #, kde-format
 msgid "More than one file provided"
 msgstr "您提供了多个文件"
 
-#: filewidgets/kfilewidget.cpp:814
+#: filewidgets/kfilewidget.cpp:811
 #, kde-format
 msgid "You can only select local files"
 msgstr "您只能选择本机文件"
 
-#: filewidgets/kfilewidget.cpp:814
+#: filewidgets/kfilewidget.cpp:811
 #, kde-format
 msgid "Remote files not accepted"
 msgstr "无法处理远程文件"
 
-#: filewidgets/kfilewidget.cpp:821
+#: filewidgets/kfilewidget.cpp:818
 #, kde-format
 msgid ""
 "The selected URL uses an unsupported scheme. Please use the following "
@@ -3177,22 +3177,22 @@ msgid_plural ""
 "schemes: %2"
 msgstr[0] "您选择的 URL 使用了不支持的方案。请从下列方案中选择一种：%2"
 
-#: filewidgets/kfilewidget.cpp:827
+#: filewidgets/kfilewidget.cpp:824
 #, kde-format
 msgid "Unsupported URL scheme"
 msgstr "不支持的 URL 方案"
 
-#: filewidgets/kfilewidget.cpp:848
+#: filewidgets/kfilewidget.cpp:845
 #, kde-format
 msgid "The file \"%1\" could not be found"
 msgstr "无法找到文件“%1”"
 
-#: filewidgets/kfilewidget.cpp:848
+#: filewidgets/kfilewidget.cpp:845
 #, kde-format
 msgid "Cannot open file"
 msgstr "无法打开文件"
 
-#: filewidgets/kfilewidget.cpp:1213
+#: filewidgets/kfilewidget.cpp:1210
 #, kde-format
 msgid ""
 "<qt>Click this button to enter the parent folder.<br /><br />For instance, "
@@ -3202,42 +3202,42 @@ msgstr ""
 "<qt>点击此按钮可进入上级文件夹。<br /><br />例如：如果当前位置是：file:/home/"
 "konqi，点击此按钮将切换到 file:/home。</qt>"
 
-#: filewidgets/kfilewidget.cpp:1217
+#: filewidgets/kfilewidget.cpp:1214
 #, kde-format
 msgid "Click this button to move backwards one step in the browsing history."
 msgstr "点击此按钮可在浏览历史中后退一步。"
 
-#: filewidgets/kfilewidget.cpp:1218
+#: filewidgets/kfilewidget.cpp:1215
 #, kde-format
 msgid "Click this button to move forward one step in the browsing history."
 msgstr "点击此按钮可在浏览历史中前进一步。"
 
-#: filewidgets/kfilewidget.cpp:1220
+#: filewidgets/kfilewidget.cpp:1217
 #, kde-format
 msgid "Click this button to reload the contents of the current location."
 msgstr "点击此按钮可重新加载当前位置的内容。"
 
-#: filewidgets/kfilewidget.cpp:1222
+#: filewidgets/kfilewidget.cpp:1219
 #, kde-format
 msgid "Click this button to create a new folder."
 msgstr "点击此按钮可创建新文件夹。"
 
-#: filewidgets/kfilewidget.cpp:1224
+#: filewidgets/kfilewidget.cpp:1221
 #, kde-format
 msgid "Show Places Panel"
 msgstr "显示位置面板"
 
-#: filewidgets/kfilewidget.cpp:1231
+#: filewidgets/kfilewidget.cpp:1228
 #, kde-format
 msgid "Show Quick Filter"
 msgstr "显示快速过滤"
 
-#: filewidgets/kfilewidget.cpp:1239
+#: filewidgets/kfilewidget.cpp:1236
 #, kde-format
 msgid "Options"
 msgstr "选项"
 
-#: filewidgets/kfilewidget.cpp:1242
+#: filewidgets/kfilewidget.cpp:1239
 #, kde-format
 msgid ""
 "<qt>This is the preferences menu for the file dialog. Various options can be "
@@ -3250,12 +3250,12 @@ msgstr ""
 "式</li><li>视图类型，包括图标和列表</li><li>是否显示隐藏文件</li><li>常用位置"
 "面板</li><li>文件预览</li><li>区分文件和文件夹</li></ul></qt>"
 
-#: filewidgets/kfilewidget.cpp:1261
+#: filewidgets/kfilewidget.cpp:1258
 #, kde-format
 msgid "Bookmarks"
 msgstr "书签"
 
-#: filewidgets/kfilewidget.cpp:1265
+#: filewidgets/kfilewidget.cpp:1262
 #, kde-format
 msgid ""
 "<qt>This button allows you to bookmark specific locations. Click on this "
@@ -3268,35 +3268,35 @@ msgstr ""
 "作方式与 KDE 其他位置的书签相同。</qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
-#: filewidgets/kfilewidget.cpp:1310 widgets/kpropertiesdesktopbase.ui:22
+#: filewidgets/kfilewidget.cpp:1307 widgets/kpropertiesdesktopbase.ui:22
 #, kde-format
 msgid "&Name:"
 msgstr "名称(&N)："
 
-#: filewidgets/kfilewidget.cpp:1335
+#: filewidgets/kfilewidget.cpp:1332
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo filename change"
 msgstr "撤销文件名更改"
 
-#: filewidgets/kfilewidget.cpp:1390
+#: filewidgets/kfilewidget.cpp:1387
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Filter When Changing Folders"
 msgstr "切换文件夹时保持过滤"
 
-#: filewidgets/kfilewidget.cpp:1394
+#: filewidgets/kfilewidget.cpp:1391
 #, kde-format
 msgid "Filter by name…"
 msgstr "按名称过滤…"
 
-#: filewidgets/kfilewidget.cpp:1402
+#: filewidgets/kfilewidget.cpp:1399
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Filter Bar"
 msgstr "隐藏过滤栏"
 
-#: filewidgets/kfilewidget.cpp:1451
+#: filewidgets/kfilewidget.cpp:1448
 #, kde-format
 msgid ""
 "<qt>While typing in the text area, you may be presented with possible "
@@ -3307,90 +3307,90 @@ msgstr ""
 "<qt>在文本框中输入时，程序将显示可能的匹配项。如果需要控制此功能，请单击鼠标"
 "右键，然后从<b>文本补全</b>菜单中选择想要的模式。</qt>"
 
-#: filewidgets/kfilewidget.cpp:1458
+#: filewidgets/kfilewidget.cpp:1455
 #, kde-format
 msgid "This is the name to save the file as."
 msgstr "这是文件要保存为的名称。"
 
-#: filewidgets/kfilewidget.cpp:1461
+#: filewidgets/kfilewidget.cpp:1458
 #, kde-format
 msgid ""
 "This is the list of files to open. More than one file can be specified by "
 "listing several files, separated by spaces."
 msgstr "这是要打开的文件列表。如果想要指定多个文件，可以用空格分隔。"
 
-#: filewidgets/kfilewidget.cpp:1466
+#: filewidgets/kfilewidget.cpp:1463
 #, kde-format
 msgid "This is the name of the file to open."
 msgstr "这是要打开的文件名。"
 
-#: filewidgets/kfilewidget.cpp:1479
+#: filewidgets/kfilewidget.cpp:1476
 #, kde-format
 msgctxt "@title:window"
 msgid "Places"
 msgstr "常用位置"
 
-#: filewidgets/kfilewidget.cpp:1760
+#: filewidgets/kfilewidget.cpp:1757
 #, kde-format
 msgid "The file \"%1\" already exists. Do you wish to overwrite it?"
 msgstr "文件“%1”已存在。您想要覆盖它吗？"
 
-#: filewidgets/kfilewidget.cpp:1761
+#: filewidgets/kfilewidget.cpp:1758
 #, kde-format
 msgid "Overwrite File?"
 msgstr "您想要覆盖文件吗？"
 
-#: filewidgets/kfilewidget.cpp:1958
+#: filewidgets/kfilewidget.cpp:1955
 #, kde-format
 msgid "You can only select local files."
 msgstr "您只能选择本机文件。"
 
-#: filewidgets/kfilewidget.cpp:1958
+#: filewidgets/kfilewidget.cpp:1955
 #, kde-format
 msgid "Remote Files Not Accepted"
 msgstr "无法处理远程文件"
 
-#: filewidgets/kfilewidget.cpp:2052
+#: filewidgets/kfilewidget.cpp:2049
 #, kde-format
 msgid "All Folders"
 msgstr "所有文件夹"
 
-#: filewidgets/kfilewidget.cpp:2077
+#: filewidgets/kfilewidget.cpp:2074
 #, kde-format
 msgid "Current Directory: %1"
 msgstr "当前目录：%1"
 
-#: filewidgets/kfilewidget.cpp:2206 widgets/kfileitemactions.cpp:869
+#: filewidgets/kfilewidget.cpp:2203 widgets/kfileitemactions.cpp:866
 #, kde-format
 msgid "&Open"
 msgstr "打开(&O)"
 
-#: filewidgets/kfilewidget.cpp:2320
+#: filewidgets/kfilewidget.cpp:2317
 #, kde-format
 msgid "Icon size: %1 pixels"
 msgstr "图标大小：%1 像素"
 
-#: filewidgets/kfilewidget.cpp:2487
+#: filewidgets/kfilewidget.cpp:2484
 #, kde-format
 msgid "Automatically select filename e&xtension (%1)"
 msgstr "自动选择文件扩展名 (%1) (&X)"
 
-#: filewidgets/kfilewidget.cpp:2488
+#: filewidgets/kfilewidget.cpp:2485
 #, kde-format
 msgid "the extension <b>%1</b>"
 msgstr "扩展名 <b>%1</b>"
 
-#: filewidgets/kfilewidget.cpp:2494
+#: filewidgets/kfilewidget.cpp:2491
 #, kde-format
 msgid "Automatically select filename e&xtension"
 msgstr "自动选择文件扩展名(&X)"
 
-#: filewidgets/kfilewidget.cpp:2495
+#: filewidgets/kfilewidget.cpp:2492
 #, kde-format
 msgid "a suitable extension"
 msgstr "适合的扩展名"
 
-#: filewidgets/kfilewidget.cpp:2503
+#: filewidgets/kfilewidget.cpp:2500
 #, kde-format
 msgid ""
 "This option enables some convenient features for saving files with "
@@ -3413,19 +3413,19 @@ msgstr ""
 "(.) 来阻止此功能 (该句点会在保存后自动去除)。</li></ol>如果您不确定，请保持此"
 "选项为启用，这样将使得文件管理更加方便。"
 
-#: filewidgets/kfilewidget.cpp:2981
+#: filewidgets/kfilewidget.cpp:2978
 #, kde-format
 msgid "&File type:"
 msgstr "文件类型(&F)："
 
-#: filewidgets/kfilewidget.cpp:2985
+#: filewidgets/kfilewidget.cpp:2982
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format that the "
 "file will be saved as.</qt>"
 msgstr "<qt>这是文件类型选择器。它用于选择文件要保存为的格式。</qt>"
 
-#: filewidgets/kfilewidget.cpp:2987
+#: filewidgets/kfilewidget.cpp:2984
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format of the "
@@ -3589,7 +3589,7 @@ msgctxt "@label"
 msgid "Create new folder in <filename>%1</filename>:"
 msgstr "创建新文件夹到 <filename>%1</filename>："
 
-#: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:405
+#: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:396
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter folder name"
@@ -3632,45 +3632,45 @@ msgstr "选择其他图标…"
 msgid "You can change the icon later in folder properties."
 msgstr "您可以稍后在文件夹属性中更改图标。"
 
-#: filewidgets/kurlnavigator.cpp:637
+#: filewidgets/kurlnavigator.cpp:636
 #, kde-format
 msgid "Copy Location"
 msgstr "复制位置"
 
 #. i18n: ectx: property (text), widget (QPushButton, pasteButton)
-#: filewidgets/kurlnavigator.cpp:641 widgets/checksumswidget.ui:42
+#: filewidgets/kurlnavigator.cpp:640 widgets/checksumswidget.ui:42
 #, kde-format
 msgid "Paste"
 msgstr "粘贴"
 
-#: filewidgets/kurlnavigator.cpp:661
+#: filewidgets/kurlnavigator.cpp:660
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Tab"
 msgstr "在新标签中打开“%1”"
 
-#: filewidgets/kurlnavigator.cpp:669
+#: filewidgets/kurlnavigator.cpp:668
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Window"
 msgstr "在新窗口中打开“%1”"
 
-#: filewidgets/kurlnavigator.cpp:678
+#: filewidgets/kurlnavigator.cpp:677
 #, kde-format
 msgid "Edit"
 msgstr "编辑模式"
 
-#: filewidgets/kurlnavigator.cpp:681
+#: filewidgets/kurlnavigator.cpp:680
 #, kde-format
 msgid "Navigate"
 msgstr "导航模式"
 
-#: filewidgets/kurlnavigator.cpp:696
+#: filewidgets/kurlnavigator.cpp:695
 #, kde-format
 msgid "Show Full Path"
 msgstr "显示完整路径"
 
-#: filewidgets/kurlnavigator.cpp:873
+#: filewidgets/kurlnavigator.cpp:872
 #, kde-kuit-format
 msgctxt "@info:tooltip for button. 1 is path"
 msgid "Go to any location on the path <filename>%1</filename>"
@@ -3682,7 +3682,7 @@ msgctxt "@action:inmenu"
 msgid "More"
 msgstr "更多"
 
-#: filewidgets/kurlnavigatordropdownbutton.cpp:21
+#: filewidgets/kurlnavigatordropdownbutton.cpp:22
 #, kde-format
 msgctxt "@action:button opening a list of locations"
 msgid "Go to Location on Path"
@@ -3695,19 +3695,19 @@ msgctxt ""
 msgid "Places"
 msgstr "位置"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:155
+#: filewidgets/kurlnavigatorschemecombo.cpp:156
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Devices"
 msgstr "设备"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:159
+#: filewidgets/kurlnavigatorschemecombo.cpp:160
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Subversion"
 msgstr "Subversion"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:163
+#: filewidgets/kurlnavigatorschemecombo.cpp:164
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Other"
@@ -3728,18 +3728,18 @@ msgstr "点击以切换到位置导航模式"
 msgid "Click to Edit Location"
 msgstr "点击以编辑位置"
 
-#: gui/applicationlauncherjob.cpp:125 gui/kprocessrunner.cpp:256
+#: gui/applicationlauncherjob.cpp:124 gui/kprocessrunner.cpp:253
 #, kde-format
 msgid "You are not authorized to execute this file."
 msgstr "您没有此文件的执行权限。"
 
-#: gui/applicationlauncherjob.cpp:141 gui/commandlauncherjob.cpp:116
+#: gui/applicationlauncherjob.cpp:140 gui/commandlauncherjob.cpp:116
 #, kde-format
 msgctxt "Launching application"
 msgid "Launching %1"
 msgstr "正在启动 %1"
 
-#: gui/applicationlauncherjob.cpp:178
+#: gui/applicationlauncherjob.cpp:177
 #, kde-format
 msgid ""
 "Unable to make the service %1 executable, aborting execution.\n"
@@ -3748,12 +3748,12 @@ msgstr ""
 "无法将 %1 服务设置为可执行，放弃执行操作。\n"
 "%2。"
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
+#: gui/applicationlauncherjob.cpp:301 gui/openurljob.cpp:769
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "您没有选择此文件的打开程序的权限。"
 
-#: gui/applicationlauncherjob.cpp:310
+#: gui/applicationlauncherjob.cpp:309
 #, kde-format
 msgid ""
 "Internal error: could not prompt the user for which application to start"
@@ -3765,17 +3765,17 @@ msgctxt "An error message"
 msgid "Empty command provided"
 msgstr "提供的命令为空"
 
-#: gui/faviconrequestjob.cpp:108
+#: gui/faviconrequestjob.cpp:105
 #, kde-format
 msgid "No favicon found for %1"
 msgstr "找不到 %1 的图标"
 
-#: gui/faviconrequestjob.cpp:156
+#: gui/faviconrequestjob.cpp:153
 #, kde-format
 msgid "Error saving image to %1"
 msgstr "保存图像到 %1 时出错"
 
-#: gui/faviconrequestjob.cpp:166
+#: gui/faviconrequestjob.cpp:163
 #, kde-format
 msgid "Icon file too big, download aborted"
 msgstr "图标文件太大，下载已中止"
@@ -3786,18 +3786,18 @@ msgctxt "%1 is a file url"
 msgid "FilePreviewJob: skipping an empty file, might be a broken symlink: %1"
 msgstr "文件预览任务：跳过一个空文件，它可能是一个损坏的符号链接：%1"
 
-#: gui/kemailclientlauncherjob.cpp:119
+#: gui/kemailclientlauncherjob.cpp:114
 #, kde-format
 msgctxt "@info"
 msgid "Failed to open email client"
 msgstr "打开邮件客户端失败"
 
-#: gui/kemailclientlauncherjob.cpp:127
+#: gui/kemailclientlauncherjob.cpp:122
 #, kde-format
 msgid "No mail client found"
 msgstr "找不到电子邮件客户端"
 
-#: gui/kprocessrunner.cpp:127
+#: gui/kprocessrunner.cpp:124
 #, kde-format
 msgid ""
 "The desktop entry file\n"
@@ -3808,12 +3808,12 @@ msgstr ""
 "%1\n"
 "是无效文件。"
 
-#: gui/kprocessrunner.cpp:303
+#: gui/kprocessrunner.cpp:300
 #, kde-format
 msgid "Launching %1"
 msgstr "正在启动 %1"
 
-#: gui/kprocessrunner.cpp:497
+#: gui/kprocessrunner.cpp:494
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The command <command>%1</command> could not be found."
@@ -3824,12 +3824,12 @@ msgstr "命令 <command>%1</command> 无法找到。"
 msgid "No terminal emulator found"
 msgstr "找不到终端模拟器"
 
-#: gui/openurljob.cpp:184
+#: gui/openurljob.cpp:182
 #, kde-format
 msgid "Failed to open %1"
 msgstr "打开 %1 失败"
 
-#: gui/openurljob.cpp:321
+#: gui/openurljob.cpp:319
 #, kde-format
 msgid ""
 "The desktop entry file\n"
@@ -3840,27 +3840,27 @@ msgstr ""
 "%1\n"
 "的类型是链接，但它没有包含 URL=... 项。"
 
-#: gui/openurljob.cpp:484
+#: gui/openurljob.cpp:482
 #, kde-format
 msgid ""
 "The executable file \"%1\" is located on a remote filesystem. For safety "
 "reasons it will not be started."
 msgstr "可执行文件“%1”位于远程文件系统中。出于安全考虑，它将不会启动。"
 
-#: gui/openurljob.cpp:528
+#: gui/openurljob.cpp:526
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
 msgstr "出于安全考虑，在这种情况下不允许启动可执行程序。"
 
-#: gui/openurljob.cpp:558
+#: gui/openurljob.cpp:556
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr "程序“%1”需要有可执行权限才能启动。"
 
-#: gui/openurljob.cpp:569
+#: gui/openurljob.cpp:567
 #, kde-format
 msgid ""
 "Unable to make file \"%1\" executable.\n"
@@ -3869,12 +3869,12 @@ msgstr ""
 "无法赋予文件“%1”可执行权限。\n"
 "%2。"
 
-#: gui/openurljob.cpp:655
+#: gui/openurljob.cpp:653
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "桌面项目文件 %1 没有 Type=... 项。"
 
-#: gui/openurljob.cpp:757
+#: gui/openurljob.cpp:755
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -3884,12 +3884,12 @@ msgstr ""
 "此文件不完整，不应打开。\n"
 "请检查您打开的应用程序和通知区域是否存在未完成的任务或下载进程。"
 
-#: gui/openurljob.cpp:783
+#: gui/openurljob.cpp:781
 #, kde-format
 msgid "Failed to open the file."
 msgstr "打开文件失败。"
 
-#: gui/openurljob.cpp:817
+#: gui/openurljob.cpp:815
 #, kde-format
 msgid "The program \"%1\" could not be launched."
 msgstr "程序“%1”无法启动。"
@@ -3899,7 +3899,7 @@ msgstr "程序“%1”无法启动。"
 msgid "Failed to launch process (status code: %1)"
 msgstr "启动进程失败 (状态码：%1)"
 
-#: kioexec/kioexecd.cpp:86
+#: kioexec/kioexecd.cpp:85
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -3907,17 +3907,17 @@ msgid ""
 "upload the changes?"
 msgstr "文件 <filename>%1</filename><nl/>已被修改。您想要上传更改后的文件吗？"
 
-#: kioexec/kioexecd.cpp:87 kioexec/main.cpp:240 kioexec/main.cpp:250
+#: kioexec/kioexecd.cpp:86 kioexec/main.cpp:240 kioexec/main.cpp:250
 #, kde-format
 msgid "File Changed"
 msgstr "文件已更改"
 
-#: kioexec/kioexecd.cpp:88 kioexec/main.cpp:251
+#: kioexec/kioexecd.cpp:87 kioexec/main.cpp:251
 #, kde-format
 msgid "Upload"
 msgstr "上传"
 
-#: kioexec/kioexecd.cpp:89 kioexec/main.cpp:252
+#: kioexec/kioexecd.cpp:88 kioexec/main.cpp:252
 #, kde-format
 msgid "Do Not Upload"
 msgstr "不上传"
@@ -4042,7 +4042,7 @@ msgstr "要执行的命令"
 msgid "URL(s) or local file(s) used for 'command'"
 msgstr "命令使用的 URL 或者本地文件"
 
-#: kioworkers/file/file.cpp:761 kioworkers/file/file.cpp:827
+#: kioworkers/file/file.cpp:758 kioworkers/file/file.cpp:824
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -4052,7 +4052,7 @@ msgstr ""
 "无法更改 %1 的\n"
 "所有者和组"
 
-#: kioworkers/file/file.cpp:818
+#: kioworkers/file/file.cpp:815
 #, kde-format
 msgid ""
 "Could not change permissions for\n"
@@ -4061,17 +4061,17 @@ msgstr ""
 "无法为 %1\n"
 "更改权限"
 
-#: kioworkers/file/file.cpp:922 kioworkers/file/file.cpp:1014
+#: kioworkers/file/file.cpp:919 kioworkers/file/file.cpp:1011
 #, kde-format
 msgid "Could not open temporary file"
 msgstr "无法打开临时文件"
 
-#: kioworkers/file/file.cpp:946
+#: kioworkers/file/file.cpp:943
 #, kde-format
 msgid "Could not find program \"mount\""
 msgstr "找不到程序“mount”"
 
-#: kioworkers/file/file.cpp:1023
+#: kioworkers/file/file.cpp:1020
 #, kde-format
 msgid "Could not find program \"umount\""
 msgstr "找不到程序“umount”"
@@ -4098,37 +4098,37 @@ msgstr "无法获取给定的用户名 %1 的用户 ID"
 msgid "Could not get group id for given group name %1"
 msgstr "无法获取给定的用户组名 %1 的用户组 ID"
 
-#: kioworkers/file/file_unix_copy.cpp:1156
+#: kioworkers/file/file_unix_copy.cpp:1154
 #, kde-format
 msgid "Writing the copied data to the device..."
 msgstr "正在写入复制的数据到设备..."
 
-#: kioworkers/file/file_unix_copy.cpp:1481
+#: kioworkers/file/file_unix_copy.cpp:1479
 #, kde-format
 msgid "Malformed batch copy request"
 msgstr "格式错误的批量复制请求"
 
-#: kioworkers/ftp/ftp.cpp:374
+#: kioworkers/ftp/ftp.cpp:372
 #, kde-format
 msgid "Opening connection to host %1"
 msgstr "正在打开与主机 %1 的连接"
 
-#: kioworkers/ftp/ftp.cpp:389
+#: kioworkers/ftp/ftp.cpp:387
 #, kde-format
 msgid "Connected to host %1"
 msgstr "已连接到主机 %1"
 
-#: kioworkers/ftp/ftp.cpp:497
+#: kioworkers/ftp/ftp.cpp:495
 #, kde-format
 msgid "%1 (Error %2)"
 msgstr "%1 (错误 %2)"
 
-#: kioworkers/ftp/ftp.cpp:527
+#: kioworkers/ftp/ftp.cpp:525
 #, kde-format
 msgid "Sending login information"
 msgstr "正在发送登录信息"
 
-#: kioworkers/ftp/ftp.cpp:577
+#: kioworkers/ftp/ftp.cpp:575
 #, kde-format
 msgid ""
 "Message sent:\n"
@@ -4145,32 +4145,32 @@ msgstr ""
 "%2\n"
 "\n"
 
-#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:229
+#: kioworkers/ftp/ftp.cpp:586 kioworkers/http/http.cpp:229
 #, kde-format
 msgid "You need to supply a username and a password to access this site."
 msgstr "您需要提供用户名和密码来访问此网站。"
 
-#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:231
+#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:231
 #, kde-format
 msgid "Site:"
 msgstr "网站："
 
-#: kioworkers/ftp/ftp.cpp:591 kioworkers/ftp/ftp.cpp:2748
+#: kioworkers/ftp/ftp.cpp:589 kioworkers/ftp/ftp.cpp:2746
 #, kde-format
 msgid "<b>%1</b>"
 msgstr "<b>%1</b>"
 
-#: kioworkers/ftp/ftp.cpp:684
+#: kioworkers/ftp/ftp.cpp:682
 #, kde-format
 msgid "Login OK"
 msgstr "登录成功"
 
-#: kioworkers/ftp/ftp.cpp:712
+#: kioworkers/ftp/ftp.cpp:710
 #, kde-format
 msgid "Could not login to %1."
 msgstr "无法登录到 %1。"
 
-#: kioworkers/ftp/ftp.cpp:1097
+#: kioworkers/ftp/ftp.cpp:1095
 #, kde-format
 msgid ""
 "\n"
@@ -4179,19 +4179,19 @@ msgstr ""
 "\n"
 "服务器消息：“%1”"
 
-#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:253
+#: kioworkers/ftp/ftp.cpp:2741 kioworkers/http/http.cpp:253
 #, kde-format
 msgid ""
 "You need to supply a username and a password for the proxy server listed "
 "below before you are allowed to access any sites."
 msgstr "您需要为下面列出的代理服务器提供用户名和密码才能够访问网站。"
 
-#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:257
+#: kioworkers/ftp/ftp.cpp:2745 kioworkers/http/http.cpp:257
 #, kde-format
 msgid "Proxy:"
 msgstr "代理服务器："
 
-#: kioworkers/ftp/ftp.cpp:2750
+#: kioworkers/ftp/ftp.cpp:2748
 #, kde-format
 msgid "Proxy Authentication Failed."
 msgstr "代理服务器身份验证失败。"
@@ -4248,7 +4248,7 @@ msgid ""
 msgstr "您想要总是接受此证书而不进行提示吗？"
 
 #: kioworkers/http/http.cpp:349 widgets/sslui.cpp:60 widgets/sslui.cpp:96
-#: widgets/widgetsaskuseractionhandler.cpp:526
+#: widgets/widgetsaskuseractionhandler.cpp:525
 #, kde-format
 msgid "Server Authentication"
 msgstr "服务器真实性验证"
@@ -4506,28 +4506,28 @@ msgstr "清空回收站内容"
 msgid "Restore a trashed file to its original location"
 msgstr "将回收站中的文件恢复到原始位置"
 
-#: kioworkers/trash/trashimpl.cpp:1341
+#: kioworkers/trash/trashimpl.cpp:1337
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr "回收站已满。请手动移除其中项目或清空回收站。"
 
-#: kpasswdserver/kpasswdserver.cpp:614
+#: kpasswdserver/kpasswdserver.cpp:613
 #, kde-format
 msgid "Do you want to retry?"
 msgstr "您想要重试吗？"
 
-#: kpasswdserver/kpasswdserver.cpp:618
+#: kpasswdserver/kpasswdserver.cpp:617
 #, kde-format
 msgid "Retry Authentication"
 msgstr "重新尝试身份验证"
 
-#: kpasswdserver/kpasswdserver.cpp:621
+#: kpasswdserver/kpasswdserver.cpp:620
 #, kde-format
 msgctxt "@action:button filter-continue"
 msgid "Retry"
 msgstr "重试"
 
-#: kpasswdserver/kpasswdserver.cpp:901
+#: kpasswdserver/kpasswdserver.cpp:900
 #, kde-format
 msgid "Authentication Dialog"
 msgstr "身份验证对话框"
@@ -4716,28 +4716,28 @@ msgstr "点击以将校验和复制到剪贴板。"
 msgid "Copy"
 msgstr "复制"
 
-#: widgets/dropjob.cpp:204
+#: widgets/dropjob.cpp:203
 #, kde-format
 msgid "C&ancel"
 msgstr "取消(&A)"
 
-#: widgets/dropjob.cpp:318
+#: widgets/dropjob.cpp:317
 #, kde-format
 msgid "&Move Here"
 msgstr "移动到此位置(&M)"
 
-#: widgets/dropjob.cpp:324
+#: widgets/dropjob.cpp:323
 #, kde-format
 msgctxt "@action:inmenu Download contents of URL here"
 msgid "&Download Here"
 msgstr "下载到此位置(&D)"
 
-#: widgets/dropjob.cpp:324
+#: widgets/dropjob.cpp:323
 #, kde-format
 msgid "&Copy Here"
 msgstr "复制到此位置(&C)"
 
-#: widgets/dropjob.cpp:331
+#: widgets/dropjob.cpp:330
 #, kde-format
 msgid "&Link Here"
 msgstr "链接到此位置(&L)"
@@ -4781,12 +4781,12 @@ msgstr "正在创建目录"
 msgid "Copying"
 msgstr "正在复制"
 
-#: widgets/fileundomanager.cpp:133 widgets/renamedialog.cpp:429
+#: widgets/fileundomanager.cpp:133 widgets/renamedialog.cpp:424
 #, kde-format
 msgid "Source"
 msgstr "来源"
 
-#: widgets/fileundomanager.cpp:134 widgets/renamedialog.cpp:431
+#: widgets/fileundomanager.cpp:134 widgets/renamedialog.cpp:426
 #, kde-format
 msgid "Destination"
 msgstr "目标"
@@ -4928,7 +4928,7 @@ msgstr ""
 msgid "Undo File Copy Confirmation"
 msgstr "确认撤销文件复制"
 
-#: widgets/jobuidelegate.cpp:231
+#: widgets/jobuidelegate.cpp:225
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4939,22 +4939,22 @@ msgstr ""
 "您确定要彻底删除这个项目吗？<nl/><filename>%1</filename><nl/><nl/><emphasis "
 "strong='true'>此操作无法撤销。</emphasis>"
 
-#: widgets/jobuidelegate.cpp:234 widgets/jobuidelegate.cpp:248
-#: widgets/jobuidelegate.cpp:260 widgets/widgetsaskuseractionhandler.cpp:205
+#: widgets/jobuidelegate.cpp:228 widgets/jobuidelegate.cpp:242
+#: widgets/jobuidelegate.cpp:254 widgets/widgetsaskuseractionhandler.cpp:204
 #, kde-format
 msgid "Delete Permanently"
 msgstr "彻底删除"
 
-#: widgets/jobuidelegate.cpp:235 widgets/jobuidelegate.cpp:249
-#: widgets/widgetsaskuseractionhandler.cpp:248
-#: widgets/widgetsaskuseractionhandler.cpp:270
-#: widgets/widgetsaskuseractionhandler.cpp:292
+#: widgets/jobuidelegate.cpp:229 widgets/jobuidelegate.cpp:243
+#: widgets/widgetsaskuseractionhandler.cpp:247
+#: widgets/widgetsaskuseractionhandler.cpp:269
+#: widgets/widgetsaskuseractionhandler.cpp:291
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete Permanently"
 msgstr "彻底删除"
 
-#: widgets/jobuidelegate.cpp:244
+#: widgets/jobuidelegate.cpp:238
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4967,7 +4967,7 @@ msgstr[0] ""
 "您确定要彻底删除这 %1 个项目吗？<nl/><nl/><emphasis strong='true'>此操作无法"
 "撤销。</emphasis>"
 
-#: widgets/jobuidelegate.cpp:259 widgets/widgetsaskuseractionhandler.cpp:299
+#: widgets/jobuidelegate.cpp:253 widgets/widgetsaskuseractionhandler.cpp:298
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4977,13 +4977,13 @@ msgstr ""
 "您确定要彻底删除回收站中的所有项目吗？<nl/><nl/><emphasis strong='true'>此操"
 "作无法撤销。</emphasis>"
 
-#: widgets/jobuidelegate.cpp:261 widgets/widgetsaskuseractionhandler.cpp:301
+#: widgets/jobuidelegate.cpp:255 widgets/widgetsaskuseractionhandler.cpp:300
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Trash"
 msgstr "清空回收站"
 
-#: widgets/jobuidelegate.cpp:271 widgets/widgetsaskuseractionhandler.cpp:307
+#: widgets/jobuidelegate.cpp:265 widgets/widgetsaskuseractionhandler.cpp:306
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4991,149 +4991,149 @@ msgid ""
 "filename>"
 msgstr "您确定要将这个项目移动到回收站吗？<nl/><filename>%1</filename>"
 
-#: widgets/jobuidelegate.cpp:280
+#: widgets/jobuidelegate.cpp:274
 #, kde-format
 msgid "Do you really want to move this item to the Trash?"
 msgid_plural "Do you really want to move these %1 items to the Trash?"
 msgstr[0] "您确定要将这 %1 个项目移动到回收站吗？"
 
-#: widgets/kacleditwidget.cpp:71
+#: widgets/kacleditwidget.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
 msgstr "添加…"
 
-#: widgets/kacleditwidget.cpp:75
+#: widgets/kacleditwidget.cpp:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit…"
 msgstr "编辑…"
 
-#: widgets/kacleditwidget.cpp:79
+#: widgets/kacleditwidget.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "删除"
 
-#: widgets/kacleditwidget.cpp:226
+#: widgets/kacleditwidget.cpp:221
 #, kde-format
 msgctxt "Unix permissions"
 msgid "Owner"
 msgstr "所有者"
 
-#: widgets/kacleditwidget.cpp:230
+#: widgets/kacleditwidget.cpp:225
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Owning Group"
 msgstr "所有组"
 
-#: widgets/kacleditwidget.cpp:234 widgets/kacleditwidget.cpp:246
+#: widgets/kacleditwidget.cpp:229 widgets/kacleditwidget.cpp:241
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Others"
 msgstr "其他"
 
-#: widgets/kacleditwidget.cpp:238
+#: widgets/kacleditwidget.cpp:233
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Mask"
 msgstr "掩码"
 
-#: widgets/kacleditwidget.cpp:242
+#: widgets/kacleditwidget.cpp:237
 #, kde-format
 msgctxt "UNIX permissions"
 msgid "Named User"
 msgstr "命名用户"
 
-#: widgets/kacleditwidget.cpp:253
+#: widgets/kacleditwidget.cpp:248
 #, kde-format
 msgid "Owner (Default)"
 msgstr "所有者 (默认)"
 
-#: widgets/kacleditwidget.cpp:383
+#: widgets/kacleditwidget.cpp:378
 #, kde-format
 msgid "Edit ACL Entry"
 msgstr "编辑 ACL 项目"
 
-#: widgets/kacleditwidget.cpp:386
+#: widgets/kacleditwidget.cpp:381
 #, kde-format
 msgid "Entry Type"
 msgstr "项目类型"
 
-#: widgets/kacleditwidget.cpp:393
+#: widgets/kacleditwidget.cpp:388
 #, kde-format
 msgid "Default for new files in this folder"
 msgstr "此目录中新文件的默认值"
 
-#: widgets/kacleditwidget.cpp:400
+#: widgets/kacleditwidget.cpp:395
 #, kde-format
 msgid "Owner"
 msgstr "所有者"
 
-#: widgets/kacleditwidget.cpp:405
+#: widgets/kacleditwidget.cpp:400
 #, kde-format
 msgid "Owning Group"
 msgstr "所有组"
 
-#: widgets/kacleditwidget.cpp:410 widgets/kpropertiesdialogbuiltin_p.cpp:1504
+#: widgets/kacleditwidget.cpp:405 widgets/kpropertiesdialogbuiltin_p.cpp:1495
 #, kde-format
 msgid "Others"
 msgstr "其他"
 
-#: widgets/kacleditwidget.cpp:415
+#: widgets/kacleditwidget.cpp:410
 #, kde-format
 msgid "Mask"
 msgstr "掩码"
 
-#: widgets/kacleditwidget.cpp:420
+#: widgets/kacleditwidget.cpp:415
 #, kde-format
 msgid "Named user"
 msgstr "命名用户"
 
-#: widgets/kacleditwidget.cpp:425
+#: widgets/kacleditwidget.cpp:420
 #, kde-format
 msgid "Named group"
 msgstr "命名用户组"
 
-#: widgets/kacleditwidget.cpp:443
+#: widgets/kacleditwidget.cpp:438
 #, kde-format
 msgid "User: "
 msgstr "用户："
 
-#: widgets/kacleditwidget.cpp:457
+#: widgets/kacleditwidget.cpp:452
 #, kde-format
 msgid "Group: "
 msgstr "用户组："
 
-#: widgets/kacleditwidget.cpp:595
+#: widgets/kacleditwidget.cpp:590
 #, kde-format
 msgid "Type"
 msgstr "类型"
 
-#: widgets/kacleditwidget.cpp:596
+#: widgets/kacleditwidget.cpp:591
 #, kde-format
 msgid "Name"
 msgstr "名称"
 
-#: widgets/kacleditwidget.cpp:597
+#: widgets/kacleditwidget.cpp:592
 #, kde-format
 msgctxt "read permission"
 msgid "r"
 msgstr "r"
 
-#: widgets/kacleditwidget.cpp:598
+#: widgets/kacleditwidget.cpp:593
 #, kde-format
 msgctxt "write permission"
 msgid "w"
 msgstr "w"
 
-#: widgets/kacleditwidget.cpp:599
+#: widgets/kacleditwidget.cpp:594
 #, kde-format
 msgctxt "execute permission"
 msgid "x"
 msgstr "x"
 
-#: widgets/kacleditwidget.cpp:600
+#: widgets/kacleditwidget.cpp:595
 #, kde-format
 msgid "Effective"
 msgstr "生效"
@@ -5190,81 +5190,81 @@ msgctxt "@title:column"
 msgid "Type"
 msgstr "类型"
 
-#: widgets/kfileitemactions.cpp:251
+#: widgets/kfileitemactions.cpp:248
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Actions"
 msgstr "操作(&A)"
 
-#: widgets/kfileitemactions.cpp:600
+#: widgets/kfileitemactions.cpp:597
 #, kde-format
 msgid "Open &with %1"
 msgstr "使用 %1 打开(&W)"
 
-#: widgets/kfileitemactions.cpp:602
+#: widgets/kfileitemactions.cpp:599
 #, kde-format
 msgctxt "@item:inmenu Open With, %1 is application name"
 msgid "%1"
 msgstr "%1"
 
-#: widgets/kfileitemactions.cpp:777
+#: widgets/kfileitemactions.cpp:774
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open Folder With…"
 msgid_plural "&Open Folders With…"
 msgstr[0] "打开文件夹方式(&O)…"
 
-#: widgets/kfileitemactions.cpp:777
+#: widgets/kfileitemactions.cpp:774
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open With…"
 msgstr "打开方式(&O)…"
 
-#: widgets/kfileitemactions.cpp:835
+#: widgets/kfileitemactions.cpp:832
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Run Executable"
 msgstr "运行可执行文件(&R)"
 
-#: widgets/kfileitemactions.cpp:857
+#: widgets/kfileitemactions.cpp:854
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open folder with %2"
 msgid_plural "&Open folders with %2"
 msgstr[0] "用 %2 打开文件夹(&O)"
 
-#: widgets/kfileitemactions.cpp:858
+#: widgets/kfileitemactions.cpp:855
 #, kde-format
 msgid "&Open with %1"
 msgstr "使用 %1 打开(&O)"
 
-#: widgets/kfileitemactions.cpp:891
+#: widgets/kfileitemactions.cpp:888
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Open Folder With"
 msgid_plural "&Open Folders With"
 msgstr[0] "打开文件夹方式(&O)"
 
-#: widgets/kfileitemactions.cpp:891
+#: widgets/kfileitemactions.cpp:888
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Open With"
 msgstr "打开方式(&O)"
 
-#: widgets/kfileitemactions.cpp:902
+#: widgets/kfileitemactions.cpp:899
 #, kde-format
 msgctxt "@action:inmenu Open With"
 msgid "&Other Application…"
 msgstr "其他应用程序(&O)…"
 
-#: widgets/kfileitemdelegate.cpp:211
+#: widgets/kfileitemdelegate.cpp:210
 #, kde-format
 msgctxt "Items in a folder"
 msgid "1 item"
 msgid_plural "%1 items"
 msgstr[0] "%1 个项目"
 
-#: widgets/kfileitemdelegate.cpp:266 widgets/kfileitemdelegate.cpp:270
+#: widgets/kfileitemdelegate.cpp:265 widgets/kfileitemdelegate.cpp:269
 #, kde-format
 msgctxt "@info mimetype"
 msgid "Unknown"
@@ -5295,7 +5295,7 @@ msgid "Change..."
 msgstr "更改..."
 
 #. i18n: ectx: property (text), widget (QLabel, locationLabel_Left)
-#: widgets/kfilepropspluginwidget.ui:204 widgets/kurlrequesterdialog.cpp:44
+#: widgets/kfilepropspluginwidget.ui:204 widgets/kurlrequesterdialog.cpp:42
 #, kde-format
 msgid "Location:"
 msgstr "位置："
@@ -5396,17 +5396,17 @@ msgstr "剩余空间："
 msgid "Unknown size"
 msgstr "未知大小"
 
-#: widgets/kopenwithdialog.cpp:301
+#: widgets/kopenwithdialog.cpp:296
 #, kde-format
 msgid "Known Applications"
 msgstr "已知程序"
 
-#: widgets/kopenwithdialog.cpp:565
+#: widgets/kopenwithdialog.cpp:560
 #, kde-format
 msgid "Open With"
 msgstr "打开方式"
 
-#: widgets/kopenwithdialog.cpp:570
+#: widgets/kopenwithdialog.cpp:565
 #, kde-format
 msgid ""
 "<qt>Select the program that should be used to open <b>%1</b>. If the program "
@@ -5415,34 +5415,34 @@ msgstr ""
 "<qt>选择用来打开 <b>%1</b> 的程序。如果您想使用的程序没有列出，请输入程序名称"
 "或者点击浏览按钮。</qt>"
 
-#: widgets/kopenwithdialog.cpp:577
+#: widgets/kopenwithdialog.cpp:572
 #, kde-format
 msgid "Choose the name of the program with which to open the selected files."
 msgstr "选择用来打开文件的程序名称。"
 
-#: widgets/kopenwithdialog.cpp:598
+#: widgets/kopenwithdialog.cpp:593
 #, kde-format
 msgid "<qt>Select the program you want to use to open the file<br/>%1</qt>"
 msgstr "<qt>选择用于打开这个文件的程序<br/>%1</qt>"
 
-#: widgets/kopenwithdialog.cpp:600
+#: widgets/kopenwithdialog.cpp:595
 #, kde-format
 msgid "<qt>Select the program you want to use to open the file.</qt>"
 msgid_plural ""
 "<qt>Select the program you want to use to open the %1 files.</qt>"
 msgstr[0] "<qt>选择用于打开这 %1 个文件的程序。</qt>"
 
-#: widgets/kopenwithdialog.cpp:605 widgets/kopenwithdialog.cpp:638
+#: widgets/kopenwithdialog.cpp:600 widgets/kopenwithdialog.cpp:633
 #, kde-format
 msgid "Choose Application"
 msgstr "选择应用程序"
 
-#: widgets/kopenwithdialog.cpp:622
+#: widgets/kopenwithdialog.cpp:617
 #, kde-format
 msgid "Choose Application for %1"
 msgstr "选择用于打开 %1 的应用程序"
 
-#: widgets/kopenwithdialog.cpp:624
+#: widgets/kopenwithdialog.cpp:619
 #, kde-format
 msgid ""
 "<qt>Select the program for the file type: <b>%1</b>. If the program is not "
@@ -5451,7 +5451,7 @@ msgstr ""
 "<qt>选择用于打开 <b>%1</b> 文件类型的程序。如果您想使用的程序没有列出，请输入"
 "程序名称或者点击浏览按钮。</qt>"
 
-#: widgets/kopenwithdialog.cpp:640
+#: widgets/kopenwithdialog.cpp:635
 #, kde-format
 msgid ""
 "<qt>Select a program. If the program is not listed, enter the name or click "
@@ -5460,7 +5460,7 @@ msgstr ""
 "<qt>选择一款程序。如果您想使用的程序没有列出，请输入程序名称或者点击浏览按"
 "钮。</qt>"
 
-#: widgets/kopenwithdialog.cpp:698
+#: widgets/kopenwithdialog.cpp:693
 #, kde-format
 msgid ""
 "Type to filter the applications below, or specify the name of a command.\n"
@@ -5469,7 +5469,7 @@ msgstr ""
 "在此输入内容即可过滤下面的应用程序，您也可以直接指定一个命令名称。\n"
 "按方向键可以浏览过滤结果。"
 
-#: widgets/kopenwithdialog.cpp:721
+#: widgets/kopenwithdialog.cpp:716
 #, kde-format
 msgid ""
 "Following the command, you can have several place holders which will be "
@@ -5496,42 +5496,42 @@ msgstr ""
 "%m - 小图标\n"
 "%c - 注释"
 
-#: widgets/kopenwithdialog.cpp:765
+#: widgets/kopenwithdialog.cpp:760
 #, kde-format
 msgid ""
 "&Remember application association for all files of type\n"
 "\"%1\" (%2)"
 msgstr "记住“%1” (%2) 文件类型的应用程序关联(&R)"
 
-#: widgets/kopenwithdialog.cpp:767
+#: widgets/kopenwithdialog.cpp:762
 #, kde-format
 msgid ""
 "&Remember application association for all files of type\n"
 "\"%1\""
 msgstr "记住“%1”文件类型的应用程序关联(&R)"
 
-#: widgets/kopenwithdialog.cpp:773
+#: widgets/kopenwithdialog.cpp:768
 #, kde-format
 msgctxt "@option:check %1 is a file name extension"
 msgid "&Remember application association for all \"*.%1\" files"
 msgstr "记住所有“*.%1”文件的应用程序关联(&R)"
 
-#: widgets/kopenwithdialog.cpp:781
+#: widgets/kopenwithdialog.cpp:776
 #, kde-format
 msgid "Terminal options"
 msgstr "终端选项"
 
-#: widgets/kopenwithdialog.cpp:786
+#: widgets/kopenwithdialog.cpp:781
 #, kde-format
 msgid "Run in &terminal"
 msgstr "在终端中运行(&T)"
 
-#: widgets/kopenwithdialog.cpp:804
+#: widgets/kopenwithdialog.cpp:799
 #, kde-format
 msgid "&Do not close when command exits"
 msgstr "命令退出时不关闭终端(&D)"
 
-#: widgets/kopenwithdialog.cpp:823
+#: widgets/kopenwithdialog.cpp:818
 #, kde-format
 msgid "Get more Apps from Discover"
 msgstr "使用 Discover 获取更多应用"
@@ -5887,26 +5887,26 @@ msgstr ""
 msgid "Ad&vanced Options"
 msgstr "高级选项(&V)"
 
-#: widgets/kpropertiesdialog.cpp:145 widgets/kpropertiesdialog.cpp:160
-#: widgets/kpropertiesdialog.cpp:172 widgets/kpropertiesdialog.cpp:190
-#: widgets/kpropertiesdialog.cpp:208 widgets/kpropertiesdialog.cpp:232
+#: widgets/kpropertiesdialog.cpp:137 widgets/kpropertiesdialog.cpp:152
+#: widgets/kpropertiesdialog.cpp:164 widgets/kpropertiesdialog.cpp:182
+#: widgets/kpropertiesdialog.cpp:200 widgets/kpropertiesdialog.cpp:224
 #, kde-format
 msgid "Properties for %1"
 msgstr "“%1”的属性"
 
-#: widgets/kpropertiesdialog.cpp:170 widgets/kpropertiesdialog.cpp:206
+#: widgets/kpropertiesdialog.cpp:162 widgets/kpropertiesdialog.cpp:198
 #, kde-format
 msgid "Properties for 1 item"
 msgid_plural "Properties for %1 Selected Items"
 msgstr[0] "%1 个选中项目的属性"
 
-#: widgets/kpropertiesdialog.cpp:350
+#: widgets/kpropertiesdialog.cpp:342
 #, kde-format
 msgctxt "@title:tab"
 msgid "Share"
 msgstr "共享"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:114
+#: widgets/kpropertiesdialogbuiltin_p.cpp:105
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5914,69 +5914,69 @@ msgid ""
 "%1</filename>."
 msgstr "无法保存属性，因为写入权限不足：<nl/><filename>%1</filename>。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:167
+#: widgets/kpropertiesdialogbuiltin_p.cpp:158
 #, kde-format
 msgctxt ""
 "@label the size of a file or folder, first rounded and then to the byte"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:169
+#: widgets/kpropertiesdialogbuiltin_p.cpp:160
 #, kde-format
 msgctxt "@item the exact size of a file or folder"
 msgid "%1 byte"
 msgid_plural "%1 bytes"
 msgstr[0] "%1 字节"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:271
+#: widgets/kpropertiesdialogbuiltin_p.cpp:262
 #, kde-format
 msgctxt "@title:tab File properties"
 msgid "&General"
 msgstr "常规(&G)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:405
+#: widgets/kpropertiesdialogbuiltin_p.cpp:396
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter file name"
 msgstr "输入文件名"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:482
+#: widgets/kpropertiesdialogbuiltin_p.cpp:473
 #, kde-format
 msgctxt "@action:button"
 msgid "Explore in %1"
 msgstr "使用 %1 浏览"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:493
-#: widgets/kpropertiesdialogbuiltin_p.cpp:770
+#: widgets/kpropertiesdialogbuiltin_p.cpp:484
+#: widgets/kpropertiesdialogbuiltin_p.cpp:761
 #, kde-format
 msgid "Refresh"
 msgstr "刷新"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:502
+#: widgets/kpropertiesdialogbuiltin_p.cpp:493
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter target location"
 msgstr "输入目标位置"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:506
-#: widgets/kpropertiesdialogbuiltin_p.cpp:509
+#: widgets/kpropertiesdialogbuiltin_p.cpp:497
+#: widgets/kpropertiesdialogbuiltin_p.cpp:500
 #, kde-kuit-format
 msgctxt "@info:tooltip Go to path %1"
 msgid "Show <filename>%1</filename>"
 msgstr "显示 <filename>%1</filename>"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:615
+#: widgets/kpropertiesdialogbuiltin_p.cpp:606
 #, kde-format
 msgid "%1:"
 msgstr "%1："
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:737
+#: widgets/kpropertiesdialogbuiltin_p.cpp:728
 #, kde-format
 msgctxt "@info:status"
 msgid "Unknown size"
 msgstr "未知大小"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:747
+#: widgets/kpropertiesdialogbuiltin_p.cpp:738
 #, kde-format
 msgid ""
 "Calculating... %1\n"
@@ -5985,168 +5985,168 @@ msgstr ""
 "正在计算... %1\n"
 "%2，%3"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:749
-#: widgets/kpropertiesdialogbuiltin_p.cpp:764
+#: widgets/kpropertiesdialogbuiltin_p.cpp:740
+#: widgets/kpropertiesdialogbuiltin_p.cpp:755
 #, kde-format
 msgid "1 file"
 msgid_plural "%1 files"
 msgstr[0] "%1 个文件"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:750
-#: widgets/kpropertiesdialogbuiltin_p.cpp:765
+#: widgets/kpropertiesdialogbuiltin_p.cpp:741
+#: widgets/kpropertiesdialogbuiltin_p.cpp:756
 #, kde-format
 msgid "1 sub-folder"
 msgid_plural "%1 sub-folders"
 msgstr[0] "%1 个子文件夹"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:779
+#: widgets/kpropertiesdialogbuiltin_p.cpp:770
 #, kde-format
 msgid "Calculating...\n"
 msgstr "正在计算...\n"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:802
+#: widgets/kpropertiesdialogbuiltin_p.cpp:793
 #, kde-format
 msgid "At least %1\n"
 msgstr "至少 %1\n"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:848
+#: widgets/kpropertiesdialogbuiltin_p.cpp:839
 #, kde-format
 msgid "The new file name is empty."
 msgstr "新文件名为空。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1046
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1037
 #, kde-format
 msgid "No registered file type"
 msgstr "没有已注册的文件类型"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1048
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1039
 #, kde-format
 msgid "No associated application"
 msgstr "没有已关联的应用程序"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1054
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1045
 #, kde-format
 msgctxt "@action:button Create new file type"
 msgid "Create…"
 msgstr "创建…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1058
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1049
 #, kde-format
 msgctxt "@action:button"
 msgid "Change…"
 msgstr "更改…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1060
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1051
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the default application for opening files of type “%1”."
 msgstr "更改用于打开“%1”文件类型的默认应用程序。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 msgid "No Access"
 msgstr "禁止访问"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
 msgid "Can Only View"
 msgstr "可查看"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
 msgid "Can View & Modify"
 msgstr "可查看、修改"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
 msgid "Can Only View Content"
 msgstr "可查看内容"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
 msgid "Can View & Modify Content"
 msgstr "可查看、修改内容"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 msgid "Can Only View/Read Content"
 msgstr "可查看/读取内容"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 msgid "Can View/Read & Modify/Write"
 msgstr "可查看/读取、修改/写入内容"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1232
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1223
 #, kde-format
 msgid "&Permissions"
 msgstr "权限(&P)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1243
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1431
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1234
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1422
 #, kde-format
 msgid "Access Permissions"
 msgstr "访问权限"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1253
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1244
 #, kde-format
 msgid "This file is a link and does not have permissions."
 msgid_plural "All files are links and do not have permissions."
 msgstr[0] "文件为链接，且不具备所需权限。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1255
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1246
 #, kde-format
 msgid "Only the owner can change permissions."
 msgstr "只有所有者可以更改权限。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1262
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1253
 #, kde-format
 msgid "O&wner:"
 msgstr "所有者(&W)："
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1264
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1255
 #, kde-format
 msgid "Specifies the actions that the owner is allowed to do."
 msgstr "指定允许所有者执行的操作。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1267
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1258
 #, kde-format
 msgid "Gro&up:"
 msgstr "所有组(&U)："
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1269
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1260
 #, kde-format
 msgid "Specifies the actions that the members of the group are allowed to do."
 msgstr "指定允许所有组用户执行的操作。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1263
 #, kde-format
 msgid "O&thers:"
 msgstr "其他(&T)："
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1275
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1266
 #, kde-format
 msgid ""
 "Specifies the actions that all users, who are neither owner nor in the "
 "group, are allowed to do."
 msgstr "指定允许其他用户 (所有者和所有组成员之外的所有用户) 执行的操作。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1279
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1270
 #, kde-format
 msgid "Only own&er can delete or rename contents"
 msgstr "只有所有者才能删除或重命名内容(&E)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1279
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1270
 #, kde-format
 msgid "Allow &executing file as program"
 msgstr "允许将文件作为程序执行(&E)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
 #, kde-format
 msgid "Delete or rename:"
 msgstr "删除或重命名："
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
 #, kde-format
 msgid "Execute:"
 msgstr "执行："
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1282
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1273
 #, kde-format
 msgid ""
 "Enable this option to allow only the folder's owner to delete or rename the "
@@ -6156,7 +6156,7 @@ msgstr ""
 "启用此选项后，只有此文件夹的所有者才能删除或重命名其中的文件和文件夹。拥有此"
 "文件夹的“修改内容”权限的其他用户只能新增文件。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1286
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1277
 #, kde-format
 msgid ""
 "Enable this option to mark the file as executable. This only makes sense for "
@@ -6165,42 +6165,42 @@ msgstr ""
 "勾选此项后，此文件将被标记为可执行。程序和脚本必须勾选此项才能执行。您不应在"
 "程序和脚本之外的文件上勾选此项。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1290
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
 #, kde-format
 msgid "A&dvanced Permissions"
 msgstr "高级权限(&D)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1298
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1289
 #, kde-format
 msgid "Ownership"
 msgstr "所有者"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1306
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1297
 #, kde-format
 msgid "User:"
 msgstr "用户："
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1344
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1335
 #, kde-format
 msgid "Group:"
 msgstr "用户组："
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1378
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1369
 #, kde-format
 msgid "Apply changes to all subfolders and their contents"
 msgstr "应用更改到所有子文件夹及其内容"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1421
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1412
 #, kde-format
 msgid "Advanced Permissions"
 msgstr "高级权限"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1441
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1432
 #, kde-format
 msgid "Class"
 msgstr "类"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1448
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1439
 #, kde-format
 msgid ""
 "Show\n"
@@ -6209,22 +6209,22 @@ msgstr ""
 "显示\n"
 "项目"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1449
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1440
 #, kde-format
 msgid "This flag allows viewing the content of the folder."
 msgstr "此标记允许查看文件夹的内容。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1451
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1442
 #, kde-format
 msgid "Read"
 msgstr "读取"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1452
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1443
 #, kde-format
 msgid "The Read flag allows viewing the content of the file."
 msgstr "此标记允许查看文件的内容。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1458
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1449
 #, kde-format
 msgid ""
 "Write\n"
@@ -6233,7 +6233,7 @@ msgstr ""
 "写入\n"
 "项目"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1460
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1451
 #, kde-format
 msgid ""
 "This flag allows adding, renaming and deleting of files. Note that deleting "
@@ -6242,94 +6242,94 @@ msgstr ""
 "此标记允许添加、重命名和删除文件。请注意，删除和重命名可以使用“粘滞位”标记加"
 "以限制。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1463
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1454
 #, kde-format
 msgid "Write"
 msgstr "写入"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1464
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1455
 #, kde-format
 msgid "The Write flag allows modifying the content of the file."
 msgstr "此标记允许修改文件内容。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1470
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1461
 #, kde-format
 msgctxt "Enter folder"
 msgid "Enter"
 msgstr "进入"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1471
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1462
 #, kde-format
 msgid "Enable this flag to allow entering the folder."
 msgstr "此标记允许进入文件夹。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1473
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1464
 #, kde-format
 msgid "Exec"
 msgstr "执行"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1474
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1465
 #, kde-format
 msgid "Enable this flag to allow executing the file as a program."
 msgstr "此标记允许将文件作为程序执行。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1482
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1473
 #, kde-format
 msgid "Special"
 msgstr "特殊"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1487
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1478
 #, kde-format
 msgid ""
 "Special flag. Valid for the whole folder, the exact meaning of the flag can "
 "be seen in the right hand column."
 msgstr "特殊标记。对整个文件夹有效，您可以在右侧一列中查看该标记的具体含义。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1491
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1482
 #, kde-format
 msgid ""
 "Special flag. The exact meaning of the flag can be seen in the right hand "
 "column."
 msgstr "特殊标记。您可以在右侧一列中查看该标记的具体含义。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1496
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1487
 #, kde-format
 msgid "User"
 msgstr "用户"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1500
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1491
 #, kde-format
 msgid "Group"
 msgstr "用户组"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1511
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1502
 #, kde-format
 msgid ""
 "If this flag is set, the owner of this folder will be the owner of all new "
 "files."
 msgstr "勾选此标记后，此文件夹的所有者将成为所有新文件的所有者。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1515
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1506
 #, kde-format
 msgid ""
 "If this file is an executable and the flag is set, it will be executed with "
 "the permissions of the owner."
 msgstr "勾选此标记后，如果此文件是可执行文件，它将以所有者的权限执行。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1522
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1513
 #, kde-format
 msgid ""
 "If this flag is set, the group of this folder will be set for all new files."
 msgstr "勾选此标记后，此文件夹的所有组将成为所有新文件的所有组。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1526
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1517
 #, kde-format
 msgid ""
 "If this file is an executable and the flag is set, it will be executed with "
 "the permissions of the group."
 msgstr "勾选此标记后，如果此文件是可执行文件，它将以所有组的权限执行。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1533
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1524
 #, kde-format
 msgid ""
 "If the Sticky flag is set on a folder, only the owner and root can delete or "
@@ -6338,7 +6338,7 @@ msgstr ""
 "勾选文件夹的“粘滞位”标记后，只有所有者和根用户可以删除或者重命名文件。不勾选"
 "时，拥有写入权限的所有用户均可删除或者重命名文件。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1538
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1529
 #, kde-format
 msgid ""
 "The Sticky flag on a file is ignored on Linux, but may be used on some "
@@ -6346,91 +6346,91 @@ msgid ""
 msgstr ""
 "文件的“粘滞位”标记在 Linux 系统中会被忽略，但是它们可能会在其他系统中生效"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1599
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1590
 #, kde-format
 msgid "Set UID"
 msgstr "设置 UID"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1603
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1594
 #, kde-format
 msgid "Set GID"
 msgstr "设置 GID"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1607
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1598
 #, kde-format
 msgctxt "File permission"
 msgid "Sticky"
 msgstr "粘滞位"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1733
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1724
 #, kde-format
 msgid "Link"
 msgstr "链接"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1753
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1744
 #, kde-format
 msgid "Varying (No Change)"
 msgstr "多种情况 (无更改)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1864
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1855
 #, kde-format
 msgid "This file uses advanced permissions"
 msgid_plural "These files use advanced permissions."
 msgstr[0] "文件使用了高级权限。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1886
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1877
 #, kde-format
 msgid "This folder uses advanced permissions."
 msgid_plural "These folders use advanced permissions."
 msgstr[0] "文件夹使用了高级权限。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1900
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1891
 #, kde-format
 msgid "These files use advanced permissions."
 msgstr "文件使用了高级权限。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2151
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2142
 #, kde-format
 msgctxt "@title:tab"
 msgid "C&hecksums"
 msgstr "校验和(&H)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2316
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2307
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum… (%1%)"
 msgstr "正在验证校验和… (%1%)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2424
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2654
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2415
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2645
 #, kde-format
 msgctxt "@info:progress Calculating hash for multiple files"
 msgid "Calculating… (%1/%2)"
 msgstr "正在计算… (%1/%2)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2519
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2510
 #, kde-format
 msgid "Invalid checksum."
 msgstr "无效的校验和。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2522
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2513
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The given input is not a valid MD5, SHA1 or SHA256 checksum."
 msgstr "输入的内容并非有效的 MD5、SHA1 或者 SHA256 校验和。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2533
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2524
 #, kde-format
 msgid "Checksums match."
 msgstr "校验和一致。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2536
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2527
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum match."
 msgstr "计算出的校验和与预期的校验和一致。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2548
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2539
 #, kde-format
 msgid ""
 "<p>Checksums do not match.</p>This may be due to a faulty download. Try re-"
@@ -6440,78 +6440,78 @@ msgstr ""
 "<p>校验和不一致。</p>这可能是因为文件在下载过程中发生了错误。请尝试重新下载该"
 "文件。<br/>如果仍然无法通过一致性验证，请联系该文件的提供者。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2554
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2545
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum differ."
 msgstr "计算出的校验和与预期的校验和不一致。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2562
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2553
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum…"
 msgstr "正在验证校验和…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2630
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2621
 #, kde-format
 msgid "The checksums of all files are identical."
 msgstr "所有文件的校验和大小相同。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2635
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2626
 #, kde-format
 msgid "The selected files have different checksums."
 msgstr "所选文件的校验和不同。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2641
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2632
 #, kde-format
 msgctxt "@info:progress"
 msgid "Calculating…"
 msgstr "正在计算…"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2656
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2647
 #, kde-format
 msgctxt "@info:progress Calculating hash"
 msgid "Calculating… (%1%)"
 msgstr "正在计算… (%1%)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2772
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2763
 #, kde-format
 msgid "U&RL"
 msgstr "U&RL"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2778
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2769
 #, kde-format
 msgid "URL:"
 msgstr "URL："
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2847
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3118
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2838
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3109
 #, kde-format
 msgid ""
 "Could not save properties. Only entries on local file systems are supported."
 msgstr "无法保存属性。只支持本地文件系统中的项目。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2918
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2909
 #, kde-format
 msgid "&Application"
 msgstr "应用程序(&A)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3058
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3049
 #, kde-format
 msgid "Add File Type for %1"
 msgstr "添加文件类型到 %1"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3059
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3050
 #, kde-format
 msgid "Select one or more file types to add:"
 msgstr "选择要添加的文件类型："
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3197
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3188
 #, kde-format
 msgid "Only executables on local file systems are supported."
 msgstr "只支持本地文件系统中的可执行文件。"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3212
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3203
 #, kde-format
 msgid "Advanced Options for %1"
 msgstr "%1 的高级选项"
@@ -6614,19 +6614,19 @@ msgstr "配置网页搜索缩略词…"
 msgid "Open file dialog"
 msgstr "打开文件对话框"
 
-#: widgets/paste.cpp:70
+#: widgets/paste.cpp:67
 #, kde-format
 msgctxt "A default file name excluding extension for some pasted content"
 msgid "pasted file"
 msgstr "粘贴的文件"
 
-#: widgets/paste.cpp:80 widgets/paste.cpp:114
+#: widgets/paste.cpp:77 widgets/paste.cpp:111
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Paste Clipboard Content"
 msgstr "粘贴剪贴板内容"
 
-#: widgets/paste.cpp:134
+#: widgets/paste.cpp:131
 #, kde-format
 msgid ""
 "The clipboard has changed since you used 'paste': the chosen data format is "
@@ -6635,44 +6635,44 @@ msgstr ""
 "剪贴板中的内容在上次“粘贴”之后已经改变：所选的数据格式不再适用。请重新复制您"
 "想要粘贴的内容。"
 
-#: widgets/paste.cpp:257
+#: widgets/paste.cpp:254
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste One Folder"
 msgstr "粘贴 1 个文件夹"
 
-#: widgets/paste.cpp:257
+#: widgets/paste.cpp:254
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste One File"
 msgstr "粘贴 1 个文件"
 
-#: widgets/paste.cpp:259
+#: widgets/paste.cpp:256
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste One Item"
 msgid_plural "Paste %1 Items"
 msgstr[0] "粘贴 %1 个项目"
 
-#: widgets/paste.cpp:261
+#: widgets/paste.cpp:258
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste Clipboard Contents…"
 msgstr "粘贴剪贴板内容…"
 
-#: widgets/paste.cpp:265
+#: widgets/paste.cpp:262
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"
 msgstr "粘贴"
 
-#: widgets/pastedialog.cpp:58
+#: widgets/pastedialog.cpp:56
 #, kde-format
 msgctxt "@label"
 msgid "Data format:"
 msgstr "数据格式："
 
-#: widgets/pastedialog.cpp:76
+#: widgets/pastedialog.cpp:74
 #, kde-format
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
@@ -6693,22 +6693,22 @@ msgstr "剪贴板内容的文件名："
 msgid "Filename for dropped contents:"
 msgstr "拖放内容的文件名："
 
-#: widgets/renamedialog.cpp:73
+#: widgets/renamedialog.cpp:68
 #, kde-format
 msgid "Date: %1"
 msgstr "日期：%1"
 
-#: widgets/renamedialog.cpp:86
+#: widgets/renamedialog.cpp:81
 #, kde-format
 msgid "Size: %1"
 msgstr "大小：%1"
 
-#: widgets/renamedialog.cpp:279
+#: widgets/renamedialog.cpp:274
 #, kde-format
 msgid "Appl&y to All"
 msgstr "应用到所有(&Y)"
 
-#: widgets/renamedialog.cpp:280
+#: widgets/renamedialog.cpp:275
 #, kde-format
 msgid ""
 "When this is checked, the button pressed will be applied to all subsequent "
@@ -6719,45 +6719,45 @@ msgstr ""
 "如果选中此项，您点击的按钮将被应用到当前任务在这之后发生冲突的所有文件夹。\n"
 "除非您点击“跳过”，否则当文件与目录中的已有文件发生冲突时仍然会提示您处理。"
 
-#: widgets/renamedialog.cpp:284
+#: widgets/renamedialog.cpp:279
 #, kde-format
 msgid ""
 "When this is checked, the button pressed will be applied to all subsequent "
 "conflicts for the remainder of the current job."
 msgstr "如果选中此项，您点击的按钮将被应用到当前任务在这之后发生的所有冲突。"
 
-#: widgets/renamedialog.cpp:290
+#: widgets/renamedialog.cpp:285
 #, kde-format
 msgid "&Rename"
 msgstr "重命名(&R)"
 
-#: widgets/renamedialog.cpp:292
+#: widgets/renamedialog.cpp:287
 #, kde-format
 msgid "Suggest New &Name"
 msgstr "建议新名称(&N)"
 
-#: widgets/renamedialog.cpp:298
+#: widgets/renamedialog.cpp:293
 #, kde-format
 msgid "&Skip"
 msgstr "跳过(&S)"
 
-#: widgets/renamedialog.cpp:299
+#: widgets/renamedialog.cpp:294
 #, kde-format
 msgid "Do not copy or move this folder, skip to the next item instead"
 msgstr "不复制或者移动此文件夹，跳过到下一项目"
 
-#: widgets/renamedialog.cpp:300
+#: widgets/renamedialog.cpp:295
 #, kde-format
 msgid "Do not copy or move this file, skip to the next item instead"
 msgstr "不复制或者移动此文件，跳过到下一项目"
 
-#: widgets/renamedialog.cpp:311
+#: widgets/renamedialog.cpp:306
 #, kde-format
 msgctxt "Write files into an existing folder"
 msgid "&Write Into"
 msgstr "写入(&W)"
 
-#: widgets/renamedialog.cpp:314
+#: widgets/renamedialog.cpp:309
 #, kde-format
 msgid ""
 "Files and folders will be copied into the existing directory, alongside its "
@@ -6768,25 +6768,25 @@ msgstr ""
 "文件和文件夹将被复制到已有目录，与该目录的已有内容并列保存。\n"
 "如果复制的内容与目录中的已有内容冲突，程序会再次提示您处理。"
 
-#: widgets/renamedialog.cpp:319
+#: widgets/renamedialog.cpp:314
 #, kde-format
 msgctxt "Overwrite files into an existing folder when files are older"
 msgid "&Overwrite older files"
 msgstr "覆盖旧文件(&O)"
 
-#: widgets/renamedialog.cpp:323
+#: widgets/renamedialog.cpp:318
 #, kde-format
 msgid ""
 "Destination files which have older modification times will be overwritten by "
 "the source, skipped otherwise."
 msgstr "如果目标文件的修改时间比来源文件早，它将被覆盖，反之则会被跳过。"
 
-#: widgets/renamedialog.cpp:335
+#: widgets/renamedialog.cpp:330
 #, kde-format
 msgid "&Resume"
 msgstr "另存(&R)"
 
-#: widgets/renamedialog.cpp:344
+#: widgets/renamedialog.cpp:339
 #, kde-format
 msgid ""
 "This action would overwrite '%1' with itself.\n"
@@ -6795,57 +6795,57 @@ msgstr ""
 "此操作会造成“%1”被它自身覆盖。\n"
 "请输入新文件名："
 
-#: widgets/renamedialog.cpp:350
+#: widgets/renamedialog.cpp:345
 #, kde-format
 msgid "C&ontinue"
 msgstr "继续(&O)"
 
-#: widgets/renamedialog.cpp:418
+#: widgets/renamedialog.cpp:413
 #, kde-format
 msgid "Would you like to overwrite the destination?"
 msgstr "您想要覆盖目标吗？"
 
-#: widgets/renamedialog.cpp:420
+#: widgets/renamedialog.cpp:415
 #, kde-format
 msgid "Would you like to merge the contents of '%1' into '%2'?"
 msgstr "您想要将“%1”的内容合并到“%2”中吗？"
 
-#: widgets/renamedialog.cpp:463
+#: widgets/renamedialog.cpp:458
 #, kde-format
 msgid "The source is <b>more recent</b>."
 msgstr "来源<b>较新</b>。"
 
-#: widgets/renamedialog.cpp:465
+#: widgets/renamedialog.cpp:460
 #, kde-format
 msgid "The source is <b>older</b>."
 msgstr "来源<b>较旧</b>。"
 
-#: widgets/renamedialog.cpp:474
+#: widgets/renamedialog.cpp:469
 #, kde-format
 msgid "The source is <b>smaller by %1</b>."
 msgstr "来源<b>小了 %1</b>。"
 
-#: widgets/renamedialog.cpp:477
+#: widgets/renamedialog.cpp:472
 #, kde-format
 msgid "The source is <b>bigger by %1</b>."
 msgstr "来源<b>大了 %1</b>。"
 
-#: widgets/renamedialog.cpp:491
+#: widgets/renamedialog.cpp:486
 #, kde-format
 msgid "The files are <b>identical</b>."
 msgstr "文件是<b>相同的</b>。"
 
-#: widgets/renamedialog.cpp:494
+#: widgets/renamedialog.cpp:489
 #, kde-format
 msgid "The files <b>seem identical</b>."
 msgstr "文件<b>似乎是相同的</b>。"
 
-#: widgets/renamedialog.cpp:498
+#: widgets/renamedialog.cpp:493
 #, kde-format
 msgid "The files are <b>different</b>."
 msgstr "文件是<b>不同的</b>。"
 
-#: widgets/renamedialog.cpp:506
+#: widgets/renamedialog.cpp:501
 #, kde-format
 msgid ""
 "The files are likely to be identical: they have the same size and their "
@@ -6854,103 +6854,103 @@ msgstr ""
 "这些文件可能是相同的：它们具有相同的文件体积，且内容的开头、中间、末尾也相"
 "同。"
 
-#: widgets/renamedialog.cpp:520
+#: widgets/renamedialog.cpp:515
 #, kde-format
 msgctxt "@action:button"
 msgid "Compare Files"
 msgstr "比较文件"
 
-#: widgets/renamedialog.cpp:533
+#: widgets/renamedialog.cpp:528
 #, kde-format
 msgid "An older item named '%1' already exists."
 msgstr "已存在名为“%1”的较旧项目。"
 
-#: widgets/renamedialog.cpp:535
+#: widgets/renamedialog.cpp:530
 #, kde-format
 msgid "A similar file named '%1' already exists."
 msgstr "已存在名为“%1”的相似文件。"
 
-#: widgets/renamedialog.cpp:537
+#: widgets/renamedialog.cpp:532
 #, kde-format
 msgid "A more recent item named '%1' already exists."
 msgstr "已存在名为“%1”的较新项目。"
 
-#: widgets/renamedialog.cpp:550
+#: widgets/renamedialog.cpp:545
 #, kde-format
 msgid "Rename:"
 msgstr "重命名："
 
-#: widgets/renamefiledialog.cpp:174
+#: widgets/renamefiledialog.cpp:173
 #, kde-kuit-format
 msgctxt "@label:textbox"
 msgid "Rename the item <filename>%1</filename> to:"
 msgstr "重命名项目 <filename>%1</filename> 为："
 
-#: widgets/renamefiledialog.cpp:224 widgets/renamefiledialog.cpp:615
+#: widgets/renamefiledialog.cpp:223 widgets/renamefiledialog.cpp:614
 #, kde-kuit-format
 msgctxt "@info error a file already exists"
 msgid "A file named <filename>%1</filename> already exists."
 msgstr "名为 <filename>%1</filename> 的文件已存在。"
 
-#: widgets/renamefiledialog.cpp:227
+#: widgets/renamefiledialog.cpp:226
 #, kde-kuit-format
 msgctxt "@info %1 is an invalid filename"
 msgid "<filename>%1</filename> is not a valid file name."
 msgstr "<filename>%1</filename> 不是有效的文件名。"
 
-#: widgets/renamefiledialog.cpp:235
+#: widgets/renamefiledialog.cpp:234
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this folder's name will hide it from view."
 msgstr "添加一个半角句点到此文件夹名的开头，即可将其隐藏。"
 
-#: widgets/renamefiledialog.cpp:236
+#: widgets/renamefiledialog.cpp:235
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this file's name will hide it from view."
 msgstr "添加一个半角句点到此文件名的开头，即可将其隐藏。"
 
-#: widgets/renamefiledialog.cpp:244
+#: widgets/renamefiledialog.cpp:243
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The file's type may change, which could prevent it from opening correctly."
 msgstr "文件的类型可能会发生变化，从而导致其无法正确打开。"
 
-#: widgets/renamefiledialog.cpp:265
+#: widgets/renamefiledialog.cpp:264
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Rename the %1 selected item to:"
 msgid_plural "Rename the %1 selected items to:"
 msgstr[0] "重命名 %1 个选中项目为："
 
-#: widgets/renamefiledialog.cpp:268
+#: widgets/renamefiledialog.cpp:267
 #, kde-format
 msgctxt "@info"
 msgid "# will be replaced by ascending numbers starting with:"
 msgstr "# 会被替换为升序数字，起始数字为："
 
-#: widgets/renamefiledialog.cpp:283
+#: widgets/renamefiledialog.cpp:282
 #, kde-format
 msgctxt "@item:inlistbox the new name is the whole file name"
 msgid "Replace filename"
 msgstr "替换文件名"
 
-#: widgets/renamefiledialog.cpp:284
+#: widgets/renamefiledialog.cpp:283
 #, kde-format
 msgctxt "@item:inlistbox as in insert the new name before the filename"
 msgid "Before filename"
 msgstr "文件名前"
 
-#: widgets/renamefiledialog.cpp:285
+#: widgets/renamefiledialog.cpp:284
 #, kde-format
 msgctxt "@item:inlistbox as in insert the new name after the filename"
 msgid "After filename"
 msgstr "文件名后"
 
-#: widgets/renamefiledialog.cpp:338
+#: widgets/renamefiledialog.cpp:337
 #, kde-format
 msgctxt ""
 "Template putting the number before the old file name, # is replaced by a "
@@ -6958,7 +6958,7 @@ msgctxt ""
 msgid "#_"
 msgstr "#_"
 
-#: widgets/renamefiledialog.cpp:340
+#: widgets/renamefiledialog.cpp:339
 #, kde-format
 msgctxt ""
 "Template putting the number after the old file name, # is replaced by a "
@@ -6966,7 +6966,7 @@ msgctxt ""
 msgid "_#"
 msgstr "_#"
 
-#: widgets/renamefiledialog.cpp:342
+#: widgets/renamefiledialog.cpp:341
 #, kde-format
 msgctxt ""
 "This a template for new filenames, # is replaced by a number later, must be "
@@ -6974,7 +6974,7 @@ msgctxt ""
 msgid "New name #"
 msgstr "新文件名 #"
 
-#: widgets/renamefiledialog.cpp:418
+#: widgets/renamefiledialog.cpp:417
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -6982,44 +6982,44 @@ msgid ""
 "the files have different file extensions."
 msgstr "无效的文件名：新文件名应包含一组“#”，除非所有文件的扩展名都不同。"
 
-#: widgets/renamefiledialog.cpp:447
+#: widgets/renamefiledialog.cpp:446
 #, kde-format
 msgctxt "@label:textbox by: [Replacing: xx] [With: yy]"
 msgid "Rename the %1 selected item by:"
 msgid_plural "Rename the %1 selected items by:"
 msgstr[0] "重命名 %1 个选中项目为："
 
-#: widgets/renamefiledialog.cpp:451
+#: widgets/renamefiledialog.cpp:450
 #, kde-format
 msgctxt "@info replace as in replacing [value] with [value]"
 msgid "Replacing:"
 msgstr "使用："
 
-#: widgets/renamefiledialog.cpp:453
+#: widgets/renamefiledialog.cpp:452
 #, kde-format
 msgctxt "@info placeholder text"
 msgid "Pattern"
 msgstr "命名模式"
 
-#: widgets/renamefiledialog.cpp:457
+#: widgets/renamefiledialog.cpp:456
 #, kde-format
 msgctxt "@info with as in replacing [value] with [value]"
 msgid "With:"
 msgstr "替换："
 
-#: widgets/renamefiledialog.cpp:459
+#: widgets/renamefiledialog.cpp:458
 #, kde-format
 msgctxt "@info placeholder text"
 msgid "Replacement"
 msgstr "替换"
 
-#: widgets/renamefiledialog.cpp:506
+#: widgets/renamefiledialog.cpp:505
 #, kde-format
 msgctxt "@info pattern as in text replacement pattern"
 msgid "No file name contains the pattern."
 msgstr "没有包含该命名模式的文件名。"
 
-#: widgets/renamefiledialog.cpp:515
+#: widgets/renamefiledialog.cpp:514
 #, kde-kuit-format
 msgctxt "@info pattern as in text replacement pattern"
 msgid ""
@@ -7027,86 +7027,86 @@ msgid ""
 "to have an empty file name."
 msgstr "将“%1”替换为空白将导致 <filename>%2</filename> 文件名为空。"
 
-#: widgets/renamefiledialog.cpp:541
+#: widgets/renamefiledialog.cpp:540
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Rename the %1 selected item:"
 msgid_plural "Rename the %1 selected items:"
 msgstr[0] "重命名 %1 个选中项目："
 
-#: widgets/renamefiledialog.cpp:544
+#: widgets/renamefiledialog.cpp:543
 #, kde-format
 msgctxt "@label:textbox add text to a filename"
 msgid "Add Text:"
 msgstr "添加文本："
 
-#: widgets/renamefiledialog.cpp:546
+#: widgets/renamefiledialog.cpp:545
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Text to add"
 msgstr "要添加的文本"
 
-#: widgets/renamefiledialog.cpp:551
+#: widgets/renamefiledialog.cpp:550
 #, kde-format
 msgctxt "@item:inlistbox as in insert text before filename"
 msgid "Before filename"
 msgstr "在文件名前"
 
-#: widgets/renamefiledialog.cpp:552
+#: widgets/renamefiledialog.cpp:551
 #, kde-format
 msgctxt "@item:inlistbox as in insert text after filename"
 msgid "After filename"
 msgstr "在文件名后"
 
-#: widgets/renamefiledialog.cpp:664
+#: widgets/renamefiledialog.cpp:663
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Item"
 msgstr "重命名项目"
 
-#: widgets/renamefiledialog.cpp:664
+#: widgets/renamefiledialog.cpp:663
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename Items"
 msgstr "重命名项目"
 
-#: widgets/renamefiledialog.cpp:675
+#: widgets/renamefiledialog.cpp:674
 #, kde-format
 msgctxt "@action:button"
 msgid "&Rename"
 msgstr "重命名(&R)"
 
-#: widgets/renamefiledialog.cpp:684
+#: widgets/renamefiledialog.cpp:683
 #, kde-format
 msgctxt "@info"
 msgid "How to rename:"
 msgstr "如何重命名："
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Enumerate"
 msgstr "枚举"
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Replace text"
 msgstr "替换文本"
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Add text"
 msgstr "添加文本"
 
-#: widgets/renamefiledialog.cpp:705
+#: widgets/renamefiledialog.cpp:704
 #, kde-format
 msgctxt "@info As in filename renaming preview"
 msgid "Preview:"
 msgstr "预览："
 
-#: widgets/renamefiledialog.cpp:844
+#: widgets/renamefiledialog.cpp:843
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename> cannot be renamed to an empty file name."
@@ -7152,7 +7152,7 @@ msgstr "隐藏此文件？"
 
 #: widgets/renamefilewarningdialog.cpp:68
 #: widgets/renamefilewarningdialog.cpp:118
-#: widgets/widgetsaskuseractionhandler.cpp:417
+#: widgets/widgetsaskuseractionhandler.cpp:416
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
@@ -7196,32 +7196,32 @@ msgctxt "@title:window"
 msgid "Change File Type"
 msgstr "更改文件类型"
 
-#: widgets/skipdialog.cpp:28
+#: widgets/skipdialog.cpp:26
 #, kde-format
 msgid "Information"
 msgstr "信息"
 
-#: widgets/skipdialog.cpp:47
+#: widgets/skipdialog.cpp:45
 #, kde-format
 msgid "Replace"
 msgstr "替换"
 
-#: widgets/skipdialog.cpp:53
+#: widgets/skipdialog.cpp:51
 #, kde-format
 msgid "Retry"
 msgstr "重试"
 
-#: widgets/skipdialog.cpp:60
+#: widgets/skipdialog.cpp:58
 #, kde-format
 msgid "Replace All"
 msgstr "替换所有"
 
-#: widgets/skipdialog.cpp:67
+#: widgets/skipdialog.cpp:65
 #, kde-format
 msgid "Skip"
 msgstr "跳过"
 
-#: widgets/skipdialog.cpp:71
+#: widgets/skipdialog.cpp:69
 #, kde-format
 msgid "Skip All"
 msgstr "跳过所有"
@@ -7308,7 +7308,7 @@ msgstr ""
 "远程主机没有发送任何 SSL 证书。\n"
 "由于无法确定主机的真实身份，操作将被取消。"
 
-#: widgets/sslui.cpp:50 widgets/widgetsaskuseractionhandler.cpp:519
+#: widgets/sslui.cpp:50 widgets/widgetsaskuseractionhandler.cpp:518
 #, kde-format
 msgid ""
 "The server failed the authenticity check (%1).\n"
@@ -7317,7 +7317,7 @@ msgstr ""
 "服务器真实性验证失败 (%1)。\n"
 "\n"
 
-#: widgets/widgetsaskuseractionhandler.cpp:236
+#: widgets/widgetsaskuseractionhandler.cpp:235
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7328,7 +7328,7 @@ msgstr ""
 "您确定要彻底删除这个项目吗？<nl/><nl/><filename>%1</filename><nl/><nl/"
 "><emphasis strong='true'>此操作无法撤销。</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:242
+#: widgets/widgetsaskuseractionhandler.cpp:241
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7341,7 +7341,7 @@ msgstr[0] ""
 "您确定要删除这 %1 个项目吗？<nl/><nl/><emphasis strong='true'>此操作无法撤"
 "销。</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:255
+#: widgets/widgetsaskuseractionhandler.cpp:254
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7352,7 +7352,7 @@ msgstr ""
 "回收站的剩余空间无法容纳这个文件。您想要彻底删除它吗？<nl/><nl/><filename>"
 "%1</filename><nl/><nl/><emphasis strong='true'>此操作无法撤销。</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:262
+#: widgets/widgetsaskuseractionhandler.cpp:261
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7366,7 +7366,7 @@ msgstr[0] ""
 "回收站的剩余空间无法容纳这 %1 个文件。您想要彻底删除上述文件吗？<nl/><nl/"
 "><emphasis strong='true'>此操作无法撤销。</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:277
+#: widgets/widgetsaskuseractionhandler.cpp:276
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7377,7 +7377,7 @@ msgstr ""
 "回收站在此项目的位置不可用。改为彻底删除它吗？<nl/><nl/><filename>%1</"
 "filename><nl/><nl/><emphasis strong='true'>此操作无法撤销。</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:284
+#: widgets/widgetsaskuseractionhandler.cpp:283
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -7392,31 +7392,31 @@ msgstr[0] ""
 "回收站在这 %1 个项目的位置不可用。改为彻底删除它们吗？<nl/><nl/><emphasis "
 "strong='true'>此操作无法撤销。</emphasis>"
 
-#: widgets/widgetsaskuseractionhandler.cpp:312
+#: widgets/widgetsaskuseractionhandler.cpp:311
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Do you really want to move this %1 item to the Trash?"
 msgid_plural "Do you really want to move these %1 items to the Trash?"
 msgstr[0] "您确定要将这 %1 个项目移动到回收站吗？"
 
-#: widgets/widgetsaskuseractionhandler.cpp:369
+#: widgets/widgetsaskuseractionhandler.cpp:368
 #, kde-format
 msgctxt "@option:checkbox"
 msgid "Do not ask again"
 msgstr "不再询问"
 
-#: widgets/widgetsaskuseractionhandler.cpp:443
+#: widgets/widgetsaskuseractionhandler.cpp:442
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not show this message again"
 msgstr "不再显示此消息"
 
-#: widgets/widgetsaskuseractionhandler.cpp:585
+#: widgets/widgetsaskuseractionhandler.cpp:584
 #, kde-format
 msgid "The peer SSL certificate chain appears to be corrupt."
 msgstr "对端的 SSL 证书链似乎已经损坏。"
 
-#: widgets/widgetsaskuseractionhandler.cpp:588
+#: widgets/widgetsaskuseractionhandler.cpp:587
 #, kde-format
 msgid "SSL"
 msgstr "SSL"

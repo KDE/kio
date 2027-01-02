@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2027-01-01 00:56+0000\n"
+"POT-Creation-Date: 2027-01-02 00:55+0000\n"
 "PO-Revision-Date: 2012-12-31 04:15+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -35,13 +35,13 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "izbasar@sci.kz, sairan@computer.org"
 
-#: core/chmodjob.cpp:197
+#: core/chmodjob.cpp:196
 #, fuzzy, kde-format
 #| msgid "Could not change ownership for %1."
 msgid "Could not modify the ownership of file %1"
 msgstr "%1 дегеннің иелігі өзгертілмеді."
 
-#: core/chmodjob.cpp:231
+#: core/chmodjob.cpp:230
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<qt>Could not modify the ownership of file <b>%1</b>. You have "
@@ -53,7 +53,7 @@ msgstr ""
 "<qt><b>%1</b> деген файлдың иесі өзгертілмеді. Бұл өзгерісті жасауға "
 "құқығыңыз жеткіліксіз.</qt>"
 
-#: core/copyjob.cpp:189 kioworkers/file/file_unix.cpp:720
+#: core/copyjob.cpp:184 kioworkers/file/file_unix.cpp:720
 #, fuzzy, kde-format
 #| msgid ""
 #| "Could not create symlink %1.\n"
@@ -68,7 +68,7 @@ msgstr ""
 "%1 деген символдық сілтеме жасалынбады.\n"
 "Рұқсаттарын тексеріңіз."
 
-#: core/copyjob.cpp:201
+#: core/copyjob.cpp:196
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -78,7 +78,7 @@ msgid ""
 "folder name) with an underscore \"_\"."
 msgstr ""
 
-#: core/copyjob.cpp:209
+#: core/copyjob.cpp:204
 #, kde-format
 msgid ""
 "Could not create \"%1\".\n"
@@ -88,72 +88,72 @@ msgid ""
 "file name) with an underscore \"_\"."
 msgstr ""
 
-#: core/copyjob.cpp:1649 core/job_error.cpp:588
+#: core/copyjob.cpp:1644 core/job_error.cpp:591
 #, kde-format
 msgid "Folder Already Exists"
 msgstr "Бұндай қапшық бар екен"
 
-#: core/copyjob.cpp:1984 core/copyjob.cpp:3219 core/filecopyjob.cpp:394
-#: core/job_error.cpp:577 widgets/paste.cpp:50
+#: core/copyjob.cpp:1979 core/copyjob.cpp:3214 core/filecopyjob.cpp:396
+#: core/job_error.cpp:580 widgets/paste.cpp:47
 #, kde-format
 msgid "File Already Exists"
 msgstr "Бұндай файл атауы қолданыста бар"
 
-#: core/copyjob.cpp:1984 core/copyjob.cpp:3219
+#: core/copyjob.cpp:1979 core/copyjob.cpp:3214
 #, kde-format
 msgid "Already Exists as Folder"
 msgstr "Бұл қапшық атауы ретінде бар екен"
 
-#: core/copyjob.cpp:2142 kioworkers/trash/kio_trash.cpp:294
+#: core/copyjob.cpp:2137 kioworkers/trash/kio_trash.cpp:294
 #, fuzzy, kde-format
 #| msgctxt "KFile System Bookmarks"
 #| msgid "Trash"
 msgid "Trash"
 msgstr "Шелек"
 
-#: core/copyjob.cpp:2939
+#: core/copyjob.cpp:2934
 #, kde-format
 msgid "%1 changed after it was copied, so it was not deleted."
 msgstr ""
 
-#: core/desktopexecparser.cpp:335
+#: core/desktopexecparser.cpp:334
 #, fuzzy, kde-format
 #| msgid "Error processing Exec field in %1"
 msgid "No Exec field in %1"
 msgstr "%1 дегендегі 'Exec' өрісін өңдегенде қате пайда болды"
 
-#: core/desktopexecparser.cpp:360
+#: core/desktopexecparser.cpp:359
 #, kde-format
 msgid "Could not find the program '%1'"
 msgstr "'%1' деген бағдарлама табылмады"
 
-#: core/desktopexecparser.cpp:363
+#: core/desktopexecparser.cpp:362
 #, kde-format
 msgid ""
 "The program '%1' was found at '%2' but it is missing executable permissions."
 msgstr ""
 
-#: core/desktopexecparser.cpp:365
+#: core/desktopexecparser.cpp:364
 #, kde-format
 msgid "The program '%1' is missing executable permissions."
 msgstr ""
 
-#: core/desktopexecparser.cpp:379
+#: core/desktopexecparser.cpp:378
 #, kde-format
 msgid "Syntax error in command %1 coming from %2"
 msgstr ""
 
-#: core/desktopexecparser.cpp:450
+#: core/desktopexecparser.cpp:449
 #, kde-format
 msgid "Mounting the network location was interrupted."
 msgstr ""
 
-#: core/desktopexecparser.cpp:524
+#: core/desktopexecparser.cpp:523
 #, kde-format
 msgid "Terminal %1 not found while trying to run %2"
 msgstr ""
 
-#: core/desktopexecparser.cpp:541
+#: core/desktopexecparser.cpp:540
 #, kde-format
 msgid "Syntax error in command %1 while trying to run %2"
 msgstr ""
@@ -169,49 +169,49 @@ msgid ""
 "Accessing %1 through a local path requires kio-fuse, which is not available."
 msgstr ""
 
-#: core/global.cpp:79
+#: core/global.cpp:78
 #, kde-format
 msgid "1 day %2"
 msgid_plural "%1 days %2"
 msgstr[0] "%1 күн %2"
 
-#: core/global.cpp:88 core/global.cpp:104
+#: core/global.cpp:87 core/global.cpp:103
 #, kde-format
 msgid "%1 Item"
 msgid_plural "%1 Items"
 msgstr[0] "%1 нысан"
 
-#: core/global.cpp:92
+#: core/global.cpp:91
 #, kde-format
 msgid "1 Folder"
 msgid_plural "%1 Folders"
 msgstr[0] "%1 қапшық"
 
-#: core/global.cpp:93
+#: core/global.cpp:92
 #, kde-format
 msgid "1 File"
 msgid_plural "%1 Files"
 msgstr[0] "%1 файл"
 
-#: core/global.cpp:95
+#: core/global.cpp:94
 #, kde-format
 msgctxt "folders, files (size)"
 msgid "%1, %2 (%3)"
 msgstr "%1, %2 (%3)"
 
-#: core/global.cpp:96
+#: core/global.cpp:95
 #, kde-format
 msgctxt "folders, files"
 msgid "%1, %2"
 msgstr "%1, %2"
 
-#: core/global.cpp:98
+#: core/global.cpp:97
 #, kde-format
 msgctxt "files (size)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: core/global.cpp:105
+#: core/global.cpp:104
 #, kde-format
 msgctxt "items: folders, files (size)"
 msgid "%1: %2"
@@ -308,22 +308,22 @@ msgctxt "@title job"
 msgid "Unmounting"
 msgstr "Тіркеуден шығару"
 
-#: core/job_error.cpp:37
+#: core/job_error.cpp:40
 #, kde-format
 msgid "Could not read %1."
 msgstr "%1 деген оқылмады."
 
-#: core/job_error.cpp:40
+#: core/job_error.cpp:43
 #, kde-format
 msgid "Could not write to %1."
 msgstr "%1 дегенге жазылмады."
 
-#: core/job_error.cpp:43
+#: core/job_error.cpp:46
 #, kde-format
 msgid "Could not start process %1."
 msgstr "%1 деген процесс іске қосылмады."
 
-#: core/job_error.cpp:46
+#: core/job_error.cpp:49
 #, fuzzy, kde-format
 #| msgid ""
 #| "Internal Error\n"
@@ -338,62 +338,62 @@ msgstr ""
 "Қате туралы хабарды http://bugs.kde.org сайтына жіберіңіз\n"
 "%1"
 
-#: core/job_error.cpp:49
+#: core/job_error.cpp:52
 #, kde-format
 msgid "Malformed URL %1."
 msgstr "Жарамсыз URL %1."
 
-#: core/job_error.cpp:52
+#: core/job_error.cpp:55
 #, kde-format
 msgid "The protocol %1 is not supported."
 msgstr "%1 деген протоколының қолдауы жоқ."
 
-#: core/job_error.cpp:55
+#: core/job_error.cpp:58
 #, kde-format
 msgid "The protocol %1 is only a filter protocol."
 msgstr "%1 деген тек сүзгі протоколы."
 
-#: core/job_error.cpp:62
+#: core/job_error.cpp:65
 #, kde-format
 msgid "%1 is a folder, but a file was expected."
 msgstr "%1 деген - қапшық, бірақ файл күтілген болатын."
 
-#: core/job_error.cpp:65
+#: core/job_error.cpp:68
 #, kde-format
 msgid "%1 is a file, but a folder was expected."
 msgstr "%1 деген - файл, бірақ қапшық күтілген болатын."
 
-#: core/job_error.cpp:68
+#: core/job_error.cpp:71
 #, kde-format
 msgid "The file or folder %1 does not exist."
 msgstr "%1 деген файл не қапшық жоқ."
 
-#: core/job_error.cpp:71
+#: core/job_error.cpp:74
 #, kde-format
 msgid "A file named %1 already exists."
 msgstr "%1 деген файл бар ғой."
 
-#: core/job_error.cpp:74
+#: core/job_error.cpp:77
 #, kde-format
 msgid "A folder named %1 already exists."
 msgstr "%1 деген қапшық бар екен."
 
-#: core/job_error.cpp:77
+#: core/job_error.cpp:80
 #, kde-format
 msgid "No hostname specified."
 msgstr "Хосттың атауы келтірілмеген."
 
-#: core/job_error.cpp:77
+#: core/job_error.cpp:80
 #, kde-format
 msgid "Unknown host %1"
 msgstr "%1 деген хост беймәлім"
 
-#: core/job_error.cpp:80
+#: core/job_error.cpp:83
 #, kde-format
 msgid "Access denied to %1."
 msgstr "%1 дегенге қатынауға рұқсат жоқ."
 
-#: core/job_error.cpp:83
+#: core/job_error.cpp:86
 #, kde-format
 msgid ""
 "Access denied.\n"
@@ -402,47 +402,47 @@ msgstr ""
 "Қатынауға рұқсат жоқ.\n"
 "%1 дегенге жазылмады."
 
-#: core/job_error.cpp:86
+#: core/job_error.cpp:89
 #, kde-format
 msgid "Could not enter folder %1."
 msgstr "%1 деген қапшыққа кіруге болмады."
 
-#: core/job_error.cpp:89
+#: core/job_error.cpp:92
 #, kde-format
 msgid "The protocol %1 does not implement a folder service."
 msgstr "%1 протокол қапшықтардың қызметін жүзеге асырмайды."
 
-#: core/job_error.cpp:92
+#: core/job_error.cpp:95
 #, kde-format
 msgid "Found a cyclic link in %1."
 msgstr "%1 дегенде тұйық сілтеме табылған."
 
-#: core/job_error.cpp:95
+#: core/job_error.cpp:98
 #, kde-format
 msgid "Found a cyclic link while copying %1."
 msgstr "%1 дегеннің көшірмесін жасағанда тұйық сілтеме табылған."
 
-#: core/job_error.cpp:98
+#: core/job_error.cpp:101
 #, kde-format
 msgid "Could not create socket for accessing %1."
 msgstr "%1 дегенге қатынау сокеті жасалынбады."
 
-#: core/job_error.cpp:101
+#: core/job_error.cpp:104
 #, kde-format
 msgid "Could not connect to host %1."
 msgstr "%1 деген хостпен байланыс болмады."
 
-#: core/job_error.cpp:104
+#: core/job_error.cpp:107
 #, kde-format
 msgid "Connection to host %1 is broken."
 msgstr "%1 деген хостпен байланыс үзілген."
 
-#: core/job_error.cpp:107
+#: core/job_error.cpp:110
 #, kde-format
 msgid "The protocol %1 is not a filter protocol."
 msgstr "%1 протокол сүзгі протоколы емес."
 
-#: core/job_error.cpp:110
+#: core/job_error.cpp:113
 #, kde-format
 msgid ""
 "Could not mount device.\n"
@@ -453,7 +453,7 @@ msgstr ""
 "Қате хабарламасы:\n"
 "%1"
 
-#: core/job_error.cpp:113
+#: core/job_error.cpp:116
 #, kde-format
 msgid ""
 "Could not unmount device.\n"
@@ -464,82 +464,82 @@ msgstr ""
 "Қате хабарламасы:\n"
 "%1"
 
-#: core/job_error.cpp:116
+#: core/job_error.cpp:119
 #, kde-format
 msgid "Could not read file %1."
 msgstr "%1 деген файл оқылмады."
 
-#: core/job_error.cpp:119
+#: core/job_error.cpp:122
 #, kde-format
 msgid "Could not write to file %1."
 msgstr "%1 деген файлға жазуы болмады."
 
-#: core/job_error.cpp:122
+#: core/job_error.cpp:125
 #, kde-format
 msgid "Could not bind %1."
 msgstr "%1 байланыстыру қатесі."
 
-#: core/job_error.cpp:125
+#: core/job_error.cpp:128
 #, kde-format
 msgid "Could not listen %1."
 msgstr "%1 тыңдау қатесі."
 
-#: core/job_error.cpp:128
+#: core/job_error.cpp:131
 #, kde-format
 msgid "Could not accept %1."
 msgstr "%1 қабылдау қатесі."
 
-#: core/job_error.cpp:134
+#: core/job_error.cpp:137
 #, kde-format
 msgid "Could not access %1."
 msgstr "%1 қатынау қатесі."
 
-#: core/job_error.cpp:137
+#: core/job_error.cpp:140
 #, kde-format
 msgid "Could not terminate listing %1."
 msgstr "%1 тізімдеуі тоқтатылмады."
 
-#: core/job_error.cpp:140
+#: core/job_error.cpp:143
 #, kde-format
 msgid "Could not make folder %1."
 msgstr "%1 деген қапшық жасалынбады."
 
-#: core/job_error.cpp:143
+#: core/job_error.cpp:146
 #, kde-format
 msgid "Could not remove folder %1."
 msgstr "%1 деген қапшық жойылмады."
 
-#: core/job_error.cpp:146
+#: core/job_error.cpp:149
 #, kde-format
 msgid "Could not resume file %1."
 msgstr "%1 деген файл жалғастырылмады."
 
-#: core/job_error.cpp:149
+#: core/job_error.cpp:152
 #, kde-format
 msgid "Could not rename file %1."
 msgstr "%1 деген файлды қайта атауы болмады."
 
-#: core/job_error.cpp:152
+#: core/job_error.cpp:155
 #, kde-format
 msgid "Could not change permissions for %1."
 msgstr "%1 дегеннің рұқсаттары өзгертілмеді."
 
-#: core/job_error.cpp:155
+#: core/job_error.cpp:158
 #, kde-format
 msgid "Could not change ownership for %1."
 msgstr "%1 дегеннің иелігі өзгертілмеді."
 
-#: core/job_error.cpp:158
+#: core/job_error.cpp:161
 #, kde-format
 msgid "Could not delete file %1."
 msgstr "%1 деген файлдың өшіруі болмады."
 
-#: core/job_error.cpp:161
+#: core/job_error.cpp:164
 #, kde-format
 msgid "The process for the %1 protocol died unexpectedly."
 msgstr "%1 протоколының процессі кенеттен аяқталды."
 
-#: core/job_error.cpp:164
+#: core/job_error.cpp:167
 #, kde-format
 msgid ""
 "Error. Out of memory.\n"
@@ -548,7 +548,7 @@ msgstr ""
 "Қате. Жады тапшылығы.\n"
 "%1"
 
-#: core/job_error.cpp:167
+#: core/job_error.cpp:170
 #, kde-format
 msgid ""
 "Unknown proxy host\n"
@@ -557,12 +557,12 @@ msgstr ""
 "Беймәлім прокси хосты\n"
 "%1"
 
-#: core/job_error.cpp:170
+#: core/job_error.cpp:173
 #, kde-format
 msgid "Authorization failed, %1 authentication not supported"
 msgstr "Қатынау болмады, %1 аутентификациясы қолданылмайды"
 
-#: core/job_error.cpp:176
+#: core/job_error.cpp:179
 #, kde-format
 msgid ""
 "User canceled action\n"
@@ -571,7 +571,7 @@ msgstr ""
 "Пайдаланушының қайтқан әрекеті\n"
 "%1"
 
-#: core/job_error.cpp:179
+#: core/job_error.cpp:182
 #, kde-format
 msgid ""
 "Internal error in server\n"
@@ -580,7 +580,7 @@ msgstr ""
 "Сервердің ішкі қатесі\n"
 "%1"
 
-#: core/job_error.cpp:182
+#: core/job_error.cpp:185
 #, kde-format
 msgid ""
 "Timeout on server\n"
@@ -589,7 +589,7 @@ msgstr ""
 "Сервердің күту уақыты бітті\n"
 "%1"
 
-#: core/job_error.cpp:185
+#: core/job_error.cpp:188
 #, kde-format
 msgid ""
 "Unknown error\n"
@@ -598,7 +598,7 @@ msgstr ""
 "Беймәлім қате\n"
 "%1"
 
-#: core/job_error.cpp:188
+#: core/job_error.cpp:191
 #, kde-format
 msgid ""
 "Unknown interrupt\n"
@@ -607,7 +607,7 @@ msgstr ""
 "Беймәлім үзілім\n"
 "%1"
 
-#: core/job_error.cpp:199
+#: core/job_error.cpp:202
 #, kde-format
 msgid ""
 "Could not delete original file %1.\n"
@@ -616,7 +616,7 @@ msgstr ""
 "%1 деген бастапқы файлды өшіруі болмады.\n"
 "Рұқсаттарды тексеріңіз."
 
-#: core/job_error.cpp:202
+#: core/job_error.cpp:205
 #, kde-format
 msgid ""
 "Could not delete partial file %1.\n"
@@ -625,7 +625,7 @@ msgstr ""
 "%1 деген аралық файлды өшіруі болмады.\n"
 "Рұқсаттарын тексеріңіз."
 
-#: core/job_error.cpp:205
+#: core/job_error.cpp:208
 #, kde-format
 msgid ""
 "Could not rename original file %1.\n"
@@ -634,7 +634,7 @@ msgstr ""
 "%1 деген бастапқы файлдың атауы өзгертілмеді.\n"
 "Рұқсаттарын тексеріңіз."
 
-#: core/job_error.cpp:208
+#: core/job_error.cpp:211
 #, kde-format
 msgid ""
 "Could not rename partial file %1.\n"
@@ -643,7 +643,7 @@ msgstr ""
 "%1 деген аралық файлдың атауы өзгертілмеді.\n"
 "Рұқсаттарын тексеріңіз."
 
-#: core/job_error.cpp:211
+#: core/job_error.cpp:214
 #, kde-format
 msgid ""
 "Could not create symlink %1.\n"
@@ -652,7 +652,7 @@ msgstr ""
 "%1 деген символдық сілтеме жасалынбады.\n"
 "Рұқсаттарын тексеріңіз."
 
-#: core/job_error.cpp:214
+#: core/job_error.cpp:217
 #, fuzzy, kde-format
 #| msgid ""
 #| "Could not create symlink %1.\n"
@@ -664,12 +664,12 @@ msgstr ""
 "%1 деген символдық сілтеме жасалынбады.\n"
 "Рұқсаттарын тексеріңіз."
 
-#: core/job_error.cpp:220
+#: core/job_error.cpp:223
 #, kde-format
 msgid "There is not enough space on the disk to write %1."
 msgstr ""
 
-#: core/job_error.cpp:223
+#: core/job_error.cpp:226
 #, kde-format
 msgid ""
 "The source and destination are the same file.\n"
@@ -678,46 +678,46 @@ msgstr ""
 "Мақсатты мен бастапқы файлы бір файл ғой.\n"
 "%1"
 
-#: core/job_error.cpp:231
+#: core/job_error.cpp:234
 #, kde-format
 msgid "%1 is required by the server, but is not available."
 msgstr "Сервер %1 дегенді талап етеді, бірақ ол қол жеткізбеуде."
 
-#: core/job_error.cpp:234
+#: core/job_error.cpp:237
 #, kde-format
 msgid "Access to restricted port in POST denied."
 msgstr "POST-та шектелген портқа қатынау рұқсат етілмеген."
 
-#: core/job_error.cpp:237
+#: core/job_error.cpp:240
 #, kde-format
 msgid ""
 "The required content size information was not provided for a POST operation."
 msgstr "POST әрекетіне керек мазмұнның өлшемі туралы мәлімет келтірілмеген."
 
-#: core/job_error.cpp:240
+#: core/job_error.cpp:243
 #, fuzzy, kde-format
 #| msgid "The file or folder %1 does not exist."
 msgid "A file or folder cannot be dropped onto itself"
 msgstr "%1 деген файл не қапшық жоқ."
 
-#: core/job_error.cpp:243
+#: core/job_error.cpp:246
 #, fuzzy, kde-format
 #| msgid "The file or folder %1 does not exist."
 msgid "A folder cannot be moved into itself"
 msgstr "%1 деген файл не қапшық жоқ."
 
-#: core/job_error.cpp:246
+#: core/job_error.cpp:249
 #, kde-format
 msgid "Communication with the local password server failed"
 msgstr ""
 
-#: core/job_error.cpp:249
+#: core/job_error.cpp:252
 #, fuzzy, kde-format
 #| msgid "Unable to create io-slave: %1"
 msgid "Unable to create KIO worker. %1"
 msgstr "%1 io-slave құру болмайды"
 
-#: core/job_error.cpp:253
+#: core/job_error.cpp:256
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -725,7 +725,7 @@ msgid ""
 "destination filesystem only supports files up to 4GiB"
 msgstr ""
 
-#: core/job_error.cpp:258
+#: core/job_error.cpp:261
 #, kde-format
 msgid ""
 "Privilege escalation is not necessary because \n"
@@ -733,17 +733,17 @@ msgid ""
 "Please retry after changing permissions."
 msgstr ""
 
-#: core/job_error.cpp:261
+#: core/job_error.cpp:264
 #, kde-format
 msgid "File is too large to be trashed."
 msgstr ""
 
-#: core/job_error.cpp:264
+#: core/job_error.cpp:267
 #, kde-format
 msgid "A trash folder could not be found or created for this location."
 msgstr ""
 
-#: core/job_error.cpp:267
+#: core/job_error.cpp:270
 #, fuzzy, kde-format
 #| msgid ""
 #| "Unknown error code %1\n"
@@ -758,65 +758,65 @@ msgstr ""
 "%2\n"
 "http://bugs.kde.org сайтына қате туралы толық хабарды жіберіңіз."
 
-#: core/job_error.cpp:298
+#: core/job_error.cpp:301
 #, kde-format
 msgctxt "@info url"
 msgid "(unknown)"
 msgstr "(беймәлім)"
 
-#: core/job_error.cpp:304
+#: core/job_error.cpp:307
 #, kde-format
 msgctxt "@info %1 error name, %2 description"
 msgid "<qt><p><b>%1</b></p><p>%2</p></qt>"
 msgstr "<qt><p><b>%1</b></p><p>%2</p></qt>"
 
-#: core/job_error.cpp:308
+#: core/job_error.cpp:311
 #, kde-format
 msgid "<b>Technical reason</b>: "
 msgstr "<b>Техникалық себебі</b>: "
 
-#: core/job_error.cpp:310
+#: core/job_error.cpp:313
 #, kde-format
 msgid "<b>Details of the request</b>:"
 msgstr "<b>Талаптың егжей-тегжейі</b>:"
 
-#: core/job_error.cpp:310
+#: core/job_error.cpp:313
 #, kde-format
 msgid "<li>URL: %1</li>"
 msgstr "<li>URL: %1</li>"
 
-#: core/job_error.cpp:312
+#: core/job_error.cpp:315
 #, kde-format
 msgid "<li>Protocol: %1</li>"
 msgstr "<li>Протокол: %1</li>"
 
-#: core/job_error.cpp:314
+#: core/job_error.cpp:317
 #, kde-format
 msgid "<li>Date and time: %1</li>"
 msgstr "<li>Күні мен уақыты: %1</li>"
 
-#: core/job_error.cpp:314
+#: core/job_error.cpp:317
 #, kde-format
 msgid "<li>Additional information: %1</li>"
 msgstr "<li>Қосымша мәлімет: %1</li>"
 
-#: core/job_error.cpp:316
+#: core/job_error.cpp:319
 #, kde-format
 msgid "<b>Possible causes</b>:"
 msgstr "<b>Мүмкін салдары</b>:"
 
-#: core/job_error.cpp:320
+#: core/job_error.cpp:323
 #, kde-format
 msgid "<b>Possible solutions</b>:"
 msgstr "<b>Мүмкін шешімдері</b>:"
 
-#: core/job_error.cpp:364
+#: core/job_error.cpp:367
 #, kde-format
 msgctxt "@info protocol"
 msgid "(unknown)"
 msgstr "(беймәлім)"
 
-#: core/job_error.cpp:377
+#: core/job_error.cpp:380
 #, kde-format
 msgid ""
 "Contact your appropriate computer support system, whether the system "
@@ -825,17 +825,17 @@ msgstr ""
 "Қосымша көмек алу үшін лайықты пайдаланушыларды қолдау қызметімен не жүйе "
 "әкімшісімен байланысыңыз."
 
-#: core/job_error.cpp:381
+#: core/job_error.cpp:384
 #, kde-format
 msgid "Contact the administrator of the server for further assistance."
 msgstr "Қосымша көмек алу үшін сервер әкімшісімен байланысыңыз."
 
-#: core/job_error.cpp:384
+#: core/job_error.cpp:387
 #, kde-format
 msgid "Check your access permissions on this resource."
 msgstr "Бұл ресурсқа қатынау рұқсаттарыңызды түгелдеңіз."
 
-#: core/job_error.cpp:386
+#: core/job_error.cpp:389
 #, kde-format
 msgid ""
 "Your access permissions may be inadequate to perform the requested operation "
@@ -844,7 +844,7 @@ msgstr ""
 "Бұл ресурспен талап етілген әрекетті орындау үшін қатынау рұқсаттарыңыз "
 "жеткіліксіз болуы мүмкін."
 
-#: core/job_error.cpp:389
+#: core/job_error.cpp:392
 #, kde-format
 msgid ""
 "The file may be in use (and thus locked) by another user or application."
@@ -852,7 +852,7 @@ msgstr ""
 "Файл басқа пайдаланушының не қолданбаның қолдануында (сонықтан бұғатталған) "
 "болуы мүмкін."
 
-#: core/job_error.cpp:392
+#: core/job_error.cpp:395
 #, kde-format
 msgid ""
 "Check to make sure that no other application or user is using the file or "
@@ -861,17 +861,17 @@ msgstr ""
 "Файл басқа қолданба немесе пайдаланушының қолдануында не бұғаттауында емес "
 "екенін тексеріңіз."
 
-#: core/job_error.cpp:395
+#: core/job_error.cpp:398
 #, kde-format
 msgid "Although unlikely, a hardware error may have occurred."
 msgstr "Сонымен қатар, жабдық қатесі болуы мүмкін."
 
-#: core/job_error.cpp:397
+#: core/job_error.cpp:400
 #, kde-format
 msgid "You may have encountered a bug in the program."
 msgstr "Бағдарламаның бір қатесіне тап болғаныңыз мүмкін."
 
-#: core/job_error.cpp:399
+#: core/job_error.cpp:402
 #, kde-format
 msgid ""
 "This is most likely to be caused by a bug in the program. Please consider "
@@ -880,7 +880,7 @@ msgstr ""
 "Бұл бағдарламадағы қатенің салдарынан болуы ықтимал. Төменде көрсетілгендей, "
 "қате туралы толық хабарламаны жіберуді қарастырыңыз."
 
-#: core/job_error.cpp:402
+#: core/job_error.cpp:405
 #, kde-format
 msgid ""
 "Update your software to the latest version. Your distribution should provide "
@@ -889,7 +889,7 @@ msgstr ""
 "Бағдарламалық жасауыңызды соңғы нұсқасына жаңартыңыз. Дистрибутивіңізде "
 "жаңарту құралдары болуға тиіс."
 
-#: core/job_error.cpp:405
+#: core/job_error.cpp:408
 #, fuzzy, kde-format
 #| msgid ""
 #| "When all else fails, please consider helping the KDE team or the third "
@@ -917,12 +917,12 @@ msgstr ""
 "барлық көмек бола алатын егжей-тегжейін келтіріп, қате туралы хабарды "
 "жіберіңіз."
 
-#: core/job_error.cpp:414
+#: core/job_error.cpp:417
 #, kde-format
 msgid "There may have been a problem with your network connection."
 msgstr "Желілік қосылыммен байланысты мәселе болуы мүмкін."
 
-#: core/job_error.cpp:418
+#: core/job_error.cpp:421
 #, kde-format
 msgid ""
 "There may have been a problem with your network configuration. If you have "
@@ -932,7 +932,7 @@ msgstr ""
 "кезде Интернетке қатынауыңыз ешбір қиыншылықсыз болса, бұның мүмкіндігі "
 "шамалы."
 
-#: core/job_error.cpp:422
+#: core/job_error.cpp:425
 #, kde-format
 msgid ""
 "There may have been a problem at some point along the network path between "
@@ -941,42 +941,42 @@ msgstr ""
 "Сервер мен осы компьютер арасындағы желінің бір жерінде орын алған мәселесі "
 "болуы мүмкін."
 
-#: core/job_error.cpp:424
+#: core/job_error.cpp:427
 #, kde-format
 msgid "Try again, either now or at a later time."
 msgstr "Қазір немесе кейінірек тағы да қайталап көріңіз."
 
-#: core/job_error.cpp:425
+#: core/job_error.cpp:428
 #, kde-format
 msgid "A protocol error or incompatibility may have occurred."
 msgstr "Протоколдың қатесі не үйлесімсіздік мәселесі пайда болуы мүмкін."
 
-#: core/job_error.cpp:426
+#: core/job_error.cpp:429
 #, kde-format
 msgid "Ensure that the resource exists, and try again."
 msgstr "Ресурстың бар екенің тексеріп, қайталап көріңіз."
 
-#: core/job_error.cpp:427
+#: core/job_error.cpp:430
 #, kde-format
 msgid "The specified resource may not exist."
 msgstr "Келтірген ресурс жоқ болуы мүмкін."
 
-#: core/job_error.cpp:429
+#: core/job_error.cpp:432
 #, kde-format
 msgid "Double-check that you have entered the correct location and try again."
 msgstr "Адрестің дұрыс екенін тексеріп қайталап көріңіз."
 
-#: core/job_error.cpp:431
+#: core/job_error.cpp:434
 #, kde-format
 msgid "Check your network connection status."
 msgstr "Желі қосылымының күй-жайын тексеріңіз."
 
-#: core/job_error.cpp:435
+#: core/job_error.cpp:438
 #, kde-format
 msgid "Cannot Open Resource For Reading"
 msgstr "Ресурс оқу үшін ашылмады"
 
-#: core/job_error.cpp:437
+#: core/job_error.cpp:440
 #, kde-format
 msgid ""
 "This means that the contents of the requested file or folder <strong>%1</"
@@ -985,17 +985,17 @@ msgstr ""
 "Талап етілген <strong>%1</strong> файлдың не қапшықтың мазмұны ашылмайды, "
 "себебі оқуға рұқсат жоқ."
 
-#: core/job_error.cpp:442
+#: core/job_error.cpp:445
 #, kde-format
 msgid "You may not have permissions to read the file or open the folder."
 msgstr "Файлды оқуға немесе қапшықты ашуға рұқсаттарыңыз жоқ шығар."
 
-#: core/job_error.cpp:449
+#: core/job_error.cpp:452
 #, kde-format
 msgid "Cannot Open Resource For Writing"
 msgstr "Ресурс жазу үшін ашылмады"
 
-#: core/job_error.cpp:451
+#: core/job_error.cpp:454
 #, kde-format
 msgid ""
 "This means that the file, <strong>%1</strong>, could not be written to as "
@@ -1004,18 +1004,18 @@ msgstr ""
 "<strong>%1</strong> файлға талап етілгендей жазуы болмады, себебі жазуға "
 "рұқсат жоқ."
 
-#: core/job_error.cpp:460
+#: core/job_error.cpp:463
 #, fuzzy, kde-format
 #| msgid "Cannot Initiate the %1 Protocol"
 msgid "Cannot Launch Process required by the %1 Protocol"
 msgstr "%1 протоколы бастау қалпына келмеді"
 
-#: core/job_error.cpp:461
+#: core/job_error.cpp:464
 #, kde-format
 msgid "Unable to Launch Process"
 msgstr "Процесс жегілмеді"
 
-#: core/job_error.cpp:463
+#: core/job_error.cpp:466
 #, fuzzy, kde-format
 #| msgid ""
 #| "The program on your computer which provides access to the <strong>%1</"
@@ -1030,7 +1030,7 @@ msgstr ""
 "компьютеріңіздегі бағдарлама іске қосылмады. Әдетте бұл техникалық "
 "себептерінен болады."
 
-#: core/job_error.cpp:468
+#: core/job_error.cpp:471
 #, kde-format
 msgid ""
 "The program which provides compatibility with this protocol may not have "
@@ -1041,12 +1041,12 @@ msgstr ""
 "жаңартқанда, мүмкін, жаңартылмай қалған. Бағдарлама қолданыстағы нұсқасымен "
 "үйлеспей, орындалмайды."
 
-#: core/job_error.cpp:477
+#: core/job_error.cpp:480
 #, kde-format
 msgid "Internal Error"
 msgstr "Ішкі қате"
 
-#: core/job_error.cpp:479
+#: core/job_error.cpp:482
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1055,12 +1055,12 @@ msgstr ""
 "<strong>%1</strong> протоколына қатынауды қамтамасыз ететін "
 "компьютеріңіздегі бағдарлама ішкі қатеге ұшрағанын хабарлады."
 
-#: core/job_error.cpp:487
+#: core/job_error.cpp:490
 #, kde-format
 msgid "Improperly Formatted URL"
 msgstr "Дұрыс пішімделмеген URL"
 
-#: core/job_error.cpp:489
+#: core/job_error.cpp:492
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
@@ -1074,12 +1074,12 @@ msgstr ""
 "<blockquote><strong>protocol://user:password@www.example.org:port/folder/"
 "filename.extension?query=value</strong></blockquote>"
 
-#: core/job_error.cpp:498
+#: core/job_error.cpp:501
 #, kde-format
 msgid "Unsupported Protocol %1"
 msgstr "%1 протоколы қолданбайды"
 
-#: core/job_error.cpp:500
+#: core/job_error.cpp:503
 #, kde-format
 msgid ""
 "The protocol <strong>%1</strong> is not supported by the KDE programs "
@@ -1088,12 +1088,12 @@ msgstr ""
 "Бұл компьютерде орнатылған KDE бағдарламалары <strong>%1</strong> протоколын "
 "қолдамайды."
 
-#: core/job_error.cpp:503
+#: core/job_error.cpp:506
 #, kde-format
 msgid "The requested protocol may not be supported."
 msgstr "Талап етілген протокол қолданбауы мүмкін."
 
-#: core/job_error.cpp:505
+#: core/job_error.cpp:508
 #, kde-format
 msgid ""
 "The versions of the %1 protocol supported by this computer and the server "
@@ -1102,7 +1102,7 @@ msgstr ""
 "Сервер мен осы компьютер қолдайтын %1 протоколының нұсқалары үйлесімсіз "
 "болуы мүмкін."
 
-#: core/job_error.cpp:509
+#: core/job_error.cpp:512
 #, fuzzy, kde-format
 #| msgid ""
 #| "You may perform a search on the Internet for a KDE program (called a "
@@ -1119,17 +1119,17 @@ msgstr ""
 "apps.org/\">http://kde-apps.org/</a> және <a href=\"http://freshmeat.net/"
 "\">http://freshmeat.net/</a>."
 
-#: core/job_error.cpp:517
+#: core/job_error.cpp:520
 #, kde-format
 msgid "URL Does Not Refer to a Resource."
 msgstr "URL ресурсқа сілтеме жасамайды."
 
-#: core/job_error.cpp:518
+#: core/job_error.cpp:521
 #, kde-format
 msgid "Protocol is a Filter Protocol"
 msgstr "Бұл протокол - сүзгі протокол"
 
-#: core/job_error.cpp:520
+#: core/job_error.cpp:523
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
@@ -1138,7 +1138,7 @@ msgstr ""
 "Келтірілген <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
 "strong>ocator (URL) адресі ресурсқа сілтеме жасамайды."
 
-#: core/job_error.cpp:524
+#: core/job_error.cpp:527
 #, kde-format
 msgid ""
 "KDE is able to communicate through a protocol within a protocol; the "
@@ -1151,12 +1151,12 @@ msgstr ""
 "керегі жоқ. Бұл сирек кездесетін жағдай, сірә бағдарламаның бір қатесіне тап "
 "болғаныңыз мүмкін."
 
-#: core/job_error.cpp:532
+#: core/job_error.cpp:535
 #, kde-format
 msgid "Unsupported Action: %1"
 msgstr "Қолдалмайтын әрекет: %1"
 
-#: core/job_error.cpp:534
+#: core/job_error.cpp:537
 #, kde-format
 msgid ""
 "The requested action is not supported by the KDE program which is "
@@ -1165,7 +1165,7 @@ msgstr ""
 "<strong>%1</strong>протоколын іске асыратын KDE бағдарламасы бұл әрекетті "
 "қолдамайды."
 
-#: core/job_error.cpp:538
+#: core/job_error.cpp:541
 #, kde-format
 msgid ""
 "This error is very much dependent on the KDE program. The additional "
@@ -1176,17 +1176,17 @@ msgstr ""
 "шығару архитектурасы беретін мәліметтерге қарағанда артық мәліметтер беруі "
 "мүмкін."
 
-#: core/job_error.cpp:542
+#: core/job_error.cpp:545
 #, kde-format
 msgid "Attempt to find another way to accomplish the same outcome."
 msgstr "Сол нәтижеге басқа тәсілмен жетуге жол тауып көріңіз."
 
-#: core/job_error.cpp:547
+#: core/job_error.cpp:550
 #, kde-format
 msgid "File Expected"
 msgstr "Файл күтілген еді"
 
-#: core/job_error.cpp:549
+#: core/job_error.cpp:552
 #, kde-format
 msgid ""
 "The request expected a file, however the folder <strong>%1</strong> was "
@@ -1195,17 +1195,17 @@ msgstr ""
 "Нәтиже ретінде файл күтілген еді, бірақ оның орнына <strong>%1</strong> "
 "қапшығы табылды."
 
-#: core/job_error.cpp:552
+#: core/job_error.cpp:555
 #, kde-format
 msgid "This may be an error on the server side."
 msgstr "Сервер жағында бір қате пайда болған сияқты."
 
-#: core/job_error.cpp:557
+#: core/job_error.cpp:560
 #, kde-format
 msgid "Folder Expected"
 msgstr "Капшық күтілген еді"
 
-#: core/job_error.cpp:559
+#: core/job_error.cpp:562
 #, kde-format
 msgid ""
 "The request expected a folder, however the file <strong>%1</strong> was "
@@ -1214,17 +1214,17 @@ msgstr ""
 "Нәтиже ретінде қапшық күтілген еді, бірақ оның орнына <strong>%1</strong> "
 "файлы табылды."
 
-#: core/job_error.cpp:567
+#: core/job_error.cpp:570
 #, kde-format
 msgid "File or Folder Does Not Exist"
 msgstr "Файл да, қапшық та жоқ"
 
-#: core/job_error.cpp:569
+#: core/job_error.cpp:572
 #, kde-format
 msgid "The specified file or folder <strong>%1</strong> does not exist."
 msgstr "Келтірілген <strong>%1</strong> файл да, қапшық та жоқ."
 
-#: core/job_error.cpp:579
+#: core/job_error.cpp:582
 #, kde-format
 msgid ""
 "The requested file could not be created because a file with the same name "
@@ -1232,22 +1232,22 @@ msgid ""
 msgstr ""
 "Сұралған файл құрылған жоқ, себебі осылай аталған файл қолданыста бар екен."
 
-#: core/job_error.cpp:582
+#: core/job_error.cpp:585
 #, kde-format
 msgid "Try moving the current file out of the way first, and then try again."
 msgstr "Қолданыстағы файлды басқа орынға жылжытып, қайталап көріңіз."
 
-#: core/job_error.cpp:584
+#: core/job_error.cpp:587
 #, kde-format
 msgid "Delete the current file and try again."
 msgstr "Қолданыстағы файлды өшіріп, қайталап көріңіз."
 
-#: core/job_error.cpp:584
+#: core/job_error.cpp:587
 #, kde-format
 msgid "Choose an alternate filename for the new file."
 msgstr "Жаңа файл үшін басқа атауды таңдаңыз."
 
-#: core/job_error.cpp:590
+#: core/job_error.cpp:593
 #, kde-format
 msgid ""
 "The requested folder could not be created because a folder with the same "
@@ -1255,27 +1255,27 @@ msgid ""
 msgstr ""
 "Сұралған қапшық құрылмады, себебі осылай аталған қапшық қолданыста бар екен."
 
-#: core/job_error.cpp:593
+#: core/job_error.cpp:596
 #, kde-format
 msgid "Try moving the current folder out of the way first, and then try again."
 msgstr "Қолданыстағы қапшықты басқа орынға жылжытып, қайталап көріңіз."
 
-#: core/job_error.cpp:595
+#: core/job_error.cpp:598
 #, kde-format
 msgid "Delete the current folder and try again."
 msgstr "Қолданыстағы қапшықты өшіріп, қайталап көріңіз."
 
-#: core/job_error.cpp:595
+#: core/job_error.cpp:598
 #, kde-format
 msgid "Choose an alternate name for the new folder."
 msgstr "Жаңа қапшық үшін басқа атауды таңдаңыз."
 
-#: core/job_error.cpp:599
+#: core/job_error.cpp:602
 #, kde-format
 msgid "Unknown Host"
 msgstr "Беймәлім хост"
 
-#: core/job_error.cpp:601
+#: core/job_error.cpp:604
 #, kde-format
 msgid ""
 "An unknown host error indicates that the server with the requested name, "
@@ -1284,36 +1284,36 @@ msgstr ""
 "Қате - хост беймәлім, <strong>%1</strong> деп аталған сервер Интернетте "
 "табылған жоқ."
 
-#: core/job_error.cpp:606
+#: core/job_error.cpp:609
 #, kde-format
 msgid ""
 "The name that you typed, %1, may not exist: it may be incorrectly typed."
 msgstr "Келтірілген %1 деген атау қолданыста жоқ: ол дұрыс жазылмағаны мүмкін."
 
-#: core/job_error.cpp:614
+#: core/job_error.cpp:617
 #, kde-format
 msgid "Access Denied"
 msgstr "Қатынауға рұқсат жоқ"
 
-#: core/job_error.cpp:616
+#: core/job_error.cpp:619
 #, kde-format
 msgid "Access was denied to the specified resource, <strong>%1</strong>."
 msgstr "Келтірілген <strong>%1</strong> ресурсына қатынауға рұқсат жоқ."
 
-#: core/job_error.cpp:620 core/job_error.cpp:896
+#: core/job_error.cpp:623 core/job_error.cpp:899
 #, kde-format
 msgid "You may have supplied incorrect authentication details or none at all."
 msgstr ""
 "Аутентификация үшін келтірілген мәлімет дұрыс емес, немесе мүлдем "
 "келтірілмеген болуы мүмкін."
 
-#: core/job_error.cpp:623 core/job_error.cpp:899
+#: core/job_error.cpp:626 core/job_error.cpp:902
 #, kde-format
 msgid "Your account may not have permission to access the specified resource."
 msgstr ""
 "Тіркелгіңіздің көрсетілген ресурсқа қатынауға рұқсаты жоқ болуы мүмкін."
 
-#: core/job_error.cpp:626 core/job_error.cpp:903 core/job_error.cpp:921
+#: core/job_error.cpp:629 core/job_error.cpp:906 core/job_error.cpp:924
 #, kde-format
 msgid ""
 "Retry the request and ensure your authentication details are entered "
@@ -1321,41 +1321,41 @@ msgid ""
 msgstr ""
 "Аутентификация деректерінің дұрыс жазылғанын тексеріп, қайталап көріңіз."
 
-#: core/job_error.cpp:635
+#: core/job_error.cpp:638
 #, kde-format
 msgid "Write Access Denied"
 msgstr "Жазу үшін қатынауға рұқсат жоқ"
 
-#: core/job_error.cpp:637
+#: core/job_error.cpp:640
 #, kde-format
 msgid ""
 "This means that an attempt to write to the file <strong>%1</strong> was "
 "rejected."
 msgstr "Демек, <strong>%1</strong> файлға жазу рұқсаты жоқ."
 
-#: core/job_error.cpp:645
+#: core/job_error.cpp:648
 #, kde-format
 msgid "Unable to Enter Folder"
 msgstr "Қапшықты ашуы болмады"
 
-#: core/job_error.cpp:647
+#: core/job_error.cpp:650
 #, kde-format
 msgid ""
 "This means that an attempt to enter (in other words, to open) the requested "
 "folder <strong>%1</strong> was rejected."
 msgstr "Демек, <strong>%1</strong> қапшығын ашу әрекеті қабылданбады."
 
-#: core/job_error.cpp:655
+#: core/job_error.cpp:658
 #, kde-format
 msgid "Folder Listing Unavailable"
 msgstr "Қапшықтағыны тізімдеуі болмады"
 
-#: core/job_error.cpp:656
+#: core/job_error.cpp:659
 #, kde-format
 msgid "Protocol %1 is not a Filesystem"
 msgstr "%1 протоколы файл жүйесі емес"
 
-#: core/job_error.cpp:658
+#: core/job_error.cpp:661
 #, kde-format
 msgid ""
 "This means that a request was made which requires determining the contents "
@@ -1365,12 +1365,12 @@ msgstr ""
 "Демек, қапшықтың мазмұнын анықтау сұрауы жасалынған , бірақ осы протоколды "
 "іске асыратын KDE бағдарламасы сұралған тізімін ала алмады."
 
-#: core/job_error.cpp:666
+#: core/job_error.cpp:669
 #, kde-format
 msgid "Cyclic Link Detected"
 msgstr "Тұйық сілтеме табылған"
 
-#: core/job_error.cpp:668
+#: core/job_error.cpp:671
 #, kde-format
 msgid ""
 "UNIX environments are commonly able to link a file or folder to a separate "
@@ -1382,34 +1382,34 @@ msgstr ""
 "жасауға болады. Тұйық сілтеме (немесе сілтемелер тізбегі), яғни өзіне өзі "
 "сілтеген файл не қапшық табылған."
 
-#: core/job_error.cpp:673 core/job_error.cpp:699
+#: core/job_error.cpp:676 core/job_error.cpp:702
 #, kde-format
 msgid ""
 "Delete one part of the loop in order that it does not cause an infinite "
 "loop, and try again."
 msgstr "Тұйықтықты үзу үшін керегі жоқ сілтемелерді өшіріп, қайталап көріңіз."
 
-#: core/job_error.cpp:683
+#: core/job_error.cpp:686
 #, kde-format
 msgid "Request Aborted By User"
 msgstr "Сұрауды пайдаланушы доғарды"
 
-#: core/job_error.cpp:685 core/job_error.cpp:1074
+#: core/job_error.cpp:688 core/job_error.cpp:1077
 #, kde-format
 msgid "The request was not completed because it was aborted."
 msgstr "Доғарылған себебінен сұрау аяқталмады."
 
-#: core/job_error.cpp:687 core/job_error.cpp:942 core/job_error.cpp:1076
+#: core/job_error.cpp:690 core/job_error.cpp:945 core/job_error.cpp:1079
 #, kde-format
 msgid "Retry the request."
 msgstr "Сұрауды қайталау."
 
-#: core/job_error.cpp:691
+#: core/job_error.cpp:694
 #, kde-format
 msgid "Cyclic Link Detected During Copy"
 msgstr "Көшіру барысында тұйық сілтеме кездесті"
 
-#: core/job_error.cpp:693
+#: core/job_error.cpp:696
 #, kde-format
 msgid ""
 "UNIX environments are commonly able to link a file or folder to a separate "
@@ -1421,25 +1421,25 @@ msgstr ""
 "жасауға болады. Көшіру операциясы орындалғанда тұйық сілтеме, немесе "
 "сілтемелер тізбегі, яғни өзіне өзі айналып сілтеген файл не қапшық табылған."
 
-#: core/job_error.cpp:705
+#: core/job_error.cpp:708
 #, kde-format
 msgid "Could Not Create Network Connection"
 msgstr "Желілік қосылым құру қатесі"
 
-#: core/job_error.cpp:706
+#: core/job_error.cpp:709
 #, kde-format
 msgid "Could Not Create Socket"
 msgstr "Cокет құруы болмады"
 
-#: core/job_error.cpp:708
+#: core/job_error.cpp:711
 #, kde-format
 msgid ""
 "This is a fairly technical error in which a required device for network "
 "communications (a socket) could not be created."
 msgstr "Бұл техникалық қате, сұралған желілік қосылым (сокет) құрылмады."
 
-#: core/job_error.cpp:711 core/job_error.cpp:860 core/job_error.cpp:873
-#: core/job_error.cpp:884
+#: core/job_error.cpp:714 core/job_error.cpp:863 core/job_error.cpp:876
+#: core/job_error.cpp:887
 #, kde-format
 msgid ""
 "The network connection may be incorrectly configured, or the network "
@@ -1447,19 +1447,19 @@ msgid ""
 msgstr ""
 "Желілік қосылым дұрыс бапталмаған немесе желілік интерфейсі рұқсат етілмеген."
 
-#: core/job_error.cpp:717
+#: core/job_error.cpp:720
 #, kde-format
 msgid "Connection to Server Refused"
 msgstr "Сервер қосылымға рұқсат бермеген"
 
-#: core/job_error.cpp:719
+#: core/job_error.cpp:722
 #, kde-format
 msgid ""
 "The server <strong>%1</strong> refused to allow this computer to make a "
 "connection."
 msgstr "<strong>%1</strong> сервері осы компьютерге қосылуға рұқсат бермеді."
 
-#: core/job_error.cpp:723
+#: core/job_error.cpp:726
 #, kde-format
 msgid ""
 "The server, while currently connected to the Internet, may not be configured "
@@ -1467,14 +1467,14 @@ msgid ""
 msgstr ""
 "Интернетке қосылған сервер сұрауларға жауап беру үшін бапталмағаны мүмкін."
 
-#: core/job_error.cpp:726
+#: core/job_error.cpp:729
 #, kde-format
 msgid ""
 "The server, while currently connected to the Internet, may not be running "
 "the requested service (%1)."
 msgstr "Интернетке қосылған серверде сұралған (%1) қызметі жегілмеуі мүмкін."
 
-#: core/job_error.cpp:730
+#: core/job_error.cpp:733
 #, kde-format
 msgid ""
 "A network firewall (a device which restricts Internet requests), either "
@@ -1485,12 +1485,12 @@ msgstr ""
 "қатынау амалдарын шектейтін желіаралық құралы) осы сұрауды болдырмағаны "
 "мүмкін."
 
-#: core/job_error.cpp:737
+#: core/job_error.cpp:740
 #, kde-format
 msgid "Connection to Server Closed Unexpectedly"
 msgstr "Сервермен қосылым кенеттен жабылды"
 
-#: core/job_error.cpp:739
+#: core/job_error.cpp:742
 #, kde-format
 msgid ""
 "Although a connection was established to <strong>%1</strong>, the connection "
@@ -1498,24 +1498,24 @@ msgid ""
 msgstr ""
 "<strong>%1</strong> қосылымы орнатылған еді, бірақ бір жерде кенеттен үзілді."
 
-#: core/job_error.cpp:745
+#: core/job_error.cpp:748
 #, kde-format
 msgid ""
 "A protocol error may have occurred, causing the server to close the "
 "connection as a response to the error."
 msgstr "Сервермен қосылымның жабылуы протоколдың қатесінен болуы мүмкін."
 
-#: core/job_error.cpp:751
+#: core/job_error.cpp:754
 #, kde-format
 msgid "URL Resource Invalid"
 msgstr "URL ресурсы дұрыс емес"
 
-#: core/job_error.cpp:752
+#: core/job_error.cpp:755
 #, kde-format
 msgid "Protocol %1 is not a Filter Protocol"
 msgstr "%1 протоколы сүзгі протоколы емес"
 
-#: core/job_error.cpp:754
+#: core/job_error.cpp:757
 #, kde-format
 msgid ""
 "The <strong>U</strong>niform <strong>R</strong>esource <strong>L</"
@@ -1526,7 +1526,7 @@ msgstr ""
 "strong>ocator (URL), дұрыс <strong>%1%2</strong> ресурстың қатынау тетігіне "
 "сілтемейді."
 
-#: core/job_error.cpp:761
+#: core/job_error.cpp:764
 #, kde-format
 msgid ""
 "KDE is able to communicate through a protocol within a protocol. This "
@@ -1539,17 +1539,17 @@ msgstr ""
 "жоқ. Бұл сирек кездесетін жағдай, сірә бағдарламаның бір қатесіне тап "
 "болғаныңыз мүмкін."
 
-#: core/job_error.cpp:769
+#: core/job_error.cpp:772
 #, kde-format
 msgid "Unable to Initialize Input/Output Device"
 msgstr "Енгізу/шығару құрылғысының инициализациясы болмады"
 
-#: core/job_error.cpp:770
+#: core/job_error.cpp:773
 #, kde-format
 msgid "Could Not Mount Device"
 msgstr "Құрылғыны тіркеуі болмады"
 
-#: core/job_error.cpp:772
+#: core/job_error.cpp:775
 #, kde-format
 msgid ""
 "The requested device could not be initialized (\"mounted\"). The reported "
@@ -1558,7 +1558,7 @@ msgstr ""
 "Сұралатын құрылғының инициализациясы болмады (\"тіркелмейді\"). Хабарланған "
 "қате: <strong>%1</strong>"
 
-#: core/job_error.cpp:776
+#: core/job_error.cpp:779
 #, kde-format
 msgid ""
 "The device may not be ready, for example there may be no media in a "
@@ -1569,7 +1569,7 @@ msgstr ""
 "дискіжетегіндегі CD-ROM сияқты) жоқ болуы мүмкін, немесе перифериялық/"
 "тасымалы құрылғы дұрыс қосылмаған."
 
-#: core/job_error.cpp:781
+#: core/job_error.cpp:784
 #, kde-format
 msgid ""
 "You may not have permissions to initialize (\"mount\") the device. On UNIX "
@@ -1579,7 +1579,7 @@ msgstr ""
 "Құрылғыны инициализациялауға (\"тіркеуге\") рұқсатыңыз жоқ шығар. UNIX "
 "жүйелерінде инициализациялау үшін әкімшінің құқықтары қажет."
 
-#: core/job_error.cpp:786
+#: core/job_error.cpp:789
 #, kde-format
 msgid ""
 "Check that the device is ready; removable drives must contain media, and "
@@ -1589,17 +1589,17 @@ msgstr ""
 "тасымалы құрылғылар қосылып қуаттандырылуы қажет. Содан кейін қайталап "
 "көріңіз."
 
-#: core/job_error.cpp:793
+#: core/job_error.cpp:796
 #, kde-format
 msgid "Unable to Uninitialize Input/Output Device"
 msgstr "Енгізу/шығару құрылғы жұмысынан шығарылмады"
 
-#: core/job_error.cpp:794
+#: core/job_error.cpp:797
 #, kde-format
 msgid "Could Not Unmount Device"
 msgstr "Құрылғы тіркеуден шығарылмады"
 
-#: core/job_error.cpp:796
+#: core/job_error.cpp:799
 #, kde-format
 msgid ""
 "The requested device could not be uninitialized (\"unmounted\"). The "
@@ -1608,7 +1608,7 @@ msgstr ""
 "Құрылғы жұмыстан (\"тіркеуден\") шықпады. Хабарланған қате: <strong>%1</"
 "strong>"
 
-#: core/job_error.cpp:800
+#: core/job_error.cpp:803
 #, kde-format
 msgid ""
 "The device may be busy, that is, still in use by another application or "
@@ -1619,7 +1619,7 @@ msgstr ""
 "әлі қолдануда. Осы құрылғыдағыны ашып тұрған шолғыш секілді жағдайлар да "
 "құрылғыны босатпай ұстауы да мүмкін."
 
-#: core/job_error.cpp:805
+#: core/job_error.cpp:808
 #, kde-format
 msgid ""
 "You may not have permissions to uninitialize (\"unmount\") the device. On "
@@ -1629,18 +1629,18 @@ msgstr ""
 "Құрылғыны жұмыстан (\"тіркеуден\") шығаруға рұқсатыңыз жоқ шығар. UNIX "
 "жүйелерінде инициализациядан шығару үшін әкімшінің құқықтары қажет."
 
-#: core/job_error.cpp:810
+#: core/job_error.cpp:813
 #, kde-format
 msgid "Check that no applications are accessing the device, and try again."
 msgstr ""
 "Құрылғымен қатынастағы қолданба жоқ екендігін тексеріп, қайталап көріңіз."
 
-#: core/job_error.cpp:816
+#: core/job_error.cpp:819
 #, kde-format
 msgid "Cannot Read From Resource"
 msgstr "Ресурстан оқу қатесі"
 
-#: core/job_error.cpp:818
+#: core/job_error.cpp:821
 #, kde-format
 msgid ""
 "This means that although the resource, <strong>%1</strong>, was able to be "
@@ -1649,17 +1649,17 @@ msgstr ""
 "Демек, <strong>%1</strong> ресурсы ашылса да, оның мазмұнын оқыған кезде "
 "қате пайда болды."
 
-#: core/job_error.cpp:822
+#: core/job_error.cpp:825
 #, kde-format
 msgid "You may not have permissions to read from the resource."
 msgstr "Бұл ресурстан оқуға рұқсаттарыңыз жоқ шығар."
 
-#: core/job_error.cpp:835
+#: core/job_error.cpp:838
 #, kde-format
 msgid "Cannot Write to Resource"
 msgstr "Ресурсқа жазуы болмады"
 
-#: core/job_error.cpp:837
+#: core/job_error.cpp:840
 #, kde-format
 msgid ""
 "This means that although the resource, <strong>%1</strong>, was able to be "
@@ -1668,22 +1668,22 @@ msgstr ""
 "Демек, <strong>%1</strong> ресурсы ашылса да, бірақ оған жазу кезінде бір "
 "қате пайда болды."
 
-#: core/job_error.cpp:840
+#: core/job_error.cpp:843
 #, kde-format
 msgid "You may not have permissions to write to the resource."
 msgstr "Бұл ресурсқа жазу үшін рұқсаттарыңыз жоқ шығар."
 
-#: core/job_error.cpp:853 core/job_error.cpp:866
+#: core/job_error.cpp:856 core/job_error.cpp:869
 #, kde-format
 msgid "Could Not Listen for Network Connections"
 msgstr "Желілік қосылымдарды тыңдауы болмады"
 
-#: core/job_error.cpp:854
+#: core/job_error.cpp:857
 #, kde-format
 msgid "Could Not Bind"
 msgstr "Байланысу болмады"
 
-#: core/job_error.cpp:856 core/job_error.cpp:869
+#: core/job_error.cpp:859 core/job_error.cpp:872
 #, kde-format
 msgid ""
 "This is a fairly technical error in which a required device for network "
@@ -1693,17 +1693,17 @@ msgstr ""
 "Бұл техникалық қате, сұралған кіріс желілік (сокет) қосылымдарды тыңдау үшін "
 "құрылмады."
 
-#: core/job_error.cpp:867
+#: core/job_error.cpp:870
 #, kde-format
 msgid "Could Not Listen"
 msgstr "Тыңдауы болмады"
 
-#: core/job_error.cpp:879
+#: core/job_error.cpp:882
 #, kde-format
 msgid "Could Not Accept Network Connection"
 msgstr "Желілік қосылымдар қабылданбады"
 
-#: core/job_error.cpp:881
+#: core/job_error.cpp:884
 #, kde-format
 msgid ""
 "This is a fairly technical error in which an error occurred while attempting "
@@ -1712,33 +1712,33 @@ msgstr ""
 "Бұл техникалық қате, кіріс желілік қосылымдарды қабылдау кезде қате пайда "
 "болды."
 
-#: core/job_error.cpp:886
+#: core/job_error.cpp:889
 #, kde-format
 msgid "You may not have permissions to accept the connection."
 msgstr "Қосылымды қабылдауға рұқсаттарыңыз жоқ шығар."
 
-#: core/job_error.cpp:891
+#: core/job_error.cpp:894
 #, kde-format
 msgid "Could Not Login: %1"
 msgstr "Жүйеге кіруі болмады: %1"
 
-#: core/job_error.cpp:893
+#: core/job_error.cpp:896
 #, kde-format
 msgid ""
 "An attempt to login to perform the requested operation was unsuccessful."
 msgstr "Сұралған операцияны орындау үшін жүйеге кіру әрекеті сәтсіз болды."
 
-#: core/job_error.cpp:909
+#: core/job_error.cpp:912
 #, kde-format
 msgid "Could Not Determine Resource Status"
 msgstr "Ресурстың күй-жайы анықталмады"
 
-#: core/job_error.cpp:910
+#: core/job_error.cpp:913
 #, kde-format
 msgid "Could Not Stat Resource"
 msgstr "Ресурстың күй-жайын тексеру қатесі"
 
-#: core/job_error.cpp:912
+#: core/job_error.cpp:915
 #, kde-format
 msgid ""
 "An attempt to determine information about the status of the resource <strong>"
@@ -1747,68 +1747,68 @@ msgstr ""
 "<strong>%1</strong> ресурсы туралы мәлімет (мысалы, ресурс атауы, түрі, "
 "өлшемі және т.б.) алу әрекеті сәтсіз болды."
 
-#: core/job_error.cpp:917
+#: core/job_error.cpp:920
 #, kde-format
 msgid "The specified resource may not have existed or may not be accessible."
 msgstr "Көрсетілген ресурс жоқ немесе қол жеткізбеуде шығар."
 
 #. i18n( "Could not terminate listing %1" ).arg( errorText );
-#: core/job_error.cpp:928
+#: core/job_error.cpp:931
 #, kde-format
 msgid "Could Not Cancel Listing"
 msgstr "Тізімдеуді үзуі болмады"
 
-#: core/job_error.cpp:929
+#: core/job_error.cpp:932
 #, kde-format
 msgid "FIXME: Document this"
 msgstr "FIXME: сипаттамасы болу керек"
 
-#: core/job_error.cpp:933
+#: core/job_error.cpp:936
 #, kde-format
 msgid "Could Not Create Folder"
 msgstr "Қапшықты құруы болмады"
 
-#: core/job_error.cpp:934
+#: core/job_error.cpp:937
 #, kde-format
 msgid "An attempt to create the requested folder failed."
 msgstr "Сұралған қапшықты құру әрекеті орындалмады."
 
-#: core/job_error.cpp:937
+#: core/job_error.cpp:940
 #, kde-format
 msgid "The location where the folder was to be created may not exist."
 msgstr "Мүмкін, қапшықтың құру үшін келтірілген адресі жоқ шығар."
 
-#: core/job_error.cpp:946
+#: core/job_error.cpp:949
 #, kde-format
 msgid "Could Not Remove Folder"
 msgstr "Қапшық өшіруі болмады"
 
-#: core/job_error.cpp:948
+#: core/job_error.cpp:951
 #, kde-format
 msgid "An attempt to remove the specified folder, <strong>%1</strong>, failed."
 msgstr "<strong>%1</strong> қапшығын өшіру әрекетінің жаңылысы."
 
-#: core/job_error.cpp:951
+#: core/job_error.cpp:954
 #, kde-format
 msgid "The specified folder may not exist."
 msgstr "Мүмкін, көрсетілген қапшық жоқ шығар."
 
-#: core/job_error.cpp:951
+#: core/job_error.cpp:954
 #, kde-format
 msgid "The specified folder may not be empty."
 msgstr "Мүмкін, көрсетілген қапшық бос емес шығар."
 
-#: core/job_error.cpp:956
+#: core/job_error.cpp:959
 #, kde-format
 msgid "Ensure that the folder exists and is empty, and try again."
 msgstr "Қапшық бар және бос екенін тексеріп, қайталап көріңіз."
 
-#: core/job_error.cpp:962
+#: core/job_error.cpp:965
 #, kde-format
 msgid "Could Not Resume File Transfer"
 msgstr "Файлды беруді жалғастыруы болмады"
 
-#: core/job_error.cpp:964
+#: core/job_error.cpp:967
 #, kde-format
 msgid ""
 "The specified request asked that the transfer of file <strong>%1</strong> be "
@@ -1817,32 +1817,32 @@ msgstr ""
 "<strong>%1</strong> файл берілімі нақты орыннан жалғастыру керек екендігі "
 "сұралған. Бұл мүмкін болмады."
 
-#: core/job_error.cpp:969
+#: core/job_error.cpp:972
 #, kde-format
 msgid "The protocol, or the server, may not support file resuming."
 msgstr "Протокол немесе сервер файл берілімін жалғастыруды қолдамайды."
 
-#: core/job_error.cpp:972
+#: core/job_error.cpp:975
 #, kde-format
 msgid "Retry the request without attempting to resume transfer."
 msgstr "Файл берілімін жалғастыруға әрекет жасамай сұрауды қайталаңыз."
 
-#: core/job_error.cpp:977
+#: core/job_error.cpp:980
 #, kde-format
 msgid "Could Not Rename Resource"
 msgstr "Ресурсты қайта атауы болмады"
 
-#: core/job_error.cpp:979
+#: core/job_error.cpp:982
 #, kde-format
 msgid "An attempt to rename the specified resource <strong>%1</strong> failed."
 msgstr "<strong>%1</strong> ресурсын қайта атау әрекетінің жаңылысы."
 
-#: core/job_error.cpp:990
+#: core/job_error.cpp:993
 #, kde-format
 msgid "Could Not Alter Permissions of Resource"
 msgstr "Ресурқа қатынау рұқсаттарын өзгертуі болмады"
 
-#: core/job_error.cpp:992
+#: core/job_error.cpp:995
 #, kde-format
 msgid ""
 "An attempt to alter the permissions on the specified resource <strong>%1</"
@@ -1851,34 +1851,34 @@ msgstr ""
 "<strong>%1</strong> ресурсына қатынау рұқсаттарын өзгерту әрекетінің "
 "жаңылысы."
 
-#: core/job_error.cpp:1000
+#: core/job_error.cpp:1003
 #, kde-format
 msgid "Could Not Change Ownership of Resource"
 msgstr "Ресурстың иелігін өзгерту болмайды"
 
-#: core/job_error.cpp:1002
+#: core/job_error.cpp:1005
 #, kde-format
 msgid ""
 "An attempt to change the ownership of the specified resource <strong>%1</"
 "strong> failed."
 msgstr "<strong>%1</strong> ресурсының иелігін өзгерту әрекетінің жаңылысы."
 
-#: core/job_error.cpp:1010
+#: core/job_error.cpp:1013
 #, kde-format
 msgid "Could Not Delete Resource"
 msgstr "Ресурсты өшіруі болмады"
 
-#: core/job_error.cpp:1012
+#: core/job_error.cpp:1015
 #, kde-format
 msgid "An attempt to delete the specified resource <strong>%1</strong> failed."
 msgstr "<strong>%1</strong> ресурсын өшіру әрекетінің жаңылысы."
 
-#: core/job_error.cpp:1020
+#: core/job_error.cpp:1023
 #, kde-format
 msgid "Unexpected Program Termination"
 msgstr "Бағдарламаның кенеттен доғарылуы"
 
-#: core/job_error.cpp:1022
+#: core/job_error.cpp:1025
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1887,12 +1887,12 @@ msgstr ""
 "Компьютеріңіздегі <strong>%1</strong> протоколына қатынауды қамтамасыз "
 "ететін бағдарлама кенеттен доғарылды."
 
-#: core/job_error.cpp:1030
+#: core/job_error.cpp:1033
 #, kde-format
 msgid "Out of Memory"
 msgstr "Жады тапшылығы"
 
-#: core/job_error.cpp:1032
+#: core/job_error.cpp:1035
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -1901,12 +1901,12 @@ msgstr ""
 "Компьютеріңіздегі <strong>%1</strong> протоколына қатынауды қамтамасыз "
 "ететін бағдарлама жалғастыру үшін қажетті жадыны ала алмады."
 
-#: core/job_error.cpp:1041
+#: core/job_error.cpp:1044
 #, kde-format
 msgid "Unknown Proxy Host"
 msgstr "Беймәлім прокси-сервер"
 
-#: core/job_error.cpp:1043
+#: core/job_error.cpp:1046
 #, kde-format
 msgid ""
 "While retrieving information about the specified proxy host, <strong>%1</"
@@ -1917,7 +1917,7 @@ msgstr ""
 "\"беймәлім хост\" қатесі пайда болды. Бұл қате былай аталған сервердің "
 "Интернет жүйесінде табылмағанын көрсетеді."
 
-#: core/job_error.cpp:1049
+#: core/job_error.cpp:1052
 #, kde-format
 msgid ""
 "There may have been a problem with your network configuration, specifically "
@@ -1928,17 +1928,17 @@ msgstr ""
 "атауымен байланысты болуы мүмкін. Бірақ, егер соңғы кезде Интернетке "
 "қатынауыңыз ешбір қиыншылықсыз болса, бұның мүмкіндігі шамалы."
 
-#: core/job_error.cpp:1053
+#: core/job_error.cpp:1056
 #, kde-format
 msgid "Double-check your proxy settings and try again."
 msgstr "Проксидің баптауын тексеріп, қайталап көріңіз."
 
-#: core/job_error.cpp:1057
+#: core/job_error.cpp:1060
 #, kde-format
 msgid "Authentication Failed: Method %1 Not Supported"
 msgstr "Аутентификацияның жаңылысы: %1 әдісі қолданбайды"
 
-#: core/job_error.cpp:1059
+#: core/job_error.cpp:1062
 #, kde-format
 msgid ""
 "Although you may have supplied the correct authentication details, the "
@@ -1949,7 +1949,7 @@ msgstr ""
 "болса да, сервер қолданатын %1 протоколының әдістің жүзеге асыратын KDE "
 "бағдарламасы қолдамайтынынан болуы мүмкін."
 
-#: core/job_error.cpp:1065
+#: core/job_error.cpp:1068
 #, fuzzy, kde-format
 #| msgid ""
 #| "Please file a bug at <a href=\"http://bugs.kde.org/\">http://bugs.kde.org/"
@@ -1961,17 +1961,17 @@ msgstr ""
 "Аутентификацияның қолданбайтын әдісі туралы KDE командасына <a href=\"http://"
 "bugs.kde.org/\">http://bugs.kde.org/</a> сайты арқылы хабарлаңыз."
 
-#: core/job_error.cpp:1072
+#: core/job_error.cpp:1075
 #, kde-format
 msgid "Request Aborted"
 msgstr "Сұрау доғарылды"
 
-#: core/job_error.cpp:1080
+#: core/job_error.cpp:1083
 #, kde-format
 msgid "Internal Error in Server"
 msgstr "Сервердің ішкі қатесі"
 
-#: core/job_error.cpp:1082
+#: core/job_error.cpp:1085
 #, kde-format
 msgid ""
 "The program on the server which provides access to the <strong>%1</strong> "
@@ -1980,7 +1980,7 @@ msgstr ""
 "<strong>%1</strong> протоколына қатынауды қамтамасыз ететін сервердегі "
 "бағдарламаның қатесі туралы хабарлама: %2."
 
-#: core/job_error.cpp:1088
+#: core/job_error.cpp:1091
 #, kde-format
 msgid ""
 "This is most likely to be caused by a bug in the server program. Please "
@@ -1989,12 +1989,12 @@ msgstr ""
 "Ең ықтимал себебі - сервер бағдарламасындағы қате. Төменде көрсетілген қате "
 "туралы мәліметтерді қате туралы хабарламамен жіберуді қарастырыңыз."
 
-#: core/job_error.cpp:1092
+#: core/job_error.cpp:1095
 #, kde-format
 msgid "Contact the administrator of the server to advise them of the problem."
 msgstr "Мәселе туралы хабарлау үшін сервер әкімшісімен байланысыңыз."
 
-#: core/job_error.cpp:1095
+#: core/job_error.cpp:1098
 #, kde-format
 msgid ""
 "If you know who the authors of the server software are, submit the bug "
@@ -2003,30 +2003,30 @@ msgstr ""
 "Егер сервердегі бағдарламалық жасаудың авторлары белгілі болса, қате туралы "
 "соларға тікелей хабарлауға болады."
 
-#: core/job_error.cpp:1100
+#: core/job_error.cpp:1103
 #, kde-format
 msgid "Timeout Error"
 msgstr "Күту уақыты бітті"
 
-#: core/job_error.cpp:1102
+#: core/job_error.cpp:1105
 #, kde-format
 msgid ""
 "Although contact was made with the server, a response was not received "
 "within the amount of time allocated for the request."
 msgstr ""
 
-#: core/job_error.cpp:1107
+#: core/job_error.cpp:1110
 #, kde-format
 msgid "The server was too busy responding to other requests to respond."
 msgstr ""
 "Серверге сұраныстар көп болып, басқаларға жауап берумен айналысып, бос емес."
 
-#: core/job_error.cpp:1113
+#: core/job_error.cpp:1116
 #, kde-format
 msgid "Unknown Error"
 msgstr "Беймәлім қате"
 
-#: core/job_error.cpp:1115
+#: core/job_error.cpp:1118
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -2035,12 +2035,12 @@ msgstr ""
 "Компьютеріңізде <strong>%1</strong> протоколына қатынауды қамтамасыз ететін "
 "бағдарлама беймәлім қатесі туралы хабарлады: %2."
 
-#: core/job_error.cpp:1125
+#: core/job_error.cpp:1128
 #, kde-format
 msgid "Unknown Interruption"
 msgstr "Беймәлім үзілім"
 
-#: core/job_error.cpp:1127
+#: core/job_error.cpp:1130
 #, kde-format
 msgid ""
 "The program on your computer which provides access to the <strong>%1</"
@@ -2049,12 +2049,12 @@ msgstr ""
 "Компьютеріңізде <strong>%1</strong> протоколына қатынауды қамтамасыз ететін "
 "бағдарлама үзілімнің беймәлім түрі туралы хабарлады: %2."
 
-#: core/job_error.cpp:1137
+#: core/job_error.cpp:1140
 #, kde-format
 msgid "Could Not Delete Original File"
 msgstr "Бастапқы файлды өшіруі болмады"
 
-#: core/job_error.cpp:1139
+#: core/job_error.cpp:1142
 #, kde-format
 msgid ""
 "The requested operation required the deleting of the original file, most "
@@ -2064,12 +2064,12 @@ msgstr ""
 "Сұралған операция барысында, сірә файлды жылжыту операциясынын соңында, "
 "бастапқы файлды өшіру қажет. Бастапқы <strong>%1</strong> файлы өшірілмеді."
 
-#: core/job_error.cpp:1148
+#: core/job_error.cpp:1151
 #, kde-format
 msgid "Could Not Delete Temporary File"
 msgstr "Уақытша файлды өшіруі болмады"
 
-#: core/job_error.cpp:1150
+#: core/job_error.cpp:1153
 #, kde-format
 msgid ""
 "The requested operation required the creation of a temporary file in which "
@@ -2079,12 +2079,12 @@ msgstr ""
 "Сұралған операция барысында, жүктелетін файлды жазу үшін, уақытша файл жасау "
 "қажет болған. Сол <strong>%1</strong> уақытша файлы өшірілмеді."
 
-#: core/job_error.cpp:1160
+#: core/job_error.cpp:1163
 #, kde-format
 msgid "Could Not Rename Original File"
 msgstr "Бастапқы файлды қайта атауы болмады"
 
-#: core/job_error.cpp:1162
+#: core/job_error.cpp:1165
 #, kde-format
 msgid ""
 "The requested operation required the renaming of the original file <strong>"
@@ -2093,12 +2093,12 @@ msgstr ""
 "Сұралған операция барысында бастапқы <strong>%1</strong> файлдың атауын "
 "өзгертуі қажет болған, бірақ ол әрекет болмады."
 
-#: core/job_error.cpp:1171
+#: core/job_error.cpp:1174
 #, kde-format
 msgid "Could Not Rename Temporary File"
 msgstr "Уақытша файлды қайта атауы болмады"
 
-#: core/job_error.cpp:1173
+#: core/job_error.cpp:1176
 #, kde-format
 msgid ""
 "The requested operation required the creation of a temporary file <strong>"
@@ -2107,32 +2107,32 @@ msgstr ""
 "Сұралған операция барысында <strong>%1</strong> деген уақытша файлды құруы "
 "қажет болған, бірақ ол әрекет болмады."
 
-#: core/job_error.cpp:1182
+#: core/job_error.cpp:1185
 #, kde-format
 msgid "Could Not Create Link"
 msgstr "Сілтемені жасауы болмады"
 
-#: core/job_error.cpp:1183
+#: core/job_error.cpp:1186
 #, kde-format
 msgid "Could Not Create Symbolic Link"
 msgstr "Символдық сілтемені жасауы болмады"
 
-#: core/job_error.cpp:1184
+#: core/job_error.cpp:1187
 #, kde-format
 msgid "The requested symbolic link %1 could not be created."
 msgstr "Сұралған %1 символдық сілтемесі жасалмады."
 
-#: core/job_error.cpp:1190
+#: core/job_error.cpp:1193
 #, kde-format
 msgid "No Content"
 msgstr "Мазмұны жоқ"
 
-#: core/job_error.cpp:1195
+#: core/job_error.cpp:1198
 #, kde-format
 msgid "Disk Full"
 msgstr "Дискі толып кетті"
 
-#: core/job_error.cpp:1197
+#: core/job_error.cpp:1200
 #, kde-format
 msgid ""
 "The requested file <strong>%1</strong> could not be written to as there is "
@@ -2140,7 +2140,7 @@ msgid ""
 msgstr ""
 "Сұралған <strong>%1</strong> файлы, дискіде бос орын жетпей, жазылмады."
 
-#: core/job_error.cpp:1201
+#: core/job_error.cpp:1204
 #, kde-format
 msgid ""
 "Free up enough disk space by 1) deleting unwanted and temporary files; 2) "
@@ -2152,30 +2152,30 @@ msgstr ""
 "дискілеріне, архивтеуге болады; немесе 3) басқа, сыйымдылығы жететін "
 "жинақтаушыны табыңыз."
 
-#: core/job_error.cpp:1208
+#: core/job_error.cpp:1211
 #, kde-format
 msgid "Source and Destination Files Identical"
 msgstr "Мақсатты мен бастапқы файлы бір файл"
 
-#: core/job_error.cpp:1210
+#: core/job_error.cpp:1213
 #, kde-format
 msgid ""
 "The operation could not be completed because the source and destination "
 "files are the same file."
 msgstr "Мақсатты мен бастапқы файлы бір файл болғандықтан операция аяқталмады."
 
-#: core/job_error.cpp:1212
+#: core/job_error.cpp:1215
 #, kde-format
 msgid "Choose a different filename for the destination file."
 msgstr "Мақсатты файлын басқаша атаңыз."
 
-#: core/job_error.cpp:1216
+#: core/job_error.cpp:1219
 #, fuzzy, kde-format
 #| msgid "File or Folder Does Not Exist"
 msgid "File or Folder dropped onto itself"
 msgstr "Файл да, қапшық та жоқ"
 
-#: core/job_error.cpp:1218
+#: core/job_error.cpp:1221
 #, fuzzy, kde-format
 #| msgid ""
 #| "The operation could not be completed because the source and destination "
@@ -2185,20 +2185,20 @@ msgid ""
 "or folder are the same."
 msgstr "Мақсатты мен бастапқы файлы бір файл болғандықтан операция аяқталмады."
 
-#: core/job_error.cpp:1220
+#: core/job_error.cpp:1223
 #, fuzzy, kde-format
 #| msgctxt "request type"
 #| msgid "copy the specified file or folder"
 msgid "Drop the item into a different file or folder."
 msgstr "келтірілген файлды не қапшықты көшірмелеу"
 
-#: core/job_error.cpp:1230
+#: core/job_error.cpp:1233
 #, fuzzy, kde-format
 #| msgid "File or Folder Does Not Exist"
 msgid "Folder moved into itself"
 msgstr "Файл да, қапшық та жоқ"
 
-#: core/job_error.cpp:1232
+#: core/job_error.cpp:1235
 #, fuzzy, kde-format
 #| msgid ""
 #| "The operation could not be completed because the source and destination "
@@ -2208,19 +2208,19 @@ msgid ""
 "into itself."
 msgstr "Мақсатты мен бастапқы файлы бір файл болғандықтан операция аяқталмады."
 
-#: core/job_error.cpp:1234
+#: core/job_error.cpp:1237
 #, fuzzy, kde-format
 #| msgctxt "request type"
 #| msgid "copy the specified file or folder"
 msgid "Move the item into a different folder."
 msgstr "келтірілген файлды не қапшықты көшірмелеу"
 
-#: core/job_error.cpp:1238
+#: core/job_error.cpp:1241
 #, kde-format
 msgid "Could not communicate with password server"
 msgstr ""
 
-#: core/job_error.cpp:1240
+#: core/job_error.cpp:1243
 #, fuzzy, kde-format
 #| msgid ""
 #| "The operation could not be completed because the source and destination "
@@ -2230,23 +2230,23 @@ msgid ""
 "passwords (kpasswdserver) couldn't be contacted"
 msgstr "Мақсатты мен бастапқы файлы бір файл болғандықтан операция аяқталмады."
 
-#: core/job_error.cpp:1242
+#: core/job_error.cpp:1245
 #, kde-format
 msgid "Try restarting your session, or look in the logs for errors from kiod."
 msgstr ""
 
-#: core/job_error.cpp:1246
+#: core/job_error.cpp:1249
 #, kde-format
 msgid "Cannot Initiate the %1 Protocol"
 msgstr "%1 протоколы бастау қалпына келмеді"
 
-#: core/job_error.cpp:1247
+#: core/job_error.cpp:1250
 #, fuzzy, kde-format
 #| msgid "Unable to create io-slave: %1"
 msgid "Unable to Create KIO Worker"
 msgstr "%1 io-slave құру болмайды"
 
-#: core/job_error.cpp:1249
+#: core/job_error.cpp:1252
 #, fuzzy, kde-format
 #| msgid ""
 #| "The program on your computer which provides access to the <strong>%1</"
@@ -2260,20 +2260,20 @@ msgstr ""
 "компьютеріңіздегі бағдарлама іске қосылмады. Әдетте бұл техникалық "
 "себептерінен болады."
 
-#: core/job_error.cpp:1254
+#: core/job_error.cpp:1257
 #, kde-format
 msgid ""
 "klauncher could not find or start the plugin which provides the protocol. "
 "This means you may have an outdated version of the plugin."
 msgstr ""
 
-#: core/job_error.cpp:1260
+#: core/job_error.cpp:1263
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot transfer <filename>%1</filename>"
 msgstr ""
 
-#: core/job_error.cpp:1262
+#: core/job_error.cpp:1265
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2281,14 +2281,14 @@ msgid ""
 "destination filesystem does not support files that large"
 msgstr ""
 
-#: core/job_error.cpp:1265
+#: core/job_error.cpp:1268
 #, kde-format
 msgid ""
 "Reformat the destination drive to use a filesystem that supports files that "
 "large."
 msgstr ""
 
-#: core/job_error.cpp:1270
+#: core/job_error.cpp:1273
 #, kde-format
 msgid "Undocumented Error"
 msgstr "Беймәлім қате"
@@ -2308,8 +2308,8 @@ msgstr "( %1, %2 дегенге сілтеме)"
 msgid " (Points to %1)"
 msgstr " (Көрсететіні %1)"
 
-#: core/mimetypefinderjob.cpp:57 gui/openurljob.cpp:171
-#: widgets/renamedialog.cpp:679
+#: core/mimetypefinderjob.cpp:57 gui/openurljob.cpp:169
+#: widgets/renamedialog.cpp:674
 #, kde-format
 msgid ""
 "Malformed URL\n"
@@ -2323,46 +2323,46 @@ msgstr ""
 msgid "Unable to determine the type of file for %1"
 msgstr ""
 
-#: core/openwith.cpp:85
+#: core/openwith.cpp:84
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "No file type can be defined for the extension \"%1\"."
 msgstr ""
 
-#: core/openwith.cpp:96
+#: core/openwith.cpp:95
 #, fuzzy, kde-format
 #| msgid "Could not enter folder %1."
 msgctxt "@info %1 is a folder path"
 msgid "Could not create the folder %1."
 msgstr "%1 деген қапшыққа кіруге болмады."
 
-#: core/openwith.cpp:100 core/openwith.cpp:113
+#: core/openwith.cpp:99 core/openwith.cpp:112
 #, fuzzy, kde-format
 #| msgid "Could not write to file %1."
 msgctxt "@info %1 is a file path, %2 the error"
 msgid "Could not write the file type definition %1: %2"
 msgstr "%1 деген файлға жазуы болмады."
 
-#: core/openwith.cpp:120
+#: core/openwith.cpp:119
 #, kde-format
 msgctxt "@info %1 is a file name extension"
 msgid "Could not update the file type database with the extension \"%1\"."
 msgstr ""
 
-#: core/openwith.cpp:149
+#: core/openwith.cpp:148
 #, kde-format
 msgid ""
 "Could not extract executable name from '%1', please type a valid program "
 "name."
 msgstr "'%1' дегеннен орындалатын бағдарлама шықпады, атауын дұрыс келтіріңіз."
 
-#: core/openwith.cpp:201
+#: core/openwith.cpp:200
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename> does not appear to be an executable program."
 msgstr ""
 
-#: core/openwith.cpp:202
+#: core/openwith.cpp:201
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2370,87 +2370,87 @@ msgid ""
 "executable program."
 msgstr ""
 
-#: core/slavebase.cpp:796
+#: core/slavebase.cpp:795
 #, kde-format
 msgid "Opening connections is not supported with the protocol %1."
 msgstr "%1 протоколы қосылымдарды ашуды қолдамайды."
 
-#: core/slavebase.cpp:798
+#: core/slavebase.cpp:797
 #, kde-format
 msgid "Closing connections is not supported with the protocol %1."
 msgstr "%1 протоколы қосылымдарды жабуды қолдамайды."
 
-#: core/slavebase.cpp:800
+#: core/slavebase.cpp:799
 #, kde-format
 msgid "Accessing files is not supported with the protocol %1."
 msgstr "%1 протоколы файлдарға қатынауды қолдамайды."
 
-#: core/slavebase.cpp:802
+#: core/slavebase.cpp:801
 #, kde-format
 msgid "Writing to %1 is not supported."
 msgstr "%1 дегенге жазу қолданылмайды."
 
-#: core/slavebase.cpp:804
+#: core/slavebase.cpp:803
 #, kde-format
 msgid "There are no special actions available for protocol %1."
 msgstr "%1 протоколында арнайы әрекеттер жоқ."
 
-#: core/slavebase.cpp:806
+#: core/slavebase.cpp:805
 #, kde-format
 msgid "Listing folders is not supported for protocol %1."
 msgstr "Қапшықтарды тізімдеуін %1 протоколы қолдамайды."
 
-#: core/slavebase.cpp:808
+#: core/slavebase.cpp:807
 #, kde-format
 msgid "Retrieving data from %1 is not supported."
 msgstr "%1 дегеннен деректерді алуы қолданылмайды."
 
-#: core/slavebase.cpp:810
+#: core/slavebase.cpp:809
 #, kde-format
 msgid "Retrieving mime type information from %1 is not supported."
 msgstr "%1 дегеннен MIME түрі мәліметінің алуы қолданылмайды."
 
-#: core/slavebase.cpp:812
+#: core/slavebase.cpp:811
 #, kde-format
 msgid "Renaming or moving files within %1 is not supported."
 msgstr "%1 дегенде файлдарды қайта атау немесе жылжыту қолданылмайды."
 
-#: core/slavebase.cpp:814
+#: core/slavebase.cpp:813
 #, kde-format
 msgid "Creating symlinks is not supported with protocol %1."
 msgstr "%1 протоколы символдық сілтемені жасауды қолдамайды."
 
-#: core/slavebase.cpp:816
+#: core/slavebase.cpp:815
 #, kde-format
 msgid "Copying files within %1 is not supported."
 msgstr "%1 дегенде файлдарды көшіруі қолданылмайды."
 
-#: core/slavebase.cpp:818
+#: core/slavebase.cpp:817
 #, kde-format
 msgid "Deleting files from %1 is not supported."
 msgstr "%1 дегеннен файлдарды өшіру қолданылмайды."
 
-#: core/slavebase.cpp:820
+#: core/slavebase.cpp:819
 #, kde-format
 msgid "Creating folders is not supported with protocol %1."
 msgstr "%1 протоколы қапшықтарды жасауды қолдамайды."
 
-#: core/slavebase.cpp:822
+#: core/slavebase.cpp:821
 #, kde-format
 msgid "Changing the attributes of files is not supported with protocol %1."
 msgstr "%1 протоколы файл атрибуттарын өзгертуді қолдамайды."
 
-#: core/slavebase.cpp:824
+#: core/slavebase.cpp:823
 #, kde-format
 msgid "Changing the ownership of files is not supported with protocol %1."
 msgstr "%1 протоколы файл иелігін өзгертуді қолдамайды."
 
-#: core/slavebase.cpp:826
+#: core/slavebase.cpp:825
 #, kde-format
 msgid "Opening files is not supported with protocol %1."
 msgstr "%1 протоколы файлдарды ашуды қолдамайды."
 
-#: core/slavebase.cpp:828
+#: core/slavebase.cpp:827
 #, kde-format
 msgid "Protocol %1 does not support action %2."
 msgstr "%1 протоколы %2 әрекетін қолдамайды."
@@ -2461,7 +2461,7 @@ msgstr "%1 протоколы %2 әрекетін қолдамайды."
 msgid "Unable to create KIO worker: %1"
 msgstr "%1 io-slave құру болмайды"
 
-#: core/worker.cpp:403
+#: core/worker.cpp:401
 #, kde-format
 msgctxt "@info %2 is a path"
 msgid ""
@@ -2470,18 +2470,18 @@ msgid ""
 "have permission to modify it at %2."
 msgstr ""
 
-#: core/worker.cpp:440
+#: core/worker.cpp:438
 #, kde-format
 msgid "Unknown protocol '%1'."
 msgstr "'%1' деген протоколы беймәлім."
 
-#: core/worker.cpp:451
+#: core/worker.cpp:449
 #, fuzzy, kde-format
 #| msgid "Can not find io-slave for protocol '%1'."
 msgid "Can not find a KIO worker for protocol '%1'."
 msgstr "'%1'деген протоколы үшін io-slave процесі табылмады."
 
-#: core/worker.cpp:458
+#: core/worker.cpp:456
 #, kde-format
 msgctxt "@info %2 and %3 are paths"
 msgid ""
@@ -2490,20 +2490,20 @@ msgid ""
 "considered insecure."
 msgstr ""
 
-#: core/worker.cpp:498
+#: core/worker.cpp:496
 #, fuzzy, kde-format
 #| msgid "Can not find io-slave for protocol '%1'."
 msgid "Can not create a socket for launching a KIO worker for protocol '%1'."
 msgstr "'%1'деген протоколы үшін io-slave процесі табылмады."
 
-#: core/worker.cpp:518
+#: core/worker.cpp:516
 #, fuzzy, kde-format
 #| msgid "Can not find io-slave for protocol '%1'."
 msgid "Can not find 'kioworker' executable at '%1'"
 msgstr "'%1'деген протоколы үшін io-slave процесі табылмады."
 
 #: core/workerinterface.cpp:333 widgets/sslui.cpp:61
-#: widgets/widgetsaskuseractionhandler.cpp:528
+#: widgets/widgetsaskuseractionhandler.cpp:527
 #, kde-format
 msgid "&Details"
 msgstr "&Егжей-тегжейі"
@@ -2539,70 +2539,70 @@ msgctxt "@title:window"
 msgid "Create New Folder for These Items"
 msgstr "Қ&айту: Қапшықты құру"
 
-#: filewidgets/kdiroperator.cpp:314
+#: filewidgets/kdiroperator.cpp:312
 #, kde-format
 msgctxt "Loading bar percent value"
 msgid "%p%"
 msgstr ""
 
-#: filewidgets/kdiroperator.cpp:728 filewidgets/kdiroperator.cpp:761
+#: filewidgets/kdiroperator.cpp:726 filewidgets/kdiroperator.cpp:759
 #, kde-format
 msgid "You did not select a file to delete."
 msgstr "Өшіру үшін файл таңдалмаған."
 
-#: filewidgets/kdiroperator.cpp:728 filewidgets/kdiroperator.cpp:761
+#: filewidgets/kdiroperator.cpp:726 filewidgets/kdiroperator.cpp:759
 #, kde-format
 msgid "Nothing to Delete"
 msgstr "Өшіретін ештеңе жоқ"
 
-#: filewidgets/kdiroperator.cpp:774 filewidgets/kdiroperator.cpp:862
+#: filewidgets/kdiroperator.cpp:772 filewidgets/kdiroperator.cpp:860
 #, kde-format
 msgid "You did not select a file to trash."
 msgstr "Өшірілгендерге тастайтын файл таңдалмаған."
 
-#: filewidgets/kdiroperator.cpp:774 filewidgets/kdiroperator.cpp:862
+#: filewidgets/kdiroperator.cpp:772 filewidgets/kdiroperator.cpp:860
 #, kde-format
 msgid "Nothing to Trash"
 msgstr "Өшірілгендерге тастайтын ештеңе жоқ"
 
-#: filewidgets/kdiroperator.cpp:934 filewidgets/kdiroperator.cpp:1057
+#: filewidgets/kdiroperator.cpp:932 filewidgets/kdiroperator.cpp:1055
 #, kde-format
 msgid "The specified folder does not exist or was not readable."
 msgstr "Келтірілген қапшық жоқ немесе оқылмайды."
 
-#: filewidgets/kdiroperator.cpp:2045
+#: filewidgets/kdiroperator.cpp:2043
 #, kde-format
 msgid "Menu"
 msgstr "Мәзір"
 
-#: filewidgets/kdiroperator.cpp:2050
+#: filewidgets/kdiroperator.cpp:2048
 #, kde-format
 msgid "Parent Folder"
 msgstr "Аталық қапшық"
 
-#: filewidgets/kdiroperator.cpp:2057
+#: filewidgets/kdiroperator.cpp:2055
 #, kde-format
 msgctxt "@info"
 msgid "Go back"
 msgstr ""
 
-#: filewidgets/kdiroperator.cpp:2061
+#: filewidgets/kdiroperator.cpp:2059
 #, kde-format
 msgctxt "@info"
 msgid "Go forward"
 msgstr ""
 
-#: filewidgets/kdiroperator.cpp:2065
+#: filewidgets/kdiroperator.cpp:2063
 #, kde-format
 msgid "Home Folder"
 msgstr "Мекен қапшығы"
 
-#: filewidgets/kdiroperator.cpp:2069
+#: filewidgets/kdiroperator.cpp:2067
 #, kde-format
 msgid "Reload"
 msgstr "Қайта жүктеу"
 
-#: filewidgets/kdiroperator.cpp:2072
+#: filewidgets/kdiroperator.cpp:2070
 #, fuzzy, kde-format
 #| msgctxt "Default name for a new folder"
 #| msgid "New Folder"
@@ -2610,193 +2610,193 @@ msgctxt "@action"
 msgid "New Folder…"
 msgstr "New Folder"
 
-#: filewidgets/kdiroperator.cpp:2082 widgets/jobuidelegate.cpp:272
-#: widgets/jobuidelegate.cpp:273 widgets/jobuidelegate.cpp:282
-#: widgets/jobuidelegate.cpp:283 widgets/widgetsaskuseractionhandler.cpp:314
+#: filewidgets/kdiroperator.cpp:2080 widgets/jobuidelegate.cpp:266
+#: widgets/jobuidelegate.cpp:267 widgets/jobuidelegate.cpp:276
+#: widgets/jobuidelegate.cpp:277 widgets/widgetsaskuseractionhandler.cpp:313
 #, kde-format
 msgid "Move to Trash"
 msgstr "Өшірілгендерге тастау"
 
-#: filewidgets/kdiroperator.cpp:2088
+#: filewidgets/kdiroperator.cpp:2086
 #, kde-format
 msgid "Delete"
 msgstr "Өшіру"
 
-#: filewidgets/kdiroperator.cpp:2095
+#: filewidgets/kdiroperator.cpp:2093
 #, kde-format
 msgid "Sorting"
 msgstr "Реттеу тәртібі"
 
-#: filewidgets/kdiroperator.cpp:2100
+#: filewidgets/kdiroperator.cpp:2098
 #, fuzzy, kde-format
 #| msgid "Site Name"
 msgid "Sort by Name"
 msgstr "Сайттың атауы"
 
-#: filewidgets/kdiroperator.cpp:2106
+#: filewidgets/kdiroperator.cpp:2104
 #, fuzzy, kde-format
 #| msgid "Short View"
 msgid "Sort by Size"
 msgstr "Қысқартылған көрініс"
 
-#: filewidgets/kdiroperator.cpp:2112
+#: filewidgets/kdiroperator.cpp:2110
 #, fuzzy, kde-format
 #| msgid "By Date"
 msgid "Sort by Date"
 msgstr "Күні бойынша"
 
-#: filewidgets/kdiroperator.cpp:2118
+#: filewidgets/kdiroperator.cpp:2116
 #, fuzzy, kde-format
 #| msgid "Entry Type"
 msgid "Sort by Type"
 msgstr "Жазудың түрі"
 
-#: filewidgets/kdiroperator.cpp:2127
+#: filewidgets/kdiroperator.cpp:2125
 #, fuzzy, kde-format
 #| msgid "Descending"
 msgid "Ascending"
 msgstr "Кему ретімен"
 
-#: filewidgets/kdiroperator.cpp:2134
+#: filewidgets/kdiroperator.cpp:2132
 #, kde-format
 msgid "Descending"
 msgstr "Кему ретімен"
 
-#: filewidgets/kdiroperator.cpp:2141
+#: filewidgets/kdiroperator.cpp:2139
 #, kde-format
 msgid "Folders First"
 msgstr "Қапшықтар алдымен"
 
-#: filewidgets/kdiroperator.cpp:2147
+#: filewidgets/kdiroperator.cpp:2145
 #, fuzzy, kde-format
 #| msgid "Show Hidden Files"
 msgid "Hidden Files Last"
 msgstr "Жасырын файлдар көрсетілсін"
 
-#: filewidgets/kdiroperator.cpp:2154
+#: filewidgets/kdiroperator.cpp:2152
 #, fuzzy, kde-format
 #| msgid "Short View"
 msgid "Icons View"
 msgstr "Қысқартылған көрініс"
 
-#: filewidgets/kdiroperator.cpp:2161
+#: filewidgets/kdiroperator.cpp:2159
 #, fuzzy, kde-format
 #| msgid "Short View"
 msgid "Compact View"
 msgstr "Қысқартылған көрініс"
 
-#: filewidgets/kdiroperator.cpp:2168
+#: filewidgets/kdiroperator.cpp:2166
 #, fuzzy, kde-format
 #| msgid "Detailed View"
 msgid "Details View"
 msgstr "Егжей-тегжейлі көрініс"
 
-#: filewidgets/kdiroperator.cpp:2187
+#: filewidgets/kdiroperator.cpp:2185
 #, kde-format
 msgid "Icon Position"
 msgstr "Таңбаша орны"
 
-#: filewidgets/kdiroperator.cpp:2190
+#: filewidgets/kdiroperator.cpp:2188
 #, kde-format
 msgid "Next to File Name"
 msgstr "Файл атауынан кейін"
 
-#: filewidgets/kdiroperator.cpp:2196
+#: filewidgets/kdiroperator.cpp:2194
 #, kde-format
 msgid "Above File Name"
 msgstr "Файл атауы үстінде"
 
-#: filewidgets/kdiroperator.cpp:2210
+#: filewidgets/kdiroperator.cpp:2208
 #, kde-format
 msgid "Short View"
 msgstr "Қысқартылған көрініс"
 
-#: filewidgets/kdiroperator.cpp:2217
+#: filewidgets/kdiroperator.cpp:2215
 #, kde-format
 msgid "Detailed View"
 msgstr "Егжей-тегжейлі көрініс"
 
-#: filewidgets/kdiroperator.cpp:2224
+#: filewidgets/kdiroperator.cpp:2222
 #, kde-format
 msgid "Tree View"
 msgstr "Бұтақты көрініс"
 
-#: filewidgets/kdiroperator.cpp:2231
+#: filewidgets/kdiroperator.cpp:2229
 #, kde-format
 msgid "Detailed Tree View"
 msgstr "Егжей-тегжейлі бұтақты көрініс"
 
-#: filewidgets/kdiroperator.cpp:2244
+#: filewidgets/kdiroperator.cpp:2242
 #, kde-format
 msgid "Allow Expansion in Details View"
 msgstr ""
 
-#: filewidgets/kdiroperator.cpp:2250
+#: filewidgets/kdiroperator.cpp:2248
 #, kde-format
 msgid "Show Hidden Files"
 msgstr "Жасырын файлдар көрсетілсін"
 
-#: filewidgets/kdiroperator.cpp:2257
+#: filewidgets/kdiroperator.cpp:2255
 #, fuzzy, kde-format
 #| msgid "Show Preview"
 msgid "Show Preview Panel"
 msgstr "Нобайы көрсетілсін"
 
-#: filewidgets/kdiroperator.cpp:2264
+#: filewidgets/kdiroperator.cpp:2262
 #, kde-format
 msgid "Show Preview"
 msgstr "Нобайы көрсетілсін"
 
-#: filewidgets/kdiroperator.cpp:2271
+#: filewidgets/kdiroperator.cpp:2269
 #, kde-format
 msgid "Open Containing Folder"
 msgstr ""
 
-#: filewidgets/kdiroperator.cpp:2278 filewidgets/kfileplacesview.cpp:1272
+#: filewidgets/kdiroperator.cpp:2276 filewidgets/kfileplacesview.cpp:1266
 #, kde-format
 msgid "Properties"
 msgstr "Қасиеттері"
 
-#: filewidgets/kdiroperator.cpp:2287
+#: filewidgets/kdiroperator.cpp:2285
 #, fuzzy, kde-format
 #| msgid "&View"
 msgid "&View Mode"
 msgstr "Кө&рініс"
 
-#: filewidgets/kdiroperator.cpp:2390 filewidgets/kdiroperator.cpp:2402
+#: filewidgets/kdiroperator.cpp:2388 filewidgets/kdiroperator.cpp:2400
 #, kde-format
 msgctxt "Sort descending"
 msgid "Z-A"
 msgstr ""
 
-#: filewidgets/kdiroperator.cpp:2391 filewidgets/kdiroperator.cpp:2403
+#: filewidgets/kdiroperator.cpp:2389 filewidgets/kdiroperator.cpp:2401
 #, kde-format
 msgctxt "Sort ascending"
 msgid "A-Z"
 msgstr ""
 
-#: filewidgets/kdiroperator.cpp:2394
+#: filewidgets/kdiroperator.cpp:2392
 #, fuzzy, kde-format
 #| msgid "Folders First"
 msgctxt "Sort ascending"
 msgid "Oldest First"
 msgstr "Қапшықтар алдымен"
 
-#: filewidgets/kdiroperator.cpp:2395
+#: filewidgets/kdiroperator.cpp:2393
 #, fuzzy, kde-format
 #| msgid "Folders First"
 msgctxt "Sort descending"
 msgid "Newest First"
 msgstr "Қапшықтар алдымен"
 
-#: filewidgets/kdiroperator.cpp:2398
+#: filewidgets/kdiroperator.cpp:2396
 #, fuzzy, kde-format
 #| msgid "Folders First"
 msgctxt "Sort descending"
 msgid "Largest First"
 msgstr "Қапшықтар алдымен"
 
-#: filewidgets/kdiroperator.cpp:2399
+#: filewidgets/kdiroperator.cpp:2397
 #, fuzzy, kde-format
 #| msgid "Folders First"
 msgctxt "Sort ascending"
@@ -2811,7 +2811,7 @@ msgstr "Кодтауы:"
 #: filewidgets/kencodingfiledialog.cpp:123
 #: filewidgets/kencodingfiledialog.cpp:137
 #: filewidgets/kencodingfiledialog.cpp:150
-#: filewidgets/kencodingfiledialog.cpp:164 widgets/kurlrequesterdialog.cpp:105
+#: filewidgets/kencodingfiledialog.cpp:164 widgets/kurlrequesterdialog.cpp:103
 #, kde-format
 msgid "Open"
 msgstr "Ашу"
@@ -2891,22 +2891,22 @@ msgid "All Supported Files"
 msgstr "Барлық қолдайтын файлдар"
 
 #: filewidgets/kfilefiltercombo.cpp:169 filewidgets/kfilefiltercombo.cpp:171
-#: filewidgets/kfilewidget.cpp:2054
+#: filewidgets/kfilewidget.cpp:2051
 #, kde-format
 msgid "All Files"
 msgstr "Бүкіл файлдар"
 
-#: filewidgets/kfileplaceeditdialog.cpp:65
+#: filewidgets/kfileplaceeditdialog.cpp:62
 #, kde-format
 msgid "Add Places Entry"
 msgstr "Орындар жазуларын қосу"
 
-#: filewidgets/kfileplaceeditdialog.cpp:67
+#: filewidgets/kfileplaceeditdialog.cpp:64
 #, kde-format
 msgid "Edit Places Entry"
 msgstr "Орындар жазуларын өзгерту"
 
-#: filewidgets/kfileplaceeditdialog.cpp:77
+#: filewidgets/kfileplaceeditdialog.cpp:74
 #, kde-format
 msgid ""
 "<qt>This is the text that will appear in the Places panel.<br /><br />The "
@@ -2918,17 +2918,17 @@ msgstr ""
 "сілтейтінін есіңізге түсіруге көмектесетін, бір-екі сөзден тұрады. Егер "
 "жарлығын келтірілмесеңіз, ол орынның URL негізінде құрылады.</qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:83
+#: filewidgets/kfileplaceeditdialog.cpp:80
 #, kde-format
 msgid "L&abel:"
 msgstr "Ж&арлығы:"
 
-#: filewidgets/kfileplaceeditdialog.cpp:85
+#: filewidgets/kfileplaceeditdialog.cpp:82
 #, kde-format
 msgid "Enter descriptive label here"
 msgstr "Мұнда сипаттама жарлығын келтіріңіз"
 
-#: filewidgets/kfileplaceeditdialog.cpp:90
+#: filewidgets/kfileplaceeditdialog.cpp:87
 #, kde-format
 msgid ""
 "<qt>This is the location associated with the entry. Any valid URL may be "
@@ -2941,12 +2941,12 @@ msgstr ""
 "pub/kde/stable <br /><br />Мәтінді енгізу өрісінің қасындағы батырманы "
 "басып, URL-ді шолып таңдауыңызға болады.</qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:97
+#: filewidgets/kfileplaceeditdialog.cpp:94
 #, kde-format
 msgid "&Location:"
 msgstr "&Орыны:"
 
-#: filewidgets/kfileplaceeditdialog.cpp:104
+#: filewidgets/kfileplaceeditdialog.cpp:101
 #, kde-format
 msgid ""
 "<qt>This is the icon that will appear in the Places panel.<br /><br />Click "
@@ -2955,17 +2955,17 @@ msgstr ""
 "<qt>Бұл Орындар панелінде көрінетін таңбаша.<br /><br />Басқа таңбашаны "
 "таңдау үшін батырмасын басыңыз.</qt>"
 
-#: filewidgets/kfileplaceeditdialog.cpp:125
+#: filewidgets/kfileplaceeditdialog.cpp:122
 #, kde-format
 msgid "Choose an &icon:"
 msgstr "Таңбашаны &таңдау:"
 
-#: filewidgets/kfileplaceeditdialog.cpp:135
+#: filewidgets/kfileplaceeditdialog.cpp:132
 #, kde-format
 msgid "&Only show when using this application (%1)"
 msgstr "&Тек осы қолданбаны (%1) пайдаланғанда көрсетілсін"
 
-#: filewidgets/kfileplaceeditdialog.cpp:138
+#: filewidgets/kfileplaceeditdialog.cpp:135
 #, kde-format
 msgid ""
 "<qt>Select this setting if you want this entry to show only when using the "
@@ -3031,135 +3031,135 @@ msgctxt "@info:tooltip path (mounted from)"
 msgid "%1 (from %2)"
 msgstr "%1 (%2)"
 
-#: filewidgets/kfileplacesmodel.cpp:162
+#: filewidgets/kfileplacesmodel.cpp:161
 msgctxt "KFile System Bookmarks"
 msgid "All tags"
 msgstr ""
 
 #. i18nc calls has to be "KFile System Bookmarks".
 #. The real i18nc call is made later, with this context, so the two must match.
-#: filewidgets/kfileplacesmodel.cpp:258
+#: filewidgets/kfileplacesmodel.cpp:257
 msgctxt "KFile System Bookmarks"
 msgid "Home"
 msgstr "Мекен"
 
-#: filewidgets/kfileplacesmodel.cpp:267
+#: filewidgets/kfileplacesmodel.cpp:266
 msgctxt "KFile System Bookmarks"
 msgid "Desktop"
 msgstr ""
 
-#: filewidgets/kfileplacesmodel.cpp:274
+#: filewidgets/kfileplacesmodel.cpp:273
 #, fuzzy
 #| msgid "FIXME: Document this"
 msgctxt "KFile System Bookmarks"
 msgid "Documents"
 msgstr "FIXME: сипаттамасы болу керек"
 
-#: filewidgets/kfileplacesmodel.cpp:281
+#: filewidgets/kfileplacesmodel.cpp:280
 msgctxt "KFile System Bookmarks"
 msgid "Downloads"
 msgstr ""
 
-#: filewidgets/kfileplacesmodel.cpp:286
+#: filewidgets/kfileplacesmodel.cpp:285
 msgctxt "KFile System Bookmarks"
 msgid "Network"
 msgstr "Желі"
 
-#: filewidgets/kfileplacesmodel.cpp:291
+#: filewidgets/kfileplacesmodel.cpp:290
 msgctxt "KFile System Bookmarks"
 msgid "Trash"
 msgstr "Шелек"
 
-#: filewidgets/kfileplacesmodel.cpp:352
+#: filewidgets/kfileplacesmodel.cpp:351
 msgctxt "KFile System Bookmarks"
 msgid "Music"
 msgstr ""
 
-#: filewidgets/kfileplacesmodel.cpp:359
+#: filewidgets/kfileplacesmodel.cpp:358
 msgctxt "KFile System Bookmarks"
 msgid "Pictures"
 msgstr ""
 
-#: filewidgets/kfileplacesmodel.cpp:368
+#: filewidgets/kfileplacesmodel.cpp:367
 msgctxt "KFile System Bookmarks"
 msgid "Videos"
 msgstr ""
 
-#: filewidgets/kfileplacesmodel.cpp:395
+#: filewidgets/kfileplacesmodel.cpp:394
 #, fuzzy
 #| msgid "Delete Files"
 msgctxt "KFile System Bookmarks"
 msgid "Recent Files"
 msgstr "Файлдарды өшіру"
 
-#: filewidgets/kfileplacesmodel.cpp:400
+#: filewidgets/kfileplacesmodel.cpp:399
 #, fuzzy
 #| msgid "Location:"
 msgctxt "KFile System Bookmarks"
 msgid "Recent Locations"
 msgstr "Орналасуы:"
 
-#: filewidgets/kfileplacesmodel.cpp:423
+#: filewidgets/kfileplacesmodel.cpp:422
 #, fuzzy
 #| msgid "Modified:"
 msgctxt "KFile System Bookmarks"
 msgid "Modified Today"
 msgstr "Өзгертілген:"
 
-#: filewidgets/kfileplacesmodel.cpp:427
+#: filewidgets/kfileplacesmodel.cpp:426
 msgctxt "KFile System Bookmarks"
 msgid "Modified Yesterday"
 msgstr ""
 
-#: filewidgets/kfileplacesmodel.cpp:1141
+#: filewidgets/kfileplacesmodel.cpp:1140
 #, fuzzy, kde-format
 #| msgid "Could not find the program '%1'"
 msgctxt "Placeholder is error message"
 msgid "Could not add to the Places panel: %1"
 msgstr "'%1' деген бағдарлама табылмады"
 
-#: filewidgets/kfileplacesmodel.cpp:1148
+#: filewidgets/kfileplacesmodel.cpp:1147
 #, fuzzy, kde-format
 #| msgid "The file or folder %1 does not exist."
 msgid "Only folders can be added to the Places panel."
 msgstr "%1 деген файл не қапшық жоқ."
 
-#: filewidgets/kfileplacesmodel.cpp:1391
+#: filewidgets/kfileplacesmodel.cpp:1390
 #, fuzzy, kde-format
 #| msgid "Configure &Policy..."
 msgctxt "@action:inmenu"
 msgid "Configure…"
 msgstr "&Саясатын баптау..."
 
-#: filewidgets/kfileplacesmodel.cpp:1427
+#: filewidgets/kfileplacesmodel.cpp:1426
 #, fuzzy, kde-format
 #| msgid "&Release '%1'"
 msgctxt "@action:inmenu"
 msgid "Releasing…"
 msgstr "'%1' дегенді а&жырату"
 
-#: filewidgets/kfileplacesmodel.cpp:1429
+#: filewidgets/kfileplacesmodel.cpp:1428
 #, fuzzy, kde-format
 #| msgid "&Release '%1'"
 msgctxt "@action:inmenu"
 msgid "&Release"
 msgstr "'%1' дегенді а&жырату"
 
-#: filewidgets/kfileplacesmodel.cpp:1433
+#: filewidgets/kfileplacesmodel.cpp:1432
 #, fuzzy, kde-format
 #| msgid "&Safely Remove '%1'"
 msgctxt "@action:inmenu"
 msgid "Safely Removing…"
 msgstr "'%1' дегенді қауіпсіз &шығару"
 
-#: filewidgets/kfileplacesmodel.cpp:1435
+#: filewidgets/kfileplacesmodel.cpp:1434
 #, fuzzy, kde-format
 #| msgid "&Safely Remove '%1'"
 msgctxt "@action:inmenu"
 msgid "&Safely Remove"
 msgstr "'%1' дегенді қауіпсіз &шығару"
 
-#: filewidgets/kfileplacesmodel.cpp:1440
+#: filewidgets/kfileplacesmodel.cpp:1439
 #, fuzzy, kde-format
 #| msgctxt "@title job"
 #| msgid "Unmounting"
@@ -3167,41 +3167,41 @@ msgctxt "@action:inmenu"
 msgid "Unmounting…"
 msgstr "Тіркеуден шығару"
 
-#: filewidgets/kfileplacesmodel.cpp:1442
+#: filewidgets/kfileplacesmodel.cpp:1441
 #, fuzzy, kde-format
 #| msgid "Unmount"
 msgctxt "@action:inmenu"
 msgid "&Unmount"
 msgstr "Тіркеуден шығару"
 
-#: filewidgets/kfileplacesmodel.cpp:1466
+#: filewidgets/kfileplacesmodel.cpp:1465
 #, fuzzy, kde-format
 #| msgid "Eject"
 msgctxt "@action:inmenu"
 msgid "&Eject"
 msgstr "Шығарып алу"
 
-#: filewidgets/kfileplacesmodel.cpp:1513
+#: filewidgets/kfileplacesmodel.cpp:1512
 #, kde-format
 msgid "The device '%1' is not a disk and cannot be ejected."
 msgstr "'%1' құрылғы диск емес, алып-шығару болмайды."
 
-#: filewidgets/kfileplacesmodel.cpp:1549
+#: filewidgets/kfileplacesmodel.cpp:1548
 #, kde-format
 msgid "An error occurred while accessing '%1', the system responded: %2"
 msgstr "'%1' дегенге қатынау кезде қате орын алды, жүйенің хабарлауы: %2"
 
-#: filewidgets/kfileplacesmodel.cpp:1551
+#: filewidgets/kfileplacesmodel.cpp:1550
 #, kde-format
 msgid "An error occurred while accessing '%1'"
 msgstr "'%1' дегенге қатынау кезде қате пайда болды"
 
-#: filewidgets/kfileplacesmodel.cpp:1578
+#: filewidgets/kfileplacesmodel.cpp:1577
 #, kde-format
 msgid "One or more files on this device are open within an application."
 msgstr ""
 
-#: filewidgets/kfileplacesmodel.cpp:1581
+#: filewidgets/kfileplacesmodel.cpp:1580
 #, kde-kuit-format
 msgid ""
 "One or more files on this device are opened in application <application>"
@@ -3211,19 +3211,19 @@ msgid_plural ""
 "<application>%2</application>."
 msgstr[0] ""
 
-#: filewidgets/kfileplacesmodel.cpp:1584
+#: filewidgets/kfileplacesmodel.cpp:1583
 #, kde-format
 msgctxt "separator in list of apps blocking device unmount"
 msgid ", "
 msgstr ""
 
-#: filewidgets/kfileplacesmodel.cpp:1631
+#: filewidgets/kfileplacesmodel.cpp:1630
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reformat or Edit with Partition Manager"
 msgstr ""
 
-#: filewidgets/kfileplacesview.cpp:333
+#: filewidgets/kfileplacesview.cpp:327
 #, fuzzy, kde-format
 #| msgctxt "items: folders, files (size)"
 #| msgid "%1: %2"
@@ -3231,98 +3231,98 @@ msgctxt "@info:tooltip full display text since it is elided: original tooltip"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: filewidgets/kfileplacesview.cpp:350
-#: widgets/kpropertiesdialogbuiltin_p.cpp:730
+#: filewidgets/kfileplacesview.cpp:344
+#: widgets/kpropertiesdialogbuiltin_p.cpp:721
 #, kde-format
 msgctxt "Available space out of total partition size (percent used)"
 msgid "%1 free of %2 (%3% used)"
 msgstr "%1 жалпы мөлшері %2 (%3% жұмсау)"
 
-#: filewidgets/kfileplacesview.cpp:676
+#: filewidgets/kfileplacesview.cpp:670
 #, kde-format
 msgid "%1 (hidden)"
 msgstr ""
 
-#: filewidgets/kfileplacesview.cpp:1230
+#: filewidgets/kfileplacesview.cpp:1224
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Empty Trash"
 msgstr "Шелекті босату"
 
-#: filewidgets/kfileplacesview.cpp:1255
+#: filewidgets/kfileplacesview.cpp:1249
 #, fuzzy, kde-format
 #| msgid "Mount"
 msgctxt "@action:inmenu"
 msgid "Mount"
 msgstr "Тіркеу"
 
-#: filewidgets/kfileplacesview.cpp:1265
+#: filewidgets/kfileplacesview.cpp:1259
 #, fuzzy, kde-format
 #| msgid "Open With"
 msgctxt "@item:inmenu"
 msgid "Open in New Tab"
 msgstr "Мынамен ашу"
 
-#: filewidgets/kfileplacesview.cpp:1268
+#: filewidgets/kfileplacesview.cpp:1262
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Open in New Window"
 msgstr ""
 
-#: filewidgets/kfileplacesview.cpp:1277
+#: filewidgets/kfileplacesview.cpp:1271
 #, fuzzy, kde-format
 #| msgid "Add Entry..."
 msgctxt "@action:inmenu"
 msgid "Add Entry…"
 msgstr "Жазуды қосу..."
 
-#: filewidgets/kfileplacesview.cpp:1283
+#: filewidgets/kfileplacesview.cpp:1277
 #, fuzzy, kde-format
 #| msgid "Edit"
 msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "Өңдеу"
 
-#: filewidgets/kfileplacesview.cpp:1288
+#: filewidgets/kfileplacesview.cpp:1282
 #, fuzzy, kde-format
 #| msgid "Remove"
 msgctxt "@action:inmenu"
 msgid "Remove from Places"
 msgstr "Өшіру"
 
-#: filewidgets/kfileplacesview.cpp:1292
+#: filewidgets/kfileplacesview.cpp:1286
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Hide"
 msgstr ""
 
-#: filewidgets/kfileplacesview.cpp:1300
+#: filewidgets/kfileplacesview.cpp:1294
 #, fuzzy, kde-format
 #| msgid "&Hide Entry '%1'"
 msgctxt "@item:inmenu"
 msgid "Hide Section '%1'"
 msgstr "'%1' дегенді &жасыру"
 
-#: filewidgets/kfileplacesview.cpp:1300
+#: filewidgets/kfileplacesview.cpp:1294
 #, fuzzy, kde-format
 #| msgid "&Hide Entry '%1'"
 msgctxt "@item:inmenu"
 msgid "Hide Section"
 msgstr "'%1' дегенді &жасыру"
 
-#: filewidgets/kfileplacesview.cpp:1308
+#: filewidgets/kfileplacesview.cpp:1302
 #, kde-format
 msgid "&Show All Entries"
 msgstr "Барлығын &көрсету"
 
-#: filewidgets/kfileplacesview.cpp:1313
+#: filewidgets/kfileplacesview.cpp:1307
 #, fuzzy, kde-format
 #| msgid "Short View"
 msgctxt "@item:inmenu"
 msgid "Icon Size"
 msgstr "Қысқартылған көрініс"
 
-#: filewidgets/kfileplacesview.cpp:1434
+#: filewidgets/kfileplacesview.cpp:1428
 #, fuzzy, kde-format
 #| msgid "Auto D&etect"
 msgctxt ""
@@ -3331,52 +3331,52 @@ msgctxt ""
 msgid "Auto Resize"
 msgstr "&Автобайқау"
 
-#: filewidgets/kfileplacesview.cpp:1454
+#: filewidgets/kfileplacesview.cpp:1448
 #, kde-format
 msgctxt "Small icon size"
 msgid "Small (%1x%1)"
 msgstr ""
 
-#: filewidgets/kfileplacesview.cpp:1457
+#: filewidgets/kfileplacesview.cpp:1451
 #, kde-format
 msgctxt "Medium icon size"
 msgid "Medium (%1x%1)"
 msgstr ""
 
-#: filewidgets/kfileplacesview.cpp:1460
+#: filewidgets/kfileplacesview.cpp:1454
 #, fuzzy, kde-format
 #| msgid "Drive: %1"
 msgctxt "Large icon size"
 msgid "Large (%1x%1)"
 msgstr "Дискжетек: %1"
 
-#: filewidgets/kfileplacesview.cpp:1463
+#: filewidgets/kfileplacesview.cpp:1457
 #, kde-format
 msgctxt "Huge icon size"
 msgid "Huge (%1x%1)"
 msgstr ""
 
-#: filewidgets/kfilewidget.cpp:638
+#: filewidgets/kfilewidget.cpp:635
 #, kde-format
 msgid "You can only select one file"
 msgstr "Бір файлды ғана таңдауға болады"
 
-#: filewidgets/kfilewidget.cpp:638
+#: filewidgets/kfilewidget.cpp:635
 #, kde-format
 msgid "More than one file provided"
 msgstr "Бірнеше файл берілген"
 
-#: filewidgets/kfilewidget.cpp:814
+#: filewidgets/kfilewidget.cpp:811
 #, kde-format
 msgid "You can only select local files"
 msgstr "Жергілікті файлды ғана таңдауға болады"
 
-#: filewidgets/kfilewidget.cpp:814
+#: filewidgets/kfilewidget.cpp:811
 #, kde-format
 msgid "Remote files not accepted"
 msgstr "Қашықтағы файл қабылданбайды"
 
-#: filewidgets/kfilewidget.cpp:821
+#: filewidgets/kfilewidget.cpp:818
 #, kde-format
 msgid ""
 "The selected URL uses an unsupported scheme. Please use the following "
@@ -3386,22 +3386,22 @@ msgid_plural ""
 "schemes: %2"
 msgstr[0] ""
 
-#: filewidgets/kfilewidget.cpp:827
+#: filewidgets/kfilewidget.cpp:824
 #, kde-format
 msgid "Unsupported URL scheme"
 msgstr ""
 
-#: filewidgets/kfilewidget.cpp:848
+#: filewidgets/kfilewidget.cpp:845
 #, kde-format
 msgid "The file \"%1\" could not be found"
 msgstr "\"%1\" файлы табылмады"
 
-#: filewidgets/kfilewidget.cpp:848
+#: filewidgets/kfilewidget.cpp:845
 #, kde-format
 msgid "Cannot open file"
 msgstr "Файл ашылмады"
 
-#: filewidgets/kfilewidget.cpp:1213
+#: filewidgets/kfilewidget.cpp:1210
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt>Click this button to enter the parent folder.<br /><br />For "
@@ -3416,44 +3416,44 @@ msgstr ""
 "егер назардағы орын file:/home/%1 болса, бұл батырманы басқанда назар file:/"
 "home деген орынға ауыстырылады.</qt>"
 
-#: filewidgets/kfilewidget.cpp:1217
+#: filewidgets/kfilewidget.cpp:1214
 #, kde-format
 msgid "Click this button to move backwards one step in the browsing history."
 msgstr "Журнал бойынша бір қадам артқа ауысу үшін осы батырманы басыңыз."
 
-#: filewidgets/kfilewidget.cpp:1218
+#: filewidgets/kfilewidget.cpp:1215
 #, kde-format
 msgid "Click this button to move forward one step in the browsing history."
 msgstr "Журнал бойынша бір қадам алға ауысу үшін осы батырманы басыңыз."
 
-#: filewidgets/kfilewidget.cpp:1220
+#: filewidgets/kfilewidget.cpp:1217
 #, kde-format
 msgid "Click this button to reload the contents of the current location."
 msgstr "Назардағы орынның мазмұнын жаңарту үшін осы батырманы басыңыз."
 
-#: filewidgets/kfilewidget.cpp:1222
+#: filewidgets/kfilewidget.cpp:1219
 #, kde-format
 msgid "Click this button to create a new folder."
 msgstr "Жаңа қапшықты құру үшін осы батырманы басыңыз."
 
-#: filewidgets/kfilewidget.cpp:1224
+#: filewidgets/kfilewidget.cpp:1221
 #, fuzzy, kde-format
 #| msgid "Show Places Navigation Panel"
 msgid "Show Places Panel"
 msgstr "Орындарды шарлау панелін көрсету"
 
-#: filewidgets/kfilewidget.cpp:1231
+#: filewidgets/kfilewidget.cpp:1228
 #, fuzzy, kde-format
 #| msgid "Show Hidden Files"
 msgid "Show Quick Filter"
 msgstr "Жасырын файлдар көрсетілсін"
 
-#: filewidgets/kfilewidget.cpp:1239
+#: filewidgets/kfilewidget.cpp:1236
 #, kde-format
 msgid "Options"
 msgstr "Параметрлер"
 
-#: filewidgets/kfilewidget.cpp:1242
+#: filewidgets/kfilewidget.cpp:1239
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt>This is the preferences menu for the file dialog. Various options can "
@@ -3474,12 +3474,12 @@ msgstr ""
 "файлдарды көрсетуі</li><li>жедел қатынау панелі</li><li>файлдарды алдын-ала "
 "қарауы</li><li>файлдардан қапшықтарды бөлуі</li></ul></qt>"
 
-#: filewidgets/kfilewidget.cpp:1261
+#: filewidgets/kfilewidget.cpp:1258
 #, kde-format
 msgid "Bookmarks"
 msgstr "Бетбелгілер"
 
-#: filewidgets/kfilewidget.cpp:1265
+#: filewidgets/kfilewidget.cpp:1262
 #, kde-format
 msgid ""
 "<qt>This button allows you to bookmark specific locations. Click on this "
@@ -3493,38 +3493,38 @@ msgstr ""
 "бетбелгілерге ұқсас.</qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
-#: filewidgets/kfilewidget.cpp:1310 widgets/kpropertiesdesktopbase.ui:22
+#: filewidgets/kfilewidget.cpp:1307 widgets/kpropertiesdesktopbase.ui:22
 #, kde-format
 msgid "&Name:"
 msgstr "&Атауы:"
 
-#: filewidgets/kfilewidget.cpp:1335
+#: filewidgets/kfilewidget.cpp:1332
 #, fuzzy, kde-format
 #| msgid "Und&o: Rename"
 msgctxt "@info:tooltip"
 msgid "Undo filename change"
 msgstr "Қ&айту: Қайта атау"
 
-#: filewidgets/kfilewidget.cpp:1390
+#: filewidgets/kfilewidget.cpp:1387
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Filter When Changing Folders"
 msgstr ""
 
-#: filewidgets/kfilewidget.cpp:1394
+#: filewidgets/kfilewidget.cpp:1391
 #, fuzzy, kde-format
 #| msgid "File name:"
 msgid "Filter by name…"
 msgstr "Файл атауы:"
 
-#: filewidgets/kfilewidget.cpp:1402
+#: filewidgets/kfilewidget.cpp:1399
 #, fuzzy, kde-format
 #| msgid "Show Hidden Files"
 msgctxt "@info:tooltip"
 msgid "Hide Filter Bar"
 msgstr "Жасырын файлдар көрсетілсін"
 
-#: filewidgets/kfilewidget.cpp:1451
+#: filewidgets/kfilewidget.cpp:1448
 #, kde-format
 msgid ""
 "<qt>While typing in the text area, you may be presented with possible "
@@ -3536,12 +3536,12 @@ msgstr ""
 "тышқанның оң батырмасын басып, шыққан мәзіріндегі <b>Мәтінді толтыру</b> "
 "арқылы керек күйін таңдап, басқаруға болады.</qt>"
 
-#: filewidgets/kfilewidget.cpp:1458
+#: filewidgets/kfilewidget.cpp:1455
 #, kde-format
 msgid "This is the name to save the file as."
 msgstr "Осы атауымен файл сақталады."
 
-#: filewidgets/kfilewidget.cpp:1461
+#: filewidgets/kfilewidget.cpp:1458
 #, kde-format
 msgid ""
 "This is the list of files to open. More than one file can be specified by "
@@ -3550,81 +3550,81 @@ msgstr ""
 "Бұл ашылатын файлдардың тізімі. Егер бірнеше файлдар керек болса, оларды бос "
 "орынмен бөліктеп келтіріңіз."
 
-#: filewidgets/kfilewidget.cpp:1466
+#: filewidgets/kfilewidget.cpp:1463
 #, kde-format
 msgid "This is the name of the file to open."
 msgstr "Бұл ашылатын файлдың атауы."
 
-#: filewidgets/kfilewidget.cpp:1479
+#: filewidgets/kfilewidget.cpp:1476
 #, kde-format
 msgctxt "@title:window"
 msgid "Places"
 msgstr "Орындар"
 
-#: filewidgets/kfilewidget.cpp:1760
+#: filewidgets/kfilewidget.cpp:1757
 #, kde-format
 msgid "The file \"%1\" already exists. Do you wish to overwrite it?"
 msgstr "\"%1\" деген файл бар екен. Оның үстінен жаза берелік бе?"
 
-#: filewidgets/kfilewidget.cpp:1761
+#: filewidgets/kfilewidget.cpp:1758
 #, kde-format
 msgid "Overwrite File?"
 msgstr "Үстінен жазбақсыз ба?"
 
-#: filewidgets/kfilewidget.cpp:1958
+#: filewidgets/kfilewidget.cpp:1955
 #, kde-format
 msgid "You can only select local files."
 msgstr "Тек жергілікті файлды ғана таңдауға болады."
 
-#: filewidgets/kfilewidget.cpp:1958
+#: filewidgets/kfilewidget.cpp:1955
 #, kde-format
 msgid "Remote Files Not Accepted"
 msgstr "Қашықтағы файл қабылданбайды"
 
-#: filewidgets/kfilewidget.cpp:2052
+#: filewidgets/kfilewidget.cpp:2049
 #, fuzzy, kde-format
 #| msgid "*|All Folders"
 msgid "All Folders"
 msgstr "*|Барлық қапшықтар"
 
-#: filewidgets/kfilewidget.cpp:2077
+#: filewidgets/kfilewidget.cpp:2074
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Create directory"
 msgid "Current Directory: %1"
 msgstr "Қапшықты құру"
 
-#: filewidgets/kfilewidget.cpp:2206 widgets/kfileitemactions.cpp:869
+#: filewidgets/kfilewidget.cpp:2203 widgets/kfileitemactions.cpp:866
 #, kde-format
 msgid "&Open"
 msgstr "&Ашу"
 
-#: filewidgets/kfilewidget.cpp:2320
+#: filewidgets/kfilewidget.cpp:2317
 #, kde-format
 msgid "Icon size: %1 pixels"
 msgstr "Таңбаша өлшемі: %1 пиксел"
 
-#: filewidgets/kfilewidget.cpp:2487
+#: filewidgets/kfilewidget.cpp:2484
 #, kde-format
 msgid "Automatically select filename e&xtension (%1)"
 msgstr "Файл жұ&рнағын (%1) автоматты түрде таңдау"
 
-#: filewidgets/kfilewidget.cpp:2488
+#: filewidgets/kfilewidget.cpp:2485
 #, kde-format
 msgid "the extension <b>%1</b>"
 msgstr "жұрнағы <b>%1</b>"
 
-#: filewidgets/kfilewidget.cpp:2494
+#: filewidgets/kfilewidget.cpp:2491
 #, kde-format
 msgid "Automatically select filename e&xtension"
 msgstr "Файл жұ&рнағын автоматты түрде таңдау"
 
-#: filewidgets/kfilewidget.cpp:2495
+#: filewidgets/kfilewidget.cpp:2492
 #, kde-format
 msgid "a suitable extension"
 msgstr "лайықты жұрнақ"
 
-#: filewidgets/kfilewidget.cpp:2503
+#: filewidgets/kfilewidget.cpp:2500
 #, kde-format
 msgid ""
 "This option enables some convenient features for saving files with "
@@ -3651,20 +3651,20 @@ msgstr ""
 "тасталады).</li></ol>Күмәндансаңыз, бұл параметрді қосылған күйінде "
 "қалдырыңыз, ол файлыңызды басқаруға ыңғайлы."
 
-#: filewidgets/kfilewidget.cpp:2981
+#: filewidgets/kfilewidget.cpp:2978
 #, fuzzy, kde-format
 #| msgid "&Filter:"
 msgid "&File type:"
 msgstr "&Сүзгі:"
 
-#: filewidgets/kfilewidget.cpp:2985
+#: filewidgets/kfilewidget.cpp:2982
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format that the "
 "file will be saved as.</qt>"
 msgstr ""
 
-#: filewidgets/kfilewidget.cpp:2987
+#: filewidgets/kfilewidget.cpp:2984
 #, kde-format
 msgid ""
 "<qt>This is the file type selector. It is used to select the format of the "
@@ -3834,7 +3834,7 @@ msgstr ""
 "Жаңа қапшықтын орны:\n"
 "%1"
 
-#: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:405
+#: filewidgets/knewfilemenu.cpp:1529 widgets/kpropertiesdialogbuiltin_p.cpp:396
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Enter a different name"
@@ -3885,48 +3885,48 @@ msgstr "Таңбашаны &таңдау:"
 msgid "You can change the icon later in folder properties."
 msgstr ""
 
-#: filewidgets/kurlnavigator.cpp:637
+#: filewidgets/kurlnavigator.cpp:636
 #, fuzzy, kde-format
 #| msgid "Location:"
 msgid "Copy Location"
 msgstr "Орналасуы:"
 
 #. i18n: ectx: property (text), widget (QPushButton, pasteButton)
-#: filewidgets/kurlnavigator.cpp:641 widgets/checksumswidget.ui:42
+#: filewidgets/kurlnavigator.cpp:640 widgets/checksumswidget.ui:42
 #, kde-format
 msgid "Paste"
 msgstr "Орналастыру"
 
-#: filewidgets/kurlnavigator.cpp:661
+#: filewidgets/kurlnavigator.cpp:660
 #, fuzzy, kde-format
 #| msgid "Open With"
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Tab"
 msgstr "Мынамен ашу"
 
-#: filewidgets/kurlnavigator.cpp:669
+#: filewidgets/kurlnavigator.cpp:668
 #, fuzzy, kde-format
 #| msgid "Open With"
 msgctxt "@item:inmenu"
 msgid "Open \"%1\" in New Window"
 msgstr "Мынамен ашу"
 
-#: filewidgets/kurlnavigator.cpp:678
+#: filewidgets/kurlnavigator.cpp:677
 #, kde-format
 msgid "Edit"
 msgstr "Өңдеу"
 
-#: filewidgets/kurlnavigator.cpp:681
+#: filewidgets/kurlnavigator.cpp:680
 #, kde-format
 msgid "Navigate"
 msgstr "Ауысу"
 
-#: filewidgets/kurlnavigator.cpp:696
+#: filewidgets/kurlnavigator.cpp:695
 #, kde-format
 msgid "Show Full Path"
 msgstr "Толық жолы"
 
-#: filewidgets/kurlnavigator.cpp:873
+#: filewidgets/kurlnavigator.cpp:872
 #, fuzzy, kde-kuit-format
 #| msgid "Do you really want to move this item to the trash?"
 #| msgid_plural "Do you really want to move these %1 items to the trash?"
@@ -3940,7 +3940,7 @@ msgctxt "@action:inmenu"
 msgid "More"
 msgstr "Әрі"
 
-#: filewidgets/kurlnavigatordropdownbutton.cpp:21
+#: filewidgets/kurlnavigatordropdownbutton.cpp:22
 #, kde-format
 msgctxt "@action:button opening a list of locations"
 msgid "Go to Location on Path"
@@ -3955,19 +3955,19 @@ msgctxt ""
 msgid "Places"
 msgstr "Орындар"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:155
+#: filewidgets/kurlnavigatorschemecombo.cpp:156
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Devices"
 msgstr "Құрлығылар"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:159
+#: filewidgets/kurlnavigatorschemecombo.cpp:160
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Subversion"
 msgstr "Субнұсқа"
 
-#: filewidgets/kurlnavigatorschemecombo.cpp:163
+#: filewidgets/kurlnavigatorschemecombo.cpp:164
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Other"
@@ -3989,19 +3989,19 @@ msgstr "Орынын ауыстыру үшін түртіңіз"
 msgid "Click to Edit Location"
 msgstr "Орынын өзгерту үшін түртіңіз"
 
-#: gui/applicationlauncherjob.cpp:125 gui/kprocessrunner.cpp:256
+#: gui/applicationlauncherjob.cpp:124 gui/kprocessrunner.cpp:253
 #, kde-format
 msgid "You are not authorized to execute this file."
 msgstr "Бұл файлды орындауға рұқсатыңыз жоқ."
 
-#: gui/applicationlauncherjob.cpp:141 gui/commandlauncherjob.cpp:116
+#: gui/applicationlauncherjob.cpp:140 gui/commandlauncherjob.cpp:116
 #, fuzzy, kde-format
 #| msgid "Launching %1"
 msgctxt "Launching application"
 msgid "Launching %1"
 msgstr "%1 дегенді жегу"
 
-#: gui/applicationlauncherjob.cpp:178
+#: gui/applicationlauncherjob.cpp:177
 #, fuzzy, kde-format
 #| msgid "Unable to make the service %1 executable, aborting execution"
 msgid ""
@@ -4009,12 +4009,12 @@ msgid ""
 "%2."
 msgstr "%1 қызметі орындалатын қылу болмады да, доғарылды"
 
-#: gui/applicationlauncherjob.cpp:302 gui/openurljob.cpp:771
+#: gui/applicationlauncherjob.cpp:301 gui/openurljob.cpp:769
 #, kde-format
 msgid "You are not authorized to select an application to open this file."
 msgstr "Бұл файлды ашатын қолданбаны таңдауға рұқсатыңыз жоқ."
 
-#: gui/applicationlauncherjob.cpp:310
+#: gui/applicationlauncherjob.cpp:309
 #, kde-format
 msgid ""
 "Internal error: could not prompt the user for which application to start"
@@ -4026,18 +4026,18 @@ msgctxt "An error message"
 msgid "Empty command provided"
 msgstr ""
 
-#: gui/faviconrequestjob.cpp:108
+#: gui/faviconrequestjob.cpp:105
 #, fuzzy, kde-format
 #| msgid "No media in device for %1"
 msgid "No favicon found for %1"
 msgstr "%1 құрылғысында тасушы жоқ"
 
-#: gui/faviconrequestjob.cpp:156
+#: gui/faviconrequestjob.cpp:153
 #, kde-format
 msgid "Error saving image to %1"
 msgstr ""
 
-#: gui/faviconrequestjob.cpp:166
+#: gui/faviconrequestjob.cpp:163
 #, kde-format
 msgid "Icon file too big, download aborted"
 msgstr ""
@@ -4048,20 +4048,20 @@ msgctxt "%1 is a file url"
 msgid "FilePreviewJob: skipping an empty file, might be a broken symlink: %1"
 msgstr ""
 
-#: gui/kemailclientlauncherjob.cpp:119
+#: gui/kemailclientlauncherjob.cpp:114
 #, fuzzy, kde-format
 #| msgid "Cannot open file"
 msgctxt "@info"
 msgid "Failed to open email client"
 msgstr "Файл ашылмады"
 
-#: gui/kemailclientlauncherjob.cpp:127
+#: gui/kemailclientlauncherjob.cpp:122
 #, fuzzy, kde-format
 #| msgid "No media in device for %1"
 msgid "No mail client found"
 msgstr "%1 құрылғысында тасушы жоқ"
 
-#: gui/kprocessrunner.cpp:127
+#: gui/kprocessrunner.cpp:124
 #, fuzzy, kde-format
 #| msgid ""
 #| "The desktop entry of type\n"
@@ -4076,12 +4076,12 @@ msgstr ""
 "%1'\n"
 "деген түрі беймәлім."
 
-#: gui/kprocessrunner.cpp:303
+#: gui/kprocessrunner.cpp:300
 #, kde-format
 msgid "Launching %1"
 msgstr "%1 дегенді жегу"
 
-#: gui/kprocessrunner.cpp:497
+#: gui/kprocessrunner.cpp:494
 #, fuzzy, kde-kuit-format
 #| msgid "The file \"%1\" could not be found"
 msgctxt "@info"
@@ -4093,12 +4093,12 @@ msgstr "\"%1\" файлы табылмады"
 msgid "No terminal emulator found"
 msgstr ""
 
-#: gui/openurljob.cpp:184
+#: gui/openurljob.cpp:182
 #, kde-format
 msgid "Failed to open %1"
 msgstr ""
 
-#: gui/openurljob.cpp:321
+#: gui/openurljob.cpp:319
 #, kde-format
 msgid ""
 "The desktop entry file\n"
@@ -4109,7 +4109,7 @@ msgstr ""
 "деген desktop файлының түрі\n"
 "Link, бірақ URL=... жазбасы жоқ."
 
-#: gui/openurljob.cpp:484
+#: gui/openurljob.cpp:482
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt>The file <b>%1</b> is an executable program. For safety it will not "
@@ -4121,20 +4121,20 @@ msgstr ""
 "<qt><b>%1</b> файлы - орындалатын бағдарлама. Сақтық үшін ол іске қосылмайды."
 "</qt>"
 
-#: gui/openurljob.cpp:528
+#: gui/openurljob.cpp:526
 #, kde-format
 msgid ""
 "For security reasons, launching executables is not allowed in this context."
 msgstr ""
 
-#: gui/openurljob.cpp:558
+#: gui/openurljob.cpp:556
 #, kde-format
 msgid ""
 "The program \"%1\" needs to have executable permission before it can be "
 "launched."
 msgstr ""
 
-#: gui/openurljob.cpp:569
+#: gui/openurljob.cpp:567
 #, fuzzy, kde-format
 #| msgid "<qt>The template file <b>%1</b> does not exist.</qt>"
 msgid ""
@@ -4142,12 +4142,12 @@ msgid ""
 "%2."
 msgstr "<qt><b>%1</b> деген үлгі файл жоқ.</qt>"
 
-#: gui/openurljob.cpp:655
+#: gui/openurljob.cpp:653
 #, kde-format
 msgid "The desktop entry file %1 has no Type=... entry."
 msgstr "%1 desktop файлында Type=... деген жазуы жоқ."
 
-#: gui/openurljob.cpp:757
+#: gui/openurljob.cpp:755
 #, kde-format
 msgid ""
 "This file is incomplete and should not be opened.\n"
@@ -4155,13 +4155,13 @@ msgid ""
 "or downloads."
 msgstr ""
 
-#: gui/openurljob.cpp:783
+#: gui/openurljob.cpp:781
 #, fuzzy, kde-format
 #| msgid "Cannot open file"
 msgid "Failed to open the file."
 msgstr "Файл ашылмады"
 
-#: gui/openurljob.cpp:817
+#: gui/openurljob.cpp:815
 #, fuzzy, kde-format
 #| msgid "The file \"%1\" could not be found"
 msgid "The program \"%1\" could not be launched."
@@ -4172,7 +4172,7 @@ msgstr "\"%1\" файлы табылмады"
 msgid "Failed to launch process (status code: %1)"
 msgstr ""
 
-#: kioexec/kioexecd.cpp:86
+#: kioexec/kioexecd.cpp:85
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4180,19 +4180,19 @@ msgid ""
 "upload the changes?"
 msgstr ""
 
-#: kioexec/kioexecd.cpp:87 kioexec/main.cpp:240 kioexec/main.cpp:250
+#: kioexec/kioexecd.cpp:86 kioexec/main.cpp:240 kioexec/main.cpp:250
 #, fuzzy, kde-format
 #| msgid "File name:"
 msgid "File Changed"
 msgstr "Файл атауы:"
 
-#: kioexec/kioexecd.cpp:88 kioexec/main.cpp:251
+#: kioexec/kioexecd.cpp:87 kioexec/main.cpp:251
 #, fuzzy, kde-format
 #| msgid "Reload"
 msgid "Upload"
 msgstr "Қайта жүктеу"
 
-#: kioexec/kioexecd.cpp:89 kioexec/main.cpp:252
+#: kioexec/kioexecd.cpp:88 kioexec/main.cpp:252
 #, fuzzy, kde-format
 #| msgid "Do Not Store"
 msgid "Do Not Upload"
@@ -4310,7 +4310,7 @@ msgstr ""
 msgid "URL(s) or local file(s) used for 'command'"
 msgstr ""
 
-#: kioworkers/file/file.cpp:761 kioworkers/file/file.cpp:827
+#: kioworkers/file/file.cpp:758 kioworkers/file/file.cpp:824
 #, fuzzy, kde-format
 #| msgid "Could not change ownership for %1."
 msgctxt "@info"
@@ -4319,7 +4319,7 @@ msgid ""
 "%1"
 msgstr "%1 дегеннің иелігі өзгертілмеді."
 
-#: kioworkers/file/file.cpp:818
+#: kioworkers/file/file.cpp:815
 #, kde-format
 msgid ""
 "Could not change permissions for\n"
@@ -4328,18 +4328,18 @@ msgstr ""
 "%1\n"
 "үшін қатынау рұқсаты өзгертілмеді"
 
-#: kioworkers/file/file.cpp:922 kioworkers/file/file.cpp:1014
+#: kioworkers/file/file.cpp:919 kioworkers/file/file.cpp:1011
 #, fuzzy, kde-format
 #| msgid "Could Not Rename Temporary File"
 msgid "Could not open temporary file"
 msgstr "Уақытша файлды қайта атауы болмады"
 
-#: kioworkers/file/file.cpp:946
+#: kioworkers/file/file.cpp:943
 #, kde-format
 msgid "Could not find program \"mount\""
 msgstr "\"mount\" бағдарламасы табылмады"
 
-#: kioworkers/file/file.cpp:1023
+#: kioworkers/file/file.cpp:1020
 #, kde-format
 msgid "Could not find program \"umount\""
 msgstr "\"umount\" бағдарламасы табылмады"
@@ -4366,38 +4366,38 @@ msgstr "%1 деген пайдаланушының id параметры жоқ"
 msgid "Could not get group id for given group name %1"
 msgstr "%1 деген топтың id параметры жоқ"
 
-#: kioworkers/file/file_unix_copy.cpp:1156
+#: kioworkers/file/file_unix_copy.cpp:1154
 #, kde-format
 msgid "Writing the copied data to the device..."
 msgstr ""
 
-#: kioworkers/file/file_unix_copy.cpp:1481
+#: kioworkers/file/file_unix_copy.cpp:1479
 #, kde-format
 msgid "Malformed batch copy request"
 msgstr ""
 
-#: kioworkers/ftp/ftp.cpp:374
+#: kioworkers/ftp/ftp.cpp:372
 #, kde-format
 msgid "Opening connection to host %1"
 msgstr "%1 хостымен қосылым орнату"
 
-#: kioworkers/ftp/ftp.cpp:389
+#: kioworkers/ftp/ftp.cpp:387
 #, kde-format
 msgid "Connected to host %1"
 msgstr "%1 хостымен қосылым орнатылды"
 
-#: kioworkers/ftp/ftp.cpp:497
+#: kioworkers/ftp/ftp.cpp:495
 #, fuzzy, kde-format
 #| msgid "%1 (%2)"
 msgid "%1 (Error %2)"
 msgstr "%1 (%2)"
 
-#: kioworkers/ftp/ftp.cpp:527
+#: kioworkers/ftp/ftp.cpp:525
 #, kde-format
 msgid "Sending login information"
 msgstr "Тіркеу мәліметін жіберу"
 
-#: kioworkers/ftp/ftp.cpp:577
+#: kioworkers/ftp/ftp.cpp:575
 #, kde-format
 msgid ""
 "Message sent:\n"
@@ -4414,32 +4414,32 @@ msgstr ""
 "%2\n"
 "\n"
 
-#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:229
+#: kioworkers/ftp/ftp.cpp:586 kioworkers/http/http.cpp:229
 #, kde-format
 msgid "You need to supply a username and a password to access this site."
 msgstr "Бұл сайтқа қатынау үшін атауы мен пароль талап етіледі."
 
-#: kioworkers/ftp/ftp.cpp:590 kioworkers/http/http.cpp:231
+#: kioworkers/ftp/ftp.cpp:588 kioworkers/http/http.cpp:231
 #, kde-format
 msgid "Site:"
 msgstr "Сайт:"
 
-#: kioworkers/ftp/ftp.cpp:591 kioworkers/ftp/ftp.cpp:2748
+#: kioworkers/ftp/ftp.cpp:589 kioworkers/ftp/ftp.cpp:2746
 #, kde-format
 msgid "<b>%1</b>"
 msgstr "<b>%1</b>"
 
-#: kioworkers/ftp/ftp.cpp:684
+#: kioworkers/ftp/ftp.cpp:682
 #, kde-format
 msgid "Login OK"
 msgstr "Кіру сәтті өтті"
 
-#: kioworkers/ftp/ftp.cpp:712
+#: kioworkers/ftp/ftp.cpp:710
 #, kde-format
 msgid "Could not login to %1."
 msgstr "%1 дегенге кіру болмады."
 
-#: kioworkers/ftp/ftp.cpp:1097
+#: kioworkers/ftp/ftp.cpp:1095
 #, fuzzy, kde-format
 #| msgid "Launching %1"
 msgid ""
@@ -4447,7 +4447,7 @@ msgid ""
 "The server said: \"%1\""
 msgstr "%1 дегенді жегу"
 
-#: kioworkers/ftp/ftp.cpp:2743 kioworkers/http/http.cpp:253
+#: kioworkers/ftp/ftp.cpp:2741 kioworkers/http/http.cpp:253
 #, kde-format
 msgid ""
 "You need to supply a username and a password for the proxy server listed "
@@ -4456,12 +4456,12 @@ msgstr ""
 "Осы прокси-сервер арқылы басқа сайттарға  қатынау үшін пайдаланушының атауы "
 "мен паролі қажет."
 
-#: kioworkers/ftp/ftp.cpp:2747 kioworkers/http/http.cpp:257
+#: kioworkers/ftp/ftp.cpp:2745 kioworkers/http/http.cpp:257
 #, kde-format
 msgid "Proxy:"
 msgstr "Прокси:"
 
-#: kioworkers/ftp/ftp.cpp:2750
+#: kioworkers/ftp/ftp.cpp:2748
 #, kde-format
 msgid "Proxy Authentication Failed."
 msgstr "Прокси аутентификациясы өтпеді."
@@ -4521,7 +4521,7 @@ msgid ""
 msgstr "Куәлік келешекте қосымша сұрақсыз үнемі қабылдансын ба?"
 
 #: kioworkers/http/http.cpp:349 widgets/sslui.cpp:60 widgets/sslui.cpp:96
-#: widgets/widgetsaskuseractionhandler.cpp:526
+#: widgets/widgetsaskuseractionhandler.cpp:525
 #, kde-format
 msgid "Server Authentication"
 msgstr "Сервер аутентификациясы"
@@ -4797,30 +4797,30 @@ msgstr ""
 msgid "Restore a trashed file to its original location"
 msgstr ""
 
-#: kioworkers/trash/trashimpl.cpp:1341
+#: kioworkers/trash/trashimpl.cpp:1337
 #, kde-format
 msgid "The trash is full. Empty it or remove items manually."
 msgstr ""
 
-#: kpasswdserver/kpasswdserver.cpp:614
+#: kpasswdserver/kpasswdserver.cpp:613
 #, fuzzy, kde-format
 #| msgid "  Do you want to retry?"
 msgid "Do you want to retry?"
 msgstr "  Қайталап көргіңіз келе ме?"
 
-#: kpasswdserver/kpasswdserver.cpp:618
+#: kpasswdserver/kpasswdserver.cpp:617
 #, fuzzy, kde-format
 #| msgid "Server Authentication"
 msgid "Retry Authentication"
 msgstr "Сервер аутентификациясы"
 
-#: kpasswdserver/kpasswdserver.cpp:621
+#: kpasswdserver/kpasswdserver.cpp:620
 #, kde-format
 msgctxt "@action:button filter-continue"
 msgid "Retry"
 msgstr ""
 
-#: kpasswdserver/kpasswdserver.cpp:901
+#: kpasswdserver/kpasswdserver.cpp:900
 #, fuzzy, kde-format
 #| msgid "Authorization Dialog"
 msgid "Authentication Dialog"
@@ -5012,30 +5012,30 @@ msgstr ""
 msgid "Copy"
 msgstr "Көшіріп алу"
 
-#: widgets/dropjob.cpp:204
+#: widgets/dropjob.cpp:203
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Cancel"
 msgid "C&ancel"
 msgstr "Қайту"
 
-#: widgets/dropjob.cpp:318
+#: widgets/dropjob.cpp:317
 #, kde-format
 msgid "&Move Here"
 msgstr ""
 
-#: widgets/dropjob.cpp:324
+#: widgets/dropjob.cpp:323
 #, kde-format
 msgctxt "@action:inmenu Download contents of URL here"
 msgid "&Download Here"
 msgstr ""
 
-#: widgets/dropjob.cpp:324
+#: widgets/dropjob.cpp:323
 #, kde-format
 msgid "&Copy Here"
 msgstr ""
 
-#: widgets/dropjob.cpp:331
+#: widgets/dropjob.cpp:330
 #, kde-format
 msgid "&Link Here"
 msgstr ""
@@ -5086,12 +5086,12 @@ msgstr "Қапшықты жасау"
 msgid "Copying"
 msgstr "Көшірмелеу"
 
-#: widgets/fileundomanager.cpp:133 widgets/renamedialog.cpp:429
+#: widgets/fileundomanager.cpp:133 widgets/renamedialog.cpp:424
 #, kde-format
 msgid "Source"
 msgstr "Неден"
 
-#: widgets/fileundomanager.cpp:134 widgets/renamedialog.cpp:431
+#: widgets/fileundomanager.cpp:134 widgets/renamedialog.cpp:426
 #, kde-format
 msgid "Destination"
 msgstr "Неге"
@@ -5247,7 +5247,7 @@ msgstr ""
 msgid "Undo File Copy Confirmation"
 msgstr "Көшіріп алудан қайтуды құптау"
 
-#: widgets/jobuidelegate.cpp:231
+#: widgets/jobuidelegate.cpp:225
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -5261,24 +5261,24 @@ msgid ""
 msgstr ""
 "Шелектегілерінің барлығын мүлдем өшірмексіз бе? Бұл амалдан қайтуға болмайды."
 
-#: widgets/jobuidelegate.cpp:234 widgets/jobuidelegate.cpp:248
-#: widgets/jobuidelegate.cpp:260 widgets/widgetsaskuseractionhandler.cpp:205
+#: widgets/jobuidelegate.cpp:228 widgets/jobuidelegate.cpp:242
+#: widgets/jobuidelegate.cpp:254 widgets/widgetsaskuseractionhandler.cpp:204
 #, fuzzy, kde-format
 #| msgid "Delete Entry"
 msgid "Delete Permanently"
 msgstr "Жазуды өшіру"
 
-#: widgets/jobuidelegate.cpp:235 widgets/jobuidelegate.cpp:249
-#: widgets/widgetsaskuseractionhandler.cpp:248
-#: widgets/widgetsaskuseractionhandler.cpp:270
-#: widgets/widgetsaskuseractionhandler.cpp:292
+#: widgets/jobuidelegate.cpp:229 widgets/jobuidelegate.cpp:243
+#: widgets/widgetsaskuseractionhandler.cpp:247
+#: widgets/widgetsaskuseractionhandler.cpp:269
+#: widgets/widgetsaskuseractionhandler.cpp:291
 #, fuzzy, kde-format
 #| msgid "Delete Entry"
 msgctxt "@action:button"
 msgid "Delete Permanently"
 msgstr "Жазуды өшіру"
 
-#: widgets/jobuidelegate.cpp:244
+#: widgets/jobuidelegate.cpp:238
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -5294,7 +5294,7 @@ msgid_plural ""
 msgstr[0] ""
 "Шелектегілерінің барлығын мүлдем өшірмексіз бе? Бұл амалдан қайтуға болмайды."
 
-#: widgets/jobuidelegate.cpp:259 widgets/widgetsaskuseractionhandler.cpp:299
+#: widgets/jobuidelegate.cpp:253 widgets/widgetsaskuseractionhandler.cpp:298
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -5307,13 +5307,13 @@ msgid ""
 msgstr ""
 "Шелектегілерінің барлығын мүлдем өшірмексіз бе? Бұл амалдан қайтуға болмайды."
 
-#: widgets/jobuidelegate.cpp:261 widgets/widgetsaskuseractionhandler.cpp:301
+#: widgets/jobuidelegate.cpp:255 widgets/widgetsaskuseractionhandler.cpp:300
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Trash"
 msgstr "Шелекті босату"
 
-#: widgets/jobuidelegate.cpp:271 widgets/widgetsaskuseractionhandler.cpp:307
+#: widgets/jobuidelegate.cpp:265 widgets/widgetsaskuseractionhandler.cpp:306
 #, fuzzy, kde-kuit-format
 #| msgid "Do you really want to move this item to the trash?"
 #| msgid_plural "Do you really want to move these %1 items to the trash?"
@@ -5323,7 +5323,7 @@ msgid ""
 "filename>"
 msgstr "Осы %1 нысанды Шелекке тастамақсыз ба?"
 
-#: widgets/jobuidelegate.cpp:280
+#: widgets/jobuidelegate.cpp:274
 #, fuzzy, kde-format
 #| msgid "Do you really want to move this item to the trash?"
 #| msgid_plural "Do you really want to move these %1 items to the trash?"
@@ -5331,151 +5331,151 @@ msgid "Do you really want to move this item to the Trash?"
 msgid_plural "Do you really want to move these %1 items to the Trash?"
 msgstr[0] "Осы %1 нысанды Шелекке тастамақсыз ба?"
 
-#: widgets/kacleditwidget.cpp:71
+#: widgets/kacleditwidget.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Add…"
 msgstr ""
 
-#: widgets/kacleditwidget.cpp:75
+#: widgets/kacleditwidget.cpp:70
 #, fuzzy, kde-format
 #| msgid "Edit"
 msgctxt "@action:button"
 msgid "Edit…"
 msgstr "Өңдеу"
 
-#: widgets/kacleditwidget.cpp:79
+#: widgets/kacleditwidget.cpp:74
 #, fuzzy, kde-format
 #| msgid "Delete"
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Өшіру"
 
-#: widgets/kacleditwidget.cpp:226
+#: widgets/kacleditwidget.cpp:221
 #, fuzzy, kde-format
 #| msgid "Owner"
 msgctxt "Unix permissions"
 msgid "Owner"
 msgstr "Иесі"
 
-#: widgets/kacleditwidget.cpp:230
+#: widgets/kacleditwidget.cpp:225
 #, fuzzy, kde-format
 #| msgid "Owning Group"
 msgctxt "UNIX permissions"
 msgid "Owning Group"
 msgstr "Ие тобы"
 
-#: widgets/kacleditwidget.cpp:234 widgets/kacleditwidget.cpp:246
+#: widgets/kacleditwidget.cpp:229 widgets/kacleditwidget.cpp:241
 #, fuzzy, kde-format
 #| msgid "Others"
 msgctxt "UNIX permissions"
 msgid "Others"
 msgstr "Өзгелері"
 
-#: widgets/kacleditwidget.cpp:238
+#: widgets/kacleditwidget.cpp:233
 #, fuzzy, kde-format
 #| msgid "Mask"
 msgctxt "UNIX permissions"
 msgid "Mask"
 msgstr "Қалқасы"
 
-#: widgets/kacleditwidget.cpp:242
+#: widgets/kacleditwidget.cpp:237
 #, fuzzy, kde-format
 #| msgid "Named User"
 msgctxt "UNIX permissions"
 msgid "Named User"
 msgstr "Аталған пайдаланушы"
 
-#: widgets/kacleditwidget.cpp:253
+#: widgets/kacleditwidget.cpp:248
 #, fuzzy, kde-format
 #| msgid " (Default)"
 msgid "Owner (Default)"
 msgstr " (Әдеттегі)"
 
-#: widgets/kacleditwidget.cpp:383
+#: widgets/kacleditwidget.cpp:378
 #, kde-format
 msgid "Edit ACL Entry"
 msgstr "ACL жазуын өңдеу"
 
-#: widgets/kacleditwidget.cpp:386
+#: widgets/kacleditwidget.cpp:381
 #, kde-format
 msgid "Entry Type"
 msgstr "Жазудың түрі"
 
-#: widgets/kacleditwidget.cpp:393
+#: widgets/kacleditwidget.cpp:388
 #, kde-format
 msgid "Default for new files in this folder"
 msgstr "Осы қапшықтағы жаңа файлдар үшін әдетті"
 
-#: widgets/kacleditwidget.cpp:400
+#: widgets/kacleditwidget.cpp:395
 #, kde-format
 msgid "Owner"
 msgstr "Иесі"
 
-#: widgets/kacleditwidget.cpp:405
+#: widgets/kacleditwidget.cpp:400
 #, kde-format
 msgid "Owning Group"
 msgstr "Ие тобы"
 
-#: widgets/kacleditwidget.cpp:410 widgets/kpropertiesdialogbuiltin_p.cpp:1504
+#: widgets/kacleditwidget.cpp:405 widgets/kpropertiesdialogbuiltin_p.cpp:1495
 #, kde-format
 msgid "Others"
 msgstr "Өзгелері"
 
-#: widgets/kacleditwidget.cpp:415
+#: widgets/kacleditwidget.cpp:410
 #, kde-format
 msgid "Mask"
 msgstr "Қалқасы"
 
-#: widgets/kacleditwidget.cpp:420
+#: widgets/kacleditwidget.cpp:415
 #, kde-format
 msgid "Named user"
 msgstr "Аталған пайдаланушы"
 
-#: widgets/kacleditwidget.cpp:425
+#: widgets/kacleditwidget.cpp:420
 #, kde-format
 msgid "Named group"
 msgstr "Аталған топ"
 
-#: widgets/kacleditwidget.cpp:443
+#: widgets/kacleditwidget.cpp:438
 #, kde-format
 msgid "User: "
 msgstr "Пайдаланушы: "
 
-#: widgets/kacleditwidget.cpp:457
+#: widgets/kacleditwidget.cpp:452
 #, kde-format
 msgid "Group: "
 msgstr "Тобы: "
 
-#: widgets/kacleditwidget.cpp:595
+#: widgets/kacleditwidget.cpp:590
 #, kde-format
 msgid "Type"
 msgstr "Түрі"
 
-#: widgets/kacleditwidget.cpp:596
+#: widgets/kacleditwidget.cpp:591
 #, kde-format
 msgid "Name"
 msgstr "Атауы"
 
-#: widgets/kacleditwidget.cpp:597
+#: widgets/kacleditwidget.cpp:592
 #, kde-format
 msgctxt "read permission"
 msgid "r"
 msgstr "r"
 
-#: widgets/kacleditwidget.cpp:598
+#: widgets/kacleditwidget.cpp:593
 #, kde-format
 msgctxt "write permission"
 msgid "w"
 msgstr "w"
 
-#: widgets/kacleditwidget.cpp:599
+#: widgets/kacleditwidget.cpp:594
 #, kde-format
 msgctxt "execute permission"
 msgid "x"
 msgstr "x"
 
-#: widgets/kacleditwidget.cpp:600
+#: widgets/kacleditwidget.cpp:595
 #, kde-format
 msgid "Effective"
 msgstr "Эффективті бит"
@@ -5533,24 +5533,24 @@ msgctxt "@title:column"
 msgid "Type"
 msgstr "Түрі"
 
-#: widgets/kfileitemactions.cpp:251
+#: widgets/kfileitemactions.cpp:248
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Actions"
 msgstr "&Әрекеттер"
 
-#: widgets/kfileitemactions.cpp:600
+#: widgets/kfileitemactions.cpp:597
 #, kde-format
 msgid "Open &with %1"
 msgstr "%1 көмегімен ашу:"
 
-#: widgets/kfileitemactions.cpp:602
+#: widgets/kfileitemactions.cpp:599
 #, kde-format
 msgctxt "@item:inmenu Open With, %1 is application name"
 msgid "%1"
 msgstr "%1"
 
-#: widgets/kfileitemactions.cpp:777
+#: widgets/kfileitemactions.cpp:774
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "&Open With"
@@ -5559,7 +5559,7 @@ msgid "&Open Folder With…"
 msgid_plural "&Open Folders With…"
 msgstr[0] "&Мынамен ашу"
 
-#: widgets/kfileitemactions.cpp:777
+#: widgets/kfileitemactions.cpp:774
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "&Open With"
@@ -5567,14 +5567,14 @@ msgctxt "@action:inmenu"
 msgid "&Open With…"
 msgstr "&Мынамен ашу"
 
-#: widgets/kfileitemactions.cpp:835
+#: widgets/kfileitemactions.cpp:832
 #, fuzzy, kde-format
 #| msgid "Exec"
 msgctxt "@action:inmenu"
 msgid "&Run Executable"
 msgstr "Орындау"
 
-#: widgets/kfileitemactions.cpp:857
+#: widgets/kfileitemactions.cpp:854
 #, fuzzy, kde-format
 #| msgid "&Open with %1"
 msgctxt "@action:inmenu"
@@ -5582,12 +5582,12 @@ msgid "&Open folder with %2"
 msgid_plural "&Open folders with %2"
 msgstr[0] "%1 көмегімен &ашу"
 
-#: widgets/kfileitemactions.cpp:858
+#: widgets/kfileitemactions.cpp:855
 #, kde-format
 msgid "&Open with %1"
 msgstr "%1 көмегімен &ашу"
 
-#: widgets/kfileitemactions.cpp:891
+#: widgets/kfileitemactions.cpp:888
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "&Open With"
@@ -5596,27 +5596,27 @@ msgid "&Open Folder With"
 msgid_plural "&Open Folders With"
 msgstr[0] "&Мынамен ашу"
 
-#: widgets/kfileitemactions.cpp:891
+#: widgets/kfileitemactions.cpp:888
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Open With"
 msgstr "&Мынамен ашу"
 
-#: widgets/kfileitemactions.cpp:902
+#: widgets/kfileitemactions.cpp:899
 #, fuzzy, kde-format
 #| msgid "&Application"
 msgctxt "@action:inmenu Open With"
 msgid "&Other Application…"
 msgstr "Қолд&анба"
 
-#: widgets/kfileitemdelegate.cpp:211
+#: widgets/kfileitemdelegate.cpp:210
 #, kde-format
 msgctxt "Items in a folder"
 msgid "1 item"
 msgid_plural "%1 items"
 msgstr[0] "%1 нысан"
 
-#: widgets/kfileitemdelegate.cpp:266 widgets/kfileitemdelegate.cpp:270
+#: widgets/kfileitemdelegate.cpp:265 widgets/kfileitemdelegate.cpp:269
 #, kde-format
 msgctxt "@info mimetype"
 msgid "Unknown"
@@ -5649,7 +5649,7 @@ msgid "Change..."
 msgstr "Ө&згерту..."
 
 #. i18n: ectx: property (text), widget (QLabel, locationLabel_Left)
-#: widgets/kfilepropspluginwidget.ui:204 widgets/kurlrequesterdialog.cpp:44
+#: widgets/kfilepropspluginwidget.ui:204 widgets/kurlrequesterdialog.cpp:42
 #, kde-format
 msgid "Location:"
 msgstr "Орналасуы:"
@@ -5755,17 +5755,17 @@ msgstr ""
 msgid "Unknown size"
 msgstr "Беймәлім хост"
 
-#: widgets/kopenwithdialog.cpp:301
+#: widgets/kopenwithdialog.cpp:296
 #, kde-format
 msgid "Known Applications"
 msgstr "Мәлім қолданбалар"
 
-#: widgets/kopenwithdialog.cpp:565
+#: widgets/kopenwithdialog.cpp:560
 #, kde-format
 msgid "Open With"
 msgstr "Мынамен ашу"
 
-#: widgets/kopenwithdialog.cpp:570
+#: widgets/kopenwithdialog.cpp:565
 #, kde-format
 msgid ""
 "<qt>Select the program that should be used to open <b>%1</b>. If the program "
@@ -5775,34 +5775,34 @@ msgstr ""
 "тізімде болмаса, оның атауын келтіріңіз немесе \"Шолу\" батырмасын басыңыз.</"
 "qt>"
 
-#: widgets/kopenwithdialog.cpp:577
+#: widgets/kopenwithdialog.cpp:572
 #, kde-format
 msgid "Choose the name of the program with which to open the selected files."
 msgstr "Таңдалған файлдарды ашатын бағдарламаның атауын келтіріңіз."
 
-#: widgets/kopenwithdialog.cpp:598
+#: widgets/kopenwithdialog.cpp:593
 #, kde-format
 msgid "<qt>Select the program you want to use to open the file<br/>%1</qt>"
 msgstr ""
 
-#: widgets/kopenwithdialog.cpp:600
+#: widgets/kopenwithdialog.cpp:595
 #, kde-format
 msgid "<qt>Select the program you want to use to open the file.</qt>"
 msgid_plural ""
 "<qt>Select the program you want to use to open the %1 files.</qt>"
 msgstr[0] ""
 
-#: widgets/kopenwithdialog.cpp:605 widgets/kopenwithdialog.cpp:638
+#: widgets/kopenwithdialog.cpp:600 widgets/kopenwithdialog.cpp:633
 #, kde-format
 msgid "Choose Application"
 msgstr "Қолданбаны таңдау"
 
-#: widgets/kopenwithdialog.cpp:622
+#: widgets/kopenwithdialog.cpp:617
 #, kde-format
 msgid "Choose Application for %1"
 msgstr "%1 үшін қолданбаны таңдау"
 
-#: widgets/kopenwithdialog.cpp:624
+#: widgets/kopenwithdialog.cpp:619
 #, kde-format
 msgid ""
 "<qt>Select the program for the file type: <b>%1</b>. If the program is not "
@@ -5812,7 +5812,7 @@ msgstr ""
 "бағдарлама тізімде болмаса, оның атауын келтіріңіз немесе \"Шолу\" "
 "батырмасын басыңыз.</qt>"
 
-#: widgets/kopenwithdialog.cpp:640
+#: widgets/kopenwithdialog.cpp:635
 #, kde-format
 msgid ""
 "<qt>Select a program. If the program is not listed, enter the name or click "
@@ -5821,14 +5821,14 @@ msgstr ""
 "<qt>Бағдарламаны таңдаңыз. Егер керек бағдарлама тізімде болмаса, оның "
 "атауын келтіріңіз немесе \"Шолу\" батырмасын басыңыз.</qt>"
 
-#: widgets/kopenwithdialog.cpp:698
+#: widgets/kopenwithdialog.cpp:693
 #, kde-format
 msgid ""
 "Type to filter the applications below, or specify the name of a command.\n"
 "Press down arrow to navigate the results."
 msgstr ""
 
-#: widgets/kopenwithdialog.cpp:721
+#: widgets/kopenwithdialog.cpp:716
 #, kde-format
 msgid ""
 "Following the command, you can have several place holders which will be "
@@ -5857,7 +5857,7 @@ msgstr ""
 "%m - шағын таңбаша\n"
 "%c - түсініктеме"
 
-#: widgets/kopenwithdialog.cpp:765
+#: widgets/kopenwithdialog.cpp:760
 #, fuzzy, kde-format
 #| msgid "&Remember application association for this type of file"
 msgid ""
@@ -5865,7 +5865,7 @@ msgid ""
 "\"%1\" (%2)"
 msgstr "Бұл файл үшін қолданбаның сәйкестігі &жатталсын"
 
-#: widgets/kopenwithdialog.cpp:767
+#: widgets/kopenwithdialog.cpp:762
 #, fuzzy, kde-format
 #| msgid "&Remember application association for this type of file"
 msgid ""
@@ -5873,30 +5873,30 @@ msgid ""
 "\"%1\""
 msgstr "Бұл файл үшін қолданбаның сәйкестігі &жатталсын"
 
-#: widgets/kopenwithdialog.cpp:773
+#: widgets/kopenwithdialog.cpp:768
 #, fuzzy, kde-format
 #| msgid "&Remember application association for this type of file"
 msgctxt "@option:check %1 is a file name extension"
 msgid "&Remember application association for all \"*.%1\" files"
 msgstr "Бұл файл үшін қолданбаның сәйкестігі &жатталсын"
 
-#: widgets/kopenwithdialog.cpp:781
+#: widgets/kopenwithdialog.cpp:776
 #, fuzzy, kde-format
 #| msgid "&Terminal options:"
 msgid "Terminal options"
 msgstr "&Терминал параметрлері:"
 
-#: widgets/kopenwithdialog.cpp:786
+#: widgets/kopenwithdialog.cpp:781
 #, kde-format
 msgid "Run in &terminal"
 msgstr "&Терминалда орындалсын"
 
-#: widgets/kopenwithdialog.cpp:804
+#: widgets/kopenwithdialog.cpp:799
 #, kde-format
 msgid "&Do not close when command exits"
 msgstr "&Орындалғаннан кейін жабылмасын"
 
-#: widgets/kopenwithdialog.cpp:823
+#: widgets/kopenwithdialog.cpp:818
 #, kde-format
 msgid "Get more Apps from Discover"
 msgstr ""
@@ -6303,26 +6303,26 @@ msgstr ""
 msgid "Ad&vanced Options"
 msgstr "Қосым&ша параметрлері"
 
-#: widgets/kpropertiesdialog.cpp:145 widgets/kpropertiesdialog.cpp:160
-#: widgets/kpropertiesdialog.cpp:172 widgets/kpropertiesdialog.cpp:190
-#: widgets/kpropertiesdialog.cpp:208 widgets/kpropertiesdialog.cpp:232
+#: widgets/kpropertiesdialog.cpp:137 widgets/kpropertiesdialog.cpp:152
+#: widgets/kpropertiesdialog.cpp:164 widgets/kpropertiesdialog.cpp:182
+#: widgets/kpropertiesdialog.cpp:200 widgets/kpropertiesdialog.cpp:224
 #, kde-format
 msgid "Properties for %1"
 msgstr "%1 қасиеттері"
 
-#: widgets/kpropertiesdialog.cpp:170 widgets/kpropertiesdialog.cpp:206
+#: widgets/kpropertiesdialog.cpp:162 widgets/kpropertiesdialog.cpp:198
 #, kde-format
 msgid "Properties for 1 item"
 msgid_plural "Properties for %1 Selected Items"
 msgstr[0] "Таңдалған %1 нысанның қасиеттері"
 
-#: widgets/kpropertiesdialog.cpp:350
+#: widgets/kpropertiesdialog.cpp:342
 #, kde-format
 msgctxt "@title:tab"
 msgid "Share"
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:114
+#: widgets/kpropertiesdialogbuiltin_p.cpp:105
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<qt>Could not save properties. You do not have sufficient access to write "
@@ -6335,7 +6335,7 @@ msgstr ""
 "<qt>Қасиеттер сақтауы болмады. <b>%1</b> дегенге жазуға рұқсатыңыз "
 "жектілікті емес.</qt>"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:167
+#: widgets/kpropertiesdialogbuiltin_p.cpp:158
 #, fuzzy, kde-format
 #| msgid "%1 (%2)"
 msgctxt ""
@@ -6343,20 +6343,20 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:169
+#: widgets/kpropertiesdialogbuiltin_p.cpp:160
 #, kde-format
 msgctxt "@item the exact size of a file or folder"
 msgid "%1 byte"
 msgid_plural "%1 bytes"
 msgstr[0] ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:271
+#: widgets/kpropertiesdialogbuiltin_p.cpp:262
 #, kde-format
 msgctxt "@title:tab File properties"
 msgid "&General"
 msgstr "&Жалпы"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:405
+#: widgets/kpropertiesdialogbuiltin_p.cpp:396
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Enter a different name"
@@ -6364,26 +6364,26 @@ msgctxt "@info:placeholder"
 msgid "Enter file name"
 msgstr "Басқа атау беріңіз"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:482
+#: widgets/kpropertiesdialogbuiltin_p.cpp:473
 #, kde-format
 msgctxt "@action:button"
 msgid "Explore in %1"
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:493
-#: widgets/kpropertiesdialogbuiltin_p.cpp:770
+#: widgets/kpropertiesdialogbuiltin_p.cpp:484
+#: widgets/kpropertiesdialogbuiltin_p.cpp:761
 #, kde-format
 msgid "Refresh"
 msgstr "Жаңарту"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:502
+#: widgets/kpropertiesdialogbuiltin_p.cpp:493
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter target location"
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:506
-#: widgets/kpropertiesdialogbuiltin_p.cpp:509
+#: widgets/kpropertiesdialogbuiltin_p.cpp:497
+#: widgets/kpropertiesdialogbuiltin_p.cpp:500
 #, fuzzy, kde-kuit-format
 #| msgid "Do you really want to move this item to the trash?"
 #| msgid_plural "Do you really want to move these %1 items to the trash?"
@@ -6391,21 +6391,21 @@ msgctxt "@info:tooltip Go to path %1"
 msgid "Show <filename>%1</filename>"
 msgstr "Осы %1 нысанды Шелекке тастамақсыз ба?"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:615
+#: widgets/kpropertiesdialogbuiltin_p.cpp:606
 #, fuzzy, kde-format
 #| msgctxt "@item:inmenu Create New"
 #| msgid "%1"
 msgid "%1:"
 msgstr "%1"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:737
+#: widgets/kpropertiesdialogbuiltin_p.cpp:728
 #, fuzzy, kde-format
 #| msgid "Unknown Host"
 msgctxt "@info:status"
 msgid "Unknown size"
 msgstr "Беймәлім хост"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:747
+#: widgets/kpropertiesdialogbuiltin_p.cpp:738
 #, fuzzy, kde-format
 #| msgid ""
 #| "Calculating... %1 (%2)\n"
@@ -6417,155 +6417,155 @@ msgstr ""
 "Есептеу... %1 (%2)\n"
 "%3, %4"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:749
-#: widgets/kpropertiesdialogbuiltin_p.cpp:764
+#: widgets/kpropertiesdialogbuiltin_p.cpp:740
+#: widgets/kpropertiesdialogbuiltin_p.cpp:755
 #, kde-format
 msgid "1 file"
 msgid_plural "%1 files"
 msgstr[0] "%1 файл"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:750
-#: widgets/kpropertiesdialogbuiltin_p.cpp:765
+#: widgets/kpropertiesdialogbuiltin_p.cpp:741
+#: widgets/kpropertiesdialogbuiltin_p.cpp:756
 #, kde-format
 msgid "1 sub-folder"
 msgid_plural "%1 sub-folders"
 msgstr[0] "%1 ішкі қапшық"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:779
+#: widgets/kpropertiesdialogbuiltin_p.cpp:770
 #, fuzzy, kde-format
 #| msgid "Calculating..."
 msgid "Calculating...\n"
 msgstr "Есептеу..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:802
+#: widgets/kpropertiesdialogbuiltin_p.cpp:793
 #, fuzzy, kde-format
 #| msgid "At least %1"
 msgid "At least %1\n"
 msgstr "Кемінде %1"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:848
+#: widgets/kpropertiesdialogbuiltin_p.cpp:839
 #, kde-format
 msgid "The new file name is empty."
 msgstr "Файлдың жаңа атауы бос."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1046
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1037
 #, fuzzy, kde-format
 #| msgid "&Supported file types:"
 msgid "No registered file type"
 msgstr "Қол&дауы бар файлдардың түрі:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1048
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1039
 #, fuzzy, kde-format
 #| msgid "Choose Application"
 msgid "No associated application"
 msgstr "Қолданбаны таңдау"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1054
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1045
 #, fuzzy, kde-format
 #| msgid "Created:"
 msgctxt "@action:button Create new file type"
 msgid "Create…"
 msgstr "Құрылған кезі:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1058
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1049
 #, fuzzy, kde-format
 #| msgid "C&hange..."
 msgctxt "@action:button"
 msgid "Change…"
 msgstr "Ө&згерту..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1060
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1051
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change the default application for opening files of type “%1”."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 #, fuzzy
 #| msgid "Accessed:"
 msgid "No Access"
 msgstr "Ашылған кезі:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
 msgid "Can Only View"
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1130
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1121
 #, fuzzy
 #| msgid "Can View & Modify Content"
 msgid "Can View & Modify"
 msgstr "Мазмұнын қарау мен өзгертуге болады"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
 #, fuzzy
 #| msgid "Can View Content"
 msgid "Can Only View Content"
 msgstr "Мазмұнын қарауға болады"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1131
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1122
 msgid "Can View & Modify Content"
 msgstr "Мазмұнын қарау мен өзгертуге болады"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 #, fuzzy
 #| msgid "Can View Content"
 msgid "Can Only View/Read Content"
 msgstr "Мазмұнын қарауға болады"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1133
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1124
 msgid "Can View/Read & Modify/Write"
 msgstr "Қарау/оқуға мен өзгерту/жазуға болады"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1232
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1223
 #, kde-format
 msgid "&Permissions"
 msgstr "&Рұқсаттар"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1243
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1431
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1234
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1422
 #, kde-format
 msgid "Access Permissions"
 msgstr "Қатынау рұқсаттары"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1253
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1244
 #, kde-format
 msgid "This file is a link and does not have permissions."
 msgid_plural "All files are links and do not have permissions."
 msgstr[0] "Бұл файл(дар) сілтеме болып рұқсаттары жоқ."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1255
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1246
 #, kde-format
 msgid "Only the owner can change permissions."
 msgstr "Рұқсаттарын тек иесі ғана өзгерте алады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1262
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1253
 #, kde-format
 msgid "O&wner:"
 msgstr "&Иесіне:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1264
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1255
 #, kde-format
 msgid "Specifies the actions that the owner is allowed to do."
 msgstr "Иесі жасай алатын әрекеттерді көрсетеді."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1267
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1258
 #, kde-format
 msgid "Gro&up:"
 msgstr "&Тобына:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1269
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1260
 #, kde-format
 msgid "Specifies the actions that the members of the group are allowed to do."
 msgstr "Топ мүшелері жасай алатын әрекеттерді көрсетеді."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1263
 #, kde-format
 msgid "O&thers:"
 msgstr "&Өзгелерге:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1275
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1266
 #, kde-format
 msgid ""
 "Specifies the actions that all users, who are neither owner nor in the "
@@ -6574,31 +6574,31 @@ msgstr ""
 "Иесі не топ мүшелері емес өзге пайдаланушылар жасай алатын әрекеттерді "
 "көрсетеді."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1279
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1270
 #, fuzzy, kde-format
 #| msgid "Only own&er can rename and delete folder content"
 msgid "Only own&er can delete or rename contents"
 msgstr "И&есі ғана қапшықтағыны өшіре я қайта атай алады"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1279
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1270
 #, fuzzy, kde-format
 #| msgid "Enable this flag to allow executing the file as a program."
 msgid "Allow &executing file as program"
 msgstr "Файлды бағдарлама ретінде орындау үшін осы жалаушасы керек."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
 #, fuzzy, kde-format
 #| msgid "Default user name:"
 msgid "Delete or rename:"
 msgstr "Әдетті пайдаланушысы:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1272
 #, fuzzy, kde-format
 #| msgid "Exec"
 msgid "Execute:"
 msgstr "Орындау"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1282
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1273
 #, kde-format
 msgid ""
 "Enable this option to allow only the folder's owner to delete or rename the "
@@ -6609,7 +6609,7 @@ msgstr ""
 "атауға құқылы болсын десеңіз, осыны таңдаңыз. Өзгелер \"Мазмұнын өзгерту\" "
 "рұқсатына сәйкес тек жаңа файлдарды қоса алады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1286
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1277
 #, kde-format
 msgid ""
 "Enable this option to mark the file as executable. This only makes sense for "
@@ -6618,42 +6618,42 @@ msgstr ""
 "Файлды орындалатын деп белгілеу үшін осыны таңдаңыз. Бұның мағынасы тек "
 "бағдарламалар мен скрипттер үшін ғана бар. Файлды орындау үшін қажет."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1290
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1281
 #, kde-format
 msgid "A&dvanced Permissions"
 msgstr "Қ&осымша рұқсаттар"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1298
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1289
 #, kde-format
 msgid "Ownership"
 msgstr "Иелігі"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1306
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1297
 #, kde-format
 msgid "User:"
 msgstr "Иесі:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1344
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1335
 #, kde-format
 msgid "Group:"
 msgstr "Тобы:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1378
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1369
 #, kde-format
 msgid "Apply changes to all subfolders and their contents"
 msgstr "Өзгертулер ішкі қапшықтар мен олардың мазмұнына қолданылсын"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1421
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1412
 #, kde-format
 msgid "Advanced Permissions"
 msgstr "Қосымша рұқсаттар"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1441
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1432
 #, kde-format
 msgid "Class"
 msgstr "Санат"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1448
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1439
 #, kde-format
 msgid ""
 "Show\n"
@@ -6662,22 +6662,22 @@ msgstr ""
 "Ішін\n"
 "көрсету"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1449
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1440
 #, kde-format
 msgid "This flag allows viewing the content of the folder."
 msgstr "Бұл жалауша қапшықтың ішіндегісін көруге рұқсат береді."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1451
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1442
 #, kde-format
 msgid "Read"
 msgstr "Оқу"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1452
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1443
 #, kde-format
 msgid "The Read flag allows viewing the content of the file."
 msgstr "\"Оқу\" жалаушасы файлдың мазмұнын оқуға мүмкіндік береді."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1458
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1449
 #, kde-format
 msgid ""
 "Write\n"
@@ -6686,7 +6686,7 @@ msgstr ""
 "Ішінде\n"
 "жазу"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1460
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1451
 #, kde-format
 msgid ""
 "This flag allows adding, renaming and deleting of files. Note that deleting "
@@ -6695,17 +6695,17 @@ msgstr ""
 "Бұл жалауша файлды қосуға, қайта атауға және өшіруге мүмкіндік береді. Өшіру "
 "мен қайта атау \"Орнықты\" жалаушасымен де шектеледі."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1463
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1454
 #, kde-format
 msgid "Write"
 msgstr "Жазу"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1464
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1455
 #, kde-format
 msgid "The Write flag allows modifying the content of the file."
 msgstr "\"Жазу\" жалаушасы файлдың мазмұнын өзгертуге мүмкіндік береді."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1470
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1461
 #, kde-format
 msgctxt "Enter folder"
 msgid "Enter"
@@ -6713,27 +6713,27 @@ msgstr ""
 "Ішіне\n"
 "кіру"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1471
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1462
 #, kde-format
 msgid "Enable this flag to allow entering the folder."
 msgstr "Бұл жалауша қапшықты ашуға рұқсат береді."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1473
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1464
 #, kde-format
 msgid "Exec"
 msgstr "Орындау"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1474
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1465
 #, kde-format
 msgid "Enable this flag to allow executing the file as a program."
 msgstr "Файлды бағдарлама ретінде орындау үшін осы жалаушасы керек."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1482
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1473
 #, kde-format
 msgid "Special"
 msgstr "Арнайы"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1487
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1478
 #, kde-format
 msgid ""
 "Special flag. Valid for the whole folder, the exact meaning of the flag can "
@@ -6742,24 +6742,24 @@ msgstr ""
 "Арнайы жалауша. Бүкіл қапшыққа әсер етеді. Жалаушаның нақты мәнін оң жақ "
 "бағаннан көруге болады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1491
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1482
 #, kde-format
 msgid ""
 "Special flag. The exact meaning of the flag can be seen in the right hand "
 "column."
 msgstr "Арнайы жалауша. Жалаушаның нақты мәнін оң жақ бағаннан көруге болады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1496
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1487
 #, kde-format
 msgid "User"
 msgstr "Иесі"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1500
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1491
 #, kde-format
 msgid "Group"
 msgstr "Тобы"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1511
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1502
 #, kde-format
 msgid ""
 "If this flag is set, the owner of this folder will be the owner of all new "
@@ -6768,7 +6768,7 @@ msgstr ""
 "Егер бұл жалауша қойыса, қапшық иесі осы қапшықтағы барлық жаңа файлдардың "
 "иесі болады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1515
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1506
 #, kde-format
 msgid ""
 "If this file is an executable and the flag is set, it will be executed with "
@@ -6777,7 +6777,7 @@ msgstr ""
 "Егер бұл файл орындалатын болып осы жалаушасы қойылса, файл әрқашан иесінің "
 "құқықтарымен орындалады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1522
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1513
 #, kde-format
 msgid ""
 "If this flag is set, the group of this folder will be set for all new files."
@@ -6785,7 +6785,7 @@ msgstr ""
 "Егер бұл жалауша қойлса, бұл қапшықтың тобы барлық ішіндегі жаңа файлдарына "
 "беріледі."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1526
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1517
 #, kde-format
 msgid ""
 "If this file is an executable and the flag is set, it will be executed with "
@@ -6794,7 +6794,7 @@ msgstr ""
 "Егер бұл файл орындалатын болып осы жалаушасы қойылса, файл әрқашан тобының "
 "құқықтарымен орындалады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1533
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1524
 #, kde-format
 msgid ""
 "If the Sticky flag is set on a folder, only the owner and root can delete or "
@@ -6804,7 +6804,7 @@ msgstr ""
 "қайта атау құқығы тек иесі мен root-қа беріледі. Әйтпесе, бұны жазуға "
 "рұқсаты бар кез келген жасай алады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1538
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1529
 #, kde-format
 msgid ""
 "The Sticky flag on a file is ignored on Linux, but may be used on some "
@@ -6813,92 +6813,92 @@ msgstr ""
 "Linux файлдағы \"Орнықты\" жалаушасын елемеді, бірақ басқа жүйелерде ол "
 "қолданылуы мүмкін."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1599
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1590
 #, kde-format
 msgid "Set UID"
 msgstr "SUID"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1603
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1594
 #, kde-format
 msgid "Set GID"
 msgstr "SGID"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1607
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1598
 #, kde-format
 msgctxt "File permission"
 msgid "Sticky"
 msgstr "Орнықты"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1733
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1724
 #, kde-format
 msgid "Link"
 msgstr "Сілтеме"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1753
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1744
 #, kde-format
 msgid "Varying (No Change)"
 msgstr "Айнымалылар (Өзгертпеу)"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1864
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1855
 #, kde-format
 msgid "This file uses advanced permissions"
 msgid_plural "These files use advanced permissions."
 msgstr[0] "Бұл файл(дар) үшін қосымша рұқсаттар қолданылады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1886
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1877
 #, kde-format
 msgid "This folder uses advanced permissions."
 msgid_plural "These folders use advanced permissions."
 msgstr[0] "Бұл қапшық(тар) үшін қосымша рұқсаттар қолданылады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:1900
+#: widgets/kpropertiesdialogbuiltin_p.cpp:1891
 #, kde-format
 msgid "These files use advanced permissions."
 msgstr "Бұл файлдар үшін қосымша рұқсаттар қолданылады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2151
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2142
 #, kde-format
 msgctxt "@title:tab"
 msgid "C&hecksums"
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2316
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2307
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum… (%1%)"
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2424
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2654
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2415
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2645
 #, fuzzy, kde-format
 #| msgid "Calculating..."
 msgctxt "@info:progress Calculating hash for multiple files"
 msgid "Calculating… (%1/%2)"
 msgstr "Есептеу..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2519
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2510
 #, kde-format
 msgid "Invalid checksum."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2522
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2513
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The given input is not a valid MD5, SHA1 or SHA256 checksum."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2533
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2524
 #, kde-format
 msgid "Checksums match."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2536
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2527
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum match."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2548
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2539
 #, kde-format
 msgid ""
 "<p>Checksums do not match.</p>This may be due to a faulty download. Try re-"
@@ -6906,83 +6906,83 @@ msgid ""
 "source of the file."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2554
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2545
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The computed checksum and the expected checksum differ."
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2562
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2553
 #, kde-format
 msgctxt "@info:progress computation in the background"
 msgid "Verifying checksum…"
 msgstr ""
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2630
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2621
 #, fuzzy, kde-format
 #| msgid "The new file name is empty."
 msgid "The checksums of all files are identical."
 msgstr "Файлдың жаңа атауы бос."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2635
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2626
 #, fuzzy, kde-format
 #| msgid "The new file name is empty."
 msgid "The selected files have different checksums."
 msgstr "Файлдың жаңа атауы бос."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2641
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2632
 #, fuzzy, kde-format
 #| msgid "Calculating..."
 msgctxt "@info:progress"
 msgid "Calculating…"
 msgstr "Есептеу..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2656
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2647
 #, fuzzy, kde-format
 #| msgid "Calculating..."
 msgctxt "@info:progress Calculating hash"
 msgid "Calculating… (%1%)"
 msgstr "Есептеу..."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2772
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2763
 #, kde-format
 msgid "U&RL"
 msgstr "U&RL"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2778
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2769
 #, kde-format
 msgid "URL:"
 msgstr "URL:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2847
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3118
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2838
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3109
 #, fuzzy, kde-format
 #| msgid "Only executables on local file systems are supported."
 msgid ""
 "Could not save properties. Only entries on local file systems are supported."
 msgstr "Орындалауы тек жергілікті файл үшін қолдайылады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:2918
+#: widgets/kpropertiesdialogbuiltin_p.cpp:2909
 #, kde-format
 msgid "&Application"
 msgstr "Қолд&анба"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3058
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3049
 #, kde-format
 msgid "Add File Type for %1"
 msgstr "%1 үшін файл түрін қосу"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3059
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3050
 #, kde-format
 msgid "Select one or more file types to add:"
 msgstr "Бір не бірнеше түрін таңдаңыз:"
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3197
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3188
 #, kde-format
 msgid "Only executables on local file systems are supported."
 msgstr "Орындалауы тек жергілікті файл үшін қолдайылады."
 
-#: widgets/kpropertiesdialogbuiltin_p.cpp:3212
+#: widgets/kpropertiesdialogbuiltin_p.cpp:3203
 #, kde-format
 msgid "Advanced Options for %1"
 msgstr "%1 үшін қосымша параметрлері"
@@ -7092,7 +7092,7 @@ msgstr "&Саясатын баптау..."
 msgid "Open file dialog"
 msgstr "Файлдар диалогын ашу"
 
-#: widgets/paste.cpp:70
+#: widgets/paste.cpp:67
 #, fuzzy, kde-format
 #| msgid "&Paste File"
 #| msgid_plural "&Paste %1 Files"
@@ -7100,14 +7100,14 @@ msgctxt "A default file name excluding extension for some pasted content"
 msgid "pasted file"
 msgstr "%1 файлды о&рналастыру"
 
-#: widgets/paste.cpp:80 widgets/paste.cpp:114
+#: widgets/paste.cpp:77 widgets/paste.cpp:111
 #, fuzzy, kde-format
 #| msgid "&Paste Clipboard Contents"
 msgctxt "@title:dialog"
 msgid "Paste Clipboard Content"
 msgstr "Алмасу буферінің мазмұнын о&рналастыру"
 
-#: widgets/paste.cpp:134
+#: widgets/paste.cpp:131
 #, kde-format
 msgid ""
 "The clipboard has changed since you used 'paste': the chosen data format is "
@@ -7116,14 +7116,14 @@ msgstr ""
 "Алмасу буферінің мазмұны өзгертілген. Жаңасы бұрын таңдалған пішіміне сәйкес "
 "келмейді. Орналастыруға қажеттісін қайта көшірмелеңіз."
 
-#: widgets/paste.cpp:257
+#: widgets/paste.cpp:254
 #, fuzzy, kde-format
 #| msgid "Parent Folder"
 msgctxt "@action:inmenu"
 msgid "Paste One Folder"
 msgstr "Аталық қапшық"
 
-#: widgets/paste.cpp:257
+#: widgets/paste.cpp:254
 #, fuzzy, kde-format
 #| msgid "&Paste File"
 #| msgid_plural "&Paste %1 Files"
@@ -7131,35 +7131,35 @@ msgctxt "@action:inmenu"
 msgid "Paste One File"
 msgstr "%1 файлды о&рналастыру"
 
-#: widgets/paste.cpp:259
+#: widgets/paste.cpp:256
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste One Item"
 msgid_plural "Paste %1 Items"
 msgstr[0] ""
 
-#: widgets/paste.cpp:261
+#: widgets/paste.cpp:258
 #, fuzzy, kde-format
 #| msgid "&Paste Clipboard Contents"
 msgctxt "@action:inmenu"
 msgid "Paste Clipboard Contents…"
 msgstr "Алмасу буферінің мазмұнын о&рналастыру"
 
-#: widgets/paste.cpp:265
+#: widgets/paste.cpp:262
 #, fuzzy, kde-format
 #| msgid "Paste"
 msgctxt "@action:inmenu"
 msgid "Paste"
 msgstr "Орналастыру"
 
-#: widgets/pastedialog.cpp:58
+#: widgets/pastedialog.cpp:56
 #, fuzzy, kde-format
 #| msgid "Data format:"
 msgctxt "@label"
 msgid "Data format:"
 msgstr "Деректер пішімі:"
 
-#: widgets/pastedialog.cpp:76
+#: widgets/pastedialog.cpp:74
 #, kde-format
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
@@ -7181,24 +7181,24 @@ msgstr "Алмасу буферінің мазмұны үшін файл ата�
 msgid "Filename for dropped contents:"
 msgstr "Алмасу буферінің мазмұны үшін файл атауы:"
 
-#: widgets/renamedialog.cpp:73
+#: widgets/renamedialog.cpp:68
 #, fuzzy, kde-format
 #| msgid "Drive: %1"
 msgid "Date: %1"
 msgstr "Дискжетек: %1"
 
-#: widgets/renamedialog.cpp:86
+#: widgets/renamedialog.cpp:81
 #, fuzzy, kde-format
 #| msgid "Size:"
 msgid "Size: %1"
 msgstr "Өлшемі:"
 
-#: widgets/renamedialog.cpp:279
+#: widgets/renamedialog.cpp:274
 #, kde-format
 msgid "Appl&y to All"
 msgstr "&Барлығына қолдану"
 
-#: widgets/renamedialog.cpp:280
+#: widgets/renamedialog.cpp:275
 #, fuzzy, kde-format
 #| msgid ""
 #| "When this is checked the button pressed will be applied to all subsequent "
@@ -7216,7 +7216,7 @@ msgstr ""
 "Өткізіп жіберуді басқанша, көшірмелеп не жылжытып жатқан файл не қапшық "
 "көздеген қапшықта бар болса әрекетті істеу-істемеуі сұралады."
 
-#: widgets/renamedialog.cpp:284
+#: widgets/renamedialog.cpp:279
 #, fuzzy, kde-format
 #| msgid ""
 #| "When this is checked the button pressed will be applied to all subsequent "
@@ -7228,38 +7228,38 @@ msgstr ""
 "Бұл белгі қойылса, батырманы басқанда, қалған тапсырманы орындау барысында "
 "кездесетін қайшылықтар көрсетілген әдісімен шешіледі."
 
-#: widgets/renamedialog.cpp:290
+#: widgets/renamedialog.cpp:285
 #, kde-format
 msgid "&Rename"
 msgstr "Қай&та атау"
 
-#: widgets/renamedialog.cpp:292
+#: widgets/renamedialog.cpp:287
 #, kde-format
 msgid "Suggest New &Name"
 msgstr "&Басқа атауды ұсыну"
 
-#: widgets/renamedialog.cpp:298
+#: widgets/renamedialog.cpp:293
 #, kde-format
 msgid "&Skip"
 msgstr "&Өткізіп жіберу"
 
-#: widgets/renamedialog.cpp:299
+#: widgets/renamedialog.cpp:294
 #, kde-format
 msgid "Do not copy or move this folder, skip to the next item instead"
 msgstr "Бұл қапшықты көшірмелемеу де жылжытпау да, келесі нысанға ауысу"
 
-#: widgets/renamedialog.cpp:300
+#: widgets/renamedialog.cpp:295
 #, kde-format
 msgid "Do not copy or move this file, skip to the next item instead"
 msgstr "Бұл файлды көшірмелемеу де жылжытпау да, келесі нысанға ауысу"
 
-#: widgets/renamedialog.cpp:311
+#: widgets/renamedialog.cpp:306
 #, kde-format
 msgctxt "Write files into an existing folder"
 msgid "&Write Into"
 msgstr "&Жаза беру"
 
-#: widgets/renamedialog.cpp:314
+#: widgets/renamedialog.cpp:309
 #, kde-format
 msgid ""
 "Files and folders will be copied into the existing directory, alongside its "
@@ -7271,26 +7271,26 @@ msgstr ""
 "ол әрекетті істей беру.\n"
 "Ондай кездескенде, әрекетті істеу-істемеуі сұралады."
 
-#: widgets/renamedialog.cpp:319
+#: widgets/renamedialog.cpp:314
 #, fuzzy, kde-format
 #| msgid "Overwrite File?"
 msgctxt "Overwrite files into an existing folder when files are older"
 msgid "&Overwrite older files"
 msgstr "Үстінен жазбақсыз ба?"
 
-#: widgets/renamedialog.cpp:323
+#: widgets/renamedialog.cpp:318
 #, kde-format
 msgid ""
 "Destination files which have older modification times will be overwritten by "
 "the source, skipped otherwise."
 msgstr ""
 
-#: widgets/renamedialog.cpp:335
+#: widgets/renamedialog.cpp:330
 #, kde-format
 msgid "&Resume"
 msgstr "І&стей беру"
 
-#: widgets/renamedialog.cpp:344
+#: widgets/renamedialog.cpp:339
 #, kde-format
 msgid ""
 "This action would overwrite '%1' with itself.\n"
@@ -7299,140 +7299,140 @@ msgstr ""
 "Бұл әрекет '%1' дегенді ауыстырады.\n"
 "Жаңасына басқа атау беріңіз:"
 
-#: widgets/renamedialog.cpp:350
+#: widgets/renamedialog.cpp:345
 #, kde-format
 msgid "C&ontinue"
 msgstr "&Жалғастыра беру"
 
-#: widgets/renamedialog.cpp:418
+#: widgets/renamedialog.cpp:413
 #, fuzzy, kde-format
 #| msgid "This action will overwrite the destination."
 msgid "Would you like to overwrite the destination?"
 msgstr "Бұл әрекет бар аталымды ауыстырмақ."
 
-#: widgets/renamedialog.cpp:420
+#: widgets/renamedialog.cpp:415
 #, fuzzy, kde-format
 #| msgid "This action will overwrite the destination."
 msgid "Would you like to merge the contents of '%1' into '%2'?"
 msgstr "Бұл әрекет бар аталымды ауыстырмақ."
 
-#: widgets/renamedialog.cpp:463
+#: widgets/renamedialog.cpp:458
 #, fuzzy, kde-format
 #| msgid "Warning, the destination is more recent."
 msgid "The source is <b>more recent</b>."
 msgstr "Ескерту: жаңарағын ауыстырмақсыз."
 
-#: widgets/renamedialog.cpp:465
+#: widgets/renamedialog.cpp:460
 #, fuzzy, kde-format
 #| msgid "Warning, the destination is more recent."
 msgid "The source is <b>older</b>."
 msgstr "Ескерту: жаңарағын ауыстырмақсыз."
 
-#: widgets/renamedialog.cpp:474
+#: widgets/renamedialog.cpp:469
 #, fuzzy, kde-format
 #| msgid "Warning, the destination is more recent."
 msgid "The source is <b>smaller by %1</b>."
 msgstr "Ескерту: жаңарағын ауыстырмақсыз."
 
-#: widgets/renamedialog.cpp:477
+#: widgets/renamedialog.cpp:472
 #, fuzzy, kde-format
 #| msgid "the extension <b>%1</b>"
 msgid "The source is <b>bigger by %1</b>."
 msgstr "жұрнағы <b>%1</b>"
 
-#: widgets/renamedialog.cpp:491
+#: widgets/renamedialog.cpp:486
 #, fuzzy, kde-format
 #| msgid "The new file name is empty."
 msgid "The files are <b>identical</b>."
 msgstr "Файлдың жаңа атауы бос."
 
-#: widgets/renamedialog.cpp:494
+#: widgets/renamedialog.cpp:489
 #, fuzzy, kde-format
 #| msgid "The new file name is empty."
 msgid "The files <b>seem identical</b>."
 msgstr "Файлдың жаңа атауы бос."
 
-#: widgets/renamedialog.cpp:498
+#: widgets/renamedialog.cpp:493
 #, fuzzy, kde-format
 #| msgid "The new file name is empty."
 msgid "The files are <b>different</b>."
 msgstr "Файлдың жаңа атауы бос."
 
-#: widgets/renamedialog.cpp:506
+#: widgets/renamedialog.cpp:501
 #, kde-format
 msgid ""
 "The files are likely to be identical: they have the same size and their "
 "contents are the same at the beginning, middle and end."
 msgstr ""
 
-#: widgets/renamedialog.cpp:520
+#: widgets/renamedialog.cpp:515
 #, fuzzy, kde-format
 #| msgid "All Files"
 msgctxt "@action:button"
 msgid "Compare Files"
 msgstr "Бүкіл файлдар"
 
-#: widgets/renamedialog.cpp:533
+#: widgets/renamedialog.cpp:528
 #, kde-format
 msgid "An older item named '%1' already exists."
 msgstr "'%1' дегеннің ескісі бар екен."
 
-#: widgets/renamedialog.cpp:535
+#: widgets/renamedialog.cpp:530
 #, kde-format
 msgid "A similar file named '%1' already exists."
 msgstr "'%1' дегенның ұқсас файлы бар екен."
 
-#: widgets/renamedialog.cpp:537
+#: widgets/renamedialog.cpp:532
 #, kde-format
 msgid "A more recent item named '%1' already exists."
 msgstr "'%1' дегеннің жаңарағы бар екен."
 
-#: widgets/renamedialog.cpp:550
+#: widgets/renamedialog.cpp:545
 #, kde-format
 msgid "Rename:"
 msgstr "Қайта атау"
 
-#: widgets/renamefiledialog.cpp:174
+#: widgets/renamefiledialog.cpp:173
 #, kde-kuit-format
 msgctxt "@label:textbox"
 msgid "Rename the item <filename>%1</filename> to:"
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:224 widgets/renamefiledialog.cpp:615
+#: widgets/renamefiledialog.cpp:223 widgets/renamefiledialog.cpp:614
 #, fuzzy, kde-kuit-format
 #| msgid "A file named %1 already exists."
 msgctxt "@info error a file already exists"
 msgid "A file named <filename>%1</filename> already exists."
 msgstr "%1 деген файл бар ғой."
 
-#: widgets/renamefiledialog.cpp:227
+#: widgets/renamefiledialog.cpp:226
 #, kde-kuit-format
 msgctxt "@info %1 is an invalid filename"
 msgid "<filename>%1</filename> is not a valid file name."
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:235
+#: widgets/renamefiledialog.cpp:234
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this folder's name will hide it from view."
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:236
+#: widgets/renamefiledialog.cpp:235
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Adding a dot to the beginning of this file's name will hide it from view."
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:244
+#: widgets/renamefiledialog.cpp:243
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The file's type may change, which could prevent it from opening correctly."
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:265
+#: widgets/renamefiledialog.cpp:264
 #, fuzzy, kde-format
 #| msgid "Change the selected identifier text."
 msgctxt "@label:textbox"
@@ -7440,13 +7440,13 @@ msgid "Rename the %1 selected item to:"
 msgid_plural "Rename the %1 selected items to:"
 msgstr[0] "Таңдаған идентификациялау мәтінін өзгерту."
 
-#: widgets/renamefiledialog.cpp:268
+#: widgets/renamefiledialog.cpp:267
 #, kde-format
 msgctxt "@info"
 msgid "# will be replaced by ascending numbers starting with:"
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:283
+#: widgets/renamefiledialog.cpp:282
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Enter a different name"
@@ -7454,7 +7454,7 @@ msgctxt "@item:inlistbox the new name is the whole file name"
 msgid "Replace filename"
 msgstr "Басқа атау беріңіз"
 
-#: widgets/renamefiledialog.cpp:284
+#: widgets/renamefiledialog.cpp:283
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Enter a different name"
@@ -7462,7 +7462,7 @@ msgctxt "@item:inlistbox as in insert the new name before the filename"
 msgid "Before filename"
 msgstr "Басқа атау беріңіз"
 
-#: widgets/renamefiledialog.cpp:285
+#: widgets/renamefiledialog.cpp:284
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Enter a different name"
@@ -7470,7 +7470,7 @@ msgctxt "@item:inlistbox as in insert the new name after the filename"
 msgid "After filename"
 msgstr "Басқа атау беріңіз"
 
-#: widgets/renamefiledialog.cpp:338
+#: widgets/renamefiledialog.cpp:337
 #, kde-format
 msgctxt ""
 "Template putting the number before the old file name, # is replaced by a "
@@ -7478,7 +7478,7 @@ msgctxt ""
 msgid "#_"
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:340
+#: widgets/renamefiledialog.cpp:339
 #, kde-format
 msgctxt ""
 "Template putting the number after the old file name, # is replaced by a "
@@ -7486,7 +7486,7 @@ msgctxt ""
 msgid "_#"
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:342
+#: widgets/renamefiledialog.cpp:341
 #, fuzzy, kde-format
 #| msgid "File name:"
 msgctxt ""
@@ -7495,7 +7495,7 @@ msgctxt ""
 msgid "New name #"
 msgstr "Файл атауы:"
 
-#: widgets/renamefiledialog.cpp:418
+#: widgets/renamefiledialog.cpp:417
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -7503,7 +7503,7 @@ msgid ""
 "the files have different file extensions."
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:447
+#: widgets/renamefiledialog.cpp:446
 #, fuzzy, kde-format
 #| msgid "Change the selected identifier text."
 msgctxt "@label:textbox by: [Replacing: xx] [With: yy]"
@@ -7511,40 +7511,40 @@ msgid "Rename the %1 selected item by:"
 msgid_plural "Rename the %1 selected items by:"
 msgstr[0] "Таңдаған идентификациялау мәтінін өзгерту."
 
-#: widgets/renamefiledialog.cpp:451
+#: widgets/renamefiledialog.cpp:450
 #, fuzzy, kde-format
 #| msgid "Replace"
 msgctxt "@info replace as in replacing [value] with [value]"
 msgid "Replacing:"
 msgstr "Ауыстыру"
 
-#: widgets/renamefiledialog.cpp:453
+#: widgets/renamefiledialog.cpp:452
 #, kde-format
 msgctxt "@info placeholder text"
 msgid "Pattern"
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:457
+#: widgets/renamefiledialog.cpp:456
 #, fuzzy, kde-format
 #| msgid "Open With"
 msgctxt "@info with as in replacing [value] with [value]"
 msgid "With:"
 msgstr "Мынамен ашу"
 
-#: widgets/renamefiledialog.cpp:459
+#: widgets/renamefiledialog.cpp:458
 #, fuzzy, kde-format
 #| msgid "Replace"
 msgctxt "@info placeholder text"
 msgid "Replacement"
 msgstr "Ауыстыру"
 
-#: widgets/renamefiledialog.cpp:506
+#: widgets/renamefiledialog.cpp:505
 #, kde-format
 msgctxt "@info pattern as in text replacement pattern"
 msgid "No file name contains the pattern."
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:515
+#: widgets/renamefiledialog.cpp:514
 #, kde-kuit-format
 msgctxt "@info pattern as in text replacement pattern"
 msgid ""
@@ -7552,7 +7552,7 @@ msgid ""
 "to have an empty file name."
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:541
+#: widgets/renamefiledialog.cpp:540
 #, fuzzy, kde-format
 #| msgid "Change the selected identifier text."
 msgctxt "@label:textbox"
@@ -7560,19 +7560,19 @@ msgid "Rename the %1 selected item:"
 msgid_plural "Rename the %1 selected items:"
 msgstr[0] "Таңдаған идентификациялау мәтінін өзгерту."
 
-#: widgets/renamefiledialog.cpp:544
+#: widgets/renamefiledialog.cpp:543
 #, kde-format
 msgctxt "@label:textbox add text to a filename"
 msgid "Add Text:"
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:546
+#: widgets/renamefiledialog.cpp:545
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Text to add"
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:551
+#: widgets/renamefiledialog.cpp:550
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Enter a different name"
@@ -7580,7 +7580,7 @@ msgctxt "@item:inlistbox as in insert text before filename"
 msgid "Before filename"
 msgstr "Басқа атау беріңіз"
 
-#: widgets/renamefiledialog.cpp:552
+#: widgets/renamefiledialog.cpp:551
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Enter a different name"
@@ -7588,61 +7588,61 @@ msgctxt "@item:inlistbox as in insert text after filename"
 msgid "After filename"
 msgstr "Басқа атау беріңіз"
 
-#: widgets/renamefiledialog.cpp:664
+#: widgets/renamefiledialog.cpp:663
 #, fuzzy, kde-format
 #| msgid "&Rename"
 msgctxt "@title:window"
 msgid "Rename Item"
 msgstr "Қай&та атау"
 
-#: widgets/renamefiledialog.cpp:664
+#: widgets/renamefiledialog.cpp:663
 #, fuzzy, kde-format
 #| msgid "&Rename"
 msgctxt "@title:window"
 msgid "Rename Items"
 msgstr "Қай&та атау"
 
-#: widgets/renamefiledialog.cpp:675
+#: widgets/renamefiledialog.cpp:674
 #, fuzzy, kde-format
 #| msgid "&Rename"
 msgctxt "@action:button"
 msgid "&Rename"
 msgstr "Қай&та атау"
 
-#: widgets/renamefiledialog.cpp:684
+#: widgets/renamefiledialog.cpp:683
 #, fuzzy, kde-format
 #| msgid "Default user name:"
 msgctxt "@info"
 msgid "How to rename:"
 msgstr "Әдетті пайдаланушысы:"
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Enumerate"
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, fuzzy, kde-format
 #| msgid "Replace"
 msgctxt "@info renaming operation"
 msgid "Replace text"
 msgstr "Ауыстыру"
 
-#: widgets/renamefiledialog.cpp:688
+#: widgets/renamefiledialog.cpp:687
 #, kde-format
 msgctxt "@info renaming operation"
 msgid "Add text"
 msgstr ""
 
-#: widgets/renamefiledialog.cpp:705
+#: widgets/renamefiledialog.cpp:704
 #, fuzzy, kde-format
 #| msgid "Show Preview"
 msgctxt "@info As in filename renaming preview"
 msgid "Preview:"
 msgstr "Нобайы көрсетілсін"
 
-#: widgets/renamefiledialog.cpp:844
+#: widgets/renamefiledialog.cpp:843
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename> cannot be renamed to an empty file name."
@@ -7686,7 +7686,7 @@ msgstr ""
 
 #: widgets/renamefilewarningdialog.cpp:68
 #: widgets/renamefilewarningdialog.cpp:118
-#: widgets/widgetsaskuseractionhandler.cpp:417
+#: widgets/widgetsaskuseractionhandler.cpp:416
 #, fuzzy, kde-format
 #| msgid "Do not ask again"
 msgctxt "@option:check"
@@ -7727,33 +7727,33 @@ msgctxt "@title:window"
 msgid "Change File Type"
 msgstr "Қосымша рұқсаттар"
 
-#: widgets/skipdialog.cpp:28
+#: widgets/skipdialog.cpp:26
 #, kde-format
 msgid "Information"
 msgstr "Мәліметі"
 
-#: widgets/skipdialog.cpp:47
+#: widgets/skipdialog.cpp:45
 #, kde-format
 msgid "Replace"
 msgstr "Ауыстыру"
 
-#: widgets/skipdialog.cpp:53
+#: widgets/skipdialog.cpp:51
 #, kde-format
 msgid "Retry"
 msgstr ""
 
-#: widgets/skipdialog.cpp:60
+#: widgets/skipdialog.cpp:58
 #, fuzzy, kde-format
 #| msgid "Replace"
 msgid "Replace All"
 msgstr "Ауыстыру"
 
-#: widgets/skipdialog.cpp:67
+#: widgets/skipdialog.cpp:65
 #, kde-format
 msgid "Skip"
 msgstr "Өткізіп жіберу"
 
-#: widgets/skipdialog.cpp:71
+#: widgets/skipdialog.cpp:69
 #, fuzzy, kde-format
 #| msgid "Skip"
 msgid "Skip All"
@@ -7841,7 +7841,7 @@ msgstr ""
 "Қашықтағы хост бірде-бір SSL куәлікті жібермеді.\n"
 "Хост шындылығы тексеруге келмеген соң доғарылды."
 
-#: widgets/sslui.cpp:50 widgets/widgetsaskuseractionhandler.cpp:519
+#: widgets/sslui.cpp:50 widgets/widgetsaskuseractionhandler.cpp:518
 #, kde-format
 msgid ""
 "The server failed the authenticity check (%1).\n"
@@ -7850,7 +7850,7 @@ msgstr ""
 "Сервер шындылық тексеруден өткен жоқ (%1).\n"
 "\n"
 
-#: widgets/widgetsaskuseractionhandler.cpp:236
+#: widgets/widgetsaskuseractionhandler.cpp:235
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -7864,7 +7864,7 @@ msgid ""
 msgstr ""
 "Шелектегілерінің барлығын мүлдем өшірмексіз бе? Бұл амалдан қайтуға болмайды."
 
-#: widgets/widgetsaskuseractionhandler.cpp:242
+#: widgets/widgetsaskuseractionhandler.cpp:241
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -7880,7 +7880,7 @@ msgid_plural ""
 msgstr[0] ""
 "Шелектегілерінің барлығын мүлдем өшірмексіз бе? Бұл амалдан қайтуға болмайды."
 
-#: widgets/widgetsaskuseractionhandler.cpp:255
+#: widgets/widgetsaskuseractionhandler.cpp:254
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -7894,7 +7894,7 @@ msgid ""
 msgstr ""
 "Шелектегілерінің барлығын мүлдем өшірмексіз бе? Бұл амалдан қайтуға болмайды."
 
-#: widgets/widgetsaskuseractionhandler.cpp:262
+#: widgets/widgetsaskuseractionhandler.cpp:261
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -7911,7 +7911,7 @@ msgid_plural ""
 msgstr[0] ""
 "Шелектегілерінің барлығын мүлдем өшірмексіз бе? Бұл амалдан қайтуға болмайды."
 
-#: widgets/widgetsaskuseractionhandler.cpp:277
+#: widgets/widgetsaskuseractionhandler.cpp:276
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -7925,7 +7925,7 @@ msgid ""
 msgstr ""
 "Шелектегілерінің барлығын мүлдем өшірмексіз бе? Бұл амалдан қайтуға болмайды."
 
-#: widgets/widgetsaskuseractionhandler.cpp:284
+#: widgets/widgetsaskuseractionhandler.cpp:283
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -7943,7 +7943,7 @@ msgid_plural ""
 msgstr[0] ""
 "Шелектегілерінің барлығын мүлдем өшірмексіз бе? Бұл амалдан қайтуға болмайды."
 
-#: widgets/widgetsaskuseractionhandler.cpp:312
+#: widgets/widgetsaskuseractionhandler.cpp:311
 #, fuzzy, kde-kuit-format
 #| msgid "Do you really want to move this item to the trash?"
 #| msgid_plural "Do you really want to move these %1 items to the trash?"
@@ -7952,26 +7952,26 @@ msgid "Do you really want to move this %1 item to the Trash?"
 msgid_plural "Do you really want to move these %1 items to the Trash?"
 msgstr[0] "Осы %1 нысанды Шелекке тастамақсыз ба?"
 
-#: widgets/widgetsaskuseractionhandler.cpp:369
+#: widgets/widgetsaskuseractionhandler.cpp:368
 #, fuzzy, kde-format
 #| msgid "Do not ask again"
 msgctxt "@option:checkbox"
 msgid "Do not ask again"
 msgstr "Ендігәрі сұралмасын"
 
-#: widgets/widgetsaskuseractionhandler.cpp:443
+#: widgets/widgetsaskuseractionhandler.cpp:442
 #, fuzzy, kde-format
 #| msgid "Do not ask again"
 msgctxt "@option:check"
 msgid "Do not show this message again"
 msgstr "Ендігәрі сұралмасын"
 
-#: widgets/widgetsaskuseractionhandler.cpp:585
+#: widgets/widgetsaskuseractionhandler.cpp:584
 #, kde-format
 msgid "The peer SSL certificate chain appears to be corrupt."
 msgstr "Қарсы хосттың SSL куәлік тізбегі бүлінген сияқты."
 
-#: widgets/widgetsaskuseractionhandler.cpp:588
+#: widgets/widgetsaskuseractionhandler.cpp:587
 #, kde-format
 msgid "SSL"
 msgstr "SSL"
