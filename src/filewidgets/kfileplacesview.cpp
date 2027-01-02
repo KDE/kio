@@ -33,6 +33,7 @@
 
 #include "defaults-kfile.h" // ConfigGroup, PlacesIconsAutoresize, PlacesIconsStaticSize
 #include <KColorScheme>
+#include <KColorUtils>
 #include <KConfig>
 #include <KConfigGroup>
 #include <KIconLoader>
